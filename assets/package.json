@@ -1,0 +1,18 @@
+{
+  "name": "cite-or-die-assets",
+  "version": "1.0.0",
+  "scripts": {
+    "render": "node render.mjs",
+    "ledger": "node render-ledger.mjs"
+  },
+  "keywords": [],
+  "author": "VelVet8418",
+  "license": "MIT",
+  "description": "Re-render the hand-drawn README images",
+  "dependencies": {
+    "playwright": "^1.57.0",
+    "roughjs": "^4.6.6"
+  },
+  "private": true,
+  "type": "module"
+}

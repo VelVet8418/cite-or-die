@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>cite-or-die ledger page</title>
+<!-- Template. Data comes from window.__LEDGER__ (set by render-ledger.mjs) or, if absent, the DEMO rows below.
+     ?theme=light|dark
+     window.__LEDGER__ = { title, subtitle, demo:boolean, rows:[{claim, verdict:'KEEP'|'FIX'|'KILL', note, source}] } -->
+<style>
+  @font-face { font-family: 'Excalifont'; src: url('fonts/Excalifont-Regular.woff2') format('woff2'); }
+  @font-face { font-family: 'LXGW WenKai'; src: url('fonts/LXGWWenKai-Medium-subset.woff2') format('woff2'); }
+  html, body { margin: 0; background: transparent; }
+  #card { width: 839px; border-radius: 18px; overflow: hidden; position: relative; }
+  #card.light { background: #EFE6D0; box-shadow: inset 0 0 0 2px #DDD0B2; }
+  #card.dark  { background: #141210; box-shadow: inset 0 0 0 2px #3A3226; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<div id="card"><svg id="s" width="839" height="400"></svg></div>
+<script src="vendor/rough.js"></script>
+<script src="lib.js"></script>
+<script>
+const DEMO = {
+  title: 'ledger.md',
+  subtitle: 'Every claim, and what the fact-checker did to it',
+  demo: true,
+  rows: [
+    { claim: 'DEMO claim 1: a figure that the cited quote supports exactly as written.', verdict: 'KEEP', note: '', source: 'example.org/placeholder-report' },
+    { claim: 'DEMO claim 2: the market grew 40% in 2023.', verdict: 'FIX', note: 'The page says 14% (Table 2). Corrected before it reaches the report.', source: 'example.org/placeholder-market' },
+    { claim: 'DEMO claim 3: a founder said the product would never launch.', verdict: 'KILL', note: 'quote not found on the cited page', source: 'example.org/placeholder-interview' },
+    { claim: 'DEMO claim 4: the standard was published in 2019 by the committee.', verdict: 'KEEP', note: '', source: 'example.org/placeholder-standard' },
+    { claim: 'DEMO claim 5: three out of four teams adopted it within a year.', verdict: 'KILL', note: 'source page returns 404; no archived copy', source: 'example.org/placeholder-survey' },
+    { claim: 'DEMO claim 6: the library is licensed under MIT.', verdict: 'KEEP', note: '', source: 'example.org/placeholder-repo' },
+  ]
+};
+const q = new URLSearchParams(location.search);
+const theme = q.get('theme') || 'light';
+document.getElementById('card').className = theme;
+const svg = document.getElementById('s');
+const data = window.__LEDGER__ || DEMO;
+
+CD.ready(() => {
+  const P = CD.init(svg, theme, 77);
+  const W = 839, PX = 24, PW = W - 2 * PX;           // paper x, paper width
+  const NUMX = 50, VX = 100, RULE = 150, CX = 172, CW = 612;
+  const FS = 18, LH = 26, NS = 15, NLH = 21, SS = 13;
+  const FONT = (/[　-鿿]/.test(JSON.stringify(data.rows))) ? CD.CJK : CD.HAND;
+
+  // ---- layout pass
+  const rows = data.rows.map(r => {
+    const claim = CD.wrap(r.claim, CW, FS, FONT);
+    const noteTxt = r.note ? (r.verdict === 'FIX' ? '→ ' + r.note : r.verdict === 'KILL' ? 'KILL: ' + r.note.replace(/^KILL:\s*/i, '') : r.note) : '';
+    const note = noteTxt ? CD.wrap(noteTxt, CW, NS, FONT) : [];
+    const src = r.source ? CD.wrap('src: ' + r.source, CW, SS, FONT)[0] : '';
+    const h = 38 + (claim.length - 1) * LH + (note.length ? 24 + (note.length - 1) * NLH : 0) + (src ? 22 : 0) + 18;
+    return { ...r, claim, note, src, h };
+  });
+  const HEAD = 150, FOOT = 64;
+  const total = HEAD + rows.reduce((a, r) => a + r.h, 0) + FOOT;
+  const H = total + 2 * 24;
+  svg.setAttribute('height', H); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  document.getElementById('card').style.height = H + 'px';
+  CD.grain(W, H, theme === 'dark' ? 0.08 : 0.12);
+
+  // ---- paper
+  const PY = 24;
+  CD.path(CD.rr(PX, PY, PW, total, 6), { fill: P.card, fillStyle: 'solid', stroke: 'none' });
+  CD.path(CD.rr(PX, PY, PW, total, 6), { stroke: P.ink, strokeWidth: 2.2, roughness: 1.3 });
+
+  // ---- header
+  CD.text(data.title || 'ledger.md', 48, PY + 56, { size: 38, font: FONT });
+  CD.path(`M48 ${PY + 68} Q${48 + CD.measure(data.title || 'ledger.md', 38, FONT) / 2} ${PY + 62} ${48 + CD.measure(data.title || 'ledger.md', 38, FONT)} ${PY + 68}`, { stroke: P.rattan, strokeWidth: 4, roughness: 1.3 });
+  CD.text(data.subtitle || '', 48, PY + 96, { size: 16, fill: P.soft, font: FONT });
+  if (data.demo) {
+    const g = CD.g(null, { transform: `rotate(-4 ${W - 200} ${PY + 50})` });
+    CD.shape(CD.rr(W - 332, PY + 26, 268, 42, 4), { stroke: P.red, sw: 2.6 }, g);
+    CD.text('DEMO · placeholder rows', W - 198, PY + 54, { size: 19, fill: P.red, anchor: 'middle', font: FONT }, g);
+  }
+  // header rule + column labels
+  CD.line(PX + 14, PY + 112, PX + PW - 14, PY + 112, { stroke: P.ink, strokeWidth: 1.8, roughness: 1.2 });
+  CD.text('verdict', VX, PY + 134, { size: 14, fill: P.soft, anchor: 'middle', font: FONT });
+  CD.text('claim, what was done to it, where it came from', CX, PY + 134, { size: 14, fill: P.soft, font: FONT });
+
+  // ---- rows
+  let y = PY + HEAD - 12 + 12;       // top of first row
+  const ruleTop = PY + 116;
+  rows.forEach((r, i) => {
+    const base = y + 38;              // baseline of first claim line
+    CD.text(String(i + 1), NUMX, base, { size: 14, fill: P.soft, anchor: 'middle' });
+    // verdict mark
+    if (r.verdict === 'KEEP') {
+      CD.check(VX - 30, base - 6, 16, P.ink, 3.4);
+      CD.text('KEEP', VX - 14, base, { size: 17, fill: P.ink, anchor: 'start' });
+    } else if (r.verdict === 'FIX') {
+      CD.shape(CD.rr(VX - 24, base - 21, 52, 27, 5), { fill: P.rattan, stroke: P.rattanInk, sw: 1.8, dx: 3, dy: 2 });
+      CD.text('FIX', VX + 2, base - 1, { size: 17, fill: '#1F1B16', anchor: 'middle' });
+    } else {
+      const g = CD.g(null, { transform: `rotate(-4 ${VX} ${base - 8})` });
+      CD.shape(CD.rr(VX - 30, base - 22, 60, 30, 4), { stroke: P.red, sw: 2.6 }, g);
+      CD.text('KILL', VX, base - 1, { size: 18, fill: P.red, anchor: 'middle' }, g);
+    }
+    // claim lines
+    let ly = base;
+    r.claim.forEach(ln => {
+      const w = CD.measure(ln, FS, FONT);
+      CD.text(ln, CX, ly, { size: FS, fill: r.verdict === 'KILL' ? P.soft : P.ink, font: FONT });
+      if (r.verdict === 'KILL') CD.line(CX - 4, ly - 7, CX + w + 4, ly - 9, { stroke: P.red, strokeWidth: 3.4, roughness: 1.5 });
+      if (r.verdict === 'FIX') CD.curve(Array.from({ length: Math.max(3, Math.round(w / 14)) + 1 }, (_, k, a) => [CX + (w * k) / Math.max(3, Math.round(w / 14)), ly + 5 + (k % 2 ? 1.6 : -1.6)]), { stroke: P.rattan, strokeWidth: 3.2, roughness: 0.8 });
+      ly += LH;
+    });
+    // note + source
+    let c = ly - LH;                   // baseline of last claim line
+    if (r.note.length) {
+      const col = r.verdict === 'FIX' ? P.rattanInk : r.verdict === 'KILL' ? P.red : P.soft;
+      r.note.forEach((ln, k) => { c += k === 0 ? 24 : NLH; CD.text(ln, CX, c, { size: NS, fill: col, font: FONT }); });
+    }
+    if (r.src) { c += 22; CD.text(r.src, CX, c, { size: SS, fill: P.soft, font: FONT }); }
+    y += r.h;
+    if (i < rows.length - 1) CD.line(PX + 14, y - 2, PX + PW - 14, y - 2, { stroke: P.faint, strokeWidth: 1.4, roughness: 1.2 });
+  });
+
+  // margin rule (red pen, drawn once, top to last row)
+  CD.line(RULE, ruleTop, RULE, y - 4, { stroke: P.red, strokeWidth: 1.8, roughness: 1.1 });
+
+  // ---- tally
+  const n = v => rows.filter(r => r.verdict === v).length;
+  const ty = PY + total - 26;
+  CD.line(PX + 14, ty - 22, PX + PW - 14, ty - 22, { stroke: P.ink, strokeWidth: 1.8, roughness: 1.2 });
+  CD.text(`${n('KEEP')} kept   ${n('FIX')} fixed   ${n('KILL')} killed   of ${rows.length} claims`, CX, ty + 4, { size: 18, font: FONT });
+});
+</script>
+</body>
+</html>

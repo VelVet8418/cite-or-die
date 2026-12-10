@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>cite-or-die hero</title>
+<!-- ?lang=en|zh &theme=light|dark -->
+<style>
+  @font-face { font-family: 'Excalifont'; src: url('fonts/Excalifont-Regular.woff2') format('woff2'); }
+  @font-face { font-family: 'LXGW WenKai'; src: url('fonts/LXGWWenKai-Medium-subset.woff2') format('woff2'); }
+  html, body { margin: 0; background: transparent; }
+  #card { width: 839px; height: 360px; border-radius: 18px; overflow: hidden; position: relative; }
+  #card.light { background: #F7F1E3; box-shadow: inset 0 0 0 2px #DDD0B2; }
+  #card.dark  { background: #191612; box-shadow: inset 0 0 0 2px #3A3226; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<div id="card"><svg id="s" width="839" height="360" viewBox="0 0 839 360"></svg></div>
+<script src="vendor/rough.js"></script>
+<script src="lib.js"></script>
+<script>
+const q = new URLSearchParams(location.search);
+const lang = q.get('lang') || 'en', theme = q.get('theme') || 'light';
+document.documentElement.lang = lang;
+document.getElementById('card').className = theme;
+const svg = document.getElementById('s');
+
+CD.ready(() => {
+  const P = CD.init(svg, theme, 21);
+  CD.grain(839, 360, theme === 'dark' ? 0.1 : 0.14);
+
+  /* ---------- left: wordmark + tagline ---------- */
+  const WM = 66, wx = 44, wy = 168;
+  CD.text('cite-or-die', wx, wy, { size: WM, fill: P.ink });
+  const wDie = CD.measure('die', WM), wAll = CD.measure('cite-or-die', WM);
+  const dx0 = wx + wAll - wDie;
+  // red pen underline under "die" (two quick passes)
+  CD.path(`M${dx0 - 2} ${wy + 14} Q${dx0 + wDie * 0.5} ${wy + 8} ${dx0 + wDie + 4} ${wy + 13}`, { stroke: P.red, strokeWidth: 5, roughness: 1.4 });
+  CD.path(`M${dx0 + 6} ${wy + 24} Q${dx0 + wDie * 0.55} ${wy + 19} ${dx0 + wDie - 4} ${wy + 23}`, { stroke: P.red, strokeWidth: 3.2, roughness: 1.4 });
+
+  if (lang === 'zh') {
+    CD.text('每一句都要有出处，', wx + 2, wy + 62, { size: 27, font: CD.CJK, fill: P.soft });
+    CD.text('不然就毙掉。', wx + 2, wy + 98, { size: 27, font: CD.CJK, fill: P.soft });
+  } else {
+    CD.text('Research agents that cite', wx + 2, wy + 60, { size: 25, fill: P.soft });
+    CD.text('— or die.', wx + 2, wy + 92, { size: 25, fill: P.soft });
+  }
+
+  /* ---------- right: newsroom scene ---------- */
+  const gy = 312;
+  // ground
+  CD.line(436, gy + 6, 808, gy + 6, { stroke: P.soft, strokeWidth: 1.8, roughness: 1.6 });
+  [[485, 70], [742, 70]].forEach(([x, w]) => CD.path(CD.ell(x, gy + 6, w / 2, 6), { stroke: 'none', fill: P.soft, fillStyle: 'hachure', hachureGap: 4, fillWeight: 1.1, roughness: 1 }));
+
+  // characters
+  const rep = CD.person({ x: 485, ground: gy, role: 'reporter', face: 1, scarf: true, pencil: true, hair: true, bodyFill: P.paper2 });
+  const chk = CD.person({ x: 742, ground: gy, role: 'checker', face: -1, glasses: true, visor: true, mouth: 'flat', bodyFill: P.paper2 });
+
+  // reporter arm -> hand under the stack
+  const handR = [572, 252];
+  CD.curve([[rep.shoulder[0] - 4, rep.shoulder[1] + 6], [530, 262], handR], { strokeWidth: 3.2, roughness: 1 });
+  // checker arm -> hand with red pen
+  const handC = [689, 234];
+  CD.curve([[chk.shoulder[0] + 4, chk.shoulder[1] + 8], [715, 252], handC], { strokeWidth: 3.2, roughness: 1 });
+
+  // stack of slips
+  const sx = 611, sy = 214;
+  CD.slip(sx + 3, sy + 7, 80, 60, { rot: 4, fill: P.paper2 });
+  CD.slip(sx - 2, sy + 3, 80, 60, { rot: -3, fill: P.paper2 });
+  // top slip (the killed one)
+  const top = CD.g(null, { transform: `translate(${sx},${sy - 2}) rotate(-5)` });
+  CD.path(CD.rr(-41, -31, 82, 62, 3), { fill: P.card, fillStyle: 'solid', stroke: 'none' }, top);
+  CD.shape(CD.rr(-41, -31, 82, 62, 3), { stroke: P.ink, sw: 2.2 }, top);
+  CD.shape(CD.rr(-41, -31, 24, 11, 2), { fill: P.rattan, sw: 1.8 }, top);
+  [-10, 4, 18].forEach((y, i) => CD.scribble(-30, y, i === 2 ? 38 : 60, { sw: 1.7 }, top));
+  // the red strike
+  CD.line(-47, -2, 36, -8, { stroke: P.red, strokeWidth: 6, roughness: 1.7 }, top);
+  CD.line(-43, 3, 32, -3, { stroke: P.red, strokeWidth: 3, roughness: 1.9 }, top);
+  // reporter's hand on top of stack bottom edge
+  CD.path(CD.ell(handR[0], handR[1], 9, 8), { fill: P.bg, fillStyle: 'solid', stroke: 'none' });
+  CD.path(CD.ell(handR[0], handR[1], 9, 8), { strokeWidth: 2.4, roughness: 0.9 });
+
+  // red pen
+  const pen = CD.g(null);
+  CD.line(handC[0] - 2, handC[1] + 2, 666, 197, { stroke: P.red, strokeWidth: 8, roughness: 0.4 }, pen);
+  CD.line(handC[0] - 2, handC[1] + 2, 666, 197, { stroke: P.ink, strokeWidth: 1.4, roughness: 0.4 }, pen);
+  CD.path('M668 195 L657 203 L661 207 Z', { fill: P.ink, fillStyle: 'solid', stroke: P.ink, strokeWidth: 1.5, roughness: 0.5 }, pen);
+  CD.path(CD.ell(handC[0] + 2, handC[1] + 2, 9, 8), { fill: P.bg, fillStyle: 'solid', stroke: 'none' });
+  CD.path(CD.ell(handC[0] + 2, handC[1] + 2, 9, 8), { strokeWidth: 2.4, roughness: 0.9 });
+
+  // KILL tag with string
+  const tx = 626, ty = 118;
+  CD.path(`M${tx} 183 Q${tx + 4} 152 ${tx - 2} ${ty + 15}`, { stroke: P.red, strokeWidth: 1.8, roughness: 1 });
+  const tag = CD.g(null, { transform: `rotate(-2 ${tx} ${ty})` });
+  const tw = Math.ceil(CD.measure('KILL: quote not found', 16)) + 42, th = 32;
+  CD.path(`M${tx - tw / 2} ${ty - th / 2} L${tx + tw / 2 - 12} ${ty - th / 2} L${tx + tw / 2} ${ty} L${tx + tw / 2 - 12} ${ty + th / 2} L${tx - tw / 2} ${ty + th / 2} Z`, { fill: P.card, fillStyle: 'solid', stroke: 'none' }, tag);
+  CD.shape(`M${tx - tw / 2} ${ty - th / 2} L${tx + tw / 2 - 12} ${ty - th / 2} L${tx + tw / 2} ${ty} L${tx + tw / 2 - 12} ${ty + th / 2} L${tx - tw / 2} ${ty + th / 2} Z`, { stroke: P.red, sw: 2.2 }, tag);
+  CD.text('KILL: quote not found', tx - tw / 2 + 14, ty + 5.5, { size: 16, fill: P.red }, tag);
+});
+</script>
+</body>
+</html>

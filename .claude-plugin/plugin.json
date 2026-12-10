@@ -1,0 +1,23 @@
+{
+  "name": "cite-or-die",
+  "displayName": "cite-or-die",
+  "version": "0.1.0",
+  "description": "A research newsroom for Claude Code: reporters gather claims with verbatim quotes, a read-only fact-checker re-opens every source and kills what doesn't hold, one editor writes the report. You get the report and a ledger of everything that was killed.",
+  "author": {
+    "name": "VelVet8418",
+    "url": "https://github.com/VelVet8418"
+  },
+  "homepage": "https://github.com/VelVet8418/cite-or-die",
+  "repository": "https://github.com/VelVet8418/cite-or-die",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "fact-checking",
+    "citations",
+    "multi-agent",
+    "subagents",
+    "deep-research",
+    "ledger"
+  ],
+  "icon": "./assets/icon.png"
+}

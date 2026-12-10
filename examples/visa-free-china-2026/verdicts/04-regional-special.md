@@ -1,0 +1,34 @@
+## Verdicts — Track 4
+
+| ID | Verdict | Reason | Evidence | Correction |
+|---|---|---|---|---|
+| T4-01 | FIX | — | Quote found at URL. The page reads: "With the approval of the State Council, starting from February 9, 2024, people holding ordinary passports from 61 eligible countries can visit Hainan visa-free for up to 30 days." The page was last updated 2026-08-20. That sentence merges two dates. NIA Announcement No. 4 of 2026 (https://en.nia.gov.cn/n147418/n147468/c217849/content.html) says: "Effective August 20, 2026," the policy "will apply to nationals of Kyrgyzstan and Vietnam" and "the number of countries eligible for the 30-day visa-free entry policy for Hainan will increase to 61." The Feb 9, 2024 date was when the allowed purposes were expanded for the earlier list of 59 countries. So "61 countries effective from February 9, 2024" is wrong. | Hainan's 30-day visa-free entry scheme now covers ordinary-passport holders from 61 countries. The list grew from 59 to 61 on August 20, 2026, when Kyrgyzstan and Vietnam were added (NIA Announcement No. 4 of 2026). February 9, 2024 was the date the allowed purposes were expanded under the earlier 59-country list. |
+| T4-02 | KEEP | — | Quote found at URL. The page reads: "people holding ordinary passports from 61 eligible countries can visit Hainan visa-free for up to 30 days." The page title is "Hainan's 30-day visa-free entry policy for 61 countries." | — |
+| T4-03 | FIX | — | Quote found at URL. The page reads: "Foreign nationals holding ordinary passports from 61 countries may enter and stay within the administrative region of Hainan Province for a maximum of 30 days without a visa." The claim's aside is false. The page title is "30-Day Visa-Free Entry Policy for Citizens of 61 Countries Traveling to Hainan Province," and the URL (t20250609_11643312.htm) does not mention "59" anywhere. | The Chinese Embassy in Canada page states that ordinary-passport holders from 61 countries may enter and stay within Hainan Province for a maximum of 30 days without a visa. |
+| T4-04 | KEEP | — | Quote found at URL. The page reads: "Tourists must enter the country through the open ports in Hainan." The next sentence says that people who complete entry at other Chinese open ports and then travel to Hainan "cannot use the visa-free policy." | — |
+| T4-05 | KEEP | — | Quote found at URL. The page reads: "Upon arrival, visitors may stay in China for a maximum of 15 days and are obliged to continue their journey to the next scheduled port and depart from China by the same cruise ship as scheduled." It also says "any foreign tourist group consisting of two individuals or more arriving on a cruise ship" and that the trip must be "organized and handled by a Chinese travel agency." | — |
+| T4-06 | KEEP | — | Quote found at URL. The page reads: "any foreign tourist group consisting of two individuals or more arriving on a cruise ship..." | — |
+| T4-07 | KEEP | — | Quote found at URL. The page reads: "...and depart from China by the same cruise ship as scheduled." | — |
+| T4-08 | KEEP | — | Quote found at URL. The page reads: "Beihai (Guangxi Zhuang Autonomous Region), and Haikou and Sanya (Hainan Province)." The notice names 13 cities that match the claim: Tianjin, Dalian, Shanghai, Lianyungang, Wenzhou, Zhoushan, Xiamen, Qingdao, Guangzhou, Shenzhen, Beihai, Haikou and Sanya. The NIA cruise page lists the same 13. | — |
+| T4-09 | KEEP | — | Quote found at URL (FAQ 4). The page reads: "can stay within the administrative region of Xishuangbanna Dai Autonomous Prefecture for a maximum of 6 days." It names the ports as "Xishuangbanna Gasa International Airport, Mohan Railway Port, and Mohan Highway Port." | — |
+| T4-10 | KEEP | — | Quote found at URL (FAQ 5). The page reads: "can stay within the administrative region of Guilin, Guangxi Zhuang Autonomous Region for a maximum of 6 days." | — |
+| T4-11 | KEEP | — | Quote found at URL (FAQ 6). The page reads: "provided that they will enter Hong Kong or Macao SAR first and then enter Guangdong Province as part of a tourist group." The same FAQ gives the stay limit: "can stay for a maximum of 6 days." | — |
+| T4-12 | KEEP | — | Quote found at URL (Policy V). The page reads: "The foreign tourists in this case can stay for a maximum of 6 days in the following cities:" followed by "Guangzhou, Foshan, Zhaoqing, Shenzhen, Dongguan, Huizhou, Zhuhai, Zhongshan, Jiangmen, and Shantou." | — |
+| T4-13 | KEEP | — | Quote found at URL (FAQ 8). The page reads: "The stay period specified in any of the aforementioned policies is calculated from 0:00 on the day after the day of entry." | — |
+| T4-14 | FIX | — | Quote found at URL (article dated Sept 3, 2025). The page reads: "China will trial a 30-day visa-free travel period for citizens of Russia from September 15, 2025, to September 14, 2026." The announcement is reported accurately, but the September 14, 2026 end date has been replaced. A gov.cn/Xinhua article of 2026-05-20 (https://www.gov.cn/lianbo/202605/content_7069675.htm) says: "中方决定将对俄罗斯免签政策延长至2027年12月31日。" Left as worded, the claim implies the trial ended in September 2026. | In September 2025, China announced a 30-day visa-free trial for Russian citizens running from 15 September 2025 to 14 September 2026. On 20 May 2026 the policy was extended to 31 December 2027. |
+| T4-15 | KEEP | — | Quote found at URL. The page reads: "Visa-free entry to China will be available for Russian citizens with ordinary passports traveling for business, sightseeing, visiting relatives and friends, and in transit for up to 30 days." | — |
+| T4-16 | KEEP | — | Quote found at URL. The page reads: "为持续便利中俄人员往来，中方决定将对俄罗斯免签政策延长至2027年12月31日。" It is a Xinhua report republished by gov.cn and timestamped 2026-05-20 16:30. | — |
+| T4-17 | KEEP | — | Quote found at URL. The page reads: "俄罗斯持普通护照人员来华经商、旅游观光、探亲访友、交流访问、过境不超过30天，可免办签证入境。" | — |
+
+Checked: 17 · KEEP: 14 · FIX: 3 · KILL: 0
+
+Sources:
+- [NIA Announcement No. 4 of 2026](https://en.nia.gov.cn/n147418/n147468/c217849/content.html)
+- [Hainan Provincial Government page](https://en.hainan.gov.cn/englishsite/ofc/202506/4ccd17b162b34dc1afa779968313543e.shtml?ddtab=true)
+- [Chinese Embassy in Canada page](https://ca.china-embassy.gov.cn/eng/lsyw/VisaFree/VisaFreeEntryB/202506/t20250609_11643312.htm)
+- [NIA cruise policy](https://en.nia.gov.cn/n147413/c160799/content.html)
+- [Beijing government cruise notice](https://english.beijing.gov.cn/latest/news/202405/t20240517_3686410.html)
+- [CNTO UK FAQ](https://www.cnto.org.uk/last-news-en/faqs-on-regional-visa-free-entry-policies-for-foreign-nationals/)
+- [Travel China policy page](https://www.travelchina.org.cn/en/article/JWgUBB3q3kYS)
+- [Beijing government Russia trial](https://english.beijing.gov.cn/latest/news/202509/t20250903_4189616.html)
+- [gov.cn Russia extension](https://www.gov.cn/lianbo/202605/content_7069675.htm)

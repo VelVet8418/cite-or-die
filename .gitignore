@@ -1,0 +1,7 @@
+cite-or-die-runs/
+node_modules/
+.DS_Store
+Thumbs.db
+.omc/
+**/.omc/
+.claude/

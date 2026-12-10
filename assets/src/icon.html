@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>cite-or-die icon</title>
+<style>
+  html, body { margin: 0; background: transparent; }
+  #card { width: 1024px; height: 1024px; background: #F7F1E3; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<div id="card"><svg id="s" width="1024" height="1024" viewBox="0 0 1024 1024"></svg></div>
+<script src="vendor/rough.js"></script>
+<script src="lib.js"></script>
+<script>
+const svg = document.getElementById('s');
+CD.ready(() => {
+  const P = CD.init(svg, 'light', 33);
+  CD.grain(1024, 1024, 0.14);
+  const SW = 15;
+  // back slips
+  const back = CD.g(null, { transform: 'translate(528,548) rotate(6)' });
+  CD.path(CD.rr(-250, -300, 500, 600, 22), { fill: P.paper2, fillStyle: 'solid', stroke: 'none' }, back);
+  CD.shape(CD.rr(-250, -300, 500, 600, 22), { stroke: P.ink, sw: SW, rough: 1.6 }, back);
+  // front slip
+  const s = CD.g(null, { transform: 'translate(500,520) rotate(-6)' });
+  CD.path(CD.rr(-250, -300, 500, 600, 22), { fill: P.card, fillStyle: 'solid', stroke: 'none' }, s);
+  CD.shape(CD.rr(-250, -300, 500, 600, 22), { stroke: P.ink, sw: SW, rough: 1.6 }, s);
+  // ochre tab
+  CD.shape(CD.rr(-250, -300, 190, 78, 14), { fill: P.rattan, sw: 11, dx: 10, dy: 8, rough: 1.4 }, s);
+  // three lines of "writing"
+  [[-110, 360], [10, 410], [130, 250]].forEach(([y, w]) => {
+    CD.line(-170, y, -170 + w, y + 4, { stroke: P.ink, strokeWidth: 22, roughness: 1.6 }, s);
+  });
+  // red-pen strike, bold, overshooting the slip
+  CD.line(-310, 40, 330, -40, { stroke: P.red, strokeWidth: 46, roughness: 2.1, bowing: 2 }, s);
+  CD.line(-290, 78, 310, 6, { stroke: P.red, strokeWidth: 22, roughness: 2.4, bowing: 2 }, s);
+});
+</script>
+</body>
+</html>

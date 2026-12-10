@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>cite-or-die flow</title>
+<!-- ?theme=light|dark -->
+<style>
+  @font-face { font-family: 'Excalifont'; src: url('fonts/Excalifont-Regular.woff2') format('woff2'); }
+  @font-face { font-family: 'LXGW WenKai'; src: url('fonts/LXGWWenKai-Medium-subset.woff2') format('woff2'); }
+  html, body { margin: 0; background: transparent; }
+  #card { width: 839px; height: 300px; border-radius: 18px; overflow: hidden; position: relative; }
+  #card.light { background: #F7F1E3; box-shadow: inset 0 0 0 2px #DDD0B2; }
+  #card.dark  { background: #191612; box-shadow: inset 0 0 0 2px #3A3226; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<div id="card"><svg id="s" width="839" height="300" viewBox="0 0 839 300"></svg></div>
+<script src="vendor/rough.js"></script>
+<script src="lib.js"></script>
+<script>
+const q = new URLSearchParams(location.search);
+const theme = q.get('theme') || 'light';
+document.getElementById('card').className = theme;
+const svg = document.getElementById('s');
+
+CD.ready(() => {
+  const P = CD.init(svg, theme, 5);
+  CD.grain(839, 300, theme === 'dark' ? 0.1 : 0.14);
+  const root = CD.g(svg, { transform: 'translate(0,14)' });
+  CD.init(root, theme, 5);
+
+  const steps = [
+    { t: 'Brief',        c: 'Managing Editor splits the topic into tracks' },
+    { t: 'Reporters',    c: 'Up to 5 in parallel. Every claim = a source + a verbatim quote' },
+    { t: 'Fact-checker', c: 'Read-only. Re-opens every source with a red pen' },
+    { t: 'Editor',       c: 'Writes report.md from survivors. ledger.md shows what was killed' },
+  ];
+  const X0 = 40, COL = 200, W = 164, ICON_Y = 118;
+
+  steps.forEach((s, i) => {
+    const x0 = X0 + i * COL, cx = x0 + W / 2;
+    // step number badge + title
+    CD.path(CD.ell(x0 + 14, 40, 14, 14), { strokeWidth: 2.2, fill: P.rattan, fillStyle: 'solid', roughness: 1.1 });
+    CD.text(String(i + 1), x0 + 14, 46, { size: 18, anchor: 'middle', fill: '#1F1B16' });
+    CD.text(s.t, x0 + 36, 46, { size: 22 });
+    // caption
+    CD.wrap(s.c, W + 6, 14.5).forEach((ln, k) => CD.text(ln, x0 + 2, 204 + k * 19, { size: 14.5, fill: P.soft }));
+    // arrow to next
+    if (i < 3) CD.arrow(x0 + W + 4, ICON_Y + 4, x0 + COL - 4, ICON_Y + 4, { bend: -7, head: 10 });
+  });
+
+  /* ---- 1 Brief: editor + three tracks ---- */
+  (function () {
+    const cx = X0 + W / 2;
+    const e = CD.person({ x: cx - 46, ground: 164, s: 0.52, face: 1, bodyFill: P.paper2, scarf: false });
+    // flat cap
+    const hy = e.headY, hx = cx - 46;
+    CD.shape(`M${hx - 15} ${hy - 6} Q${hx - 14} ${hy - 22} ${hx + 2} ${hy - 22} Q${hx + 16} ${hy - 21} ${hx + 16} ${hy - 6} Z`, { fill: P.rattan, sw: 1.8, dx: 2, dy: 2 });
+    CD.path(`M${hx + 10} ${hy - 7} L${hx + 25} ${hy - 6}`, { strokeWidth: 2, roughness: 0.8 });
+    // split lines to tracks
+    const tx = cx + 38;
+    [[84, 0.0], [118, 0.0], [152, 0.0]].forEach(([ty], k) => {
+      CD.path(`M${cx - 24} ${ty === 118 ? 118 : 122} C${cx - 4} ${122} ${cx + 4} ${ty} ${tx - 24} ${ty}`, { strokeWidth: 2, stroke: P.ink, roughness: 1 });
+      CD.shape(CD.rr(tx - 22, ty - 14, 54, 28, 4), { fill: k === 0 ? P.paper2 : undefined, stroke: P.ink, sw: 2 });
+      CD.scribble(tx - 14, ty - 3, 36, { sw: 1.5 });
+      CD.scribble(tx - 14, ty + 6, 22, { sw: 1.5 });
+    });
+    CD.shape(CD.rr(tx - 22, 84 - 14, 54, 28, 4), { fill: P.rattan, stroke: 'none', dx: 3, dy: 3 });
+  })();
+
+  /* ---- 2 Reporters: three mini figures with slips ---- */
+  (function () {
+    const cx = X0 + COL + W / 2;
+    [-52, 0, 52].forEach((dx, k) => {
+      const r = CD.person({ x: cx + dx, ground: 168, s: 0.46, face: 1, bodyFill: P.paper2, scarf: true, pencil: k !== 1, hair: k === 1 });
+      // slip held in front
+      const sx = cx + dx + 4, sy = 140 + (k % 2) * 3;
+      CD.slip(sx, sy, 28, 22, { rot: k === 1 ? 3 : -5, fill: P.card });
+      CD.scribble(sx - 8, sy - 2, 14, { sw: 1.3, amp: 0.7 });
+      CD.line(sx - 8, sy + 4, sx + 3, sy + 4, { stroke: P.rattan, strokeWidth: 2, roughness: 0.6 });
+    });
+    // "<= 5" badge
+    CD.text('≤ 5', cx + 4, 80, { size: 17, fill: P.rattanInk, anchor: 'middle', rotate: 6 });
+    CD.path(CD.ell(cx + 4, 74, 19, 12), { stroke: P.rattan, strokeWidth: 1.8, roughness: 1.4 });
+  })();
+
+  /* ---- 3 Fact-checker: red pen + KEEP / FIX / KILL ---- */
+  (function () {
+    const cx = X0 + 2 * COL + W / 2;
+    const c = CD.person({ x: cx - 58, ground: 166, s: 0.6, face: 1, glasses: true, visor: true, mouth: 'flat', bodyFill: P.paper2 });
+    // arm + pen toward the tags
+    CD.curve([[cx - 40, 132], [cx - 22, 142], [cx - 12, 128]], { strokeWidth: 2.4 });
+    CD.line(cx - 12, 128, cx - 2, 100, { stroke: P.red, strokeWidth: 6, roughness: 0.4 });
+    CD.line(cx - 12, 128, cx - 2, 100, { stroke: P.ink, strokeWidth: 1.2, roughness: 0.3 });
+    // tags (labels are hand-written, so keep them short)
+    const tags = [
+      { y: 82,  w: 'KEEP', col: P.ink,    mark: 'check' },
+      { y: 114, w: 'FIX',  col: P.red === '' ? '' : '#1F1B16', mark: 'under' },
+      { y: 146, w: 'KILL', col: P.red,    mark: 'strike' },
+    ];
+    const tx = cx + 12;
+    tags.forEach(t => {
+      CD.shape(CD.rr(tx, t.y - 14, 62, 28, 5), { stroke: t.w === 'FIX' ? P.rattanInk : t.col, sw: 2, fill: t.w === 'FIX' ? P.rattan : undefined, dx: 3, dy: 2 });
+      CD.text(t.w, tx + 31, t.y + 6, { size: 17, anchor: 'middle', fill: t.col });
+      if (t.mark === 'strike') CD.line(tx + 8, t.y + 0, tx + 54, t.y - 2, { stroke: P.red, strokeWidth: 3, roughness: 1.4 });
+    });
+  })();
+
+  /* ---- 4 Editor: report.md + ledger.md ---- */
+  (function () {
+    const cx = X0 + 3 * COL + W / 2;
+    // report.md
+    const r = CD.g(null, { transform: `translate(${cx - 38},${112}) rotate(-4)` });
+    CD.path(CD.rr(-30, -40, 60, 80, 3), { fill: P.card, fillStyle: 'solid', stroke: 'none' }, r);
+    CD.shape(CD.rr(-30, -40, 60, 80, 3), { stroke: P.ink, sw: 2.1 }, r);
+    CD.line(-20, -27, 4, -27, { strokeWidth: 3.6, roughness: 0.8 }, r);
+    [-14, -3, 8, 19].forEach((y, k) => CD.scribble(-20, y, k === 3 ? 22 : 38, { sw: 1.5 }, r));
+    CD.text('report.md', cx - 38, 170, { size: 13.5, anchor: 'middle', fill: P.soft });
+    // ledger.md
+    const l = CD.g(null, { transform: `translate(${cx + 38},${112}) rotate(3)` });
+    CD.path(CD.rr(-30, -40, 60, 80, 3), { fill: P.card, fillStyle: 'solid', stroke: 'none' }, l);
+    CD.shape(CD.rr(-30, -40, 60, 80, 3), { stroke: P.ink, sw: 2.1 }, l);
+    CD.line(-30, -27, 30, -27, { stroke: P.faint, strokeWidth: 1.2, roughness: 0.4 }, l);
+    [-14, 0, 14, 28].forEach((y, k) => {
+      CD.scribble(-20, y - 2, 36, { sw: 1.5, stroke: k === 1 ? P.red : P.soft }, l);
+    });
+    CD.line(-24, -2, 24, -6, { stroke: P.red, strokeWidth: 3.2, roughness: 1.3 }, l);
+    CD.line(-23, 24, 24, 24, { stroke: P.rattan, strokeWidth: 2.4, roughness: 1.1 }, l);
+    CD.text('ledger.md', cx + 38, 170, { size: 13.5, anchor: 'middle', fill: P.soft });
+  })();
+});
+</script>
+</body>
+</html>

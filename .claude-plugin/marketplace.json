@@ -1,0 +1,17 @@
+{
+  "name": "cite-or-die",
+  "owner": {
+    "name": "VelVet8418",
+    "url": "https://github.com/VelVet8418"
+  },
+  "description": "cite-or-die: research agents that cite — or die.",
+  "plugins": [
+    {
+      "name": "cite-or-die",
+      "source": "./",
+      "description": "Research newsroom with a read-only fact-checker and a ledger of killed claims.",
+      "category": "research",
+      "tags": ["research", "fact-checking", "citations", "multi-agent"]
+    }
+  ]
+}
