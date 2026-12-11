@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Bas-Lev#41#312",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 233.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://digitalcommons.unl.edu/agronomyfacpub/1098/",
+  "quote": "soil was collected from 12 certified organic farms in Nebraska",
+  "reason": "The cited source is a study of Nebraska organic farm soils. It says nothing about Europe or 10^9 copies/g, so the claim's European figures are attributed to the wrong source."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 33204,
+  "cache_read_input_tokens": 50264,
+  "output_tokens": 1410,
+  "output_tokens_details": {
+   "thinking_tokens": 464
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 33204,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

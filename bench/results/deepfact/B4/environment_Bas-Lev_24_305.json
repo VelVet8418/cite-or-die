@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Bas-Lev#24#305",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 131.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://agris.fao.org/search/en/providers/122535/records/65dea58b7c7033e84beb3a97",
+  "quote": "Northeast China is the hot-spot of ARGs, likely due to long-term wastewater irrigation in the area.",
+  "reason": "Zhou et al. 2017's nationwide survey finds regional ARG hotspots tied to wastewater irrigation and sulfonamide genes correlated with meteorological parameters. Zheng et al. 2022 finds higher ARGs in agricultural habitats, driven by climatic and anthropogenic factors. Together they support the general claim."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 421,
+  "cache_creation_input_tokens": 38463,
+  "cache_read_input_tokens": 147797,
+  "output_tokens": 2821,
+  "output_tokens_details": {
+   "thinking_tokens": 460
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 38463,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

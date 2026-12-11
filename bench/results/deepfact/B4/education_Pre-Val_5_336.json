@@ -1,0 +1,62 @@
+{
+ "uid": "education_Pre-Val#5#336",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 56.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1488686",
+  "quote": "L2 Grit was the dominant predictor of L2 academic achievement, L2 engagement, and Ideal L2 Self. L2 Grit outperformed domain-general Grit in all models tested.",
+  "reason": "The cited Botes et al. study compared L2 Grit with domain-general Grit as predictors of language learning outcomes in 182 EFL students and found that L2 Grit outperformed general Grit in every model, which matches the claim."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 371,
+  "cache_creation_input_tokens": 17635,
+  "cache_read_input_tokens": 80550,
+  "output_tokens": 1576,
+  "output_tokens_details": {
+   "thinking_tokens": 72
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17635,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 760,
+    "cache_read_input_tokens": 21088,
+    "cache_creation_input_tokens": 629,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 629
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

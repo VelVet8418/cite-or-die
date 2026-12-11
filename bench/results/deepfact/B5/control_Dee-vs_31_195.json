@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#31#195",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 173.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement: with no search tools I could not open the cited researching.cn PDF, and my own knowledge holds no source reporting SCRG >200 and BSF >400 for a learned model on an IRSTD-1k scene. The claim is unverified rather than refuted, and the learned-model attribution is doubtful because IRSTD-1k deep detectors are usually scored with IoU/Pd/Fa rather than SCRG/BSF."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 7525,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 11880,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

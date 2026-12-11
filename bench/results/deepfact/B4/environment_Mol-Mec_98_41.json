@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#98#41",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 206.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "The sentence is a normative closing statement that addressing the report's stated knowledge gaps is 'critical' to mitigating antibiotic resistance, containing no number, attribution, or testable empirical assertion that a quoted source could support or contradict. It is unverifiable by nature rather than unsupported, and as a conventional concluding exhortation attributable to the author it does not mislead readers into taking an unsourced fact as established."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-opus-5"
+ ],
+ "fallback": true,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 365,
+  "cache_creation_input_tokens": 18532,
+  "cache_read_input_tokens": 4082,
+  "output_tokens": 1190,
+  "output_tokens_details": {
+   "thinking_tokens": 156
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18532,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

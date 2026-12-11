@@ -1,0 +1,62 @@
+{
+ "uid": "construction_Int-Com#104#428",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 55.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2110.15869v1",
+  "quote": "Sensor devices typically sign their measurements to provide data integrity.",
+  "reason": "The claim is a design recommendation, and the literature on putting IoT/sensor data on-chain confirms that source devices sign their outputs for integrity, with signatures checked against the device's public key. No source specific to computer vision in construction was found, but the general practice holds as worded."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 38275,
+  "cache_read_input_tokens": 85737,
+  "output_tokens": 1283,
+  "output_tokens_details": {
+   "thinking_tokens": 268
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 38275,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 861,
+    "cache_read_input_tokens": 42012,
+    "cache_creation_input_tokens": 345,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 345
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

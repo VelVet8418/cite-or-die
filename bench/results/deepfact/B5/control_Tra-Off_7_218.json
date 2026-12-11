@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#7#218",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 85.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement, nothing fetched: I have no memory of the full text of source 1 (Infrared and Laser Engineering, file_no 2024136), so the 'absence of quantitative metrics in source 1' half can be neither quoted nor refuted. The sources 2-6 half fits what those general ML references are, but the source 1 half over-reaches: the report supports it only for the abstract and elsewhere credits source 1 with 27%/12% gains, so it should be narrowed to 'the abstract of source 1' and checked against the full text."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 5927,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5709,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "health_Rea-Wor#40#61",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 114.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/news/item/26-09-2024-long-acting-injectable-lenacapavir-continues-to-show-promising-results-for-hiv-prevention",
+  "quote": "the PURPOSE 1 trial, which demonstrated LEN's efficacy in preventing HIV among cisgender women in sub-Saharan Africa ... The PURPOSE 2 trial reported a 96% reduction in the risk of acquiring HIV among study participants.",
+  "reason": "The cited WHO page confirms that PURPOSE 1 showed efficacy in cisgender women and PURPOSE 2 showed it in cisgender men and gender-diverse people with male-assigned partners (including MSM). The page covers trials only, which fits the claim that there is no real-world usage data."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 365,
+  "cache_creation_input_tokens": 14709,
+  "cache_read_input_tokens": 13752,
+  "output_tokens": 989,
+  "output_tokens_details": {
+   "thinking_tokens": 198
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14709,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

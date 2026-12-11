@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#137#430",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 67.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ethereum.org/en/developers/docs/storage/",
+  "quote": "when it comes to large amounts of data, that isn't what Ethereum was designed for. ... the cost of deploying this much data to Mainnet would be prohibitively expensive due to gas fees.",
+  "reason": "Official Ethereum docs say large data is too costly in gas to store on-chain, and EIP-2028 confirms gas is charged per byte of data. Fabric-plus-IPFS papers keep images off-chain to avoid ledger bloat."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 74961,
+  "cache_read_input_tokens": 90123,
+  "output_tokens": 1662,
+  "output_tokens_details": {
+   "thinking_tokens": 506
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 74961,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

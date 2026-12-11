@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#39#515",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 216.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement: I cannot recall any 31.4% longitudinal-design figure in Hiver, Al-Hoorie & Mercer's 2021 review (doi:10.1177/13621688211001289), so the number is unverified. What I do recall, and what the report's own limitations section says, is that cross-sectional designs dominate and longitudinal designs are under-represented, which sits uneasily with 'a major component'."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 6745,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 14582,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

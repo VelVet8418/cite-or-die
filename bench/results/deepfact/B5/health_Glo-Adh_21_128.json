@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#21#128",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 233.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/34143779/",
+  "quote": "",
+  "reason": "Closed-book judgement from memory of Celum et al., PLoS Med 2021 (HPTN 082), with no quote re-fetched: 95% initiated PrEP, but any tenofovir detected in dried blood spots was about 93%, 79% and 57% at months 3, 6 and 12, with about 76%, 55% and 31% at levels consistent with 4+ doses/week. The claim mixes the two measures: 57% is the 12-month any-detection figure and 31% the 12-month 4+ doses/week figure, so 57% at 6 months for any drug detected is a wrong number."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 10956,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 15612,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

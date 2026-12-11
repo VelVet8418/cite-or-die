@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#104#428",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 106.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement: this is an uncited prescriptive design recommendation with no number, attribution or empirical finding, and I cannot recall a verbatim source that states it. It is consistent with standard practice for authenticating data origin (the source device signs with a private key; the oracle or contract verifies) and nothing I know contradicts it, so there is no wrong detail to fix and no reason to kill."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 25278,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 6507,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

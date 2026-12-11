@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#31#510",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 95.0,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.atlantisjournal.org/index.php/atlantis/article/view/1078",
+  "quote": "",
+  "reason": "Search-result summaries show the cited source [7] is a 2025 factor-analysis study by Grubor on the L2 learning environment, with no game-based vocabulary learning, eye-tracking or sample-size limitation. Every full-text fetch failed (403 or closed socket), so no verbatim quote was obtained to formally contradict the claim."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 419,
+  "cache_creation_input_tokens": 12483,
+  "cache_read_input_tokens": 82328,
+  "output_tokens": 2659,
+  "output_tokens_details": {
+   "thinking_tokens": 506
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12483,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

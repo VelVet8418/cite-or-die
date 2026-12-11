@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#198#286",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 39.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://arxiv.org/abs/1907.11371",
+  "quote": "Crucially, their success relies upon the availability of some annotated frames of the test video during training.",
+  "reason": "The sentence is a recommendation, not a checkable fact. BSUV-Net only supports needing some annotated frames from the target scene, not a 'very large, comprehensive' dataset, so no source settles it as worded."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 26285,
+  "cache_read_input_tokens": 51112,
+  "output_tokens": 1537,
+  "output_tokens_details": {
+   "thinking_tokens": 618
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 26285,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

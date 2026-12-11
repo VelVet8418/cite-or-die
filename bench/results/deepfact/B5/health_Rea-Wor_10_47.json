@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#10#47",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 38.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2101016",
+  "quote": "Long-acting cabotegravir was superior to daily oral TDF–FTC for HIV prevention among cisgender men and transgender women who have sex with men.",
+  "reason": "Closed-book judgement from own knowledge with no fetch; the quote and URL are recalled from memory and unverified. Long-acting injectable CAB-LA (FDA-approved December 2021, superior to daily oral TDF/FTC in HPTN 083/084, WHO-recommended 2022) and twice-yearly lenacapavir (FDA-approved June 2025) are established alternatives to daily oral PrEP; 'paradigm shift' is evaluative framing, but the factual core holds."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 8751,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 2845,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

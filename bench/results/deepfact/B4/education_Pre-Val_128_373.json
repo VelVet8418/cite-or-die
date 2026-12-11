@@ -1,0 +1,62 @@
+{
+ "uid": "education_Pre-Val#128#373",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 77.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/interplay-of-mindsets-aptitude-grit-and-language-achievement-what-role-does-gender-play/9FE47B4F633C8E59BD657A9BCDCAE574",
+  "quote": "both talent and effort",
+  "reason": "Studies show L2 grit and aptitude are unrelated, similarly strong predictors of achievement (both talent and effort matter). No source I found supports the claimed reason that grit supplies the drive to use aptitude and strategies; this is the report author's own interpretation."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 19052,
+  "cache_read_input_tokens": 64971,
+  "output_tokens": 2200,
+  "output_tokens_details": {
+   "thinking_tokens": 698
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 19052,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1475,
+    "cache_read_input_tokens": 22531,
+    "cache_creation_input_tokens": 603,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 603
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#21#128",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 106.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003670",
+  "quote": "Most (95%) started PrEP, of whom 55% had uninterrupted PrEP refills through 12 months. ... Of those with DBS, 84% had detectable TFV-DP levels at month 3, 57% at month 6, and 31% at month 12.",
+  "reason": "The HPTN 082 primary paper (women aged 16–25 in South Africa and Zimbabwe) reports 95% PrEP initiation and detectable TFV-DP in 57% at month 6 and 31% at month 12, exactly as the claim states."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 27005,
+  "cache_read_input_tokens": 24943,
+  "output_tokens": 876,
+  "output_tokens_details": {
+   "thinking_tokens": 61
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 27005,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

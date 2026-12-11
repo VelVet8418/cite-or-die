@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#3#570",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 326.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cdc.gov/hiv/prevention/reducing-your-risk-from-sex/prep.html",
+  "quote": "PrEP reduces the risk of getting HIV from sex by about 99% when taken as prescribed. ... PrEP is much less effective when it is not taken consistently.",
+  "reason": "Closed-book judgement from recall, no fetch: HPTN 083 (HR 0.34, 95% CI 0.18-0.62) and HPTN 084 (HR 0.11, 95% CI 0.04-0.32) did establish overall superiority of CAB-LA over daily oral TDF/FTC, but not 'regardless of adherence level' - the gain was far larger in 084 because oral adherence was poorer there, and oral TDF/FTC taken as prescribed is itself about 99% effective. Drop or reword the qualifier (e.g., superiority greatest where daily adherence is difficult)."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22784,
+  "output_tokens": 24625,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

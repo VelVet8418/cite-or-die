@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#39#515",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 152.4,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://doi.org/10.1177/13621688211001289",
+  "quote": "",
+  "reason": "Search results twice gave the cited review's wording as 'More than 15% of studies (17 studies) adopted longitudinal observational designs' (17/112 = 15.2%), not 31.4%, and longitudinal designs were a minority. Every copy of the paper was blocked (403, CAPTCHA, unreadable docx), so I never saw the sentence on a fetched page."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 479,
+  "cache_creation_input_tokens": 34435,
+  "cache_read_input_tokens": 212470,
+  "output_tokens": 4445,
+  "output_tokens_details": {
+   "thinking_tokens": 1016
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 34435,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

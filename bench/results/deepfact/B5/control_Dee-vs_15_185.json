@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#15#185",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 217.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement with no verbatim quote: the cited Remote Sensing 17(14):2502 page could not be checked, but benchmark tables I recall from ISNet (Zhang et al., CVPR Workshops 2022) and DNANet (Kou et al., 2023) show deep methods at Pd ~0.93-0.96 with ~11-32 false alarms versus traditional baselines (Top-Hat, WSLCM, AAGD) at Pd ~0.64-0.86 with ~540-1200 false alarms on IRSTD-1k, and the same ordering on NUAA-SIRST. The numbers are recalled, not re-read, so the specific MDPI citation still needs open-book verification."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 7486,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 17297,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

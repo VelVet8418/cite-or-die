@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#24#305",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 148.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.science.org/doi/10.1126/sciadv.abn3552",
+  "quote": "",
+  "reason": "Closed-book judgement (no tools, no verbatim quote; URL recalled from memory, unverified). From memory, the global survey Zheng et al. 2022 (Sci. Adv., 1088 soils) reports non-random global ARG biogeography with higher abundance in agricultural soils and regional hotspots, and Knapp et al. 2010 (ES&T) and Zhou et al. 2017 attribute spatial differences to manure/wastewater inputs, antibiotic exposure and soil/environmental variables; nothing I know contradicts the claim, though 'clear' overstates the consistency somewhat."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 12833,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 9287,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

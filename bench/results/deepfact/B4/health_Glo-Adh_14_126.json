@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#14#126",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 558.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/35364026/",
+  "quote": "",
+  "reason": "Search snippets of Zhang et al. 2022 show 47.5% discontinuation in sub-Saharan Africa, higher than other regions (p<0.001), but no fetch returned the paper's text, and snippets suggest the regional figure is pooled over full follow-up rather than strictly 'by 6 months' (the 6-month overall figure is 41.0%)."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 23,
+ "usage": {
+  "input_tokens": 479,
+  "cache_creation_input_tokens": 40068,
+  "cache_read_input_tokens": 297147,
+  "output_tokens": 5227,
+  "output_tokens_details": {
+   "thinking_tokens": 590
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 40068,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 24,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#31#195",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 169.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://arxiv.org/html/2610.18276v1",
+  "quote": "designing a double-neighborhood local contrast based on direction residual weighting method (DNLCDRW)",
+  "reason": "The cited source (Sun et al., J. Infrared Millim. Waves 2025, 44(2)) is an unsupervised low-rank/sparse tensor method (PSTNN + DNLCDRW, solved by ADMM), and the survey lists it under 'Low-rank and Sparse Decomposition Unsupervised Models'. Its high SCRG/BSF values come from a non-learned method, apparently on image sequences ('Sequence 2(l)') rather than an IRSTD-1k scene, so it does not show a learned model beating a conventional one."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 427,
+  "cache_creation_input_tokens": 18178,
+  "cache_read_input_tokens": 170050,
+  "output_tokens": 4147,
+  "output_tokens_details": {
+   "thinking_tokens": 1056
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18178,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

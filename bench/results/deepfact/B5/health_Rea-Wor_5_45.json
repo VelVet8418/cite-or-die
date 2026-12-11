@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#5#45",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 241.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement with no fetched quote. The CAB-LA half is broadly consistent with known cohort data (no HIV diagnoses, about 75% 12-month persistence in OPERA and 83% at 7 months in Trio Health; zero infections in ImPrEP CAB Brasil), but no real-world lenacapavir rollout data existed in 2025 and obstacles are documented only in specific settings alongside enablers (WHO July 2025 guideline, Global Fund-Gilead supply deal), so the universal scope ('all settings', 'universally/globally') is not established."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 8744,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 15294,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

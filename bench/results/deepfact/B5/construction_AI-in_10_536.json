@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#10#536",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 45.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://doi.org/10.1016/j.autcon.2021.103517",
+  "quote": "Artificial Intelligence (AI), as a pioneering technology, has been increasingly applied in the Architecture, Engineering and Construction (AEC) industry.",
+  "reason": "Closed-book judgement from recalled literature, not a fetched page. The industry's historical resistance to digitalisation is well documented, but the reviews I know (Pan & Zhang 2021; Bui et al. 2021, the report's own source [5]) describe rapidly increasing interest and publications in construction AI, which contradicts 'little change in interest'."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 6257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3007,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

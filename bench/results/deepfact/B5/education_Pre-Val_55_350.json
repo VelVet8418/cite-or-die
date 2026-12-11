@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#55#350",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 646.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://doi.org/10.1017/S0272263121000105",
+  "quote": "",
+  "reason": "Closed-book judgement, nothing fetched. The only Khajavy-led grit study I know (Khajavy, MacIntyre & Hariri, 2021, SSLA) used course-grade achievement, not reading comprehension, and found grit was not a significant predictor; I know of no Khajavy et al. (2022) reading study, and the cited Botes et al. fragment concerns Sudina et al. and a negative correlation."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 11264,
+  "output_tokens": 31344,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

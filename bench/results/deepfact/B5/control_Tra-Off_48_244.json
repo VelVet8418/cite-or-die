@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#48#244",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 47.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement: the sentence is uncited and the general F1 explainers (scikit-learn docs, V7 Labs, Towards Data Science) do not, to my knowledge, discuss LRSD or infrared detection, so the 'widely adopted in LRSD literature' premise has no source. LRSD-based infrared small-target papers I know of mainly report ROC/Pd-Fa, SCR gain and BSF rather than F1, which leans against the claim, but I have no verbatim quote to settle it."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 280,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5632,
+  "output_tokens": 3620,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

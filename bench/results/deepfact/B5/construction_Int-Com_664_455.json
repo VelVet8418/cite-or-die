@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#664#455",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 107.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ethereum.org/en/developers/docs/scaling/layer-2-rollups/",
+  "quote": "A rollup bundles (or 'rolls up') hundreds of transactions into a single transaction on layer 1. This spreads the L1 transaction fees across everyone in the rollup, making it cheaper for each user.",
+  "reason": "Closed-book judgement: batching cuts the fixed 21,000-gas per-transaction overhead and filtering cuts transaction count, so both reduce cost and chain load. The quote is the ethereum.org Layer 2 sentence recalled from memory, not fetched, and the report cites no source for this sentence itself."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 302,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25088,
+  "output_tokens": 7940,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

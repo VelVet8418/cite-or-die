@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#14#574",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 64.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement from memory, nothing fetched or quoted: HPTN 084 OLE product-choice data (IAS 2023 / CROI 2024 / Lancet HIV 2025) are recalled as about 59-60% of women choosing oral TDF/FTC versus about 40% choosing CAB-LA. So the preference for CAB-LA was strong in HPTN 083 (about 96% of US participants) but not consistent across both pivotal OLEs, and the sentence needs qualifying rather than removal."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22784,
+  "output_tokens": 4135,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#56#351",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 124.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/closer-look-at-grit-and-language-mindset-as-predictors-of-foreign-language-achievement/220C7A3BF3279C910FB3804E8EF6FA6A",
+  "quote": "",
+  "reason": "Closed-book judgement from memory, nothing fetched: Khajavy et al. (2022, SSLA) used self-rated achievement and course grades, not a reading test, and reported grit (including perseverance) was not a significant predictor, as the report itself states elsewhere. The reading-score finding must be re-attributed to a study that actually used reading scores (e.g. Sudina et al. 2021), whose reading-specific results I cannot confirm from memory."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 11560,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 9600,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

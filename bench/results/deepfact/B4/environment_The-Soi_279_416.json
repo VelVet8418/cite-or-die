@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#279#416",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 121.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539525/",
+  "quote": "clarify the individual and compound effects of various environmental and biological factors, establish biogeochemical models, predict the migration and fate of ARGs in soil",
+  "reason": "A peer-reviewed review calls for models that predict how ARGs move and persist in soil, built on environmental factors, and names pH and heavy metals as key drivers; this matches the claim's recommendation."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 34620,
+  "cache_read_input_tokens": 97245,
+  "output_tokens": 1886,
+  "output_tokens_details": {
+   "thinking_tokens": 466
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 34620,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

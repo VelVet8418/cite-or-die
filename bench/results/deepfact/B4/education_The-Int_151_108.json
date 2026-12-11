@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#151#108",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 432.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844555/",
+  "quote": "students want to keep a good image for others ... avoiding to appear more incompetent than their peers",
+  "reason": "The cited Romanian study explains adaptive performance-avoidance goals as students protecting their image and avoiding looking more incompetent than peers, a reputation-focused motive linked to collectivism. It never reframes the motive as a pro-social wish to avoid 'letting the group down'; that framing is the report's own and conflicts with the source."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 22623,
+  "cache_read_input_tokens": 80834,
+  "output_tokens": 1813,
+  "output_tokens_details": {
+   "thinking_tokens": 635
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 22623,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

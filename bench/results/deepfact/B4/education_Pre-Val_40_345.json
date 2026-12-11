@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#40#345",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 127.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.1002562/full",
+  "quote": "EFL learners with higher levels of grittiness are likely to function diligently toward carrying out demanding oral tasks.",
+  "reason": "A peer-reviewed 2022 review summarising Lee (2020) and others says gritty EFL learners work diligently on demanding oral tasks and seek more chances to communicate. That matches the general claim about extra effort and coping with speaking difficulties."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 421,
+  "cache_creation_input_tokens": 43929,
+  "cache_read_input_tokens": 114735,
+  "output_tokens": 2582,
+  "output_tokens_details": {
+   "thinking_tokens": 424
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 43929,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

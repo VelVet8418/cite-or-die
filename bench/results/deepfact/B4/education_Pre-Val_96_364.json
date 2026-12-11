@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#96#364",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 190.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1238788/full",
+  "quote": "the merit of grit in enhancing L2 English learning has yet to reach a consensus across contexts",
+  "reason": "A systematic review finds inconsistent results, and the Iranian (Khajavy et al. 2021) and Saudi (Alamer 2021) studies found no significant grit effects. That contradicts the claim that the evidence is consistent and that studies from Iran and Saudi Arabia converged on high-grit learners doing better."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 33176,
+  "cache_read_input_tokens": 26278,
+  "output_tokens": 1927,
+  "output_tokens_details": {
+   "thinking_tokens": 608
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 33176,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#97#164",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 68.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2019.00721/full",
+  "quote": "Pill counting and medication possession ratios (i.e., pharmacy refills) have weaker concordance to electronic monitoring",
+  "reason": "In the cited source, 'moderately correlated with drug concentrations' describes MEMS caps (Musinguzi et al.), not refills. It says pharmacy refills have weaker concordance with electronic monitoring and never compares refills with drug levels."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 26717,
+  "cache_read_input_tokens": 25564,
+  "output_tokens": 1096,
+  "output_tokens_details": {
+   "thinking_tokens": 234
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 26717,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

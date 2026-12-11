@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#185#115",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 151.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://files.eric.ed.gov/fulltext/EJ1103654.pdf",
+  "quote": "",
+  "reason": "Closed-book judgement from memory, no page fetched and no quote seen: [69] is Gray & DiLoreto (2016), a descriptive correlational survey relating NSSE engagement benchmarks to satisfaction and perceived learning, which compared no teaching techniques and so cannot have shown 'automated discussion boards and frequent quizzes' to be 'the most effective means' of promoting interaction and presence. I know of no literature establishing that superlative; only the call for instructors to be intentional about engagement is consistent with the source."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 15271,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 11436,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

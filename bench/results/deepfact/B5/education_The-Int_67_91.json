@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#67#91",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 322.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://doi.org/10.1037/0022-0663.91.3.549",
+  "quote": "",
+  "reason": "Closed-book judgement (no fetch; the cited PMC3355285 article was not checked, and the URL is a lead recalled from memory): the claim matches well-established literature — Elliot, McGregor and Gable (1999) found mastery-approach goals positively predicted deep processing and meta-cognitive strategies, Dweck and Leggett (1988) and Ames (1992) tie learning/mastery goals to challenge seeking and persistence under failure, and meta-analyses (Hulleman et al., 2010; Baranik et al., 2010) concur. The evidence is correlational and moderate in size, and some frameworks class persistence as behavioural engagement, so 'strongly' is a qualitative reading — a nuance, not a contradiction."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 15285,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 21255,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

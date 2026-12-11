@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#81#160",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 176.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35772417%20AND%20SRC:MED&resultType=core&format=json",
+  "quote": "On-demand PrEP therefore represents a valid alternative to daily PrEP for MSM, providing greater choice in HIV prevention.",
+  "reason": "ANRS PREVENIR found equally low HIV incidence on daily and on-demand PrEP (IRR 1.00), and the Zhang 2022 meta-analysis found lower discontinuation when MSM/TGW were offered a choice of dosing (21.6% vs 31.5%), which supports the hedged claim."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 377,
+  "cache_creation_input_tokens": 18191,
+  "cache_read_input_tokens": 139756,
+  "output_tokens": 2956,
+  "output_tokens_details": {
+   "thinking_tokens": 400
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18191,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

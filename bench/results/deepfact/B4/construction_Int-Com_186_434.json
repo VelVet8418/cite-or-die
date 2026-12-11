@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#186#434",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 198.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "Uses a validation function C(S(t), R(t)) to ensure reported quantities align with actual progress. ... is acceptable if it is up to 10% less than the scanned data.",
+  "reason": "The cited paper defines C(S(t), R(t)) comparing Scan-to-BIM quantity S(t) with contractor-reported R(t) and accepts R(t) up to 10% less than S(t); the claim matches, with only a minor one-sided-tolerance nuance."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 365,
+  "cache_creation_input_tokens": 40780,
+  "cache_read_input_tokens": 39963,
+  "output_tokens": 836,
+  "output_tokens_details": {
+   "thinking_tokens": 149
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 40780,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

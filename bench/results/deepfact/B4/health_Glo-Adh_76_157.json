@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#76#157",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 117.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35364026%20AND%20SRC:MED&resultType=core&format=json",
+  "quote": "Gay or bisexual men who have sex with men and transgender women offered daily or non-daily dosing options had lower discontinuation rates than those offered daily dosing alone (21·6% vs 31·5%; p<0·001).",
+  "reason": "The Zhang 2022 abstract confirms the 21.6% vs 31.5% comparison (p<0.001) for MSM/TGW offered daily or non-daily dosing versus daily only. The abstract gives no 12-month window, and its headline discontinuation figure is 'within 6 months', so 'by 12 months' is unsupported and should be corrected."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 423,
+  "cache_creation_input_tokens": 35008,
+  "cache_read_input_tokens": 145918,
+  "output_tokens": 2864,
+  "output_tokens_details": {
+   "thinking_tokens": 589
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 35008,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

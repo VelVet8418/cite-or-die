@@ -1,0 +1,62 @@
+{
+ "uid": "education_L2-Lea#94#531",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 131.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/language-teaching/article/l2-task-engagement-a-research-agenda/AA669B5B4F57B0A9EC0E636527D72636",
+  "quote": "preliminary psychometric and construct validation work that exists presents a mixed picture: task engagement is multidimensional in theory but not always in practice",
+  "reason": "Literature calls for mixed-methods and multimodal measurement and notes validation challenges, but no fetched source documents an actual 'rise' of these methods. Citation [10] is an unrelated Engageli blog rather than the multimodal analytics study."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 16717,
+  "cache_read_input_tokens": 133196,
+  "output_tokens": 3807,
+  "output_tokens_details": {
+   "thinking_tokens": 798
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16717,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1441,
+    "cache_read_input_tokens": 19846,
+    "cache_creation_input_tokens": 953,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 953
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

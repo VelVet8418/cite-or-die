@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#12#83",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 158.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-328X/13/1/59",
+  "quote": "Zepke (2018) defined \"student engagement\" as a construct used to identify what students do, think about, and feel when learning",
+  "reason": "The cited paper (Li & Xue 2023) has the quoted 'do, think about, and feel' definition. The evolution from time on task is not in it but is backed by NSSE ('historical roots... Ralph Tyler... positive effects of time on task'), so the claim holds but needs that second citation."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 421,
+  "cache_creation_input_tokens": 28148,
+  "cache_read_input_tokens": 202231,
+  "output_tokens": 2658,
+  "output_tokens_details": {
+   "thinking_tokens": 598
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 28148,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

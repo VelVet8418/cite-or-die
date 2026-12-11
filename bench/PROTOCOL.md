@@ -87,3 +87,11 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
    - The new file is the frozen `prompt.md`, byte for byte, plus an appended "Closed-book run" note: no tools, judge from knowledge, still end with the JSON line.
    - **Reason:** the frozen prompt requires web evidence. With no tools, all of the first 7 B5 claims ended after one turn without a verdict (pipeline broken, not a model result). Those 7 records were deleted unscored, and B5 restarts from zero.
    - Web configurations (B1–B4) are unaffected. No score had been computed for any configuration when this change was made.
+3. **2026-12-11, about 17:15 (UTC+8). Rule: connection-level failures are re-run once.**
+   - **Trigger.** A claim qualifies when both attempts failed with a connection-level API error (ECONNREFUSED, ECONNRESET, ETIMEDOUT, ENOTFOUND) before the model produced any output, meaning the record lists no model. Such a claim is re-run once after connectivity is restored.
+   - **Scope.** This applies to every configuration. The failed record is kept as `*.infra-failed.bak`.
+   - **When it was decided.** The rule was set before any accuracy for any configuration had been viewed.
+   - **Why the rule is fair.** These claims carry no information about difficulty, so re-running them cannot bias the result.
+   - **Why the change.** A local network outage around 16:30–17:00 made 9 of the 150 B4 claims fail with ECONNREFUSED.
+   - **If the re-run fails again.** The claim stays scored wrong, as before.
+

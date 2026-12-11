@@ -1,0 +1,51 @@
+{
+ "uid": "environment_Mol-Mec#66#30",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 387.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33265004%20AND%20SRC:MED&resultType=core&format=json",
+  "quote": "Interactions of microplastics and antibiotic resistance genes and their effects on the aquaculture environments.",
+  "reason": "The only Dong et al. (2021) on microplastics and ARGs is a review of aquaculture (water) environments, not an observational study of swine farm soils, and it reports no tet(M)/tet(O) persistence in biofilm-encrusted microplastics; the report's own reference list has no Dong 2021 entry."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5",
+  "claude-opus-5"
+ ],
+ "fallback": true,
+ "model_ok": true,
+ "api_retries": 9,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 36805,
+  "cache_read_input_tokens": 119873,
+  "output_tokens": 3867,
+  "output_tokens_details": {
+   "thinking_tokens": 1510
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 36805,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 2
+}

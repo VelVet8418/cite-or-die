@@ -1,0 +1,62 @@
+{
+ "uid": "control_A-Com#162#282",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 508.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38039164%20AND%20SRC:MED&resultType=core&format=json",
+  "quote": "ROMAN-R, in particular, is competitive with the U-Net baseline for foreground detection ... requiring substantially fewer training parameters and smaller training sets",
+  "reason": "The cited paper supports the smaller-training-set part, but its abstract reports ROMAN-R as only 'competitive' with the 3D U-Net and merely includes 'an analysis of the generalization to unseen clips'. It does not show 'much better' generalization to unseen videos or novel scenarios, so that part and the generalization to all deep unfolding models are overstated."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 429,
+  "cache_creation_input_tokens": 30112,
+  "cache_read_input_tokens": 302237,
+  "output_tokens": 4561,
+  "output_tokens_details": {
+   "thinking_tokens": 901
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 30112,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1279,
+    "cache_read_input_tokens": 33771,
+    "cache_creation_input_tokens": 423,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 423
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

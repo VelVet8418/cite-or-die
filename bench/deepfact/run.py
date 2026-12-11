@@ -44,6 +44,33 @@ def prompt_for(cfg: Config) -> Path:
     return PROMPT if cfg.web else PROMPT_CLOSED
 
 
+INFRA_ERRORS = ("ECONNREFUSED", "ECONNRESET", "ETIMEDOUT", "ENOTFOUND", "Connection refused", "Connection dropped")
+
+
+def is_infra_failure(rec: dict, log: Path) -> bool:
+    """Protocol amendment 3: failed before the model produced anything, because of a connection-level error."""
+    if rec.get("status") != "failed" or rec.get("models"):
+        return False
+    text = Path(log).read_text(encoding="utf-8", errors="replace") if Path(log).exists() else ""
+    return any(e in text for e in INFRA_ERRORS)
+
+
+def clear_infra_failures(out: Path) -> list[str]:
+    """Delete records (and logs) of infra failures so the next run re-runs them once; returns their uids."""
+    cleared = []
+    for rp in sorted(out.glob("*.json")):
+        if rp.name.startswith("score_"):
+            continue
+        rec = json.loads(rp.read_text(encoding="utf-8"))
+        log = out / (rp.stem + ".stream.jsonl")
+        backup = out / (rp.stem + ".infra-failed.bak")
+        if is_infra_failure(rec, log) and not backup.exists():
+            cleared.append(rec["uid"])
+            backup.write_text(rp.read_text(encoding="utf-8"), encoding="utf-8")
+            rp.unlink()
+    return cleared
+
+
 def user_text(claim: dict, report: dict) -> str:
     return (f"Topic: {report['topic'].strip()}\n\n=== REPORT (context only, not evidence) ===\n{report['response']}\n"
             f"=== END REPORT ===\n\nTARGET CLAIM (sentence {claim['sentence_idx']}):\n\"{claim['sentence']}\"\n\n"
@@ -112,11 +139,15 @@ def main() -> None:
     ap.add_argument("--conc", type=int, default=3)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--out", type=Path, default=None)
+    ap.add_argument("--rerun-infra", action="store_true", help="protocol amendment 3: re-run connection-level failures once")
     a = ap.parse_args()
     ids = resolve_ids(a.ids)
     if a.limit:
         ids = ids[: a.limit]
-    run_config(CONFIGS[a.cfg], ids, a.out or RESULTS / a.cfg, conc=a.conc)
+    out = a.out or RESULTS / a.cfg
+    if a.rerun_infra:
+        print("re-running infra failures:", clear_infra_failures(out), flush=True)
+    run_config(CONFIGS[a.cfg], ids, out, conc=a.conc)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#40#61",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 168.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2411858",
+  "quote": "Twice-Yearly Lenacapavir for HIV Prevention in Men and Gender-Diverse Persons",
+  "reason": "Closed-book judgement from recall, nothing fetched: PURPOSE 1 (Delany-Moretlwe et al., N Engl J Med 2024;391:1179-92, 'Twice-Yearly Lenacapavir for HIV Prevention in Women') recorded 0 HIV infections among 2,134 cisgender women given lenacapavir, and PURPOSE 2 (N Engl J Med 2025) reported 96% efficacy in cisgender men and gender-diverse persons who have sex with male partners, so populations, direction and 2024/2025 result dates hold, and with PrEP approval only in June 2025 the sources cannot contain real-world usage data. The quote is the PURPOSE 2 article title recalled from memory, not text read from a fetched page; the cited WHO item (26 Sep 2024) predates PURPOSE 2 results, so the sentence should also cite the NEJM papers."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 8798,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 11798,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

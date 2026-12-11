@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#98#165",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 311.9,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement: I could not recall the specific Am J Prev Med study (PII S0749-3797(21)00358-5), so neither the '84% refilled on schedule' nor the '80% protective drug levels' figure could be verified or refuted from memory. The same report attributes 84% from the same source to drug levels consistent with ≥4 doses/week at 6 months rather than to refills, which suggests a misattributed metric, so I would send it back for correction rather than run it as worded."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 408,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 10560,
+  "output_tokens": 19848,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

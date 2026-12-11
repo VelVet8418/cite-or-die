@@ -73,3 +73,24 @@ def test_closed_book_config_gets_closed_book_prompt():
     base = web.read_bytes()
     assert cb.read_bytes().startswith(base)          # frozen prompt unchanged, note appended
     assert b"NO tools" in cb.read_bytes()[len(base):]
+
+
+def test_infra_failure_detection(tmp_path):
+    log = tmp_path / "x.stream.jsonl"
+    log.write_text(json.dumps({"type": "result", "subtype": "success", "is_error": True,
+                               "result": "API Error: Connection refused (ECONNREFUSED)"}) + "\n", encoding="utf-8")
+    assert R.is_infra_failure({"status": "failed", "models": []}, log)
+    assert not R.is_infra_failure({"status": "failed", "models": ["glm-5.4"]}, log)   # model produced output
+    assert not R.is_infra_failure({"status": "ok", "models": []}, log)
+    log.write_text(json.dumps({"type": "result", "result": "no JSON line"}) + "\n", encoding="utf-8")
+    assert not R.is_infra_failure({"status": "failed", "models": []}, log)              # not a connection error
+
+
+def test_clear_infra_failures_once_and_backup_not_json(tmp_path):
+    out = tmp_path / "B4"; out.mkdir()
+    (out / "a.json").write_text(json.dumps({"uid": "a", "status": "failed", "models": []}), encoding="utf-8")
+    (out / "a.stream.jsonl").write_text('{"type":"result","result":"API Error: ECONNREFUSED"}\n', encoding="utf-8")
+    assert R.clear_infra_failures(out) == ["a"]
+    assert not (out / "a.json").exists() and not list(out.glob("*.infra-failed.json"))
+    (out / "a.json").write_text(json.dumps({"uid": "a", "status": "failed", "models": []}), encoding="utf-8")
+    assert R.clear_infra_failures(out) == []          # already re-run once

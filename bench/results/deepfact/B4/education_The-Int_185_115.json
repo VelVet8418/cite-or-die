@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#185#115",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 151.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.cambridge.org/core/journals/recall/article/student-satisfaction-and-perceived-learning-in-an-online-second-language-learning-environment-a-replication-of-gray-and-diloreto-2016/095E0305AD31E7C63E30D39E30ADB2EB",
+  "quote": "the role of course organization and instructor presence were pivotal in explaining the variation",
+  "reason": "The cited Gray & DiLoreto (2016) study and its replication name course organization and instructor presence as the key factors, not automated discussion boards or frequent quizzes. Neither ranks those tools as the most effective means of promoting interaction and presence, so the claim misattributes and overstates the finding."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 77006,
+  "cache_read_input_tokens": 213279,
+  "output_tokens": 3504,
+  "output_tokens_details": {
+   "thinking_tokens": 655
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 77006,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

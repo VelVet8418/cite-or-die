@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#14#126",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 201.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/35364026/",
+  "quote": "Among people who had initiated PrEP, the pooled rates of PrEP discontinuation were 34·6% (24·5–45·6; I²=98·2%) at 3 months, 47·5% (36·8–58·2; I²=98·9%) at 6 months, and 63·6% (48·0–78·1; I²=98·9%) at 12 months.",
+  "reason": "Closed-book judgement from memory, not a fetched page: the cited Zhang et al. 2022 abstract gives 47.5% as the overall pooled 6-month discontinuation across all studies of MSM and transgender women, not a sub-Saharan Africa-specific rate. The direction of higher discontinuation in low- and middle-income countries is consistent with my recollection of the paper, but the 'significantly higher than other regions' comparison and any SSA-specific figure are unconfirmed."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 10917,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 7332,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

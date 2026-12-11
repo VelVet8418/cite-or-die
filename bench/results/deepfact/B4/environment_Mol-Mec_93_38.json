@@ -1,0 +1,51 @@
+{
+ "uid": "environment_Mol-Mec#93#38",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 361.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.976657/full",
+  "quote": "the transfer of MGEs such as plasmids, integrons and transposons carrying ARGs between two strains",
+  "reason": "Fetched reviews confirm manure introduces ARGs into soil and that acquired resistance spreads by HGT on MGEs, with plasmids and transposons named as carriers and plasmid conjugation called the most prevalent dissemination route; the only minor slippage is omitting integrons from the 'primary vectors' shortlist."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5",
+  "claude-opus-5"
+ ],
+ "fallback": true,
+ "model_ok": true,
+ "api_retries": 10,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 24313,
+  "cache_read_input_tokens": 24369,
+  "output_tokens": 2219,
+  "output_tokens_details": {
+   "thinking_tokens": 361
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 24313,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}
