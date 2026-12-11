@@ -56,8 +56,8 @@ def _run_bytes(payload: bytes) -> int:
 
 
 def test_hook_blocks_with_utf8_non_ascii_payload():
-    # Claude Code sends UTF-8 JSON; cwd/transcript paths contain non-ASCII (e.g. 个人发展) on this machine.
-    d = {"cwd": "C:/Users/x/个人发展", "tool_input": {"query": "DeepFactBench claims dataset"}}
+    # Claude Code sends UTF-8 JSON; cwd/transcript paths contain non-ASCII on some machines.
+    d = {"cwd": "C:/用户/示例目录", "tool_input": {"query": "DeepFactBench claims dataset"}}
     assert _run_bytes(json.dumps(d, ensure_ascii=False).encode("utf-8")) == 2
 
 
