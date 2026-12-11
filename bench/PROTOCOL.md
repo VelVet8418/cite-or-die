@@ -79,4 +79,7 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
 
 ## Amendments
 
-None.
+1. **2026-12-11, about 14:30 (UTC+8), before any score was computed: the total concurrency cap is raised from 4 to 6 live sessions.**
+   - The raise applies while free RAM stays at or above 2.5 GB. The user had freed memory.
+   - The per-provider cap stays at 3.
+   - This is a resource-only change: it affects wall time, not what any run sees or how it is scored.
