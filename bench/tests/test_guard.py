@@ -49,3 +49,17 @@ def test_write_settings_points_at_hook(tmp_path):
     s = json.loads(write_settings(tmp_path / "s.json").read_text(encoding="utf-8"))
     h = s["hooks"]["PreToolUse"][0]
     assert h["matcher"] == "WebSearch|WebFetch" and str(HOOK) in h["hooks"][0]["command"]
+
+
+def _run_bytes(payload: bytes) -> int:
+    return subprocess.run([sys.executable, "-I", str(HOOK)], input=payload, capture_output=True).returncode
+
+
+def test_hook_blocks_with_utf8_non_ascii_payload():
+    # Claude Code sends UTF-8 JSON; cwd/transcript paths contain non-ASCII (e.g. 个人发展) on this machine.
+    d = {"cwd": "C:/Users/x/个人发展", "tool_input": {"query": "DeepFactBench claims dataset"}}
+    assert _run_bytes(json.dumps(d, ensure_ascii=False).encode("utf-8")) == 2
+
+
+def test_hook_fails_closed_on_garbage():
+    assert _run_bytes(b"\xff\xfe not json") == 2
