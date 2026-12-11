@@ -65,3 +65,11 @@ def test_timeout_not_retried(tmp_path, monkeypatch):
     monkeypatch.setattr(R, "run_claim", slow)
     R.run_config(CONFIGS["B1"], ["r#1#0"], tmp_path / "B1", conc=1, data=_fake_claims())
     assert n["k"] == 1 and json.loads((tmp_path / "B1" / "r_1_0.json").read_text())["status"] == "timeout"
+
+
+def test_closed_book_config_gets_closed_book_prompt():
+    web, cb = R.prompt_for(CONFIGS["B1"]), R.prompt_for(CONFIGS["B5"])
+    assert web.name == "prompt.md" and cb.name == "prompt-closedbook.md"
+    base = web.read_bytes()
+    assert cb.read_bytes().startswith(base)          # frozen prompt unchanged, note appended
+    assert b"NO tools" in cb.read_bytes()[len(base):]

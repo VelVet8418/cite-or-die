@@ -19,6 +19,7 @@ from bench.lib.streamlog import parse_log, parse_verdict
 HERE = Path(__file__).resolve().parent
 BENCH = HERE.parent
 PROMPT = HERE / "prompt.md"
+PROMPT_CLOSED = HERE / "prompt-closedbook.md"
 SETTINGS = BENCH / ".data" / "bench-settings.json"
 RESULTS = BENCH / "results" / "deepfact"
 TIMEOUT_S = 25 * 60
@@ -39,6 +40,10 @@ def model_ok(cfg: Config, models: list[str], fallback: bool = False) -> bool:
     return not extra or (extra == {"claude-opus-5"} and fallback)
 
 
+def prompt_for(cfg: Config) -> Path:
+    return PROMPT if cfg.web else PROMPT_CLOSED
+
+
 def user_text(claim: dict, report: dict) -> str:
     return (f"Topic: {report['topic'].strip()}\n\n=== REPORT (context only, not evidence) ===\n{report['response']}\n"
             f"=== END REPORT ===\n\nTARGET CLAIM (sentence {claim['sentence_idx']}):\n\"{claim['sentence']}\"\n\n"
@@ -46,7 +51,7 @@ def user_text(claim: dict, report: dict) -> str:
 
 
 def _attempt(cfg: Config, claim: dict, report: dict, log: Path) -> dict:
-    o = run_claim(cfg, user_text(claim, report), log, PROMPT, SETTINGS, timeout_s=TIMEOUT_S)
+    o = run_claim(cfg, user_text(claim, report), log, prompt_for(cfg), SETTINGS, timeout_s=TIMEOUT_S)
     s = parse_log(log)
     verdict = parse_verdict(s["final_text"])
     mok = model_ok(cfg, s["models"], s["fallback"])

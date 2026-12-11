@@ -83,3 +83,7 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
    - The raise applies while free RAM stays at or above 2.5 GB. The user had freed memory.
    - The per-provider cap stays at 3.
    - This is a resource-only change: it affects wall time, not what any run sees or how it is scored.
+2. **2026-12-11 14:10 (UTC+8): B5 (closed-book) gets its own prompt, `bench/deepfact/prompt-closedbook.md` (sha256 `5b6596b109bcaf89e86b0ae018d79c8de470f029c1f2b77d877df4c949958a18`).**
+   - The new file is the frozen `prompt.md`, byte for byte, plus an appended "Closed-book run" note: no tools, judge from knowledge, still end with the JSON line.
+   - **Reason:** the frozen prompt requires web evidence. With no tools, all of the first 7 B5 claims ended after one turn without a verdict (pipeline broken, not a model result). Those 7 records were deleted unscored, and B5 restarts from zero.
+   - Web configurations (B1–B4) are unaffected. No score had been computed for any configuration when this change was made.
