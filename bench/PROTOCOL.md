@@ -95,3 +95,25 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
    - **Why the change.** A local network outage around 16:30–17:00 made 9 of the 150 B4 claims fail with ECONNREFUSED.
    - **If the re-run fails again.** The claim stays scored wrong, as before.
 
+
+## Bench A — end-to-end, three arms (frozen 2026-12-13, about 20:15 UTC+8, before any Bench A run)
+
+Spec §5.2/§5.3/§6.1 and plan 2 Global Constraints, with the pre-run amendments marked **[A-n]**. Nothing below has been run yet when this section is committed.
+
+- **Questions.** 12 fixed questions in `bench/e2e/questions.yaml` (6 Chinese Z1–Z6, 6 English E1–E6). None is the v0.1 example topic.
+- **Producer [A-1].** `glm-5.3` for every arm (spec said glm-5.4), effort `high`, Zhipu endpoint, same env rules as Bench B (`build_env`, `--setting-sources ""`, `--strict-mcp-config`, never `--bare`). Reason: the author's talk deadline (2026-12-16); GLM-5.3 ran ~3.6× faster per claim than GLM-5.4 in Bench B timing. Every run records the actual model IDs; a run whose IDs are not ⊆ {glm-5.3, glm-5.3-flash} (with glm-5.3 present) is invalid and re-run once.
+- **Arms.** Same tools for A1/A2 (WebSearch, WebFetch, Read, Write), same output contract:
+  - **A1 single agent:** prompt `bench/e2e/prompts/single.md`.
+  - **A2 single + self-check:** `single.md` + `selfcheck.md`, one session.
+  - **A3 newsroom:** `/cite-or-die:research <question>` with `--plugin-dir <repo>` (skills/agents byte-identical to tag v0.1.1), `--permission-mode bypassPermissions`, empty per-run directory; all plugin model aliases resolve to glm-5.3.
+- **Output contract (A1/A2).** Every factual sentence ends with `[n]`; final `## Sources` list `n. Org — URL`. A3 uses `[T#-##]` IDs, mapped to URLs via its ledger/track files.
+- **Caps.** 60 min wall per A1/A2 answer, 120 min per A3 answer. A timeout or a run with no report is an **empty report**: zero supported sentences, counted and listed.
+- **Failures.** An errored or invalid-model run is retried once (connection-level failures follow amendment 3).
+- **Run order [A-3].** Question-major: Z1 Z2 Z5 E1 E2 E6 (the gallery set) then Z3 Z4 Z6 E3 E4 E5; within a question A3, A1, A2. Budget case (Flash reporters, Z1 Z2 E1 E2) only if everything else has finished by 2026-12-15 06:00.
+- **Normalisation.** Newsroom-only sections ("What we killed", "Still unknown", ledger; and Chinese equivalents) are removed before grading and `[T#-##]` IDs are renumbered to `[n]`, so the grader cannot tell the arms apart. A sentence with several citations gives one pair per citation and is supported if any pair is supported. An uncited sentence containing a digit counts as unsupported.
+- **Grader [A-2].** `glm-5.4` (spec said glm-5.3; it must differ from the producer), one session per report chunk, WebFetch only, prompt `bench/e2e/prompts/grade.md`. Labels `supported | partial | unsupported | dead-link`. A deterministic HTTP pre-pass (urllib, 20 s, browser User-Agent) is passed as a hint only. Pairs missing from the grader output are retried once; still-missing pairs are `ungraded` (not supported) and counted.
+- **Second-model audit.** `random.Random(20261212)` samples 10% of graded cited pairs; Claude Sonnet (gateway alias `sonnet`) re-grades them blind with the same instructions; label agreement and supported/not agreement are reported. Footnote: the grader is same-family as the producer; cross-family audit on 10%.
+- **Metrics per arm.** Primary: citation support rate = supported sentences ÷ all graded sentences (pooled), 95% CI by cluster bootstrap over questions (10,000 resamples, seed 0). Also: per-question mean rate with empty reports as 0; partial, unsupported, dead-link and uncited counts; empty reports; mean tokens and wall time per answer; for A3 the KEEP/FIX/KILL counts from its ledger.
+- **Concurrency [A-4].** Lane 2 runs at most 2 live sessions while Bench B is still running (total ≤ 6, amendment 1), and starts only after B2 and B3 Stage 1 are complete; up to 4 once Bench B has finished.
+- **Gallery.** A3 runs of Z1, Z2, Z5, E1, E2, E6 are copied unedited (paths scrubbed) to `examples/`.
+- **Publication.** As Bench B: every record, log and grade is kept, including losing arms; nothing is re-run or selected after the fact.
