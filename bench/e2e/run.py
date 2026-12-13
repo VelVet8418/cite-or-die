@@ -73,12 +73,20 @@ def extract_single_report(run_dir: Path, final_text: str) -> str:
     return final_text.strip() if "## Sources" in (final_text or "") else ""
 
 
+def producer_env(base) -> dict[str, str]:
+    """[A-6] Headless -p stops background subagents 10 min after the main turn ends; the newsroom's reporters
+    run longer, so wait indefinitely and let CAP_S be the only clock."""
+    env = build_env(PRODUCER, base)
+    env["CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS"] = "0"
+    return env
+
+
 def _exec(cmd: list[str], stdin_text: str, log: Path, cwd: Path, timeout_s: int) -> RunOutcome:
     t0 = time.time()
     with open(log, "w", encoding="utf-8") as lf:
         try:
             p = subprocess.run(cmd, input=stdin_text, stdout=lf, stderr=subprocess.PIPE, text=True, encoding="utf-8",
-                               env=build_env(PRODUCER, os.environ), timeout=timeout_s, cwd=str(cwd))
+                               env=producer_env(os.environ), timeout=timeout_s, cwd=str(cwd))
         except subprocess.TimeoutExpired:
             return RunOutcome("timeout", round(time.time() - t0, 1), "")
     return RunOutcome(p.returncode, round(time.time() - t0, 1), (p.stderr or "")[-800:])

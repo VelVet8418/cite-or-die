@@ -64,3 +64,26 @@ def test_empty_report_status(tmp_path, monkeypatch):
     monkeypatch.setattr(R, "_exec", _fake("", calls))
     rec = R.run_answer("A2", "Z4", tmp_path, question="Q?")
     assert rec["status"] == "empty" and len(calls) == 2  # retried once
+
+
+def test_producer_env_waits_for_background_subagents(monkeypatch):
+    # headless -p kills background subagents 10 min after the main turn ends; the newsroom's reporters run longer
+    monkeypatch.setenv("ZHIPU_API_KEY", "x")
+    env = R.producer_env({"ZHIPU_API_KEY": "x"})
+    assert env["CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS"] == "0"
+
+
+def test_exec_uses_producer_env(tmp_path, monkeypatch):
+    seen = {}
+
+    class P:
+        returncode, stderr = 0, ""
+
+    def fake_run(cmd, **kw):
+        seen.update(kw["env"])
+        return P()
+
+    monkeypatch.setattr(R.subprocess, "run", fake_run)
+    monkeypatch.setenv("ZHIPU_API_KEY", "x")
+    R._exec(["x"], "", tmp_path / "log", tmp_path, 5)
+    assert seen.get("CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS") == "0"
