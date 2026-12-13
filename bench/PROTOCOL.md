@@ -107,6 +107,7 @@ Spec §5.2/§5.3/§6.1 and plan 2 Global Constraints, with the pre-run amendment
   - **A2 single + self-check:** `single.md` + `selfcheck.md`, one session.
   - **A3 newsroom:** `/cite-or-die:research <question>` with `--plugin-dir <repo>` (skills/agents byte-identical to tag v0.1.1), `--permission-mode bypassPermissions`, empty per-run directory; all plugin model aliases resolve to glm-5.3.
 - **Output contract (A1/A2).** Every factual sentence ends with `[n]`; final `## Sources` list `n. Org — URL`. A3 uses `[T#-##]` IDs, mapped to URLs via its ledger/track files.
+- **No Bash [A-5].** Every Bench A session reads untrusted web pages under bypassPermissions, and its env holds the API key, so every command passes an explicit tool list without Bash: A1/A2 `WebSearch,WebFetch,Read,Write`; A3 `WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Task,Skill` (the plugin agents need only WebSearch/WebFetch/Read/Write); grader and audit `WebFetch`. Verified by an init-only pre-check that the slash command and the 3 plugin agents still load.
 - **Caps.** 60 min wall per A1/A2 answer, 120 min per A3 answer. A timeout or a run with no report is an **empty report**: zero supported sentences, counted and listed.
 - **Failures.** An errored or invalid-model run is retried once (connection-level failures follow amendment 3).
 - **Run order [A-3].** Question-major: Z1 Z2 Z5 E1 E2 E6 (the gallery set) then Z3 Z4 Z6 E3 E4 E5; within a question A3, A1, A2. Budget case (Flash reporters, Z1 Z2 E1 E2) only if everything else has finished by 2026-12-15 06:00.

@@ -15,14 +15,21 @@ def test_a3_report_fallback(tmp_path):
     assert R.extract_a3_report(tmp_path, "## other") == "# Real\n\nA [T1-01]."
 
 
-def test_cmd_plugin_has_no_tools_flag(tmp_path):
+def test_cmd_plugin_tools_no_bash(tmp_path):
     cmd = R.build_cmd_plugin(Path("C:/repo"))
-    assert "--tools" not in cmd and "--allowedTools" not in cmd
     assert cmd[cmd.index("--plugin-dir") + 1] == str(Path("C:/repo"))
     assert cmd[cmd.index("--permission-mode") + 1] == "bypassPermissions"
     assert cmd[cmd.index("--model") + 1] == "glm-5.3"
+    assert cmd[cmd.index("--tools") + 1] == "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Task,Skill"
     single = R.build_cmd_single(tmp_path / "p.md")
     assert single[single.index("--tools") + 1] == "WebSearch,WebFetch,Read,Write"
+
+
+def test_no_bash_in_any_e2e_command(tmp_path):
+    for cmd in (R.build_cmd_plugin(Path("C:/repo")), R.build_cmd_single(tmp_path / "p.md")):
+        for flag in ("--tools", "--allowedTools"):
+            assert flag in cmd and "Bash" not in cmd[cmd.index(flag) + 1].split(",")
+        assert cmd[cmd.index("--setting-sources") + 1] == "" and "--strict-mcp-config" in cmd
 
 
 def test_model_ok_glm53():

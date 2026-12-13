@@ -24,6 +24,8 @@ PROMPTS = HERE / "prompts"
 RESULTS = BENCH / "results" / "e2e"
 PRODUCER = Config("A", "glm", "glm-5.3", True)
 TOOLS = "WebSearch,WebFetch,Read,Write"
+# No Bash anywhere: answers read untrusted web pages under bypassPermissions, and the env holds the key.
+PLUGIN_TOOLS = "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Task,Skill"
 CAP_S = {"A1": 60 * 60, "A2": 60 * 60, "A3": 120 * 60}
 Arm = Literal["A1", "A2", "A3"]
 _TAIL = ["--setting-sources", "", "--strict-mcp-config", "--no-session-persistence", "--effort", EFFORT,
@@ -41,8 +43,8 @@ def build_cmd_single(prompt_file: Path) -> list[str]:
 
 
 def build_cmd_plugin(repo: Path) -> list[str]:
-    return [CLAUDE_EXE, "-p", "--model", PRODUCER.model, "--plugin-dir", str(repo),
-            "--permission-mode", "bypassPermissions", *_TAIL]
+    return [CLAUDE_EXE, "-p", "--model", PRODUCER.model, "--plugin-dir", str(repo), "--tools", PLUGIN_TOOLS,
+            "--allowedTools", PLUGIN_TOOLS, "--permission-mode", "bypassPermissions", *_TAIL]
 
 
 def prompt_file(arm: Arm) -> Path:
