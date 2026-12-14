@@ -96,6 +96,22 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
    - **If the re-run fails again.** The claim stays scored wrong, as before.
 
 
+4. **2026-12-14 19:20 (UTC+8), before any B6 claim has been run: a sixth configuration, B6, tests one prompt rule against B3.**
+   - **B6 = B3 in every respect except the prompt file.** Same model (GLM-5.3-Flash), same tools (WebSearch, WebFetch), same effort, same isolation, same time cap, same retry, model-check, contamination and scoring rules. Config id `B6` in `bench/lib/runner.py`.
+   - **Prompt.** `bench/deepfact/prompt-abstain.md`, sha256 `c71a602279bac8d75e14899ffdfc2ee23d67dbb4655c13432845efdd91b9a3fe`. It is the frozen `prompt.md`, byte for byte, plus one appended section, "Evidence-sufficiency check": before SUPPORTED or CONTRADICTORY may be written, the material elements of the claim (quantity, direction, scope, attribution) are listed and each must be settled by text actually quoted; if any element is not, the label is INCONCLUSIVE.
+   - **ID set.** All 621 claims — the same set B3 ran in Stage 2, so the two are directly comparable. Stage-1 records are **not** reused: B6 runs every claim fresh.
+   - **What motivated it.** The post-hoc descriptive analysis in `bench/results/deepfact/ANALYSIS.md`: across B1–B5 the INCONCLUSIVE label is used anywhere from 4.0% to 53.3% of the time against a true rate of 13.3%, B3 under-uses it by 2.4× on the full set, and 9.5% of all B3 items are "dangerous errors" (a true contradictory or inconclusive claim called SUPPORTED). That analysis is descriptive and selects nothing; it is hypothesis generation. The test below is what is pre-registered.
+
+   **Predictions, written before the run** (B3 full-set values in brackets):
+   - **H1 (primary).** 3-way recall on the inconclusive class rises to **≥ 30%** [B3: 13/83 = 15.7%].
+   - **H2.** Binary accuracy **falls**, to somewhere in **76–82%** [B3: 82.8%]. Stage-1 abstention rate correlates with binary accuracy at r = −0.72: the primary metric rewards not abstaining, so buying recall on the inconclusive class should cost binary points.
+   - **H3.** The dangerous-error rate **falls** below **9.5%** [B3: 59/621].
+   - **H4.** 3-way macro-F1 **rises** above **0.600** [B3: 0.5999].
+
+   **Adoption rule, fixed before the run.** The abstain rule becomes the plugin's default fact-checker prompt **iff H1 and H3 both hold and binary accuracy falls by no more than 6.0 points** (i.e. stays ≥ 76.8%). 6.0 points is the width of B3's own 95% CI (79.7–85.7); paying more than the measurement uncertainty of the number being replaced is too much. If the rule is not adopted, B6 is published anyway, as a negative or mixed result, with every record.
+
+   **B3's published numbers do not change.** B6 is an additional configuration, not a re-run, and nothing in this amendment touches `prompt.md`, B1–B5, or any score already committed.
+
 ## Bench A — end-to-end, three arms (frozen 2026-12-13, about 20:15 UTC+8, before any Bench A run)
 
 Spec §5.2/§5.3/§6.1 and plan 2 Global Constraints, with the pre-run amendments marked **[A-n]**. Nothing below has been run yet when this section is committed.

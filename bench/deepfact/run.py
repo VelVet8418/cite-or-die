@@ -20,6 +20,7 @@ HERE = Path(__file__).resolve().parent
 BENCH = HERE.parent
 PROMPT = HERE / "prompt.md"
 PROMPT_CLOSED = HERE / "prompt-closedbook.md"
+PROMPT_ABSTAIN = HERE / "prompt-abstain.md"
 SETTINGS = BENCH / ".data" / "bench-settings.json"
 RESULTS = BENCH / "results" / "deepfact"
 TIMEOUT_S = 25 * 60
@@ -41,6 +42,8 @@ def model_ok(cfg: Config, models: list[str], fallback: bool = False) -> bool:
 
 
 def prompt_for(cfg: Config) -> Path:
+    if cfg.id == "B6":          # amendment 4: B3 + the evidence-sufficiency check
+        return PROMPT_ABSTAIN
     return PROMPT if cfg.web else PROMPT_CLOSED
 
 

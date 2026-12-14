@@ -33,6 +33,8 @@ CONFIGS: dict[str, Config] = {
     "B3": Config("B3", "glm", "glm-5.3-flash", True),
     "B4": Config("B4", "claude", "opus", True),
     "B5": Config("B5", "glm", "glm-5.4", False),
+    # amendment 4 — identical to B3 in every way except the prompt file.
+    "B6": Config("B6", "glm", "glm-5.3-flash", True),
 }
 
 

@@ -37,6 +37,20 @@ def test_cmd_web_vs_closed_book():
     assert build_cmd(CONFIGS["B4"], Path("p"), Path("s"))[2:4] == ["--model", "opus"]
 
 
-def test_configs_are_exactly_b1_to_b5():
-    assert sorted(CONFIGS) == ["B1", "B2", "B3", "B4", "B5"]
+def test_configs_are_exactly_b1_to_b6():
+    assert sorted(CONFIGS) == ["B1", "B2", "B3", "B4", "B5", "B6"]
     assert (CONFIGS["B3"].model, CONFIGS["B5"].web, CONFIGS["B4"].provider) == ("glm-5.3-flash", False, "claude")
+
+
+def test_b6_differs_from_b3_only_by_prompt():
+    """Protocol amendment 4: B6 is B3 with one appended prompt section, nothing else."""
+    from bench.deepfact.run import prompt_for
+
+    b3, b6 = CONFIGS["B3"], CONFIGS["B6"]
+    assert (b3.provider, b3.model, b3.web) == (b6.provider, b6.model, b6.web)
+    assert prompt_for(b6).name == "prompt-abstain.md"
+    assert prompt_for(b3).name == "prompt.md"
+    base = prompt_for(b3).read_text(encoding="utf-8")
+    variant = prompt_for(b6).read_text(encoding="utf-8")
+    assert variant.startswith(base.rstrip("\n")), "B6 prompt must keep the frozen prompt byte-for-byte"
+    assert "Evidence-sufficiency check" in variant[len(base.rstrip("\n")):]
