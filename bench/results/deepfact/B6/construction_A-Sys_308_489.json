@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#308#489",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 177.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ideas.repec.org/a/spr/annopr/v131y2004i1p237-25710.1023-banor.0000039521.26237.62.html",
+  "quote": "At each step of the method, a subpart of the current solution is fixed while the other part defines a subproblem solved externally by a heuristic or an exact solution approach (using either constraint programming techniques or mathematical programming techniques). Hence, the method can be seen as a hybrid scheme.",
+  "reason": "The LSSPER paper (Palpant, Artigues & Michelon, Annals of Operations Research 2004) verbatim confirms the scheme: in RCPSP hybrid local search, a neighborhood/subproblem is defined around the current solution (by fixing a subpart) and searched with CP or mathematical programming. That a genetic algorithm specifically can anchor such neighborhood search is corroborated by Proon & Jin (2011, 'A genetic algorithm with neighborhood search for the RCPSP', Naval Research Logistics), cited on the same page."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 35680,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 209408,
+  "output_tokens": 5898,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

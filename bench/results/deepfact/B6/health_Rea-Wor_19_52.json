@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#19#52",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 228.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2024/october/real-world-studies-for-apretude/",
+  "quote": "New data from the Trio Health cohort shows the real-world use of CAB LA for PrEP ... among 474 individuals in the U.S. ... Eighty-three percent persisted on CAB LA for PrEP injections at the time of analysis",
+  "reason": "The cited ViiV press release reports the Trio Health persistence analysis among 474 individuals with 83% persisting 'at the time of analysis' — not 526 users and not '7 months of follow-up'. The 526 figure comes from a different 2-year interim analysis denominator (≥1 injection) and no fetched source states a 7-month persistence time point."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 8356,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 153024,
+  "output_tokens": 4538,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#65#253",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 199.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18276v2",
+  "quote": "datasets and performance evaluation protocol using conventional metrics and disruptive metrics are detailed and discussed",
+  "reason": "The claim presupposes the field lacks quantitative accuracy/cost data for LRSD-based infrared detection, but the literature routinely publishes it: surveys detail evaluation protocols with conventional metrics on public datasets (SIRST, NUDT-SIRST, IRSTD-1K), include dedicated Computation Time subsections, and report per-method complexity columns and inference-time comparisons. The claim should be scoped to the report's own reviewed sources (whose abstract lacked metrics), not the field, whose accuracy-vs-compute trade-offs are quantified rather than speculative."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 16450,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 53888,
+  "output_tokens": 7892,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

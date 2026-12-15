@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#78#269",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 344.0,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/21/6/2077",
+  "quote": "RPCA could separate the sparse matrix and low-rank matrix from the input image (regarded as a matrix). ... The deep learning network was trained based on the enhanced image (Output P + S in [Figure 9])",
+  "reason": "The architecture pattern is real — one verified paper trains a deep network on RPCA decomposition output — but I could only verify a single instance, and the report's own supporting citations ([21], [20]) contain no LRSD-to-deep-learning pipeline at all. 'Common' is not established by quotable evidence; soften the wording and replace the citations."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 30720,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 224320,
+  "output_tokens": 6613,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

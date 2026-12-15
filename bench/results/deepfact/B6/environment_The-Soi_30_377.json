@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#30#377",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 323.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3294877/",
+  "quote": "Bacterial isolates showed identity to the typical genera of soil bacteria (27), including Arthrobacter, Bacillus, Chryseobacterium, Moraxella, Paenibacillus, Pseudomonas, Rhizobium, Shewanella, Sphingomonas, Stenotrophomonas, and Streptomyces",
+  "reason": "The cited Popowska et al. 2012 paper never enumerates the four phyla and names a different genus set; Escherichia appears only as a PCR control strain and Enterococcus not at all as a TRG host, with only Burkholderia and Streptomyces actually carrying tet genes in the study. The sentence is misattributed to ref [3] with a wrong genus list, though the broader point about phylogenetic breadth is real."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 77809,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 260992,
+  "output_tokens": 9569,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

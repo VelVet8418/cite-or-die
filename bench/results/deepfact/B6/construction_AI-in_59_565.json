@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#59#565",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 204.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://comp.mga.edu/static/media/doctoralpapers/2025_Hill_0715160554.pdf",
+  "quote": "To overcome financial constraints, firms should explore phased AI implementation, cost-sharing models, and AI-as-a-service platforms as alternative strategies to make AI adoption more feasible.",
+  "reason": "A PRISMA-guided systematic review of AI in construction management verbatim recommends exactly the claim's three remedies: 'cost-sharing models' for financial constraints, 'standardized AI integration protocols... to improve interoperability', and structured training/'reskilling initiatives' for skill gaps, framed as a combined approach ('Overcoming these challenges requires strategic investment, policy interventions, and structured workforce training programs'). Industry and academic sources corroborate the training and data-standardization elements."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 173442,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 297920,
+  "output_tokens": 8478,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

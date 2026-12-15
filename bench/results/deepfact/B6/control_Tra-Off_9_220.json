@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#9#220",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 53.9,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "http://journal.sitp.ac.cn/hwyhmb/hwyhmben/ch/reader/view_abstract.aspx?file_no=2024136",
+  "quote": "the size of rank is different in different scenes. This means that they are not suitable for real-world scenes. To solve this problem, this paper uses non-convex rank approach norm to constrain latent factors of low-rank Tucker decomposition, which avoids setting ranks in advance according to experience and improves the robustness of the algorithm in different scenes.",
+  "reason": "Source 1's abstract verbatim supports the dynamic rank estimation and scene-variability half of the claim, but no source contains any statement supporting the 'hardware-optimized algorithms' half, which is the report's own extrapolation — so the claim as worded is only partially supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 30398,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 6080,
+  "output_tokens": 3976,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

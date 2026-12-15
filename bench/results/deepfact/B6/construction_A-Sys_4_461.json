@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#4#461",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 83.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://upcommons.upc.edu/bitstreams/e2fe9f4f-65e2-44e3-bd66-4517c827f90c/download",
+  "quote": "It consists in finding a start time for each one of the activities of a project, respecting pre-defined precedence relations between activities and without exceeding the capacity of a set of resources that the activities consume. The goal is to find a schedule with the minimum makespan (total execution time of the project).",
+  "reason": "The cited source states verbatim that the RCPSP seeks start times for activities respecting precedence relations and not exceeding resource capacities, with the goal of minimizing the makespan — matching every material element of the claim (objective, timing, precedence, finite resources)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 126327,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 65152,
+  "output_tokens": 2362,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

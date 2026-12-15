@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#34#259",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 176.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/0912.3599",
+  "quote": "Foreground objects, such as cars or pedestrians, generally occupy only a fraction of the image pixels and hence can be treated as sparse errors. ... the low-rank component L0 naturally corresponds to the stationary background and the sparse component S0 captures the moving objects in the foreground.",
+  "reason": "The canonical RPCA/PCP paper (Candès, Li, Ma, Wright) states verbatim that foreground objects occupy only a fraction of image pixels and are treated as sparse errors, and that the sparse component S0 captures the moving objects in the foreground — matching the claim's causal chain and attribution to the LRSD literature. The report's own cited Sharif PDF was unreachable, but this authoritative primary source settles all material elements."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 82871,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 88896,
+  "output_tokens": 3521,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

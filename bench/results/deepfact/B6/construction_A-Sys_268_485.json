@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#268#485",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 92.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2406.07811v1",
+  "quote": "EC is stochastic and, as a result, some noise in the generated solutions is likely if not unavoidable. ... the processes leading to the decisions they make are often sufficiently complex to be opaque to humans ... an optimization algorithm will follow lengthy and often complex processes to find optimal or near-optimal solutions",
+  "reason": "A dedicated survey on evolutionary computation and explainable AI confirms EC (including GAs) is a stochastic process whose lengthy, complex optimization trajectory and population of solutions are opaque and hard to explain, matching the claim's characterization of GA outputs."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 24136,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 44864,
+  "output_tokens": 1345,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

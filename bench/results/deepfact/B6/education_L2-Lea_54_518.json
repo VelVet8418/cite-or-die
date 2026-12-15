@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#54#518",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 97.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researchgate.net/publication/388364149_Do_achievement_emotions_underlie_L2_engagement_A_mixed-methods_multinational_study_on_the_role_of_achievement_emotions_in_multilingual_English_learners'_behavioral_cognitive_and_emotional_engagement",
+  "quote": "To complement the quantitative data, some interview sessions were conducted virtually with a subset of participants (N = 45). ... enjoyment was frequently cited as a key driver of L2 engagement ... Feelings of pride can strengthen L2 learners' sense of achievement and motivate them to engage more actively in the language learning journey ... anxiety, particularly during speaking tasks and activities, can inhibit L2 learners' willingness to participate ... Anger and shame also surfaced as barriers to learners' engagement in L2 classrooms",
+  "reason": "The full text of Kirkpatrick et al. (published online 03 Feb 2025) confirms 45 semi-structured interviews with multilingual English learners ('a subset of participants (N = 45)') and reports exactly the claimed findings: enjoyment and pride cited as key drivers of engagement, anxiety and shame as barriers to participation."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 98739,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 75328,
+  "output_tokens": 4548,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

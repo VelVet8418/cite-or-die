@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#13#183",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 309.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/25/14/4405",
+  "quote": "They are mostly simple and fast but always enhance the edges of the background ... The results of LCM, MPCM, and NTFRA contain the most residual background ... LIG and PSTNN show some progress in background suppression, but both exhibit significant responses to strong edges (BSF: LCM 1.984, MPCM 7.818 vs. 58.503 for the best method)",
+  "reason": "Multiple fetched peer-reviewed sources confirm traditional IR small-target methods highlight targets while leaving residual background clutter (edges/strong-edge responses) and correspondingly low SCRG/BSF values, exactly as the hedged claim states. The report's own citation (MEFA-Net) uses no SCRG/BSF, but independent literature (Sensors 25:4405, arXiv:2301.03796) directly documents both the qualitative behavior and the lower metric values."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 75646,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 200256,
+  "output_tokens": 9894,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

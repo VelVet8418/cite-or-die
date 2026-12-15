@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#186#599",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 84.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599849/",
+  "quote": "CAB exposure was associated with prolonged viral suppression and delayed antibody expression... In some cases, delayed HIV diagnosis resulted in CAB provision to participants with undetected infection, delayed antiretroviral therapy... INSTI resistance was detected in 5 of 14 CAB arm participants (35.7%) with genotyping data.",
+  "reason": "The HPTN 083 characterization paper confirms CAB-LA's superiority (66% incidence reduction vs TDF/FTC, HR 0.34) and that its long-acting pharmacology creates distinct management challenges: delayed diagnosis, drug administration during undetected infection, and INSTI resistance in 5 of 14 genotyped breakthrough cases. The FDA label's requirement for HIV testing before each injection corroborates the 'careful management' element."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 25759,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22976,
+  "output_tokens": 1575,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

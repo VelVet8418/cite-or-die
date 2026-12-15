@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#57#319",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 400.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/20025282/",
+  "quote": "Results show that ARG from all classes of antibiotics tested have significantly increased since 1940, but especially within the tetracyclines, with some individual ARG being >15 times more abundant now than in the 1970s.",
+  "reason": "The cited Knapp et al. 2010 abstract (Dutch archived soils 1940-2008) states ARGs from all tested antibiotic classes, including sulfonamides, significantly increased since 1940, with the strongest rises in tetracyclines - matching the claim's 'likewise rose markedly over the latter 20th century'. The integron association is confirmed verbatim by Berglund 2015: 'As sulI is often found as a conserved part of class 1 integrons', and class 1 integrons are mobile integrons."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 26,
+ "usage": {
+  "input_tokens": 100601,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 710144,
+  "output_tokens": 16600,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 27,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

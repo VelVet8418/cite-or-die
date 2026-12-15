@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#51#146",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 88.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10442968/",
+  "quote": "High PrEP adherence has been observed in the Princess PrEP, a Thai key-populations-led intervention providing HIV testing and offering PrEP. Among MSM and TGW, adequate self-reported adherence was over 95%. However, persistence of PrEP use has been challenging: 24.6% for MSM and 18.5% for TGW after three months of PrEP initiation.",
+  "reason": "The cited Weir et al. source states verbatim that Princess PrEP persistence was 24.6% for MSM and 18.5% for TGW after three months, matching the claim's ~25%/19% figures; the primary Ramautarsing et al. study confirms these month-3 retention numbers from the Princess PrEP programme."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 59019,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 34432,
+  "output_tokens": 2880,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#187#116",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 40.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://citl.news.niu.edu/2025/01/10/combining-stem-and-humanities-broaden-skills-and-enrich-learning/",
+  "quote": "This approach meets the growing demand for STEM graduates who are not only technically skilled but also creative, empathetic, ethical, and globally aware.",
+  "reason": "The cited NIU source says the opposite: Humanistic STEM exists to combine technical expertise with critical, ethical, and empathetic insight, producing graduates 'not only technically skilled but also creative, empathetic, ethical, and globally aware.' The claim's 'not necessarily critical, ethical thinking skills' reverses the source, and the phrase 'singular adaptive goals' appears nowhere in it."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 20791,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 48000,
+  "output_tokens": 2782,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

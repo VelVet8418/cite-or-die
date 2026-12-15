@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#56#351",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 395.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.degruyterbrill.com/document/doi/10.21832/9781788923613-016/html",
+  "quote": "anxiety was a negative predictor (β = −0.37, p < 0.05) and perseverance (β = 0.17, p < 0.05) was a positive predictor of L2 reading comprehension ... an IELTS reading comprehension test including 13 items was used",
+  "reason": "The primary source (Khajavy's chapter on engagement, emotions, grit and reading achievement; 125 Iranian EFL undergraduates, IELTS reading test) directly states perseverance of effort was a positive predictor of reading comprehension (β = 0.17, p < .05), matching the claim's substance as worded. Caveat: the study is sole-authored Khajavy (2021), not 'Khajavy et al. (2022)' as labeled in the preceding sentence — a citation-year error, not an error in the target sentence itself."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 492247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1524416,
+  "output_tokens": 19777,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

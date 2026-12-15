@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#45#582",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 216.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://clinicaltrials.gov/study/NCT02720094",
+  "quote": "In Step 2, participants will receive daily oral TDF/FTC tablets and an IM injection of placebo at two time points 4 weeks apart and every 8 weeks thereafter to Week 153. ... allergy to study product components (active or placebo), including egg or soy products ... (egg and soy products are contained in Intralipid)",
+  "reason": "The official HPTN 083 registry record (NCT02720094) states the TDF/FTC arm (Arm B) received daily oral TDF/FTC tablets plus IM placebo injections on the cabotegravir schedule, and identifies Intralipid as the placebo injection's component. This matches the claim's description of the double-dummy design exactly."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 32946,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 224192,
+  "output_tokens": 4676,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#11#338",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 105.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1347678",
+  "quote": "Toward these ends, a language-specific grit scale was developed and validated to measure L2 learners' grit. L2 grit was found to be positively related to students' language learning motivation and achievement above and beyond domain-general grit.",
+  "reason": "The abstract of Teimouri, Plonsky & Tabandeh (2022, Language Teaching Research, ERIC EJ1347678) confirms all elements: an L2-specific grit scale was developed and validated, L2 grit was positively related to EFL learners' language achievement (n=191), and the finding held 'above and beyond domain-general grit', matching the claim's 'after controlling for domain-general grit'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 19601,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 66240,
+  "output_tokens": 2574,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

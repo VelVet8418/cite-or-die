@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#10#297",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 64.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.01283/full",
+  "quote": "In the current study sul(I) was detected at 50% of the farms, but in only 14% of the individual soil samples.",
+  "reason": "The claim that sul1 is 'found in nearly all farm soils' is contradicted by the report's own cited primary study (Cadena et al. 2018), which detected sul1 in only 14–16% of individual organic farm soil samples; the Toxics review also only says sul1 and sul2 together are 'the most prevalent sulfonamide resistance genes,' not sul1 alone. The 10^4–10^6 copies/g range was not directly quoted for sul1 in any source fetched."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 74992,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 27776,
+  "output_tokens": 3875,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

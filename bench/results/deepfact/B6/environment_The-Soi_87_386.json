@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#87#386",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 132.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0960852416310768",
+  "quote": "Distribution of tetracycline resistance genes in anaerobic treatment of waste sludge: The role of pH in regulating tetracycline resistant bacteria and horizontal gene transfer",
+  "reason": "Citation [11] (PMC9314185) is a review of in vivo ARG-spread models (mice, larvae, zebrafish) with no pH experiments, soil, or field work, so the attribution is wrong. The actual pH/HGT study (Huang et al. 2016, cited as [23] in the same report) was an anaerobic waste-sludge treatment experiment, not a 'field soil experiment', so the claim's scope is also wrong despite the real underlying finding that acidic pH promotes TRG transfer."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 6383,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 215680,
+  "output_tokens": 5402,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

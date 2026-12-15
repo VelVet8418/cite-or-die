@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#22#191",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 401.4,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "The algorithms in this paper are matrix optimization algorithms and still run slower compared to the traditional filtering-based methods ... Table 2 SCRG and BSF values of the nine methods: Algorithm TOPHAT ... Sequence 1 (k) SCRG 2.38 ... 180.09 BSF 4.10 ... 199.46",
+  "reason": "The claim's cited source contains no learning-based method at all (it is a model-driven PSTNN method whose gains over top-hat are ~75x in SCRG, not ~10%), and the NUAA-SIRST/IRSTD-1k benchmark papers (ISNet, DNANet, MSHNet) do not report SCRG/BSF for deep-vs-traditional comparisons, so no quotable source supports — or directly refutes — the 'about 10%' SCRG boost and 'marginally exceeding' BSF figures. The unsupported, internally inconsistent detail should be killed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 26,
+ "usage": {
+  "input_tokens": 93158,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 407040,
+  "output_tokens": 18163,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 27,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

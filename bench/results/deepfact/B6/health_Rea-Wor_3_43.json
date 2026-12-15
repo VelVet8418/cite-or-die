@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#3#43",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 260.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13372358",
+  "quote": "Long-acting cabotegravir (CAB-LA) was approved as HIV preexposure prophylaxis (PrEP) in the United States in December 2021 ... Of the 23,311 PrEP users, 180 (0.8%) were prescribed CAB-LA at least once",
+  "reason": "Both endpoint figures verify against primary sources: the US Kaiser Permanente study confirms 0.8% of 23,311 PrEP users were prescribed CAB-LA (and December 2021 FDA approval), and the ViiV/CROI 2025 report on ImPrEP CAB Brasil confirms 'Eighty-three percent of the 1,447 participants who were free to choose either CAB LA or oral PrEP chose CAB LA'; CAB-LA implementation research in Zambia is documented (JHU study Aug 2022–Jul 2026, plus Zambia's 2023 national rollout plan). Minor nuance: the 83% is a within-cohort choice rate in Brazil, not a region-wide uptake rate, but the range and regions as worded hold."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 71472,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 121536,
+  "output_tokens": 7272,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

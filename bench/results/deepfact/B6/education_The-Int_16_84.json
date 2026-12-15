@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#16#84",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 84.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2254-9625/13/7/85",
+  "quote": "Achievement goal theory has been a dominant motivation framework since the 1980s.",
+  "reason": "A peer-reviewed systematic review states verbatim that AGT 'has been a dominant motivation framework since the 1980s,' and a second review states it explores 'motivation through the lens of social cognition' and represents 'purposes for engaging in specific achievement tasks,' covering every material element of the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 57545,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 143616,
+  "output_tokens": 2935,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

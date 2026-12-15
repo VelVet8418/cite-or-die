@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#39#239",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 123.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/297.pdf",
+  "quote": "表4　本文方法和对比方法在六个场景中的时间对比Table 4　Time comparison of the proposed method and compared methods in six scenes. 序列1 0.0043 s 1.3736 s 4.7305 s 2.1905 s 1.9818 s 2.5232 s 13.994s 0.9129 s 0.1807 s （NFTD-sGSADMM）",
+  "reason": "The premise holds only for source 1's abstract; the cited paper itself contains extensive numerical results, including AUC/Pd/Fa tables (Tables 1–3) and a per-frame runtime benchmark (Table 4: NFTD-sGSADMM 0.1807 s vs SRSTT 13.994 s) that quantify exactly the accuracy-vs-cost trade-off the claim says cannot be compared. The claim should be narrowed to the abstract's lack of numbers, not an absence of numerical results in source 1."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 48742,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 21184,
+  "output_tokens": 6432,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

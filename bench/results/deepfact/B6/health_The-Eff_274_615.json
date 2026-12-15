@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#274#615",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 97.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2025/march/new-implementation-study-data/",
+  "quote": "The results show that offering CAB LA injections significantly improved PrEP coverage and HIV prevention ... reinforcing the role of CAB LA in addressing adherence challenges some people face with oral PrEP",
+  "reason": "The cited source's conclusion is explicitly scoped to the ImPrEP CAB Brasil study (offering CAB-LA improved PrEP coverage and prevention in that cohort, with 0 vs 8 acquisitions against an external comparison group); it nowhere states a universal law that providing a preferred option 'will dramatically increase the effectiveness of any prevention program.' The claim's scope and causal attribution materially overreach the evidence and should be rewritten to the study-specific finding."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 25640,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23040,
+  "output_tokens": 5086,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

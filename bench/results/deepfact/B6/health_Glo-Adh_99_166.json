@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#99#166",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 367.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378663",
+  "quote": "In this study we identified a strong relationship between TFV-DP in DBS, a novel pharmacological measure of cumulative drug exposure, and pharmacy refill data, which is frequently used to monitor adherence in HIV-infected individuals. ... Pill counting and medication possession ratios (i.e., pharmacy refills) have weaker concordance to electronic monitoring, as they assume all unaccounted doses were ingested and can be manipulated by patients.",
+  "reason": "A refill-vs-drug-level comparison found a significant correlation between pharmacy refill timing and objective cumulative tenofovir exposure (r=−0.56, p=0.002), supporting refill as a reasonable proxy; the PrEP adherence-measurement review confirms refill measures assume unaccounted doses were ingested, i.e., they upward-bias (overestimate) true adherence — matching the claim's hedged wording."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 47019,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 208832,
+  "output_tokens": 11123,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

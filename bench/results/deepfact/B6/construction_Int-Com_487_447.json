@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#487#447",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 100.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://hyperledger-fabric.readthedocs.io/en/release-2.5/channels.html",
+  "quote": "no ledger data can pass from one channel to another ... This separation of ledgers, by channel",
+  "reason": "The sentence is an uncited design recommendation whose key parenthetical conflicts with Fabric's documented channel model: ledger data separation is provided by separate channels ('no ledger data can pass from one channel to another'), so having all projects share a single contract on one channel is a simplification that forgoes separation rather than a way to 'deal with multi-project data separation.' No primary source supports the prescription as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 28761,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 53760,
+  "output_tokens": 5673,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

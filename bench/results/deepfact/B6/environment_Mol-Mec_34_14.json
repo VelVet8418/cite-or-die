@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#34#14",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 44.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://enveurope.springeropen.com/articles/10.1186/s12302-025-01129-2",
+  "quote": "FL and FR were distinguishable along PC1, and showed a significant difference with each other (PERMANOVA, P < 0.01), with a disparity of 29.32% in the summer and 28.44% in the winter (Fig. 2). ... The abundance of MGEs was higher in farmland than in forest and higher in summer than in winter.",
+  "reason": "In Guo et al. 2025, 28.44% is the winter PERMANOVA disparity between farmland and forest soils along PC1, not a winter-vs-summer increase in transposon abundance, and the paper states MGE abundance was higher in summer than in winter; the soils sampled were farmland/forest near Shiyan, Hubei, not specifically swine farm soils. The topic (seasonal MGE dynamics in Guo et al. 2025) is real, but the number's meaning, the direction, and the scope are all wrong, so the sentence needs rewriting rather than killing."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 42660,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 8256,
+  "output_tokens": 2371,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

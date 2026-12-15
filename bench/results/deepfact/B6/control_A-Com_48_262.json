@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#48#262",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 111.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eudl.eu/doi/10.4108/eai.16-11-2021.172133",
+  "quote": "In scenes with dynamic background or measurement noise, the low-rank sparse decomposition background modeling algorithm based on kernel norm constraint is easy to separate the moving background or noise as part of the foreground and the foreground at the same time, and it has poor modeling performance for complex background.",
+  "reason": "The cited LRSDSFD paper's own abstract states verbatim that LRSD background modeling performs poorly with dynamic backgrounds, mistakenly separating moving background into the foreground — matching both the direction and mechanism of the claim. The specific scene examples are standard instances of the dynamic-background category the source addresses."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 24517,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 135552,
+  "output_tokens": 3788,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

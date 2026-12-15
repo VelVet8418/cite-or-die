@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#256#414",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 533.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1584660/full",
+  "quote": "Aluminum abundance showed a strong positive correlation with all tested MGE-related genes",
+  "reason": "Each of the four hedged mechanisms is verbatim-supported by primary sources: manuring introduces tet genes (Schmitt 2006: genes 'introduced to the microcosm soil by manuring') and manured sites carry more ARGs (Nebraska study); OM/tillage increase microbial activity and HGT (Toxics 2025 review); heavy metals correlate strongly with ARGs/MGEs (Szadziul 2025) and co-select via metal-rich manure; and manure spreads AMR to surface water (Sci Total Environ 2020) and groundwater 250 m downstream of lagoons (Chee-Sanford 2001)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 30006,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 113728,
+  "output_tokens": 8184,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

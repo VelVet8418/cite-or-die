@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#280#417",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 127.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9668297",
+  "quote": "To generate global predictive models of soil ARG abundance, we prepared the global maps of 169 spatial covariates that consisted of climatic variables, land use, physicochemical properties, and anthropogenic factors. ... The final model, together with its optimal predictive covariates, enabled us to extend this relationship across the global scale to construct an atlas of the normalized abundance of ARGs at a 0.083° of resolution. ... This map disclosed the highest normalized abundance of ARGs in Western Europe, East Asia, South Asia, and eastern United States",
+  "reason": "Peer-reviewed studies demonstrate precisely what the claim asserts: machine-learning models built on soil physicochemical covariates (clay, sand, soil carbon, pH, organic carbon) predict soil ARG abundance and have been used to construct spatially explicit global maps identifying ARG hot spots and priority regions for control, with newer work explicitly offering 'actionable risk-mapping tools'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 50233,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 138368,
+  "output_tokens": 5145,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

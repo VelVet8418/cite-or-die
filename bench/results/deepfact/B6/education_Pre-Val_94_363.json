@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#94#363",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 161.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1347678",
+  "quote": "L2 grit was found to be positively related to students' language learning motivation and achievement above and beyond domain-general grit ... Perseverance of Effort was a significant positive predictor of proficiency in the EFL context",
+  "reason": "The Teimouri et al. (2022) primary study and Sudina et al. (2021) abstract, corroborated by a systematic review of 32 grit-in-SLA studies, verbatim confirm that L2 grit — especially perseverance of effort — positively predicts English achievement/proficiency among largely university EFL learners in the 2020–2025 window; known exceptions qualify the pattern but do not contradict the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 75653,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 135872,
+  "output_tokens": 6916,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

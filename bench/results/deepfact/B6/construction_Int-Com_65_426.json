@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#65#426",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 183.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.aecbytes.com/feature/2025/ComputerVision-Construction.html",
+  "quote": "Camera surveillance can raise privacy concerns. Transparency, clear communication about the system's purpose (safety, not performance evaluation), and privacy safeguards (face blurring, anonymization) are essential.",
+  "reason": "Construction-industry and regulatory sources confirm the claim's elements: camera surveillance of construction workers raises privacy concerns under GDPR/CCPA and workplace surveillance laws ('Computer vision over workplace CCTV is personal data processing'), and face blurring/anonymization is cited as an essential safeguard ('Default to face-blurring where identity is not required'). The public-ledger qualifier aligns with the well-documented conflict between blockchain immutability and data-protection rights (e.g. GDPR right to erasure)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 73155,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 210560,
+  "output_tokens": 3657,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

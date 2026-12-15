@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#11#256",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 217.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2311.00917",
+  "quote": "these structures exhibit a deficiency in interpretability and are widely regarded as black boxes",
+  "reason": "Each element is confirmed by primary sources: RPCANet states deep structures 'are widely regarded as black boxes'; Long et al.'s FCN paper reports convolutional nets 'achieve state-of-the-art segmentation of PASCAL VOC'; and Simonyan & Zisserman report that 'a network, operating on individual video frames, performs similarly to the networks, whose input is a stack of frames' with features that 'do not capture the motion well', supporting the temporal-reasoning limitation."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 26092,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 184384,
+  "output_tokens": 8123,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#43#580",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 205.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://icap.columbia.edu/tools_resources/may-june-2022-cabotegravir-for-the-prevention-of-hiv-1-in-women-results-from-hptn-084-a-phase-3-randomised-clinical-trial",
+  "quote": "a second injection 4 weeks later, and injections every 8 weeks thereafter up to week 185. ... Participants were followed for up to 185 weeks and the primary endpoint was incident HIV infection.",
+  "reason": "The 148-153 week figure holds for HPTN 083 ('Step 2 consisted of 148 weeks of intramuscular CAB LA 600 mg every 8 weeks'; injections 'up to week 153'), but the sentence is presented as the standardized structure of BOTH trials, and in HPTN 084 injections ran 'up to week 185', not 148-153. The duration detail is therefore wrong for HPTN 084."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 35826,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 225216,
+  "output_tokens": 7801,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

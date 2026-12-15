@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#32#547",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 74.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://bura.brunel.ac.uk/bitstream/2438/23473/3/FullText.pdf",
+  "quote": "Construction sites are mostly remote and lacking power, telecommunications and internet connectivity [139]. Sometimes, even construction activities lead to interruptions in power and internet connectivity.",
+  "reason": "The cited source (Abioye et al. 2021, J. Build. Eng. 44:103299) never quantifies the prevalence of infrastructure limitations; its only discussion (Section 5.6) is qualitative, and the only percentages in the paper concern research trends (~60%) and automation risk (38-45%). The '30%' prevalence figure does not exist in the cited paper, so the cell's number and attribution fail."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 85072,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 17344,
+  "output_tokens": 4609,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

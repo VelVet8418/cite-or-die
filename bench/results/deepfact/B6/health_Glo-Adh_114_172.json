@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#114#172",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 336.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.thelancet.com/journals/lanhiv/article/PIIS2352-3018(19)30433-3/fulltext",
+  "quote": "Given the limitations of self-reporting (eg, recall and social desirability biases, white-coat dosing) among participants reporting any adherence to PrEP..., we collected small hair samples (around 50–100 strands) at each visit (week 4, week 12, and every 12 weeks thereafter) for adherence measurement via analysis of concentrations of tenofovir. ... one-third of participants who self-reported adherence had drug concentrations that indicated low adherence.",
+  "reason": "The SEARCH programmatic study (Lancet HIV 2020) verbatim documents both the self-report/drug-level discrepancy (one-third of self-reported adherers had drug levels indicating low adherence) and combined use of self-report, refills, and periodic drug-level sampling in a program report; a 2021 review of PrEP adherence monitoring likewise describes measures 'used in conjunction to obtain a more complete picture of adherence.'"
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 48668,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 144832,
+  "output_tokens": 5227,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

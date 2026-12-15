@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#18#5",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 293.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6283892",
+  "quote": "OtrC found in oxytetracycline producer Streptomyces rimosus is another example of a self-resistance efflux system ... Efflux of these antibiotics in S. peucetius occurs by an ABC (ATP Binding Cassette) family transporter DrrAB (Guilfoile and Hutchinson, 1991); Forsberg 2012 full text instead names only Streptomyces: \"it is also a natural habitat for the Actinomycete genus Streptomyces, whose species account for the majority of all naturally-produced antibiotics\"",
+  "reason": "DrrAB and OtrC are self-resistance efflux systems of Streptomyces peucetius and S. rimosus, not Bacillus, and Forsberg et al. 2012 (full text fetched) contains neither gene name nor any Bacillus-as-producer content — it names Streptomyces as the principal antibiotic producer and studied Proteobacteria. The claim's genus and citation are both wrong; it should cite the producer self-resistance literature and use Streptomyces."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 31494,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 49216,
+  "output_tokens": 6426,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

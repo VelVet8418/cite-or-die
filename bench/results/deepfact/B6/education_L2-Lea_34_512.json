@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#34#512",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 115.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.868825/full",
+  "quote": "The second set of important findings comprised the ranges of the effect size ΔR2 for each of the predictors: L2 proficiency (21.7–34.2%), study time (2.4–11.9%), parental attention (1.4–10.0%) — reported in a survey of 21,370 secondary school students; the cited [2] study's publisher page states \"Received 14 Jan 2025... Published online: 03 Feb 2025\" and that \"a total of 1509 multilingual English learners were purposefully recruited\" with regression analyses highlighting \"the strong role of achievement emotions\" as predictors",
+  "reason": "The ΔR² values (21.7–34.2% for L2 proficiency; 1.4–10.0% for parental attention) come from the 2022 Frontiers large-scale survey of 21,370 Chinese secondary school students (report ref [13]), not from the cited achievement-emotions study [2]. The N=1,509 multilingual learners study was published online 3 Feb 2025 (not 2022) and tested achievement emotions, not proficiency or parental attention, as predictors."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 42923,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 54464,
+  "output_tokens": 4389,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

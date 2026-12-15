@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#63#569",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 237.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.elsevier.es/en-revista-journal-innovation-knowledge-376-articulo-artificial-intelligence-adoption-dynamics-knowledge-S2444569X25000320",
+  "quote": "targeted support from frameworks and policies is necessary to facilitate smoother and more effective integration",
+  "reason": "The cited source [8] itself documents policy/framework support as a necessary mitigator of SME cost and adoption barriers and states its gap as SME-vs-large-firm comparison, not a lack of policy documentation; it contains no statement of SMEs' industry presence. The 'not well-documented' gap claim is therefore misattributed as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 120260,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 324032,
+  "output_tokens": 11567,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

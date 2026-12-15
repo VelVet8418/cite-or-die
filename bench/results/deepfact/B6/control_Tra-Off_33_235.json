@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#33#235",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 98.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s40860-024-00240-0",
+  "quote": "opaque models such as CNN, SVM, and Random Forest achieved higher accuracy (up to 98% on MNIST and 95% on Fake and Real News) ... transparent models exhibited faster response times and greater interpretability",
+  "reason": "The cited Springer paper's abstract explicitly states opaque models (CNN, SVM, Random Forest) achieved higher accuracy than transparent models (up to 98%/95% vs 94%/92%), with Decision Trees among the transparent models, and that transparent models had faster response times — matching the claim's accuracy-and-cost direction. The paper words cost as response time rather than 'resources,' but the paraphrase preserves direction and attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 17717,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 14720,
+  "output_tokens": 3673,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

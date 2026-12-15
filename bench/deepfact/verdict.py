@@ -73,6 +73,12 @@ def load(cfg: str) -> dict:
 
 
 def main() -> None:
+    # The report is UTF-8 with ✅/❌ in it; a GBK console would crash on the echo
+    # *after* both result files are already written. Never let the display kill it.
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, OSError):
+        pass
     b3, b6 = load("B3"), load("B6")
     g = grade(b3, b6)
     d3, n3, d6, n6 = g["d3"], g["n3"], g["d6"], g["n6"]
@@ -83,19 +89,14 @@ def main() -> None:
     try:                                        # paired test needs both record sets
         from bench.deepfact.data import load as load_claims
         from bench.deepfact.run import resolve_ids
-        from bench.deepfact.score import _bin, _pred
+        from bench.deepfact.score import _bin, _pred, records_in
 
         claims, _ = load_claims()
         gold = {c["uid"]: c["human_verdict"] for c in claims}
         ids = resolve_ids("all")
         hits = {}
         for cfg in ("B3", "B6"):
-            by = {}
-            for p in (RESULTS / cfg).glob("*.json"):
-                if p.name.startswith("score_"):
-                    continue
-                r = json.loads(p.read_text(encoding="utf-8"))
-                by[r["uid"]] = r
+            by = {r["uid"]: r for r in records_in(RESULTS / cfg)}
             hits[cfg] = [int(_bin(_pred(by.get(u))) == _bin(gold[u])) for u in ids]
         n01, n10, p = mcnemar(hits["B3"], hits["B6"])
         m = f"B3 对 B6 错 {n01} 条，B6 对 B3 错 {n10} 条，精确 McNemar p = {p:.4g}"
@@ -118,7 +119,8 @@ def main() -> None:
         f"（B3 自身 95% CI 的宽度）。", "",
         f"- H1：{tick(h1)}",
         f"- H3：{tick(h3)}",
-        f"- 二元准确率变化：**{drop_pts:+.1f} 点**（{pct(b3['acc_binary'])} → {pct(b6['acc_binary'])}），"
+        f"- 二元准确率：**{pct(b3['acc_binary'])} → {pct(b6['acc_binary'])}**，"
+        f"{'下降' if drop_pts >= 0 else '上升'} {abs(drop_pts):.1f} 点，"
         f"门槛 ≤ {MAX_BINARY_DROP_PTS} 点 → {tick(drop_pts <= MAX_BINARY_DROP_PTS)}", "",
         f"### 结论：{'**采纳** —— 该规则成为插件 fact-checker 的默认提示词' if adopt else '**不采纳** —— 保持现有默认提示词'}",
         "",

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#81#469",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 156.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2303.06532v3",
+  "quote": "Metaheuristic algorithms are stochastic search methods that integrate local improvement with high-level strategies of escaping from local optima",
+  "reason": "A peer-reviewed survey (ACM Computing Surveys, via arXiv) verbatim describes metaheuristics as high-level strategies that integrate an underlying local-improvement heuristic and escape local optima, matching the claim's definitional elements; no source contradicts the wording or the framing that simple heuristics' limits motivated metaheuristics."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 27500,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 220160,
+  "output_tokens": 3909,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

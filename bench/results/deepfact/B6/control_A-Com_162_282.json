@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#162#282",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 75.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.weizmann.ac.il/math/yonina/sites/math.yonina/files/Interpretable_Neural_Networks_for_Video_Separation_Deep_Unfolding_RPCA_With_Foreground_Masking.pdf",
+  "quote": "ROMAN-R, in particular, is competitive with the U-Net baseline for foreground detection, with the additional advantage of providing video backgrounds and requiring substantially fewer training parameters and smaller training sets.",
+  "reason": "The cited ROMAN paper (ref [42]) explicitly claims smaller training sets versus the 3D U-Net baseline and shows ROMAN-R's degradation on unseen videos is 18% versus 46% for the U-Net, supporting both the data-efficiency and generalization elements as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 60589,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 102208,
+  "output_tokens": 4099,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

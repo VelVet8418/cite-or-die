@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#345#441",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 144.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://developers.tron.network/docs/tron-vs-ethereum",
+  "quote": "Most Solidity contracts written for Ethereum can be deployed on TRON with minimal changes.",
+  "reason": "Official platform documentation confirms contracts written for one blockchain (Ethereum/Solidity) are routinely deployed on another (TRON), and peer-reviewed work (Westerkamp, IEEE ICBC 2019) demonstrates moving contract logic between blockchains. The claim's conditional advisory — platform-agnostic contract logic can be re-implemented on different platforms — matches documented practice."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 30816,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 113152,
+  "output_tokens": 3267,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

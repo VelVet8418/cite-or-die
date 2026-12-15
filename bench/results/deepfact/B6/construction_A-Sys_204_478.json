@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#204#478",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 103.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://gpbib.pmacs.upenn.edu/gp-html/Zhao_2022_SSCI.html",
+  "quote": "Based on its graph structure, we leverage Graph Neural Network to effectively capture the complex features ... by training on small instances, our method can learn scheduling policy that performs well on a wide range of problem scales",
+  "reason": "The cited paper (Zhao et al., IEEE SSCI 2022), which the report references for this sentence, states in its abstract that its GNN-based DRL policy trained on small instances performs well across a wide range of problem scales, directly supporting the claim that a key advantage of the GNN-based approach is its potential for generalization."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 25346,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 45760,
+  "output_tokens": 3499,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

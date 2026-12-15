@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#58#71",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 106.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2024/october/real-world-studies-for-apretude/",
+  "quote": "29% expressed worry about stigma from taking oral PrEP ... only 1% expressed worry about stigma while taking CAB LA for PrEP ... mean acceptability scores increasing from 4.4 at baseline (SD: 0.69) to 4.6 at six months (SD: 0.61)",
+  "reason": "PILLAR is a real U.S. phase 4 trial with 2024 findings showing reduced stigma and good acceptability, but no source — including the cited ViiV press release itself — reports any 75% of participants preferring CAB-LA over oral PrEP; the actual reported figures are 29%→1% stigma worry and acceptability scores 4.4→4.6, with no preference percentage at all. The claim keeps the real topic but must replace the fabricated 75% preference statistic with PILLAR's actual stigma/acceptability findings."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 15339,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 32896,
+  "output_tokens": 3364,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

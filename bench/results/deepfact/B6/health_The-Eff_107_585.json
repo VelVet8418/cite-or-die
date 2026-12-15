@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#107#585",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 369.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961543/",
+  "quote": "The primary outcomes were safety, tolerability, and acceptability.",
+  "reason": "The claim overstates: for adolescents (one of the section's subgroups) HPTN 083-01/084-01 measured only safety, tolerability and acceptability, not efficacy, and the TGW subgroup HR (0.34; 95% CI 0.08–1.56) was explicitly 'not statistically significant' with a sample 'not large enough for a fully-powered statistical comparison' per the HPTN 083 secondary analysis. Efficacy direction is consistent for TGW and Black US participants, so the sentence needs qualification (e.g., 'consistent with overall results' rather than 'demonstrated') rather than deletion."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 96099,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 412160,
+  "output_tokens": 16562,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

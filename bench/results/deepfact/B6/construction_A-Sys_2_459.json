@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#2#459",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 111.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/11/2137",
+  "quote": "they represent managerial conditions that substantially increase the likelihood of project success when properly addressed; Even when organizations possess strong CSFs, delays may still occur if projects are not adequately prepared for execution; Project success therefore depends not only on technical competence but also on planning and control capability, risk management, communication effectiveness, managerial decision-making, information management, resource utilization, and supply chain readiness",
+  "reason": "Peer-reviewed construction-management literature states that success factors like scheduling only increase the likelihood of project success and that success depends on many interacting factors — directly contradicting the claim that effective scheduling 'ensures' completion and 'reliably guarantees' project success. The topic is real but the guarantee wording is a material overstatement, so the sentence should be softened rather than deleted."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 111918,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 92608,
+  "output_tokens": 4426,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

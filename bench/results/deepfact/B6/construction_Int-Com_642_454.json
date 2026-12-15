@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#642#454",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 218.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2071-1050/11/21/5973",
+  "quote": "material procurement, and contractor's financial difficulties were ranked among the top 5 causes of delay; ... late delivery of material and equipment (I6_1st Rank)",
+  "reason": "A fetched peer-reviewed study (MDPI Sustainability 2019) states material procurement was ranked among the top 5 causes of delay and its own survey ranks late delivery of material and equipment as the 1st-ranked owner-reported cause in delayed projects, directly supporting that materials delays are a common cause of project delays."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 32271,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 283584,
+  "output_tokens": 2761,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

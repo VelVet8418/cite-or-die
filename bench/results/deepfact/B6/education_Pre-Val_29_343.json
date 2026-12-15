@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#29#343",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 187.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/language-teaching/article/revalidation-of-the-l2grit-scale-a-conceptual-replication-of-teimouri-y-plonsky-l-tabandeh-f-2022-l2-grit-passion-and-perseverance-for-secondlanguage-learning/68F4F119EA82A7E0CC2964614DF331E2",
+  "quote": "the initial study found the average correlation of r = .27 between L2 grit and five performance measures. ... Meanwhile, L2 Grit in the current study had a correlation of .40 with L2-GPA and .42 with Proficiency/the standardized test score. Both of these values are higher than the correlations previously obtained using the performance of the three L2 classes (r = .27 on average) and self-reported proficiency (r = .31).",
+  "reason": "The claim's r≈0.5–0.7 range is contradicted by the field's flagship validation study (Teimouri et al. 2022, average r = .27) and its replication (Mikami 2024: r = .29 GPA, .40 L2-GPA, .42 TOEIC), with grit explaining only 5–12% of variance. The relationship is positive but small-to-moderate (r ≈ .25–.42), so the sentence needs corrected numbers, not deletion."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 89298,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 191296,
+  "output_tokens": 8547,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

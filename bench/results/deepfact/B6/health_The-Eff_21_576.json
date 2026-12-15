@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#21#576",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 101.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.medrxiv.org/content/10.1101/2021.09.24.21264095v1.full-text",
+  "quote": "Efficacy was strongly associated with adherence (p<0.01). ... Many initial studies that failed to demonstrate effectiveness were plagued by poor adherence, such as those that enrolled heterosexual women.",
+  "reason": "A systematic review/meta-analysis of 15 oral PrEP RCTs (O'Murchu et al., BMJ Open 2022) states verbatim that efficacy was strongly associated with adherence (p<0.01) and that studies failing to demonstrate effectiveness were 'plagued by poor adherence'; a companion review (Haines et al., 2024) notes trial efficacy 'upwards of 99%' while effectiveness is 'diminished by... medication adherence.' This settles the direction, cause, and consistent cross-population scope of the claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 44399,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 126976,
+  "output_tokens": 3433,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

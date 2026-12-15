@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#5#45",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 239.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention",
+  "quote": "urges governments, donors and global health partners to begin rolling out LEN immediately ... While access to LEN outside clinical trials remains limited at the moment",
+  "reason": "The CAB-LA half is well supported in US cohorts (99.7% effectiveness, 74.9-85% 12-month persistence, no infections in Kaiser/OPERA/Trio), but Brazil rests on unfetched summaries, Zambia's numbers could not be verified from any fetched source, and 'universally faces significant obstacles globally' exceeds the hedged, regionally-scoped obstacle descriptions (WHO: access 'remains limited'; approvals 'pending in many countries') that coexist with documented rollout progress (FDA approval, WHO urging immediate rollout, 120+ country licenses)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 14760,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 97600,
+  "output_tokens": 13384,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

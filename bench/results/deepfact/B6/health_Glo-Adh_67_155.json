@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#67#155",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 236.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.natap.org/2021/CROI/croi_63.htm",
+  "quote": "While 1544 participants (50.5%) opted for daily PrEP, 1515 (49.5%) picked on-demand PrEP. ... HIV incidence was identical in the daily and on-demand groups (0.12 cases per 100 person-years, 95% CI 0.02 to 0.34) to yield an incidence rate ratio [IRR] of 0.99 (95% CI 0.13 to 7.38). ... Similar high proportions of the daily and on-demand groups used PrEP properly (97.9% and 97.0%).",
+  "reason": "The ANRS Prévenir study confirms the ~50/50 daily/on-demand split, high adherence in both groups, and identical very low HIV incidence (0.12 per 100 PY, IRR 0.99), corroborated by the ANRS study page stating incidence 'did not differ between participants using daily PrEP and those using on-demand PrEP'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 34001,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 135808,
+  "output_tokens": 6886,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

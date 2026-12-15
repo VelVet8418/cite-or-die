@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#37#139",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 382.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36707247&rettype=abstract&retmode=text",
+  "quote": "Within 2 years of their first supply, 11,150 (37.7%) of 29,549 PrEP users had discontinued",
+  "reason": "No Australian analysis reports ~50% of MSM continuing PrEP at one year; the largest Australian study (Medland et al., J Int AIDS Soc 2023, PBS dispensing data) found only 37.7% discontinued by 24 months, and the PrEPX clinic cohort reported just 21% discontinued within 12 months — both contradicting 'only about 50% continued after one year.' The 'changing risk/inconvenience' reasons do appear in Australian literature, but from an interview study (Philpot et al. 2023), not clinic-data analysis."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 51758,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 316288,
+  "output_tokens": 9773,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

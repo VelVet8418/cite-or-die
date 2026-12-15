@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#47#206",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 103.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/2106.00487",
+  "quote": "it is difficult to use handcrafted features and fixed hyper-parameters to handle such variations... With the increase of spot and extended targets ratio, traditional methods suffers dramatic performance decrease while our DNA-Net maintains high accuracy... Our DNA-Net can learn discriminative features robust to scene variations.",
+  "reason": "The DNA-Net paper (TIP 2022, source of NUAA-SIRST) states verbatim that handcrafted features and fixed hyper-parameters cannot handle clutter-background variations, that traditional methods suffer dramatic performance decrease across scenes while DNA-Net maintains high accuracy, and that the learned model extracts discriminative features robust to scene variations — matching the claim that a deep model trained on many examples consistently suppresses clutter that confuses fixed handcrafted detectors."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 10668,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 17344,
+  "output_tokens": 2073,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

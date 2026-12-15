@@ -79,6 +79,27 @@ def score(records: list[dict], gold: dict[str, str], ids: list[str], adversarial
     }
 
 
+def records_in(d: Path) -> list[dict]:
+    """Every per-claim record in a configuration directory.
+
+    A record is identified by its shape — a dict carrying a ``uid`` — and not by
+    its filename. The directory also holds ``score_*.json`` and ``VERDICT.json``,
+    and will hold whatever a later tool decides to write beside them; a filename
+    prefix is a guess about names that do not exist yet. An unreadable file is
+    skipped rather than fatal: the claim it should have carried then shows up in
+    ``n_missing``, which is reported.
+    """
+    out = []
+    for p in sorted(d.glob("*.json")):
+        try:
+            r = json.loads(p.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+        if isinstance(r, dict) and "uid" in r:
+            out.append(r)
+    return out
+
+
 def main() -> None:
     from bench.deepfact.data import load
     from bench.deepfact.run import RESULTS, resolve_ids
@@ -90,7 +111,7 @@ def main() -> None:
     gold = {c["uid"]: c["human_verdict"] for c in claims}
     adversarial = {c["uid"] for c in claims if c["sampled"] == "adversarial"}
     d = RESULTS / a.cfg
-    recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(d.glob("*.json")) if not p.name.startswith("score_")]
+    recs = records_in(d)
     s = score(recs, gold, resolve_ids(a.ids), adversarial)
     out = d / f"score_{a.ids}.json"
     out.write_text(json.dumps(s, indent=1), encoding="utf-8", newline="\n")

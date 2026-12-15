@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#25#193",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 173.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1584345/full",
+  "quote": "the output of RPCANet is the target probability of each pixel, so we are unable to calculate its SCRG and BSF",
+  "reason": "The cited source is Table 4 of the 2018 NRAM paper (Remote Sensing 10(11):1821), which compares nine traditional methods (Tophat, LCM, MPCM, IPI, NIPPS, ReWIPI, SMSL, RIPT, NRAM) and never mentions deep learning, so it cannot support a deep-vs-traditional SCRG/BSF comparison. Moreover, a 2025 study reports SCRG/BSF cannot even be computed for a leading deep detector's output, directly undermining the claim that deep networks deliver higher SCRG/BSF."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 16994,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 69696,
+  "output_tokens": 7935,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

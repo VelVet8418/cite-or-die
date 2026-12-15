@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#245#609",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 138.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2024/october/real-world-studies-for-apretude/",
+  "quote": "Findings from the cohort showed that there were zero HIV diagnoses identified during follow-up (among 474 individuals in the U.S.); however the same release also states: There were two cases of HIV (0.3%) observed among the CAB LA for PrEP initiators. These cases could not be directly linked to the regimen",
+  "reason": "The Trio-specific facts (474 individuals, zero HIV diagnoses) are verbatim-supported by the cited press release, but no source states the sweeping clause 'no failures have occurred with CAB-LA in any real-world cohort to date.' The same press release reports two HIV diagnoses in the OPERA cohort (deemed not regimen-linked) and a 2024 case report documents the second HIV infection on CAB-LA in routine care, so the clause is contradicted under a plain reading of 'failure' and unsupported under a strict one."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 53115,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 125504,
+  "output_tokens": 5616,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

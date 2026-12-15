@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#201#287",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 101.4,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://arxiv.org/abs/1912.10557",
+  "quote": "Unrolling \"offers promise in eliminating these issues\" ... \"their potential in developing efficient, high-performance and yet interpretable network architectures\"",
+  "reason": "The claim that hybrid/deep-unfolding architectures are 'the superior choice' for 'a broader and more critical set of applications' is an editorial superlative with vague scope that no primary source states; the canonical unrolling survey only says the approach 'offers promise' on interpretability and training-data needs, which does not establish superiority."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 19736,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 34560,
+  "output_tokens": 2973,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#189#118",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 120.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1296346/full",
+  "quote": "As Romania has a low score on individualism (Hofstede Insights, 2020), this could explain why performance-avoidance orientation goals may be adaptative for Romanian university students. ... contrary to our expectations, both mastery-avoidance and performance-avoidance goals were positively and significantly related to academic achievement.",
+  "reason": "The claim's empirical core — that different motivational orientations can be adaptive for different students in different contexts — is directly supported by the fetched primary source (Frumos et al. 2024, the report's own ref 19), which found avoidance goals positively related to achievement in Romanian (collectivistic) university students, 'may be adaptative' in that context, in contrast to the negative associations reported in most other (individualistic-context) studies. The hedged wording ('may be adaptive') matches the hedged source language, so the recommendation stands as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 52946,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 109824,
+  "output_tokens": 4326,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

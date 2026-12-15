@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#254#413",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 164.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.01283/full",
+  "quote": "the tetracycline efflux genes were generally present in higher frequency in the prairie soils, while the genes with ribosomal protection and enzymatic mechanisms of action were generally present in higher frequency in the organic farm soils. ... It is unclear if the relationships we observed are due to management, underlying macroecological (i.e., weather), or geophysical (i.e., soil type) factors.",
+  "reason": "The claim's empirical direction matches the primary source (ribosomal protection/enzymatic genes higher in organic farm soils, efflux genes higher in prairie soils), but the study explicitly declines the causal attribution the sentence makes, stating it is 'unclear if the relationships we observed are due to management' and offering greater microbial diversity/phylogeny — not differences in stressors — as the possible explanation. The pattern is quotable; the 'distinct selective pressures reflecting stressor differences' interpretation is not supported by the source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 27340,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 39680,
+  "output_tokens": 7911,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#4#571",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 70.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.hptn.org/news-and-events/press-releases/hptn-083-study-demonstrates-superiority-of-cabotegravir-for",
+  "quote": "The hazard ratio in the CAB versus TDF/FTC arms was 0.34 (95% CI 0.18-0.62) corresponding to a 66% reduction in incident HIV infections in study participants given CAB compared to TDF/FTC",
+  "reason": "The HPTN 083 primary result was a 66% risk reduction (HR 0.34, 95% CI 0.18-0.62); ViiV's official revised analysis reports 69% (HR 0.31). No authoritative source supports 74%, so the claim's number is wrong even though the trial, population, and direction are correct."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 27096,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 49152,
+  "output_tokens": 3190,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

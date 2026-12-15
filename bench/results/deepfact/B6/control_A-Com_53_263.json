@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#53#263",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 78.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/13/11/6582",
+  "quote": "CNNs are of prime importance in the context of deep-learning-based video analysis. ... We found that convolutional neural networks (CNNs) and long short-term memory (LSTM) are the two most commonly used models",
+  "reason": "Two cited sources, fetched directly, state verbatim that CNNs are of prime importance and the most commonly used models in deep-learning-based video analysis, and the Karpathy et al. CVPR 2014 paper establishes CNNs as the established model class for frame-based image recognition. This matches the claim that the CNN is the architectural cornerstone of the single-frame deep learning paradigm."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 30818,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 37376,
+  "output_tokens": 2325,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

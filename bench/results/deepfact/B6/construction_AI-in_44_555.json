@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#44#555",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 205.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "Journal of Internet Technology Vol. 26 No. 1, January 2025 ... 60 articles were selected to analyze the state of the art of AI applications in construction management",
+  "reason": "The cited source is a January 2025 scoping review of 60 academic articles, not a 2024 study, and its full text contains no '33% of organizations use AI for single purposes' statistic or any survey of organizations. Both the year attribution and the claimed finding are contradicted by the source itself."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 76199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 27136,
+  "output_tokens": 6442,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

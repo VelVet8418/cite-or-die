@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#40#516",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 468.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.tandfonline.com/doi/full/10.1080/01434632.2025.2459857",
+  "quote": "This mixed-methods multinational study examined how achievement emotions predict the cognitive, behavioural, and emotional engagement of multilingual learners within Chinese, Iranian, and Kuwaiti L2 classrooms. ... the quantitative and qualitative data were gleaned via two validated scales and a semi-structured interview, respectively. ... Regression analyses further highlighted the strong role of achievement emotions in predicting multilingual learners' L2 engagement.",
+  "reason": "The study is real and published online 3 Feb 2025, and its abstract confirms a mixed-methods design combining semi-structured interviews with regression analyses, so the claim's core holds; however, the specific label 'explanatory sequential design (ESD)' appears nowhere in any text I could fetch — the full text is paywalled and ResearchGate/PDF mirrors were blocked — so that detail is unverifiable and should be replaced with the abstract-supported wording."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 30,
+ "usage": {
+  "input_tokens": 85675,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 679616,
+  "output_tokens": 17631,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 31,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

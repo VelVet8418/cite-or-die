@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#54#424",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 119.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ethereum.org/en/developers/docs/gas/",
+  "quote": "Payment for computation is made in the form of a gas fee. ... The fee is paid regardless of whether a transaction succeeds or fails. ... The 'correct' priority fee is determined by the network usage at the time you send your transaction",
+  "reason": "Ethereum's official docs confirm a gas fee is required for every computation and rises with network demand, so high-frequency CV data would accumulate significant fees; ethereum.org's layer-2 page (\"Use Ethereum for a fraction of the cost\": $0.010 vs $0.00079) and the report's cited WazirX article (\"Hyperledger usually does not need a native crypto\") support both alternatives as cost-attractive."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 28742,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 80384,
+  "output_tokens": 2450,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

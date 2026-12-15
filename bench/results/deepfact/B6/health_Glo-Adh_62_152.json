@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#62#152",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 126.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://aidsmap.com/news/who-endorses-event-driven-prep-gay-men",
+  "quote": "Event-driven PrEP involves taking a double dose (two pills) of Truvada (tenofovir disoproxil fumarate/emtricitabine) between 2 and 24 hours before sex is anticipated, and then, if sex occurs, one pill 24 hours after the double dose and another 24 hours later.",
+  "reason": "WHO's 2019/2022 update explicitly added event-driven dosing as an option for MSM ('include an option of event-driven dosing... for men who have sex with men'), and the IAS-USA 2024 JAMA guidelines carry an 'On-demand (2-1-1) TDF/FTC' recommendation, matching 'evidence-based alternative... in some guidelines'. The quoted dosing description (double dose before sex, one pill 24h later, another 24h later) matches the claim's 2-1-1 definition exactly."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 19446,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 102848,
+  "output_tokens": 3213,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

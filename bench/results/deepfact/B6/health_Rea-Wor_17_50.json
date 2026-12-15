@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#17#50",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 96.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://us.gsk.com/en-us/media/press-releases/viiv-healthcare-shows-more-than-99-effectiveness-in-real-world-studies-for-apretude",
+  "quote": "from OPERA and Trio Health cohorts... more than 99% effectiveness of CAB LA for PrEP in nearly 1,300 individuals... a large, diverse U.S. cohort, which included 764 individuals using CAB LA for PrEP... 83% persisted on CAB LA for PrEP injections",
+  "reason": "A GSK/ViiV press release fetched directly confirms at least two named U.S. cohorts (OPERA, 764 CAB-LA PrEP users; Trio Health, 474 U.S. individuals) reporting uptake, persistence, and >99% effectiveness, matching the claim's scope exactly."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 4288,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 40768,
+  "output_tokens": 2165,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

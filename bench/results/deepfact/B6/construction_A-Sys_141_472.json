@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#141#472",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 333.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2502.13483v1",
+  "quote": "specialized global constraints such as NoOverlap and Cumulative are highly effective at domain reduction and compactly formulate scheduling constraints ... while an equivalent MILP formulation would require a large number of linear constraints and big-M reformulations",
+  "reason": "CP literature (PyJobShop, arXiv:2502.13483) confirms resources are modeled compactly with the single global Cumulative constraint, and the time-indexed MILP literature (arXiv:1909.02737) shows resource capacity constraints stated per time period, \"∀r∈ℛ, ∀t∈𝒯\", matching the claim's contrast. Corroborated by arXiv:2409.09107v4 (cumulative expression summed against total resource capacity); the report's cited source [14] itself could not be text-extracted (binary PDF), but the claim is independently confirmed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 38875,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 256448,
+  "output_tokens": 10982,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

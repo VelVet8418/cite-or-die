@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#119#589",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 94.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10842527/",
+  "quote": "the frequency of grade 2+ adverse events was consistent with MSM (3706/3992, 92.8%) ... Serious adverse events were reported in 5.1% (29/570) of TGW ... consistent with the observed frequency among MSM (212/3992, 5.3%) ... TGW-specific results in this study are consistent with the overall HPTN 083 study result",
+  "reason": "The peer-reviewed HPTN 083 transgender women secondary analysis reports TGW adverse event, serious adverse event, and injection site reaction frequencies as 'consistent with' those among MSM (e.g., 92.5% vs 92.8% grade 2+ AEs; 6.4% vs 5.3% SAEs), matching the claim that the TGW safety profile was similar to that in cisgender MSM."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 44142,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3520,
+  "output_tokens": 1218,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

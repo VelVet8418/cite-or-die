@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#71#31",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 277.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://europepmc.org/article/MED/25528295",
+  "quote": "Bacteriophage-mediated spread of bacterial virulence genes ... driving bacterial evolution and promoting the emergence of novel pathogens (title/abstract of Penadés et al. 2015, Curr Opin Microbiol 23:171-178; no mention of intI1, class 1 integrons, swine farm soil, E. coli, or Salmonella in title or abstract)",
+  "reason": "The cited Penadés et al. 2015 paper is a review of bacteriophage-mediated (transduction) spread of virulence genes; its title and abstract contain no mention of intI1, integrons, swine farm soils, or clinical E. coli/Salmonella isolates, making the attribution wrong. No fetched source demonstrates a direct link between swine farm soil intI1 and clinical isolates."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 14314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 123968,
+  "output_tokens": 5496,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

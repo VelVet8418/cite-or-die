@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#138#278",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 410.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2506.12766v4",
+  "quote": "these methods suffer from severe performance degradation under complex conditions ... the temporal profile is crucial especially under complex conditions ... global temporal saliency and correlation information in the temporal profile demonstrate significant superiority",
+  "reason": "A TPAMI 2026 study directly states single-frame spatial-only methods suffer severe performance degradation under complex conditions while temporal-profile information demonstrates significant superiority, and the cited LRSD-based hybrids (DUST-RPCA, TV-RPCA) are documented as explicitly exploiting spatiotemporal continuity in the low-rank component to gain robustness against jitter, misalignment, and dynamic backgrounds. This supports the claim's domain, mechanism, and comparative direction as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 27573,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 123840,
+  "output_tokens": 8770,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

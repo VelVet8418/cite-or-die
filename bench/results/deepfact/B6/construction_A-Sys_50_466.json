@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#50#466",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 141.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.artelys.com/app/docs/kalis/13_galleryExamples/13_mrcpsp.html",
+  "quote": "determining the start time of each task of a project, these tasks being subject to precedence and resources constraints ... For the Multi-Mode version (MRCPSP), both the duration and the consumptions of tasks depend on the mode assigned to the task.",
+  "reason": "The claim is the standard definition of the MRCPSP decision layer: start-time scheduling plus mode selection. A fetched source defines RCPSP as determining each task's start time and states that in the MRCPSP duration and resource consumptions depend on the mode assigned to the task (mode as a decision variable), corroborated by an MDPI multi-mode paper fetched verbatim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 26020,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 92800,
+  "output_tokens": 3597,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

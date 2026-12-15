@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#21#505",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 169.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.researchgate.net/publication/350159322_Engagement_in_language_learning_A_systematic_review_of_20_years_of_research_methods_and_definitions",
+  "quote": "A handful of other advanced multivariate statistical analyses were used (14 studies) including factor analysis, Rasch analysis, mixed effects modeling, and latent variable modeling (i.e. SEM).",
+  "reason": "The report's own cited systematic review (Hiver et al., ref [1]) found advanced multivariate techniques including factor analysis and SEM in only 14 of 112 L2 engagement studies (12.5%) and explicitly calls this 'a handful', contradicting 'widely used'. SEM/CFA are genuinely used to validate multidimensional engagement constructs in individual studies, so the topic stands but the prevalence detail must be fixed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 117080,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 45504,
+  "output_tokens": 5780,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

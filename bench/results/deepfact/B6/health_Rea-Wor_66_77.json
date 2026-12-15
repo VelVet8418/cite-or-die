@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#66#77",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 245.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "http://samueljenness.org/news/2026-04-15-cab-la-prep.html",
+  "quote": "Among 23,311 PrEP users, 180 (0.8%) received long-acting cabotegravir (CAB-LA)",
+  "reason": "Low U.S. CAB-LA adoption (0.8% of PrEP users at Kaiser Permanente; 0.1–5.4% nationally) is documented, and implementation studies name insurance/prior-authorization and cost as uptake barriers. Lenacapavir's rollout constraint is corroborated: it remains unregistered in 127 LMICs (~60% of new infections) with only 8 of 18 prioritized countries filed, and pricing keeps generic access out of reach for excluded middle-income countries."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 18231,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 97280,
+  "output_tokens": 5650,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#33#511",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 243.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.868825/full",
+  "quote": "The preliminary analysis, in which a series of bivariate analyses were conducted ... their Spearman correlation coefficients ranging between 0.117 (monthly family income) and 0.563 (L2 proficiency)",
+  "reason": "The universal 'always' is false: even the study behind the report's ΔR² figures (Wang 2022, misattributed to [2]) evaluated sociobiographical predictors via Spearman correlations and a t-test, and Kirkpatrick et al. used correlational analyses and plain regression for engagement predictors. Hierarchical regression is commonly, not invariably, used — 'are often used' would be supportable."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 51027,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 36736,
+  "output_tokens": 7407,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

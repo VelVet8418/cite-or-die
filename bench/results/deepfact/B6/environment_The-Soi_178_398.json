@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#178#398",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 146.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0147651321010587",
+  "quote": "Overall, less of SOM content could lead to the low quantity and high diversity of soil bacteria, which impairs the inhibition of inherent bacteria to manured bacteria, more conducive to the dissemination of ARGs from manure application.",
+  "reason": "The cited black-soils study (Li et al. 2021) states verbatim that low SOM impairs native bacteria's inhibition of manure-borne bacteria and that increasing SOM suppresses dissemination of manure-derived ARGs, directly grounding the claim that high background stable SOM founds a resilient community that resists such invasions."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 39890,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 199488,
+  "output_tokens": 6052,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

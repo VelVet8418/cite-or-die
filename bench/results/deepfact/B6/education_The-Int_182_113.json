@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#182#113",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 65.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://education.msu.edu/research/projects/eteams/goal-orientation",
+  "quote": "the mastery goal orientation is typically associated with more desirable outcomes such as high engagement, intrinsic motivation, and persistence... As a teacher, you can influence whether students adopt a mastery orientation in your classroom by the instructional practices you use.",
+  "reason": "The MSU College of Education source (report's [34]) explicitly recommends that teachers create mastery-oriented classrooms via their instructional practices, and states mastery goal orientation is typically associated with desirable outcomes (high engagement, intrinsic motivation, persistence). A meta-analysis (report's [53]) confirms mastery goal orientation yields larger effect sizes than performance orientation (0.34 vs 0.21), supporting mastery-goal classroom climates as the top instructor priority."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 44807,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 102272,
+  "output_tokens": 4121,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

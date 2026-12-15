@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#214#293",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 64.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2212.11346v1",
+  "quote": "our model expunges the need for ground truth labels while maintaining competitive or even greater performance... our model is capable of operating in extreme data-starved scenarios",
+  "reason": "This is a definitive prediction ('would create... truly autonomous visual understanding') that no source can verify; existing work (e.g., Deep Unfolded Tensor Robust PCA with SSL) only partially instantiates the idea and is framed as 'self-supervised', not 'fully unsupervised', with no interpretability claim. The claim should be softened to explicitly tentative language and stripped of unsupported absolutes."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 18179,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 33216,
+  "output_tokens": 2568,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

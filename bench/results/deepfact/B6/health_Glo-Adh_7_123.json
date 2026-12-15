@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#7#123",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 262.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/35364026/",
+  "quote": "We identified 4129 records, of which 59 articles were included (n=43 917 participants). ... 41·0% (95% CI 18·8-63·5) of participants discontinued PrEP within 6 months ... The pooled suboptimal adherence within 6 months was 37·7% (95% CI 8·4-66·9). The discontinuation rate in sub-Saharan Africa (47·5%, 95% CI: 29·4-66·4%) was higher than in other regions (p<0·001).",
+  "reason": "The primary meta-analysis (Zhang et al., Lancet HIV 2022; 59 studies, n=43,917) found 41.0% discontinued PrEP within 6 months plus 37.7% suboptimal adherence — the early drop-off the claim describes, pooled across observational studies and trials in all regions. A corroborating source states 'real-world effectiveness is often limited by inadequate PrEP uptake, low rates of persistence, and inadequate adherence,' directly supporting the real-world difficulty framing."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 23085,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 103808,
+  "output_tokens": 4619,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

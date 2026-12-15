@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#45#204",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 75.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zhang_ISNet_Shape_Matters_for_Infrared_Small_Target_Detection_CVPR_2022_paper.pdf",
+  "quote": "The dataset covers lots of different scenes and the background contains the sea, river, field, mountain area, city, and cloud with heavy clutters and noises... Traditional methods based on hand-crafted features perform poorly in challenging cases, thereby having much worse scores than CNN-based methods... Deep neural networks, on the contrary, can learn features automatically from a large amount of data covering complex scenes, owing to the end-to-end learning paradigm. As a result, CNN-based methods usually deliver better performance for IRSTD than traditional methods.",
+  "reason": "The ISNet paper that introduced IRSTD-1k describes it as covering diverse heavy-clutter scenes and reports on it that traditional hand-crafted-feature methods score far worse than CNN-based methods (e.g., best traditional IoU 27.92 vs 60.97–68.77 for deep models), attributing the deep advantage to learning features from data covering complex scenes; DNA-Net likewise reports deep models are robust to scene variations while traditional methods' fixed parameters limit generalization. The claim's elements (challenging dataset, deep-learning edge via generalization) are all directly supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 126391,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 210688,
+  "output_tokens": 5049,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

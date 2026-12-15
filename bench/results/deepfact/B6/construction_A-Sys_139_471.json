@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#139#471",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 410.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2502.13483v1",
+  "quote": "Timing constraints define temporal relationships between two tasks i and k, with an optional delay l ∈ ℤ. ... Generalized precedence relations express relations of start-to-start, start-to-end, end-to-start, and end-to-end",
+  "reason": "CP timing constraints on interval variables extend directly to start-to-start with a delay (start(i) + l <= start(j); IBM CP Optimizer startBeforeStart(i,j,delay)), exactly the 'easily extends' mechanism the claim asserts, and generalized precedence (SS/FF/SF with lags) is documented in construction scheduling practice and the cited JCEM paper's CP model. All material elements are settled by fetched verbatim text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 35360,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 246016,
+  "output_tokens": 8089,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

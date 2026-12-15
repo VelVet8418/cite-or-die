@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#54#563",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 70.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "the value of data collected from one project is limited, unless the AI solution can adapt to a changing environment",
+  "reason": "The cited PlanHub blog (2023) contains no mention of machine reading comprehension (MRC), public training datasets, or industry-wide data sharing — the attributed statement does not appear on the page. The MRC discussion in the report traces to the Journal of Internet Technology scoping review [6], not PlanHub, so the attribution must be corrected (and the dataset claim itself remains unverified)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 9927,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 30592,
+  "output_tokens": 2262,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

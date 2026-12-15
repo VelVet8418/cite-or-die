@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#11#181",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 152.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103031",
+  "quote": "BSF is the background suppression factor, which represents inhibitory ability to the background. The stronger the suppression ability is, the larger the value is. SCRG is utilized to measure the validity of target enhancement and higher value of SCRG denotes better performance.",
+  "reason": "Two peer-reviewed sources confirm verbatim that higher SCRG denotes stronger target enhancement relative to background and larger BSF denotes stronger background suppression, matching the claim's gloss exactly. The inference from clean qualitative outputs to high SCRG/BSF is consistent with the metrics' formulas (SCRG=SCR_out/SCR_in, BSF=σ_in/σ_out)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 21743,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 11456,
+  "output_tokens": 5183,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

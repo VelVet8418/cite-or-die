@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#79#93",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 180.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.uwlax.edu/catl/guides/teaching-improvement-guide/how-can-i-improve/goals/",
+  "quote": "On the surface and in the short term, this goal orientation may be beneficial, but the emphasis on appearances and high performance (over and above effort and improvement) can create vulnerabilities when challenges or difficulties are encountered. Students who are primarily focused on \"being the best\" at all costs are more likely to give-up or quit in the face of difficulties and/or after failure, more likely to cheat or use other short-cuts to accomplish their goals, and less likely to use deep learning strategies.",
+  "reason": "The cited UW-La Crosse guide states verbatim that performance-approach students are more likely to give up or quit in the face of difficulties and less likely to use deep learning strategies, matching the claim's withdrawal and surface-strategy elements; Nien & Duda (2008) independently confirm performance-approach goals are 'tied to fear of failure'. All material elements of this hedged 'can lead to' claim are settled by quoted text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 50435,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 201024,
+  "output_tokens": 8730,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#74#268",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 199.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://faculty.sist.shanghaitech.edu.cn/faculty/luoxl/class/2017Fall_EE251/GlobalSIP2017/pdfs/0000793.pdf",
+  "quote": "we propose to use Robust PCA (RPCA, a.k.a. Principal Component Pursuit, PCP), as a video background modeling pre-processing step, before using the Faster R-CNN model",
+  "reason": "Both ends of the claimed spectrum are verified in primary sources: Tejada & Rodriguez (GlobalSIP 2017) cascade RPCA/PCP preprocessing into Faster R-CNN (sequential pipeline), while RPCANet (WACV 2024) unfolds RPCA optimization into a deep-learning framework (deep unfolding), and the unrolling review (arXiv 1912.10557) confirms the model-based/data-driven fusion. The report's citation [21] for this idea is defective, but the claim sentence itself is independently supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 46363,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 245184,
+  "output_tokens": 7061,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

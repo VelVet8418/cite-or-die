@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#25#56",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 540.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13372358",
+  "quote": "we did not examine uptake by individual KP site\" and \"could not assess whether utilization differed in more urban or demographically diverse clinics",
+  "reason": "The access-barrier half of the claim is supported (KP study: 'Early uptake of CAB-LA may also have been limited by high out-of-pocket costs'; national uptake only 2.5% of PrEP users in 2023), but the assertion that CAB-LA usage is 'concentrated in urban centers' is presented as a finding the cited studies never made — the Kaiser Permanente source explicitly states it 'could not assess whether utilization differed in more urban or demographically diverse clinics,' and no fetched source states an urban-concentration pattern."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 18787,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 75264,
+  "output_tokens": 4975,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 2
+}

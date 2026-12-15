@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#69#523",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 203.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/language-teaching/article/mixedmethods-research-in-applied-linguistics-charting-the-progress-through-the-second-decade-of-the-twentyfirst-century/B3524C8A9E5E0BA7F2D7FFAB954BC5FC",
+  "quote": "All the evidence attests to the fact that more and more AL researchers use MMR to investigate language-related issues. ... Both quantitative and qualitative data and analysis are mixed in principled ways (a) to address the adversarial incompatibility of quantitative and qualitative approaches and (b) to help researchers produce more comprehensive inferences (Riazi & Candlin, 2014).",
+  "reason": "A 2024 Language Teaching state-of-the-art review of 304 MMR studies in 20 top-tier applied linguistics journals confirms the increasing advocacy and use of mixed methods, explicitly framing MMR as mixing quantitative and qualitative data to overcome the limits of single approaches and produce more comprehensive inferences. The claim's trend, rationale, and field scope are all directly supported by verbatim text on the fetched page."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 208314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 438400,
+  "output_tokens": 9012,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

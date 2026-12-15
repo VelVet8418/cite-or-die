@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#55#212",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 338.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/24/12/3885",
+  "quote": "The accuracy of infrared dim small target detection has been significantly improved based on deep learning methods.",
+  "reason": "Deep-learning superiority is documented only on accuracy metrics (Pd/IoU), not SCRG/BSF: no fetched source compares SCRG/BSF between deep and traditional detectors, and none shows SCRG/BSF to be 'more stable' across varied conditions — indeed arXiv 2301.03796 notes 'having larger BSF and SCRG does not guarantee a successful detection.' The sentence's own citations are a 2018 traditional-methods paper (verified: no deep learning baselines) and an unreachable table of nine traditional methods, so the attribution also fails."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 28647,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 165312,
+  "output_tokens": 12993,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

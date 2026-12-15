@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#97#40",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 222.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12386470",
+  "quote": "Furthermore, seasonal variation and long-term studies should be considered to enhance our understanding.",
+  "reason": "Abraham et al. 2025 explicitly call for seasonal variation and long-term studies to enhance understanding of AMR in manure-amended systems, and Martínez (Front. Microbiol. 2011) confirms gaps in the intrinsic-acquired interplay ('studies on the environmental resistance mobilome are difficult and still rare'; gene origins 'known in only a few cases'). The 2025 MDPI review adds that long-term field studies on soil/water resistomes 'are scarce', confirming the necessity the claim asserts."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 119297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 21056,
+  "output_tokens": 6025,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

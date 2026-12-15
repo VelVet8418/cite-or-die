@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#183#284",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 81.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://arxiv.org/html/1811.05255v1",
+  "quote": "The top algorithms on the large-scale dataset CDnet 2014 are three DNNs based methods ... This last version called FgSegNet-V2 ranked as number one on the CDnet 2014 dataset. (authors of ref [18]: Thierry Bouwmans, Sajid Javed, Maryam Sultana, Soon Ki Jung; submitted November 13, 2018)",
+  "reason": "Ref [18] is by Bouwmans et al. (2018/2019), not 'Zhang et al. (2024)', and the review states the CDnet 2014 leaderboard is topped by supervised single-frame DNN/CNN methods (FgSegNet-V2, BScGAN, Cascaded CNN) — with no hybrid LRSD-deep learning models setting the highest CDnet 2014 benchmarks. Both the attribution and the substance of the claim are contradicted by the cited source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 17897,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 32640,
+  "output_tokens": 2002,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

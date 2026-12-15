@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#40#201",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 704.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/2106.00487",
+  "quote": "Dim: Infrared targets usually have low signal-to-clutter ratio (SCR) and are easily immersed in heavy noise and clutter background ... Our DNA-Net can generate output with precise target localization and shape segmentation under a lower false alarm rate",
+  "reason": "The canonical deep-method paper (DNANet, NUAA-SIRST) states targets are dim and 'hard to distinguish' in raw IR images and that its output precisely localizes and segments them with low false alarms, while traditional methods generate many false alarms — supporting the qualitative dim-to-clearly-highlighted claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 30443,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 146880,
+  "output_tokens": 9672,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

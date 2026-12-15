@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#242#482",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 274.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.emerald.com/ecam/article/32/13/285/1272177/Deep-reinforcement-learning-based-schedule",
+  "quote": "develops a generalized policy capable of rapid and adaptive rescheduling ... the resulting pre-trained DRL policy can be directly applied to reschedule tasks with different order configurations—without the need for retraining ... practical deployment in real-world PC factories where order variations are frequent and rapid rescheduling is essential",
+  "reason": "Peer-reviewed construction-domain DRL research explicitly describes trained RL policies as enabling rapid, adaptive rescheduling without retraining, and a systematic review confirms that 'a deployed agent is fast when compared to traditional exact or search-based methods' and is 'better suited for dynamic environments.' This directly backs the claim that RL's negligible inference time makes it well-suited to real-time/reactive rescheduling."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 28387,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 194176,
+  "output_tokens": 4043,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

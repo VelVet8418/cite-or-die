@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#15#300",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 449.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7296334/",
+  "quote": "The most widely recognised mechanism of tetracycline resistance in gram-negative bacteria is the energy-dependent efflux pump system, which is encoded by the tetA, tetB, tetC, tetD and tetG genes. ... all of the isolates contained integrons (intI1) and the tetA gene",
+  "reason": "All elements verify: tetA as an efflux gene and its class 1 integron association are quoted verbatim in Mohamed et al. 2020; Cadena et al. 2018 Table 4 shows tetA far less frequent than tetM/tetO in organic farm soils (2% vs 11%/37%), and Huang et al. 2025 measured tetA at 10^3–5×10^4 copies/g soil, inside the claimed range. Note the row's attached citations (Lin et al. 2019, copies/16S, no tetM/tetO assayed) are off-target and should be swapped, though the claim content itself holds."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 45119,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 250176,
+  "output_tokens": 11585,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

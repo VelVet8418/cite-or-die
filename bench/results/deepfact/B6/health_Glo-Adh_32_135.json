@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#32#135",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 299.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004328",
+  "quote": "At 12 months, 93% (n = 240/259) of participants had a TFV-DP concentration ≥700 fmol/punch … at 24 months 90% (n = 200/223), and at 48 months 94% (n = 120/127).",
+  "reason": "Even the highest-performing MSM demonstration project (AMPrEP, Amsterdam) measured 90–94% at protective drug levels, never above 95%, and the US ATN110 demonstration project found only 34–56% with TFV-DP levels consistent with ≥4 pills/week. High adherence in these projects is real but the '>95% typical' figure is contradicted; the claim should be fixed to ~90–94% (Europe) and far lower (US young MSM)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 44981,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 197184,
+  "output_tokens": 8734,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

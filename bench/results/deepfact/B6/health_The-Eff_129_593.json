@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#129#593",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 211.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.hptn.org/sites/default/files/inline-files/CROI%202023_Scott.pdf",
+  "quote": "TDF/FTC adherence consistent with > 4 dose/week was lower among Black MSM and TGW than non-Black MSM and TGW. ... CAB-LA Injection Coverage (%) ... On-Time CAB-LA Injection Coverage ... 89.7 (Overall), 83.1 (US Black), 90.2 (US Non-Black). CAB-LA adherence was high among both groups.",
+  "reason": "The cited poster attaches 83.1% (US Black) and 90.2% (non-Black; 89.7% overall) to CAB-LA on-time injection coverage, not to oral TDF/FTC DBS adherence; TDF/FTC adherence at the ≥4 doses/week threshold is reported only qualitatively as lower among Black participants, with no such percentages. The claim's direction is right but its two figures belong to the wrong measure."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 45332,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 299008,
+  "output_tokens": 9295,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

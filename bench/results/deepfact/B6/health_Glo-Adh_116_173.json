@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#116#173",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 348.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cdc.gov/mmwr/volumes/69/rr/rr6903a1.htm",
+  "quote": "Adherence (i.e., taking PrEP medication as prescribed) is crucial to PrEP's effectiveness. ... Adequate medication adherence is required for PrEP to prevent HIV acquisition.",
+  "reason": "The claim is a general adherence-effectiveness statement, and official CDC MMWR PrEP guidance states verbatim that adherence is crucial to PrEP's effectiveness and required for PrEP to prevent HIV acquisition, matching the claim's substance and direction."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 24295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25216,
+  "output_tokens": 1430,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

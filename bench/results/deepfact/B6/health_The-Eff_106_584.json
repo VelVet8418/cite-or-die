@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#106#584",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 64.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10842527",
+  "quote": "An enrollment minimum of 10% TGW was set for HPTN 083. ... TGW are disproportionately affected by HIV, with a global prevalence of 19.9% ... Traditionally, transgender and gender diverse persons have not been prioritized in HIV efficacy trials.",
+  "reason": "A peer-reviewed HPTN 083 secondary analysis confirms a protocol-mandated minimum TGW enrollment (deliberate inclusion), that TGW are disproportionately HIV-affected (19.9% global prevalence), and that they were historically not prioritized in HIV efficacy trials; HPTN's own materials confirm HPTN 084 targeted young African women who 'share a disproportionate burden.' Every material element of the claim is verbatim-supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 26657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 48768,
+  "output_tokens": 2106,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

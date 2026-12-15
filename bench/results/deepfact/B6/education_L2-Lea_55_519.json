@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#55#519",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 394.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://www.tandfonline.com/doi/full/10.1080/01434632.2025.2459857",
+  "quote": "the findings derived from content analysis illuminated that participants viewed achievement emotions as key factors affecting learners' L2 engagement",
+  "reason": "The cited study exists and its fetched abstract confirms a qualitative interview strand analyzed via 'content analysis', but the claimed specifics (three-phase preparation/organization/reporting analysis, peer debriefing, member checking) sit in the closed-access full text, which no fetch route could retrieve (T&F paywalled, ResearchGate 403/500, no OA PDF per Semantic Scholar). No verbatim source text settles the claim, so it cannot be verified as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 42409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 375744,
+  "output_tokens": 9238,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#91#529",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 138.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://journals.sagepub.com/doi/abs/10.1177/13621688211001289",
+  "quote": "Advancing the measurement of engagement has potential to open entirely novel avenues of research and increase the depth of insights obtained from this research.",
+  "reason": "The authoritative 20-year methodological review (Hiver et al., Language Teaching Research) shows growth in L2 engagement research and a 'positive trend' toward multiple measurements, but also documents persistent self-report reliance (surveys 37.5%, interviews 30.3% most frequent), 65.2% ambiguous definitions, and frames measurement advancement as future potential rather than achieved progress. No fetched source states that L2 engagement measurement has seen significant methodological advancements over the past decade, so this evaluative conclusion sentence is unverifiable as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 36630,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 38080,
+  "output_tokens": 6252,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

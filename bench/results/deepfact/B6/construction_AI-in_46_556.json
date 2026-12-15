@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#46#556",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 346.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://scholarlysummit.com/journals/pdf/amla-pdf/01/the-influence-of-cultural-perceptions-on-the-adoption-of-artificial-intelligence-in-the-construction-industry.pdf",
+  "quote": "It outlined influence factors, namely risk aversion, traditional approaches, and organizational structure, that fuel cultural resistance to adopting AI.",
+  "reason": "Construction-specific literature directly supports both roots: a construction-focused review states risk aversion fuels cultural resistance to AI adoption, and an ISM study of construction AI barriers lists 'resistance to change (B6)' and 'low trust (B7)' as documented barriers. Peer-reviewed work on trust in AI confirms the mechanism that insufficient trust stems from the black-box nature of AI and that distrust reduces AI adoption, matching the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 35440,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 187584,
+  "output_tokens": 7155,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

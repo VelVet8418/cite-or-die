@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#27#133",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 94.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9124596",
+  "quote": "Importantly, regional differences in discontinuation also noted the highest rates in sub-Saharan Africa. Studies in Sub-Saharan Africa pooled a higher rate of discontinuation (47.5% [95% CI: 29.4–66.4%]) versus other regions (P<0.001). Within six months of PrEP initiation, more than 40% of cisgender girls and women discontinued PrEP.",
+  "reason": "The Zhang et al. Lancet HIV 2022 meta-analysis directly supports every element: highest discontinuation rates in sub-Saharan Africa (47.5% by 6 months vs 37.8% North America, 17.4% Europe, P<0.001), a young-women subgroup from SSA with >40% six-month discontinuation and higher suboptimal adherence in cohorts aged ≤24, and rapid early drop-off captured by the pooled 41% discontinuation within six months."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 14744,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 35776,
+  "output_tokens": 2538,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

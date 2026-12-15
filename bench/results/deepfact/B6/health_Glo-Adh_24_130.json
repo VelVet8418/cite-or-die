@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#24#130",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 585.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.iapac.org/wp-content/uploads/2022/11/Weiming-Tang.pdf",
+  "quote": "Study Population MSM 40 26.3 (22.1 -31.1) FSWs 2 66.2 (39.2 -85.6) IDUs 1 62.0 (58.6 -65.3) [no African or 6-month qualifier]; published version: FSW 3 742 50.7 (25.7-75.4); PWID study = '798 (61%) chose to start open-label PrEP' in the Bangkok Tenofovir Study",
+  "reason": "The pooled FSW/PWID discontinuation figures are real but the claim's details are wrong: the published meta-analysis gives FSW discontinuation as 50.7% (not ~66%), neither estimate is bounded 'by 6 months', and the only PWID study (N=798, 62.0%) is the Bangkok Tenofovir Study open-label cohort in Thailand, not an African IDU cohort."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 24441,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 285376,
+  "output_tokens": 13502,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

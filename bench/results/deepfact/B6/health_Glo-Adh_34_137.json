@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#34#137",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 251.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-018-3463-4",
+  "quote": "When analysis is limited to participants with detectable study-drug serum concentrations, efficacy is higher without exception [6,7,8, 10, 31] reaching 92% in the iPrEx study subgroup. … Two recent trials within MSM populations in the UK and France/Canada report 86% effectiveness (90% CI, 64 to 96%), and 86% efficacy",
+  "reason": "The 92% risk-reduction figure belongs to the iPrEx subgroup, not PROUD or the US Demo Project; 86% was PROUD's overall trial effectiveness, and the Demo Project reported 2 infections (0.43/100 PY) with no RRR. Neither study reported 'near-perfect adherence' in most MSM — PROUD covered 86% of days by pills prescribed, and only 63% of Demo Project participants had protective drug levels at all visits."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 107820,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 141376,
+  "output_tokens": 11643,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

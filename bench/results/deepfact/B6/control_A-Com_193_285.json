@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#193#285",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 91.9,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://arxiv.org/abs/1811.05255",
+  "quote": "the top current background subtraction methods in CDnet 2014 are based on deep neural networks ... with a large gap of performance in comparison on the conventional unsupervised approaches",
+  "reason": "The sentence is an editorial metaphor asserting blanket multi-axis superiority of hybrid models, and no primary source can be quoted stating it; the checkable literature is mixed, with the systematic review noting deep neural networks top CDnet 2014 with a large gap over unsupervised approaches, which undercuts a 'decathlon-wide' superiority framing on the accuracy axis."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 18005,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 15680,
+  "output_tokens": 2740,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

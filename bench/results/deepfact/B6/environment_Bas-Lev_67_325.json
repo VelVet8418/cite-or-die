@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#67#325",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 90.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.bioinfo.ufpr.br/dieval/generesistencia/DATA/HTML_DOC_DOCS/6955_doc_docs.html",
+  "quote": "Eleven years after discontinuing manure application, most soil ARG levels declined but remained elevated.",
+  "reason": "The claim that reducing antibiotic use 'immediately and directly leads to the complete elimination of ARG inputs' is falsified by primary studies showing ARGs persist long after inputs cease — remaining elevated 11 years after manure application stopped and persisting at least two years in cattle yards. No cited or found source states such reductions ever produce complete elimination; the literature describes slow, partial declines."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 16303,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 27584,
+  "output_tokens": 2472,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

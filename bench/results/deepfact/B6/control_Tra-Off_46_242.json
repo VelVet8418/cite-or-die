@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#46#242",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 305.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/18/6/892",
+  "quote": "the high computational cost of applying low-rank and sparse decomposition models to multi-frame infrared videos ... However, transparent models exhibited faster response times and greater interpretability ... highlighting the trade-off between performance and interpretability.",
+  "reason": "Both halves of the analogy check out against fetched primary sources: the Springer abstract (source 2) shows opaque models achieve higher accuracy at the cost of slower response times, and peer-reviewed LRSD literature explicitly frames the infrared LRSD challenge as computational cost vs. detection accuracy. The parallel as worded is grounded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 20670,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 55232,
+  "output_tokens": 5058,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

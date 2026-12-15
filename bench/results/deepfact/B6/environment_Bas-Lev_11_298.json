@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#11#298",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 201.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6690019/",
+  "quote": "Southern blot hybridization confirmed that sul genes of E. coli isolates were located on plasmids and/or chromosomes [...] the prevalence of combined sul1 and sul2 genes was significantly higher than that of other gene combinations at each sampling point; and [Heuer et al. 2011:] The genes occur in a wide range of bacterial species, because they are often located on transposable elements of self-transferable or mobilizable broad-host-range plasmids [with] A maximum of −1 log of sul1 and sul2 per ribosomal gene copy was reached",
+  "reason": "Primary sources confirm sul2 co-occurs with sul1 (sul1+sul2 is the most frequent combination) and that sul genes are often carried on plasmids/transposable elements at similar magnitudes (both reaching −1 log per 16S). Quantitatively, the cited review reports sul1/sul2 jointly as the most prevalent sulfonamide ARGs at 10^-4–10^-3 copies/16S in agricultural soils, which corresponds to ~10^5–10^6 copies/g given quoted soil 16S levels of ~9.2×10^9/g, consistent with the claimed ~10^4–10^6 copies/g."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 255188,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 374720,
+  "output_tokens": 13035,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

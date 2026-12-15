@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#183#114",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 95.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.bu.edu/ssw/files/2010/10/Fostering-a-Mastery-Goal.pdf",
+  "quote": "we can never eliminate students' comparing themselves to others",
+  "reason": "The literature the report cites lists multiple mechanisms (choice/autonomy, instructor modeling, classroom community, learning-strategy instruction) beyond effort/progress strategies, and explicitly states social comparison 'can never eliminate'—only be minimized—while grades/points remain but are restructured (students 'earn back half the points they lost'). The words 'solely' and 'irrelevant' overstate what these sources say and should be softened."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 22285,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 69312,
+  "output_tokens": 3634,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

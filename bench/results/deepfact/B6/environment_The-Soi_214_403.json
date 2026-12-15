@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#214#403",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 209.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://europepmc.org/article/MED/32512295",
+  "quote": "in water, the decay was primarily dependent on the soil texture adjacent to the sampled surface water (clay < peat < sand; half-lives of 2, 6, and 10 days, respectively)",
+  "reason": "The synthesis is backed by primary sources: Macedo et al. 2020 found ARG dynamics in surrounding surface waters were 'primarily dependent on the soil texture' with clay environments showing ARG pulses (transport), Szadziul et al. 2025 found sand content inversely correlated with ARG/MGE abundance (less retention in coarse soils), and Chee-Sanford et al. 2001 documented TRG transport into groundwater 250 m downstream (leaching). Each element of the retention-transport trade-off claim is settled by quoted text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 35125,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 200960,
+  "output_tokens": 7096,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

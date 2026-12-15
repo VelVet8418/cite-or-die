@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#38#200",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 352.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2506.06042v1",
+  "quote": "traditional methods lag far behind deep learning models ... Top-Hat reaches only 7.143% mIoU on NUAA-SIRST ... and 10.06% on IRSTD-1K, whereas ... Our SDS-Net achieves mIoU scores of 82.26%, 95.04%, and 67.74% on three benchmarks",
+  "reason": "Primary comparisons directly support the summary claim: on both NUAA-SIRST and IRSTD-1k, deep detectors achieve far higher IoU/Pd/Fa than traditional methods (e.g., Top-Hat 7.14%/10.06% vs. deep 67-82% mIoU; DNA-Net IoU 77.47 vs. IPI 25.67), and DNANet's qualitative comparison confirms deep methods produce precise localization with low false alarms where traditional methods generate many false alarms. No fetched source showed traditional methods outperforming deep detectors on these benchmarks."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 34325,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 141056,
+  "output_tokens": 11482,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

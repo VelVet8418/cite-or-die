@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#204#288",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 244.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2508.04190v1",
+  "quote": "RPCANet++ avoids feature loss from repeated downsampling and adapts well to diverse domains ... Experiments across diverse datasets demonstrate strong generalization ... leveraging the robustness of the decomposition-based structure",
+  "reason": "Primary sources on unfolded RPCA networks directly support the claim's factual core: RPCANet++ reports strong generalization across diverse domains and robustness from its decomposition-based structure, and DUST-RPCA is designed to handle jitter and occlusion via low-rank spatiotemporal continuity. The surveillance/robotics examples are the report's recommendation framing, consistent with BSUV-Net's documented finding that supervised methods need annotated frames of the test video and perform undocumented on fully unseen videos."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 22935,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 110656,
+  "output_tokens": 4918,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

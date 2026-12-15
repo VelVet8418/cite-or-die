@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#53#148",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 799.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s10461-018-2290-3",
+  "quote": "reported taking seven pills/week on 1,591 (88.5%) occasions and 4-6 pills/week on 153 (8.5%) occasions. ... In this high-risk cohort of mainly GBM, increases in risk behaviours and high STI incidence were not accompanied by HIV infections due to high adherence to daily PrEP.",
+  "reason": "Primary Australian studies support the substance: the PrELUDE trial found ~88.5% of occasions with 7 pills/week self-reported adherence and zero HIV infections 'due to high adherence to daily PrEP', and EPIC-NSW's 3,700-man high-coverage rollout showed median medication possession of 97.8% over 12 months — levels matching US/European demonstration projects. However, the claim misclassifies Australia as an 'Asian country' (it is in Oceania), so the wording needs a fix to 'Asia-Pacific'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 28,
+ "usage": {
+  "input_tokens": 36162,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 396992,
+  "output_tokens": 17907,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 29,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

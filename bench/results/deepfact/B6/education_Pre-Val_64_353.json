@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#64#353",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 184.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://link.springer.com/article/10.1186/s40862-023-00216-2",
+  "quote": "Grittier individuals, for instance, are more likely to develop better language-related skill levels (such as L1 spelling proficiency), in part because they are more eager to practice deliberately (Duckworth et al., 2011).",
+  "reason": "The sentence is the author's own mechanism inference, and no fetched source states that perseverance enables students to push through lengthy readings or prepare for exams; the literature only shows grit correlating with reading-comprehension scores and, via Duckworth et al. 2011, grittier individuals practicing deliberately in L1 spelling. The behavioral claim as worded is not settled by any quotable evidence, though nothing contradicts it."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 57829,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 79552,
+  "output_tokens": 7923,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#49#208",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 63.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2079-9292/11/21/3549",
+  "quote": "the target will be suppressed, as shown in Figure 2a, which leads to the failure of the detection of larger targets ... the pixel size of the weak target is too small relative to the size of the structural element ... resulting in a decrease in the detection rate",
+  "reason": "A peer-reviewed study of traditional top-hat/max-mean filtering in IR small-target detection states verbatim that when the structural element mismatches the target, 'the target will be suppressed... which leads to the failure of the detection' and that weak targets too small relative to the structural element suffer a decreased detection rate — i.e., dim targets are inadvertently removed during background estimation/smoothing, exactly as the claim states."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 18218,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 9664,
+  "output_tokens": 1986,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#54#211",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 178.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18276v1",
+  "quote": "The model-driven algorithms require fewer computing resources and do not require training samples as they are unsupervised.",
+  "reason": "The sentence's substance is verified by primary sources: the survey confirms model-driven methods need no training data and suit limited-resource platforms, and MDPI Remote Sensing 17/14/2502 shows deep methods (e.g., MEFA-Net) beat traditional FKRW/PSTNN on NUAA-SIRST/IRSTD-1k. However, the attached SIRST-5K citation is misattributed — that paper credits its own deep method for small-sample scenarios and criticizes traditional methods, never mentioning interpretability or hardware simplicity — so the citation should be swapped for a source that actually supports the parenthetical."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 24219,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 34368,
+  "output_tokens": 6918,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

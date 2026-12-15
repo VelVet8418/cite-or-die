@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#63#75",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 120.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13087423",
+  "quote": "remains largely excluded from these global efforts to expand long‐acting PrEP options",
+  "reason": "The evidence shows the opposite of 'minimal impact': the Asia-Pacific is documented as largely excluded from long-acting PrEP rollout despite fast-growing epidemics, and Europe shows a clear West-to-East gradient in PrEP implementation disparities with CAB-LA already EC-authorized — so data from these regions is central to understanding regional disparities in long-acting PrEP adoption. The sentence should be corrected to state that these gaps substantially limit, rather than minimally affect, that understanding."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 33634,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13248,
+  "output_tokens": 3693,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}
