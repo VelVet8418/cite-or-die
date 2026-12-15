@@ -12,3 +12,4 @@ Thumbs.db
 # enough to recompute every published number; the transcripts ship as a
 # release asset instead. See PROTOCOL.md "Publication".
 bench/results/**/*stream.jsonl
+dist/
