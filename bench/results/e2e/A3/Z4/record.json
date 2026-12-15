@@ -1,0 +1,45 @@
+{
+ "arm": "A3",
+ "qid": "Z4",
+ "question": "中国 2025 年居民人均预期寿命、孕产妇死亡率和婴儿死亡率分别是多少？数据由哪个部门发布？",
+ "model_cfg": "glm-5.3",
+ "status": "ok",
+ "exit": 0,
+ "wall_s": 2397.8,
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "model_ok": true,
+ "fallback": false,
+ "api_retries": 36,
+ "n_tool_calls": 170,
+ "usage": {
+  "input_tokens": 8826,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 99072,
+  "output_tokens": 5488,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "cost_usd_reported": 12.075520000000003,
+ "report_chars": 6733,
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "date": "2026-12-14 05:19",
+ "attempts": 1
+}

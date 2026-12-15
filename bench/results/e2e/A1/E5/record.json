@@ -1,0 +1,45 @@
+{
+ "arm": "A1",
+ "qid": "E5",
+ "question": "As of December 2026, what are the UK Graduate visa length, application fee and Immigration Health Surcharge for students, and when did each last change?",
+ "model_cfg": "glm-5.3",
+ "status": "ok",
+ "exit": 0,
+ "wall_s": 656.7,
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "model_ok": true,
+ "fallback": false,
+ "api_retries": 7,
+ "n_tool_calls": 29,
+ "usage": {
+  "input_tokens": 26339,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 284992,
+  "output_tokens": 13742,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 30,
+ "cost_usd_reported": 1.2734340000000002,
+ "report_chars": 4739,
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "date": "2026-12-14 08:30",
+ "attempts": 1
+}

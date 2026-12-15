@@ -1,0 +1,585 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "2025年全年中国入境游客为15450万人次（约1.545亿人次），比上年增长17.1%；对应\"国际旅游收入\"的官方指标名为\"入境游客总花费\"，为1311亿美元（美元计价），比上年增长39.2% 。",
+   "n": 1,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s001-1",
+   "label": "supported",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。入境游客总花费1311亿美元，增长39.2%。",
+   "reason": "Page confirms 2025 inbound tourists (15450万, +17.1%) and total spending under \"入境游客总花费\" (1311亿美元, +39.2%)."
+  },
+  {
+   "sid": "s001",
+   "sentence": "2025年全年中国入境游客为15450万人次（约1.545亿人次），比上年增长17.1%；对应\"国际旅游收入\"的官方指标名为\"入境游客总花费\"，为1311亿美元（美元计价），比上年增长39.2% 。",
+   "n": 2,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s001-2",
+   "label": "supported",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。入境游客总花费1311亿美元，增长39.2%。",
+   "reason": "Page confirms 2025 inbound tourists (15450万, +17.1%) and total spending under \"入境游客总花费\" (1311亿美元, +39.2%)."
+  },
+  {
+   "sid": "s002",
+   "sentence": "与2019年（入境游客14531万人次、国际旅游收入1313亿美元）相比，按两份国家统计局统计公报的数字相除计算，人次约为2019年的106.3%、花费约为99.8%——这是计算值而非官方原话 。",
+   "n": 3,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s002-3",
+   "label": "partial",
+   "quote": "入境游客14531万人次，增长2.9%。其中，外国人3188万人次，增长4.4%；香港、澳门和台湾同胞11342万人次，增长2.5%。在入境游客中，过夜游客6573万人次，增长4.5%。国际旅游收入1313亿美元，增长3.3%。",
+   "reason": "Page confirms 2019 figures (14531万人次, 1313亿美元), but does not mention 2025 figures or the calculated ratios (106.3%, 99.8%)."
+  },
+  {
+   "sid": "s002",
+   "sentence": "与2019年（入境游客14531万人次、国际旅游收入1313亿美元）相比，按两份国家统计局统计公报的数字相除计算，人次约为2019年的106.3%、花费约为99.8%——这是计算值而非官方原话 。",
+   "n": 4,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s002-4",
+   "label": "partial",
+   "quote": "入境游客14531万人次，增长2.9%。其中，外国人3188万人次，增长4.4%；香港、澳门和台湾同胞11342万人次，增长2.5%。在入境游客中，过夜游客6573万人次，增长4.5%。国际旅游收入1313亿美元，增长3.3%。",
+   "reason": "Page confirms 2019 figures (14531万人次, 1313亿美元), but does not mention 2025 figures or the calculated ratios (106.3%, 99.8%)."
+  },
+  {
+   "sid": "s002",
+   "sentence": "与2019年（入境游客14531万人次、国际旅游收入1313亿美元）相比，按两份国家统计局统计公报的数字相除计算，人次约为2019年的106.3%、花费约为99.8%——这是计算值而非官方原话 。",
+   "n": 5,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s002-5",
+   "label": "partial",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。入境游客总花费1311亿美元，增长39.2%。",
+   "reason": "Page provides 2025 NBS communique figures (15450万, 1311亿美元) used in the comparison, but omits 2019 figures and calculated ratios (106.3%, 99.8%)."
+  },
+  {
+   "sid": "s003",
+   "sentence": "需要说明的是，本报告的答案是部分的：国家统计局与文化和旅游部的两份2025年统计公报均未公布\"入境过夜游客\"指标，我们未能找到2025年全年全国入境过夜游客人次的任何官方数字，因此过夜口径的恢复率无法给出。",
+   "n": null,
+   "url": null,
+   "pid": "s003-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s004",
+   "sentence": "2025年全年中国入境游客为15450万人次，比上年增长17.1% 。",
+   "n": 1,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s004-1",
+   "label": "supported",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。",
+   "reason": "Page states 2025 inbound tourists totaled 15450万人次, up 17.1% year-on-year."
+  },
+  {
+   "sid": "s004",
+   "sentence": "2025年全年中国入境游客为15450万人次，比上年增长17.1% 。",
+   "n": 6,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s004-6",
+   "label": "supported",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。",
+   "reason": "Page states 2025 inbound tourists totaled 15450万人次, up 17.1% year-on-year."
+  },
+  {
+   "sid": "s005",
+   "sentence": "该数字最早由国家统计局在2026年2月28日发布的《中华人民共和国2025年国民经济和社会发展统计公报》中公布（页面显示时间2026/02/28 09:30）。",
+   "n": 7,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s005-7",
+   "label": "partial",
+   "quote": "中华人民共和国2025年国民经济和社会发展统计公报[1]；国家统计局；2026年2月28日；2026/02/28 09:30",
+   "reason": "Page confirms NBS published the 2025 communique on 2026-02-28 with timestamp 2026/02/28 09:30, but does not state it was the earliest release."
+  },
+  {
+   "sid": "s005",
+   "sentence": "该数字最早由国家统计局在2026年2月28日发布的《中华人民共和国2025年国民经济和社会发展统计公报》中公布（页面显示时间2026/02/28 09:30）。",
+   "n": 8,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s005-8",
+   "label": "partial",
+   "quote": "中华人民共和国2025年国民经济和社会发展统计公报[1]；国家统计局；2026年2月28日；2026/02/28 09:30",
+   "reason": "Page confirms NBS published the 2025 communique on 2026-02-28 with timestamp 2026/02/28 09:30, but does not state it was the earliest release."
+  },
+  {
+   "sid": "s006",
+   "sentence": "构成上，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次 。",
+   "n": 9,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s006-9",
+   "label": "supported",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。",
+   "reason": "Page states inbound tourists included 3517万人次 foreigners and 11932万人次 Hong Kong, Macao, and Taiwan compatriots."
+  },
+  {
+   "sid": "s006",
+   "sentence": "构成上，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次 。",
+   "n": 10,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s006-10",
+   "label": "supported",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。",
+   "reason": "Page states inbound tourists included 3517万人次 foreigners and 11932万人次 Hong Kong, Macao, and Taiwan compatriots."
+  },
+  {
+   "sid": "s007",
+   "sentence": "文化和旅游部公报另给出分市场增速：外国游客入境3517万人次，同比增长30.6%；中国香港、中国澳门和中国台湾居民入境11932万人次，同比增长13.7% 。",
+   "n": 11,
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "pid": "s007-11",
+   "label": "supported",
+   "quote": "其中，外国游客入境3517万人次，同比增长30.6%；中国香港、中国澳门和中国台湾居民入境11932万人次，同比增长13.7%。",
+   "reason": "MCT 2025 statistical bulletin states both inbound market counts and exact year-on-year growth rates verbatim."
+  },
+  {
+   "sid": "s007",
+   "sentence": "文化和旅游部公报另给出分市场增速：外国游客入境3517万人次，同比增长30.6%；中国香港、中国澳门和中国台湾居民入境11932万人次，同比增长13.7% 。",
+   "n": 12,
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "pid": "s007-12",
+   "label": "supported",
+   "quote": "其中，外国游客入境3517万人次，同比增长30.6%；中国香港、中国澳门和中国台湾居民入境11932万人次，同比增长13.7%。",
+   "reason": "MCT 2025 statistical bulletin states both inbound market counts and exact year-on-year growth rates verbatim."
+  },
+  {
+   "sid": "s007",
+   "sentence": "文化和旅游部公报另给出分市场增速：外国游客入境3517万人次，同比增长30.6%；中国香港、中国澳门和中国台湾居民入境11932万人次，同比增长13.7% 。",
+   "n": 13,
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "pid": "s007-13",
+   "label": "supported",
+   "quote": "其中，外国游客入境3517万人次，同比增长30.6%；中国香港、中国澳门和中国台湾居民入境11932万人次，同比增长13.7%。",
+   "reason": "MCT 2025 statistical bulletin states both inbound market counts and exact year-on-year growth rates verbatim."
+  },
+  {
+   "sid": "s008",
+   "sentence": "同份统计局公报还公布：2025年通过免签入境的外国人为3008万人次，增长49.5% 。",
+   "n": 14,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s008-14",
+   "label": "supported",
+   "quote": "通过免签入境外国人3008万人次，增长49.5%。",
+   "reason": "Page states 3008万人次 foreigners entered visa-free in 2025, an increase of 49.5%."
+  },
+  {
+   "sid": "s008",
+   "sentence": "同份统计局公报还公布：2025年通过免签入境的外国人为3008万人次，增长49.5% 。",
+   "n": 15,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s008-15",
+   "label": "supported",
+   "quote": "通过免签入境外国人3008万人次，增长49.5%。",
+   "reason": "Page states 3008万人次 foreigners entered visa-free in 2025, an increase of 49.5%."
+  },
+  {
+   "sid": "s009",
+   "sentence": "文化和旅游部于2026年6月2日在其政府信息公开目录发布《中华人民共和国文化和旅游部2025年文化和旅游发展统计公报》（索引号357A00-09-2026-0001），再次公布同一入境总人次与增速 ，其口径与统计局完全一致：入境游客15450万人次，同比增长17.1% 。",
+   "n": 16,
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "pid": "s009-16",
+   "label": "partial",
+   "quote": "2025年，入境游客15450万人次，同比增长17.1%。",
+   "reason": "Page confirms MCT title, index, 2026-06-02 date, and 15450万 (+17.1%), but never states scope matches NBS."
+  },
+  {
+   "sid": "s009",
+   "sentence": "文化和旅游部于2026年6月2日在其政府信息公开目录发布《中华人民共和国文化和旅游部2025年文化和旅游发展统计公报》（索引号357A00-09-2026-0001），再次公布同一入境总人次与增速 ，其口径与统计局完全一致：入境游客15450万人次，同比增长17.1% 。",
+   "n": 17,
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "pid": "s009-17",
+   "label": "partial",
+   "quote": "2025年，入境游客15450万人次，同比增长17.1%。",
+   "reason": "Page confirms MCT title, index, 2026-06-02 date, and 15450万 (+17.1%), but never states scope matches NBS."
+  },
+  {
+   "sid": "s009",
+   "sentence": "文化和旅游部于2026年6月2日在其政府信息公开目录发布《中华人民共和国文化和旅游部2025年文化和旅游发展统计公报》（索引号357A00-09-2026-0001），再次公布同一入境总人次与增速 ，其口径与统计局完全一致：入境游客15450万人次，同比增长17.1% 。",
+   "n": 18,
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "pid": "s009-18",
+   "label": "partial",
+   "quote": "2025年，入境游客15450万人次，同比增长17.1%。",
+   "reason": "Page confirms MCT title, index, 2026-06-02 date, and 15450万 (+17.1%), but never states scope matches NBS."
+  },
+  {
+   "sid": "s009",
+   "sentence": "文化和旅游部于2026年6月2日在其政府信息公开目录发布《中华人民共和国文化和旅游部2025年文化和旅游发展统计公报》（索引号357A00-09-2026-0001），再次公布同一入境总人次与增速 ，其口径与统计局完全一致：入境游客15450万人次，同比增长17.1% 。",
+   "n": 19,
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "pid": "s009-19",
+   "label": "partial",
+   "quote": "2025年，入境游客15450万人次，同比增长17.1%。",
+   "reason": "Page confirms MCT title, index, 2026-06-02 date, and 15450万 (+17.1%), but never states scope matches NBS."
+  },
+  {
+   "sid": "s010",
+   "sentence": "中国产业经济信息网2026年6月5日转载的文旅部公报同样确认这组数字 ；统计局公报中该句原文为\"入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。",
+   "n": 20,
+   "url": "https://www.cinic.org.cn/xw/tjsj/1638526.html",
+   "pid": "s010-20",
+   "label": "partial",
+   "quote": "2025年，入境游客15450万人次，同比增长17.1%。其中，外国游客入境3517万人次，同比增长30.6%；中国香港、中国澳门和中国台湾居民入境11932万人次，同比增长13.7%。",
+   "reason": "CINIC 2026-06-05 reprint confirms MCT figures, but never mentions or quotes the NBS statistical bulletin."
+  },
+  {
+   "sid": "s011",
+   "sentence": "\"",
+   "n": 21,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s011-21",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Sentence contains only a quotation mark with no verifiable claim."
+  },
+  {
+   "sid": "s012",
+   "sentence": "收入方面，国家统计局2025年统计公报以\"入境游客总花费\"口径公布：2025年全年中国入境游客总花费为1311亿美元（以美元计价），比上年增长39.2% 。",
+   "n": 2,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s012-2",
+   "label": "supported",
+   "quote": "入境游客总花费1311亿美元，增长39.2%。",
+   "reason": "Page publishes 2025 total inbound tourist spending (\"入境游客总花费\") as 1311亿美元, up 39.2% year-on-year."
+  },
+  {
+   "sid": "s012",
+   "sentence": "收入方面，国家统计局2025年统计公报以\"入境游客总花费\"口径公布：2025年全年中国入境游客总花费为1311亿美元（以美元计价），比上年增长39.2% 。",
+   "n": 22,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s012-22",
+   "label": "supported",
+   "quote": "入境游客总花费1311亿美元，增长39.2%。",
+   "reason": "Page publishes 2025 total inbound tourist spending (\"入境游客总花费\") as 1311亿美元, up 39.2% year-on-year."
+  },
+  {
+   "sid": "s013",
+   "sentence": "注意两份2025年官方文件均未使用\"国际旅游收入\"这一指标名称（详见\"Still unknown\"）。",
+   "n": null,
+   "url": null,
+   "pid": "s013-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s014",
+   "sentence": "国家发展改革委《关于2025年国民经济和社会发展计划执行情况与2026年国民经济和社会发展计划草案的报告》（2026年3月14日发布，经中国文化报2026年3月19日报道）再次引用同一组数字：\"积极扩大入境消费，全年入境游客15450万人次、入境游客总花费1311亿美元，分别增长17.1%、39.2%。",
+   "n": null,
+   "url": null,
+   "pid": "s014-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s015",
+   "sentence": "\"",
+   "n": 23,
+   "url": "https://wlt.hlj.gov.cn/wlt/c114253/202603/c00_31925413.shtml",
+   "pid": "s015-23",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Sentence is only a lone quotation mark with no verifiable factual claim, though the cited page loads normally."
+  },
+  {
+   "sid": "s016",
+   "sentence": "入境过夜游客方面，两份2025年官方公报只公布了入境游客总人次，均未出现\"入境过夜游客\"指标，本报告无法给出该口径的2025年数字（见\"Still unknown\"）。",
+   "n": null,
+   "url": null,
+   "pid": "s016-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s017",
+   "sentence": "2019年全年中国入境游客总量为14531万人次（约1.45亿人次），比上年增长2.9%（国家统计局公报口径）；文化和旅游部《2019年旅游市场基本情况》口径与统计局一致：入境旅游人数1.45亿人次，比上年同期增长2.9% 。",
+   "n": 3,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s017-3",
+   "label": "partial",
+   "quote": "入境游客14531万人次，增长2.9%。",
+   "reason": "Page confirms NBS 2019 inbound tourists of 14531万人次 (+2.9%), but does not mention MCT's report or its matching figure."
+  },
+  {
+   "sid": "s017",
+   "sentence": "2019年全年中国入境游客总量为14531万人次（约1.45亿人次），比上年增长2.9%（国家统计局公报口径）；文化和旅游部《2019年旅游市场基本情况》口径与统计局一致：入境旅游人数1.45亿人次，比上年同期增长2.9% 。",
+   "n": 24,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s017-24",
+   "label": "partial",
+   "quote": "入境游客14531万人次，增长2.9%。",
+   "reason": "Page confirms NBS 2019 inbound tourists of 14531万人次 (+2.9%), but does not mention MCT's report or its matching figure."
+  },
+  {
+   "sid": "s017",
+   "sentence": "2019年全年中国入境游客总量为14531万人次（约1.45亿人次），比上年增长2.9%（国家统计局公报口径）；文化和旅游部《2019年旅游市场基本情况》口径与统计局一致：入境旅游人数1.45亿人次，比上年同期增长2.9% 。",
+   "n": 25,
+   "url": "https://www.mct.gov.cn/whzx/whyw/202003/t20200310_851786.htm",
+   "pid": "s017-25",
+   "label": "partial",
+   "quote": "入境旅游人数1.45亿人次，比上年同期增长2.9%。",
+   "reason": "MCT page confirms 1.45亿人次 (+2.9%), but does not state 14531万人次 or mention the NBS bulletin."
+  },
+  {
+   "sid": "s018",
+   "sentence": "2019年入境过夜游客为6573万人次，比上年增长4.5%（统计局公报口径 ；文旅部口径同样为6573万人次、增长4.5% ）。",
+   "n": 26,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s018-26",
+   "label": "partial",
+   "quote": "在入境游客中，过夜游客6573万人次，增长4.5%。",
+   "reason": "Page confirms NBS 2019 overnight inbound tourists of 6573万人次 (+4.5%), but does not state MCT's separate report matches it."
+  },
+  {
+   "sid": "s018",
+   "sentence": "2019年入境过夜游客为6573万人次，比上年增长4.5%（统计局公报口径 ；文旅部口径同样为6573万人次、增长4.5% ）。",
+   "n": 27,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s018-27",
+   "label": "partial",
+   "quote": "在入境游客中，过夜游客6573万人次，增长4.5%。",
+   "reason": "Page confirms NBS 2019 overnight inbound tourists of 6573万人次 (+4.5%), but does not state MCT's separate report matches it."
+  },
+  {
+   "sid": "s018",
+   "sentence": "2019年入境过夜游客为6573万人次，比上年增长4.5%（统计局公报口径 ；文旅部口径同样为6573万人次、增长4.5% ）。",
+   "n": 28,
+   "url": "https://www.mct.gov.cn/whzx/whyw/202003/t20200310_851786.htm",
+   "pid": "s018-28",
+   "label": "partial",
+   "quote": "入境过夜旅游人数6573万人次，比上年同期增长4.5%。",
+   "reason": "MCT page confirms 6573万人次 (+4.5%) for 2019, but does not mention the NBS statistical bulletin."
+  },
+  {
+   "sid": "s019",
+   "sentence": "2019年国际旅游收入为1313亿美元（美元计价），比上年增长3.3%（统计局公报口径 ；文旅部口径一致 ）。",
+   "n": 4,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s019-4",
+   "label": "partial",
+   "quote": "国际旅游收入1313亿美元，增长3.3%。",
+   "reason": "Page confirms NBS 2019 international tourism revenue of 1313亿美元 (+3.3%), but does not state MCT's separate report matches it."
+  },
+  {
+   "sid": "s019",
+   "sentence": "2019年国际旅游收入为1313亿美元（美元计价），比上年增长3.3%（统计局公报口径 ；文旅部口径一致 ）。",
+   "n": 29,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s019-29",
+   "label": "partial",
+   "quote": "国际旅游收入1313亿美元，增长3.3%。",
+   "reason": "Page confirms NBS 2019 international tourism revenue of 1313亿美元 (+3.3%), but does not state MCT's separate report matches it."
+  },
+  {
+   "sid": "s019",
+   "sentence": "2019年国际旅游收入为1313亿美元（美元计价），比上年增长3.3%（统计局公报口径 ；文旅部口径一致 ）。",
+   "n": 30,
+   "url": "https://www.mct.gov.cn/whzx/whyw/202003/t20200310_851786.htm",
+   "pid": "s019-30",
+   "label": "partial",
+   "quote": "国际旅游收入1313亿美元，比上年同期增长3.3%。",
+   "reason": "MCT page confirms $131.3B (+3.3%) for 2019, but does not mention or compare with the NBS bulletin."
+  },
+  {
+   "sid": "s020",
+   "sentence": "2019年入境游客构成：外国人3188万人次（增长4.4%），香港、澳门和台湾同胞11342万人次（增长2.5%）。",
+   "n": 31,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s020-31",
+   "label": "supported",
+   "quote": "其中，外国人3188万人次，增长4.4%；香港、澳门和台湾同胞11342万人次，增长2.5%。",
+   "reason": "Page states 2019 inbound tourists comprised 3188万人次 foreigners (+4.4%) and 11342万人次 Hong Kong, Macao, and Taiwan compatriots (+2.5%)."
+  },
+  {
+   "sid": "s020",
+   "sentence": "2019年入境游客构成：外国人3188万人次（增长4.4%），香港、澳门和台湾同胞11342万人次（增长2.5%）。",
+   "n": 32,
+   "url": "https://www.mct.gov.cn/whzx/whyw/202003/t20200310_851786.htm",
+   "pid": "s020-32",
+   "label": "partial",
+   "quote": "外国人3188万人次，增长4.4%；香港同胞8050万人次，增长1.4%；澳门同胞2679万人次，增长6.5%；台湾同胞613万人次，与上年同期基本持平。",
+   "reason": "Page confirms 3188万 (+4.4%) foreigners and separate HK/Macao/Taiwan figures, not the combined 11342万 or 2.5% growth."
+  },
+  {
+   "sid": "s021",
+   "sentence": "出处：《中华人民共和国2019年国民经济和社会发展统计公报》由国家统计局于2020年2月28日发布 ；《2019年旅游市场基本情况》由文化和旅游部于2020年3月10日在部政府门户网站发布 。",
+   "n": 33,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s021-33",
+   "label": "partial",
+   "quote": "中华人民共和国2019年国民经济和社会发展统计公报；国家统计局；2020年2月28日",
+   "reason": "Page confirms NBS published the 2019 communique on 2020-02-28, but does not mention MCT's report or its 2020-03-10 release."
+  },
+  {
+   "sid": "s021",
+   "sentence": "出处：《中华人民共和国2019年国民经济和社会发展统计公报》由国家统计局于2020年2月28日发布 ；《2019年旅游市场基本情况》由文化和旅游部于2020年3月10日在部政府门户网站发布 。",
+   "n": 34,
+   "url": "https://www.mct.gov.cn/whzx/whyw/202003/t20200310_851786.htm",
+   "pid": "s021-34",
+   "label": "partial",
+   "quote": "2019年旅游市场基本情况",
+   "reason": "Page confirms MCT published 《2019年旅游市场基本情况》 on 2020-03-10 on its portal, but never mentions the NBS bulletin."
+  },
+  {
+   "sid": "s022",
+   "sentence": "按国家统计局两份统计公报公布的数字相除计算：2025年入境游客15450万人次约为2019年14531万人次的106.3%，2025年入境游客总花费1311亿美元约为2019年国际旅游收入1313亿美元的99.8% 。",
+   "n": 5,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s022-5",
+   "label": "partial",
+   "quote": "入境游客15450万人次，增长17.1%，其中外国人3517万人次，香港、澳门和台湾同胞11932万人次。入境游客总花费1311亿美元，增长39.2%。",
+   "reason": "Page confirms 2025 figures (15450万人次, 1311亿美元), but does not state 2019 figures (14531万, 1313亿) or ratios (106.3%, 99.8%)."
+  },
+  {
+   "sid": "s023",
+   "sentence": "必须强调，这两个百分比是编辑侧按公报数字计算的结果，不是任何官方机构发布的原话；且2025年\"入境游客总花费\"与2019年\"国际旅游收入\"是名称不同的对应指标。",
+   "n": null,
+   "url": null,
+   "pid": "s023-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s024",
+   "sentence": "权威机构的定性表述为：中国旅游研究院《中国入境旅游发展年度报告2025》（经中国网2026年6月12日报道）称，2025年入境游客接待人数达1.54亿人次，同比增长17%，\"超过2019年同期水平\" ；2025年国际旅游收入1311亿美元，同比增长39%，\"接近2019年水平\" 。",
+   "n": 35,
+   "url": "http://travel.china.com.cn/txt/2026-06/12/content_118544875.shtml",
+   "pid": "s024-35",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page failed to load due to TLS certificate hostname mismatch error on fetch."
+  },
+  {
+   "sid": "s024",
+   "sentence": "权威机构的定性表述为：中国旅游研究院《中国入境旅游发展年度报告2025》（经中国网2026年6月12日报道）称，2025年入境游客接待人数达1.54亿人次，同比增长17%，\"超过2019年同期水平\" ；2025年国际旅游收入1311亿美元，同比增长39%，\"接近2019年水平\" 。",
+   "n": 36,
+   "url": "http://travel.china.com.cn/txt/2026-06/12/content_118544875.shtml",
+   "pid": "s024-36",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page failed to load due to TLS certificate hostname mismatch error on fetch."
+  },
+  {
+   "sid": "s026",
+   "sentence": "同篇中国网报道引联合国相关机构数据并评述中国表现：2025年入境外国游客突破3500万人次，同比增长30%，国际旅游收入增幅近40%，位列全球第六 。",
+   "n": 37,
+   "url": "http://travel.china.com.cn/txt/2026-06/12/content_118544875.shtml",
+   "pid": "s026-37",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page failed to load due to TLS certificate hostname mismatch error on fetch."
+  },
+  {
+   "sid": "s027",
+   "sentence": "另一相关口径：新华网2026年3月27日发布迈点研究院《2025年中国旅游市场分析报告》，称\"2025年我国旅行服务出口规模攀升至551.6亿美元，同比增长49.1%，达到2019年的1.6倍\" 。",
+   "n": 38,
+   "url": "http://www.news.cn/ci/20260327/c47f965b881f4ebf91e69cce4491fa83/c.html",
+   "pid": "s027-38",
+   "label": "supported",
+   "quote": "商务部统计数据显示，2025年我国旅行服务出口规模攀升至551.6亿美元，同比增长49.1%，达到2019年的1.6倍",
+   "reason": "Xinhuanet 2026-03-27 article on Meadin's 2025 report states the exact $55.16B, +49.1%, 1.6x 2019 figures verbatim."
+  },
+  {
+   "sid": "s029",
+   "sentence": "入境过夜游客口径的恢复率无法计算：2019年基线为6573万人次 ，但2025年该口径无官方数字。",
+   "n": 26,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s029-26",
+   "label": "partial",
+   "quote": "在入境游客中，过夜游客6573万人次，增长4.5%。",
+   "reason": "Page confirms the 2019 overnight inbound tourist baseline of 6573万人次, but says nothing about 2025 data availability or recovery rate."
+  },
+  {
+   "sid": "s029",
+   "sentence": "入境过夜游客口径的恢复率无法计算：2019年基线为6573万人次 ，但2025年该口径无官方数字。",
+   "n": 27,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "pid": "s029-27",
+   "label": "partial",
+   "quote": "在入境游客中，过夜游客6573万人次，增长4.5%。",
+   "reason": "Page confirms the 2019 overnight inbound tourist baseline of 6573万人次, but says nothing about 2025 data availability or recovery rate."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 265.0,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 5322,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8896,
+    "output_tokens": 2750,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 0,
+   "n": 27,
+   "missing": 0
+  },
+  {
+   "wall_s": 350.6,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 6509,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8384,
+    "output_tokens": 2118,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 7,
+   "chunk": 1,
+   "n": 18,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "http://travel.china.com.cn/txt/2026-06/12/content_118544875.shtml": 200,
+  "http://www.news.cn/ci/20260327/c47f965b881f4ebf91e69cce4491fa83/c.html": 200,
+  "https://wlt.hlj.gov.cn/wlt/c114253/202603/c00_31925413.shtml": 200,
+  "https://www.cinic.org.cn/xw/tjsj/1638526.html": 200,
+  "https://www.mct.gov.cn/whzx/whyw/202003/t20200310_851786.htm": 200,
+  "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html": 200,
+  "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html": 200,
+  "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html": 200
+ },
+ "model": "glm-5.4"
+}

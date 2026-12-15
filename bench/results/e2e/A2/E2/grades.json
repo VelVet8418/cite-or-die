@@ -1,0 +1,571 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "For tax year 2026 (returns generally filed in 2027), a single filer's standard deduction is **$16,100**, and the seven brackets run from 10% on taxable income up to $12,400 to 37% above $640,600. The employee 401(k) elective-deferral limit is **$24,500**, and the IRA (traditional or Roth) contribution limit is **$7,500**. All figures below come from the IRS's official inflation-adjustment guidance — Rev.",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "the standard deduction rises to $16,100 for tax year 2026",
+   "reason": "Page confirms 2026 single standard deduction ($16,100), brackets (10%–37%), and 2027 filing, but omits 401(k) ($24,500) and IRA ($7,500) limits."
+  },
+  {
+   "sid": "s001",
+   "sentence": "For tax year 2026 (returns generally filed in 2027), a single filer's standard deduction is **$16,100**, and the seven brackets run from 10% on taxable income up to $12,400 to 37% above $640,600. The employee 401(k) elective-deferral limit is **$24,500**, and the IRA (traditional or Roth) contribution limit is **$7,500**. All figures below come from the IRS's official inflation-adjustment guidance — Rev.",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s001-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s001",
+   "sentence": "For tax year 2026 (returns generally filed in 2027), a single filer's standard deduction is **$16,100**, and the seven brackets run from 10% on taxable income up to $12,400 to 37% above $640,600. The employee 401(k) elective-deferral limit is **$24,500**, and the IRA (traditional or Roth) contribution limit is **$7,500**. All figures below come from the IRS's official inflation-adjustment guidance — Rev.",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "The amount individuals can contribute to their 401(k) plans in 2026 has increased to $24,500, up from $23,500 for 2025.",
+   "reason": "Confirms $24,500 401(k) and $7,500 IRA limits for 2026, but omits standard deduction, tax brackets, and Rev. Proc."
+  },
+  {
+   "sid": "s001",
+   "sentence": "For tax year 2026 (returns generally filed in 2027), a single filer's standard deduction is **$16,100**, and the seven brackets run from 10% on taxable income up to $12,400 to 37% above $640,600. The employee 401(k) elective-deferral limit is **$24,500**, and the IRA (traditional or Roth) contribution limit is **$7,500**. All figures below come from the IRS's official inflation-adjustment guidance — Rev.",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s001-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s003",
+   "sentence": "2025-32 (items as in effect on October 9, 2025) for the income-tax amounts and Notice 2025-67 (announced November 13, 2025) for the retirement-plan amounts.",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s003-1",
+   "label": "partial",
+   "quote": "IR-2025-103, Oct. 9, 2025",
+   "reason": "Page cites Rev. Proc. 2025-32 and Oct. 9, 2025 for income-tax adjustments, but does not mention Notice 2025-67 or retirement-plan amounts."
+  },
+  {
+   "sid": "s003",
+   "sentence": "2025-32 (items as in effect on October 9, 2025) for the income-tax amounts and Notice 2025-67 (announced November 13, 2025) for the retirement-plan amounts.",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s003-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s003",
+   "sentence": "2025-32 (items as in effect on October 9, 2025) for the income-tax amounts and Notice 2025-67 (announced November 13, 2025) for the retirement-plan amounts.",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s003-3",
+   "label": "partial",
+   "quote": "IR-2025-111, Nov. 13, 2025",
+   "reason": "Confirms Notice 2025-67 was announced Nov. 13, 2025 for retirement plans, but does not mention Rev. Proc. 2025-32 or income-tax amounts."
+  },
+  {
+   "sid": "s003",
+   "sentence": "2025-32 (items as in effect on October 9, 2025) for the income-tax amounts and Notice 2025-67 (announced November 13, 2025) for the retirement-plan amounts.",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s003-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s005",
+   "sentence": "Up to $12,400 | 10% | 10% of taxable income",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s005-1",
+   "label": "supported",
+   "quote": "The lowest rate is 10% for incomes of single individuals with incomes of $12,400 or less",
+   "reason": "Page explicitly states the 10% rate applies to single individuals with incomes of $12,400 or less."
+  },
+  {
+   "sid": "s005",
+   "sentence": "Up to $12,400 | 10% | 10% of taxable income",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s005-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Over $12,400 to $50,400 | 12% | $1,240 plus 12% of the excess over $12,400",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s006-1",
+   "label": "supported",
+   "quote": "12% for incomes over $12,400",
+   "reason": "Page states 12% for incomes over $12,400 up to $50,400 (next bracket); $1,240 base tax follows directly from 10% on $12,400."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Over $12,400 to $50,400 | 12% | $1,240 plus 12% of the excess over $12,400",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s006-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Over $50,400 to $105,700 | 22% | $5,800 plus 22% of the excess over $50,400",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s007-1",
+   "label": "supported",
+   "quote": "22% for incomes over $50,400",
+   "reason": "Page states 22% for incomes over $50,400 up to $105,700 (next bracket); $5,800 base tax follows directly from lower brackets."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Over $50,400 to $105,700 | 22% | $5,800 plus 22% of the excess over $50,400",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s007-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s008",
+   "sentence": "Over $105,700 to $201,775 | 24% | $17,966 plus 24% of the excess over $105,700",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s008-1",
+   "label": "supported",
+   "quote": "24% for incomes over $105,700",
+   "reason": "Page states 24% for incomes over $105,700 up to $201,775 (next bracket); $17,966 base tax follows directly from lower brackets."
+  },
+  {
+   "sid": "s008",
+   "sentence": "Over $105,700 to $201,775 | 24% | $17,966 plus 24% of the excess over $105,700",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s008-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s009",
+   "sentence": "Over $201,775 to $256,225 | 32% | $41,024 plus 32% of the excess over $201,775",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s009-1",
+   "label": "supported",
+   "quote": "32% for incomes over $201,775",
+   "reason": "Page states 32% for incomes over $201,775 up to $256,225 (next bracket); $41,024 base tax follows directly from lower brackets."
+  },
+  {
+   "sid": "s009",
+   "sentence": "Over $201,775 to $256,225 | 32% | $41,024 plus 32% of the excess over $201,775",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s009-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Over $256,225 to $640,600 | 35% | $58,448 plus 35% of the excess over $256,225",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s010-1",
+   "label": "supported",
+   "quote": "35% for incomes over $256,225",
+   "reason": "Page states 35% for incomes over $256,225 up to $640,600 (next bracket); $58,448 base tax follows directly from lower brackets."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Over $256,225 to $640,600 | 35% | $58,448 plus 35% of the excess over $256,225",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s010-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Over $640,600 | 37% | $192,979.25 plus 37% of the excess over $640,600",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s011-1",
+   "label": "supported",
+   "quote": "the top tax rate remains 37% for individual single taxpayers with incomes greater than $640,600",
+   "reason": "Page states 37% for single incomes over $640,600; $192,979.25 base tax follows directly from the lower brackets on the page."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Over $640,600 | 37% | $192,979.25 plus 37% of the excess over $640,600",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s011-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s012",
+   "sentence": "These are the §1(j)(2)(C) rate tables for unmarried individuals from Table 3 of Rev.",
+   "n": null,
+   "url": null,
+   "pid": "s012-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s014",
+   "sentence": "2025-32, and they match IRS newsroom release IR-2025-103. The seven-rate structure (10/12/22/24/32/35/37%) was made permanent by the One, Big, Beautiful Bill Act (OBBBA, P.L. 119-21).",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s014-1",
+   "label": "partial",
+   "quote": "Revenue Procedure 2025-32 PDF provides details about these annual adjustments",
+   "reason": "Page confirms IR-2025-103, Rev. Proc. 2025-32, and the seven rates, but does not state OBBBA (P.L. 119-21) made the seven-rate structure permanent."
+  },
+  {
+   "sid": "s014",
+   "sentence": "2025-32, and they match IRS newsroom release IR-2025-103. The seven-rate structure (10/12/22/24/32/35/37%) was made permanent by the One, Big, Beautiful Bill Act (OBBBA, P.L. 119-21).",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s014-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The standard deduction for single filers and married filing separately is **$16,100** for 2026 (heads of household: $24,150; married filing jointly and surviving spouses: $32,200). This is up from $15,750 for singles in 2025, a base amount that OBBBA set and indexed for inflation beginning with tax years after 2025. Taxpayers who are aged or blind get an additional standard deduction of $1,650, increased to $2,050 if the individual is also unmarried and not a surviving spouse.",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s015-1",
+   "label": "partial",
+   "quote": "the standard deduction rises to $16,100 for tax year 2026",
+   "reason": "Page confirms 2026 standard deductions ($16,100/$24,150/$32,200) and 2025 single ($15,750), but omits aged/blind additional deductions ($1,650/$2,050)."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The standard deduction for single filers and married filing separately is **$16,100** for 2026 (heads of household: $24,150; married filing jointly and surviving spouses: $32,200). This is up from $15,750 for singles in 2025, a base amount that OBBBA set and indexed for inflation beginning with tax years after 2025. Taxpayers who are aged or blind get an additional standard deduction of $1,650, increased to $2,050 if the individual is also unmarried and not a surviving spouse.",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s015-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  },
+  {
+   "sid": "s016",
+   "sentence": "Item | 2026 limit | Notes",
+   "n": null,
+   "url": null,
+   "pid": "s016-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s017",
+   "sentence": "401(k), 403(b), governmental 457(b), and TSP employee elective deferrals | $24,500 | Up from $23,500 in 2025; effective January 1, 2026",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s017-3",
+   "label": "supported",
+   "quote": "The amount individuals can contribute to their 401(k) plans in 2026 has increased to $24,500, up from $23,500 for 2025.",
+   "reason": "Confirms $24,500 limit (up from $23,500 in 2025) for 2026 across 401(k), 403(b), governmental 457 plans, and TSP."
+  },
+  {
+   "sid": "s017",
+   "sentence": "401(k), 403(b), governmental 457(b), and TSP employee elective deferrals | $24,500 | Up from $23,500 in 2025; effective January 1, 2026",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s017-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s018",
+   "sentence": "Catch-up contributions, age 50+ (401(k)-type plans) | $8,000 | Up from $7,500; total limit for those 50+ is $32,500",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s018-3",
+   "label": "supported",
+   "quote": "generally can contribute up to $32,500 each year, starting in 2026.",
+   "reason": "Confirms age 50+ catch-up rises to $8,000 from $7,500, bringing the total 2026 limit to $32,500."
+  },
+  {
+   "sid": "s018",
+   "sentence": "Catch-up contributions, age 50+ (401(k)-type plans) | $8,000 | Up from $7,500; total limit for those 50+ is $32,500",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s018-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s019",
+   "sentence": "Enhanced catch-up, ages 60–63 (401(k)-type plans) | $11,250 | Unchanged from 2025, per SECURE 2.0",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s019-3",
+   "label": "supported",
+   "quote": "For 2026, this higher catch-up contribution limit remains $11,250 instead of the $8,000 noted above.",
+   "reason": "Confirms SECURE 2.0's higher catch-up limit for employees aged 60–63 remains $11,250 in 2026."
+  },
+  {
+   "sid": "s019",
+   "sentence": "Enhanced catch-up, ages 60–63 (401(k)-type plans) | $11,250 | Unchanged from 2025, per SECURE 2.0",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s019-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s020",
+   "sentence": "IRA contributions (traditional and Roth, combined) | $7,500 | Up from $7,000",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s020-3",
+   "label": "partial",
+   "quote": "The limit on annual contributions to an IRA is increased to $7,500 from $7,000.",
+   "reason": "Confirms $7,500 IRA contribution limit (up from $7,000), but does not state traditional and Roth share a combined limit."
+  },
+  {
+   "sid": "s020",
+   "sentence": "IRA contributions (traditional and Roth, combined) | $7,500 | Up from $7,000",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s020-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s021",
+   "sentence": "IRA catch-up, age 50+ | $1,100 | Up from $1,000; total IRA limit for those 50+ is $8,600 ($7,500 + $1,100)",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s021-3",
+   "label": "supported",
+   "quote": "is increased to $1,100, up from $1,000 for 2025.",
+   "reason": "Confirms age 50+ IRA catch-up rises to $1,100 from $1,000 alongside the $7,500 IRA limit ($8,600 sum)."
+  },
+  {
+   "sid": "s021",
+   "sentence": "IRA catch-up, age 50+ | $1,100 | Up from $1,000; total IRA limit for those 50+ is $8,600 ($7,500 + $1,100)",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s021-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s022",
+   "sentence": "Total defined-contribution limit, §415(c) (employer + employee) | $72,000 | Up from $70,000",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s022-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s023",
+   "sentence": "SIMPLE plan elective-deferral limit | $17,000 | Up from $16,500 ($18,100 for certain applicable plans)",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s023-3",
+   "label": "supported",
+   "quote": "is increased to $17,000, up from $16,500 for 2025",
+   "reason": "Confirms SIMPLE limit increases to $17,000 from $16,500, and to $18,100 for certain applicable SIMPLE plans."
+  },
+  {
+   "sid": "s023",
+   "sentence": "SIMPLE plan elective-deferral limit | $17,000 | Up from $16,500 ($18,100 for certain applicable plans)",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s023-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s024",
+   "sentence": "Traditional IRA deduction phase-out for singles (and heads of household) covered by a workplace retirement plan: modified AGI between **$81,000 and $91,000** (up from $79,000–$89,000).",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s024-3",
+   "label": "partial",
+   "quote": "the phase-out range is increased to between $81,000 and $91,000, up from between $79,000 and $89,000 for 2025.",
+   "reason": "Confirms $81,000–$91,000 range (up from $79,000–$89,000) for single taxpayers covered by a workplace plan, but omits heads of household."
+  },
+  {
+   "sid": "s024",
+   "sentence": "Traditional IRA deduction phase-out for singles (and heads of household) covered by a workplace retirement plan: modified AGI between **$81,000 and $91,000** (up from $79,000–$89,000).",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s024-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s025",
+   "sentence": "Roth IRA contribution phase-out for singles and heads of household: MAGI between **$153,000 and $168,000** (up from $150,000–$165,000).",
+   "n": 3,
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "pid": "s025-3",
+   "label": "supported",
+   "quote": "income phase-out range is increased to between $153,000 and $168,000 for singles and heads of household",
+   "reason": "Confirms Roth IRA phase-out for singles and heads of household rises to $153,000–$168,000, up from $150,000–$165,000."
+  },
+  {
+   "sid": "s025",
+   "sentence": "Roth IRA contribution phase-out for singles and heads of household: MAGI between **$153,000 and $168,000** (up from $150,000–$165,000).",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s025-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s026",
+   "sentence": "Catch-up contributions to 401(k)-type plans must be made as Roth if 2025 wages exceeded $145,000; the threshold based on 2026 wages rises to **$150,000**.",
+   "n": 4,
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "pid": "s026-4",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF fetch returned unreadable compressed binary streams with no extractable text content."
+  },
+  {
+   "sid": "s027",
+   "sentence": "The 2026 income-tax adjustments generally apply to tax returns filed in 2027.",
+   "n": 1,
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "pid": "s027-1",
+   "label": "supported",
+   "quote": "The tax year 2026 adjustments described below generally apply to tax returns filed in 2027",
+   "reason": "Page explicitly states that the tax year 2026 adjustments generally apply to tax returns filed in 2027."
+  },
+  {
+   "sid": "s028",
+   "sentence": "Figures are as of December 14, 2026, per IRS Rev.",
+   "n": null,
+   "url": null,
+   "pid": "s028-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s030",
+   "sentence": "2025-32 and Notice 2025-67; the revenue procedure notes that Code amendments enacted for 2025 or 2026 after October 9, 2025 could require taxpayers to consult additional guidance.",
+   "n": 2,
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "pid": "s030-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF URL returned raw compressed binary data with no readable or extractable text via WebFetch."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 107.5,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 5891,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8896,
+    "output_tokens": 2099,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 0,
+   "n": 24,
+   "missing": 0
+  },
+  {
+   "wall_s": 149.2,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 5693,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8576,
+    "output_tokens": 2395,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 1,
+   "n": 22,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500": 200,
+  "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill": 200,
+  "https://www.irs.gov/pub/irs-drop/n-25-67.pdf": 200,
+  "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf": 200
+ },
+ "model": "glm-5.4"
+}

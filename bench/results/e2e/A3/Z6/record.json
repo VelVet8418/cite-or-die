@@ -1,0 +1,45 @@
+{
+ "arm": "A3",
+ "qid": "Z6",
+ "question": "截至 2026 年 12 月，中国空间站已执行多少次载人飞行任务？目前在轨乘组是谁、何时进驻？",
+ "model_cfg": "glm-5.3",
+ "status": "ok",
+ "exit": 0,
+ "wall_s": 2476.6,
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "model_ok": true,
+ "fallback": false,
+ "api_retries": 25,
+ "n_tool_calls": 182,
+ "usage": {
+  "input_tokens": 11919,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 119040,
+  "output_tokens": 6861,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "cost_usd_reported": 13.312198999999998,
+ "report_chars": 9099,
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "date": "2026-12-14 05:47",
+ "attempts": 1
+}

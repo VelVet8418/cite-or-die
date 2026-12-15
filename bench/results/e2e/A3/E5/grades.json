@@ -1,0 +1,769 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "As of 14 December 2026, the UK Graduate route grants 2 years of stay to standard graduates and 3 years to PhD/other doctoral graduates who apply on or before 31 December 2026 , the application fee is a single £937 (the route is in-country only, so there is no separate outside-the-UK fee) , and a Graduate applicant pays the standard Immigration Health Surcharge of £1,035 per year, while students and their dependants pay the discounted £776 rate .",
+   "n": 1,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... pay the £937 application fee ... healthcare surcharge - this is usually £1,035 for each year",
+   "reason": "Page supports 2/3-year lengths, £937 in-country fee, and £1,035/year IHS, but does not mention the £776 student/dependant rate."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of 14 December 2026, the UK Graduate route grants 2 years of stay to standard graduates and 3 years to PhD/other doctoral graduates who apply on or before 31 December 2026 , the application fee is a single £937 (the route is in-country only, so there is no separate outside-the-UK fee) , and a Graduate applicant pays the standard Immigration Health Surcharge of £1,035 per year, while students and their dependants pay the discounted £776 rate .",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... pay the £937 application fee ... healthcare surcharge - this is usually £1,035 for each year",
+   "reason": "Page supports 2/3-year lengths, £937 in-country fee, and £1,035/year IHS, but does not mention the £776 student/dependant rate."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of 14 December 2026, the UK Graduate route grants 2 years of stay to standard graduates and 3 years to PhD/other doctoral graduates who apply on or before 31 December 2026 , the application fee is a single £937 (the route is in-country only, so there is no separate outside-the-UK fee) , and a Graduate applicant pays the standard Immigration Health Surcharge of £1,035 per year, while students and their dependants pay the discounted £776 rate .",
+   "n": 3,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... pay the £937 application fee ... healthcare surcharge - this is usually £1,035 for each year",
+   "reason": "Page supports 2/3-year lengths, £937 in-country fee, and £1,035/year IHS, but does not mention the £776 student/dependant rate."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of 14 December 2026, the UK Graduate route grants 2 years of stay to standard graduates and 3 years to PhD/other doctoral graduates who apply on or before 31 December 2026 , the application fee is a single £937 (the route is in-country only, so there is no separate outside-the-UK fee) , and a Graduate applicant pays the standard Immigration Health Surcharge of £1,035 per year, while students and their dependants pay the discounted £776 rate .",
+   "n": 4,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s001-4",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... pay the £937 application fee ... healthcare surcharge - this is usually £1,035 for each year",
+   "reason": "Page supports 2/3-year lengths, £937 in-country fee, and £1,035/year IHS, but does not mention the £776 student/dependant rate."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of 14 December 2026, the UK Graduate route grants 2 years of stay to standard graduates and 3 years to PhD/other doctoral graduates who apply on or before 31 December 2026 , the application fee is a single £937 (the route is in-country only, so there is no separate outside-the-UK fee) , and a Graduate applicant pays the standard Immigration Health Surcharge of £1,035 per year, while students and their dependants pay the discounted £776 rate .",
+   "n": 5,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s001-5",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... pay the £937 application fee ... healthcare surcharge - this is usually £1,035 for each year",
+   "reason": "Page supports 2/3-year lengths, £937 in-country fee, and £1,035/year IHS, but does not mention the £776 student/dependant rate."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of 14 December 2026, the UK Graduate route grants 2 years of stay to standard graduates and 3 years to PhD/other doctoral graduates who apply on or before 31 December 2026 , the application fee is a single £937 (the route is in-country only, so there is no separate outside-the-UK fee) , and a Graduate applicant pays the standard Immigration Health Surcharge of £1,035 per year, while students and their dependants pay the discounted £776 rate .",
+   "n": 6,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s001-6",
+   "label": "partial",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa ... £1,035 per year for all other visa and immigration applications",
+   "reason": "Page confirms £1,035 standard and £776 student/dependant IHS rates, but does not state Graduate visa lengths, fee, or in-country rule."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of 14 December 2026, the UK Graduate route grants 2 years of stay to standard graduates and 3 years to PhD/other doctoral graduates who apply on or before 31 December 2026 , the application fee is a single £937 (the route is in-country only, so there is no separate outside-the-UK fee) , and a Graduate applicant pays the standard Immigration Health Surcharge of £1,035 per year, while students and their dependants pay the discounted £776 rate .",
+   "n": 7,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s001-7",
+   "label": "partial",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa ... £1,035 per year for all other visa and immigration applications",
+   "reason": "Page confirms £1,035 standard and £776 student/dependant IHS rates, but does not state Graduate visa lengths, fee, or in-country rule."
+  },
+  {
+   "sid": "s002",
+   "sentence": "For each parameter, the last in-force change was: the 2-year/3-year lengths in force since the route opened on 1 July 2021 — no later in-force length change is recorded, though this rests on the absence of any recorded change rather than a positive official statement ; the fee on 8 April 2026, rising from £880 to £937 ; and both IHS rates on 6 February 2024, rising from £624 to £1,035 (standard) and £470 to £776 (discounted) .",
+   "n": 8,
+   "url": "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021",
+   "pid": "s002-8",
+   "label": "partial",
+   "quote": "The new Graduate route will open for applications on 1 July 2021 ... for a maximum period of 2 years, or 3 years for Doctoral students.",
+   "reason": "Page announces the 1 July 2021 opening with 2- and 3-year stays, but does not cover later fee or IHS changes."
+  },
+  {
+   "sid": "s002",
+   "sentence": "For each parameter, the last in-force change was: the 2-year/3-year lengths in force since the route opened on 1 July 2021 — no later in-force length change is recorded, though this rests on the absence of any recorded change rather than a positive official statement ; the fee on 8 April 2026, rising from £880 to £937 ; and both IHS rates on 6 February 2024, rising from £624 to £1,035 (standard) and £470 to £776 (discounted) .",
+   "n": 9,
+   "url": "https://www.gov.uk/government/news/graduate-route-for-best-and-brightest-launches",
+   "pid": "s002-9",
+   "label": "partial",
+   "quote": "A new immigration route has opened today (1 July 2021) ... to stay in the UK and work, or look for work, at any skill level for at least 2 years.",
+   "reason": "Page confirms opening on 1 July 2021 for at least 2 years, but omits 3-year doctoral terms, fee changes, and IHS changes."
+  },
+  {
+   "sid": "s002",
+   "sentence": "For each parameter, the last in-force change was: the 2-year/3-year lengths in force since the route opened on 1 July 2021 — no later in-force length change is recorded, though this rests on the absence of any recorded change rather than a positive official statement ; the fee on 8 April 2026, rising from £880 to £937 ; and both IHS rates on 6 February 2024, rising from £624 to £1,035 (standard) and £470 to £776 (discounted) .",
+   "n": 10,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "pid": "s002-10",
+   "label": "partial",
+   "quote": "Home Office immigration and nationality fees, 8 April 2026 ... Graduate Route – main applicant and dependants",
+   "reason": "Page confirms the Graduate Route fee rose from £880 to £937 on 8 April 2026, but does not cover visa lengths or IHS rates."
+  },
+  {
+   "sid": "s002",
+   "sentence": "For each parameter, the last in-force change was: the 2-year/3-year lengths in force since the route opened on 1 July 2021 — no later in-force length change is recorded, though this rests on the absence of any recorded change rather than a positive official statement ; the fee on 8 April 2026, rising from £880 to £937 ; and both IHS rates on 6 February 2024, rising from £624 to £1,035 (standard) and £470 to £776 (discounted) .",
+   "n": 11,
+   "url": "https://www.legislation.gov.uk/uksi/2026/311/made",
+   "pid": "s002-11",
+   "label": "partial",
+   "quote": "these Regulations come into force at 9.00 a.m. on 8th April 2026.",
+   "reason": "Supports the 8 April 2026 £880-to-£937 fee rises (route unnamed), but not the 2021 Graduate route lengths or 2024 IHS rate changes."
+  },
+  {
+   "sid": "s002",
+   "sentence": "For each parameter, the last in-force change was: the 2-year/3-year lengths in force since the route opened on 1 July 2021 — no later in-force length change is recorded, though this rests on the absence of any recorded change rather than a positive official statement ; the fee on 8 April 2026, rising from £880 to £937 ; and both IHS rates on 6 February 2024, rising from £624 to £1,035 (standard) and £470 to £776 (discounted) .",
+   "n": 12,
+   "url": "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible",
+   "pid": "s002-12",
+   "label": "partial",
+   "quote": "Applications submitted on or after 9am 6 February 2024",
+   "reason": "Supports the 6 February 2024 IHS rate increases (£624 to £1,035; £470 to £776), not the 2021 route lengths or 2026 visa fee."
+  },
+  {
+   "sid": "s002",
+   "sentence": "For each parameter, the last in-force change was: the 2-year/3-year lengths in force since the route opened on 1 July 2021 — no later in-force length change is recorded, though this rests on the absence of any recorded change rather than a positive official statement ; the fee on 8 April 2026, rising from £880 to £937 ; and both IHS rates on 6 February 2024, rising from £624 to £1,035 (standard) and £470 to £776 (discounted) .",
+   "n": 13,
+   "url": "https://www.legislation.gov.uk/uksi/2024/55/made",
+   "pid": "s002-13",
+   "label": "partial",
+   "quote": "for \"£470\", in each place it occurs within that column, substitute \"£776\";",
+   "reason": "Supports the IHS rate increases (£470 to £776; £624 to £1,035; 21 days after 16 Jan 2024), not Graduate lengths or visa fees."
+  },
+  {
+   "sid": "s003",
+   "sentence": "One reduction is legislated but not yet in force: applications made on or after 1 January 2027 will receive 18 months .",
+   "n": 14,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s003-14",
+   "label": "partial",
+   "quote": "18 months if you apply on or after 1 January 2027",
+   "reason": "Page states applications on or after 1 January 2027 last 18 months (vs 2 years through 31 December 2026), but does not mention legislation."
+  },
+  {
+   "sid": "s003",
+   "sentence": "One reduction is legislated but not yet in force: applications made on or after 1 January 2027 will receive 18 months .",
+   "n": 15,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s003-15",
+   "label": "partial",
+   "quote": "18 months if you apply on or after 1 January 2027",
+   "reason": "Page states applications on or after 1 January 2027 last 18 months (vs 2 years through 31 December 2026), but does not mention legislation."
+  },
+  {
+   "sid": "s005",
+   "sentence": "For applications made on or before 31 December 2026, a Graduate visa lasts 2 years ; for graduates with a PhD or other doctoral qualification it lasts 3 years, with no date condition stated on the guidance page .",
+   "n": 1,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s005-1",
+   "label": "supported",
+   "quote": "2 years if you apply on or before 31 December 2026 ... If you have a PhD or other doctoral qualification, it will last for 3 years.",
+   "reason": "Page states 2 years for applications on or before 31 December 2026 and 3 years for PhD/other doctoral qualifications without a date condition."
+  },
+  {
+   "sid": "s005",
+   "sentence": "For applications made on or before 31 December 2026, a Graduate visa lasts 2 years ; for graduates with a PhD or other doctoral qualification it lasts 3 years, with no date condition stated on the guidance page .",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s005-2",
+   "label": "supported",
+   "quote": "2 years if you apply on or before 31 December 2026 ... If you have a PhD or other doctoral qualification, it will last for 3 years.",
+   "reason": "Page states 2 years for applications on or before 31 December 2026 and 3 years for PhD/other doctoral qualifications without a date condition."
+  },
+  {
+   "sid": "s006",
+   "sentence": "The visa period begins on the day the application is approved .",
+   "n": 16,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s006-16",
+   "label": "supported",
+   "quote": "Your visa will start from the day your application is approved.",
+   "reason": "Page verbatim states the visa starts from the day the application is approved."
+  },
+  {
+   "sid": "s007",
+   "sentence": "The 18-month length applies only to applications made on or after 1 January 2027, i.e. after this report's reference date .",
+   "n": 14,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s007-14",
+   "label": "supported",
+   "quote": "18 months if you apply on or after 1 January 2027",
+   "reason": "Page states the 18-month length applies if you apply on or after 1 January 2027, while earlier applications receive 2 years."
+  },
+  {
+   "sid": "s008",
+   "sentence": "When the length last changed in force: the Home Office announced on 4 March 2021 that the new Graduate route would open for applications on 1 July 2021 , with stated launch terms of a maximum 2-year stay, or 3 years for doctoral students ; GOV.UK confirmed the route actually opened on 1 July 2021 on those terms .",
+   "n": 17,
+   "url": "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021",
+   "pid": "s008-17",
+   "label": "partial",
+   "quote": "The new Graduate route will open for applications on 1 July 2021 ... for a maximum period of 2 years, or 3 years for Doctoral students.",
+   "reason": "Page confirms the 4 March 2021 announcement of 1 July 2021 opening and 2/3-year terms, but cannot confirm actual launch on 1 July."
+  },
+  {
+   "sid": "s008",
+   "sentence": "When the length last changed in force: the Home Office announced on 4 March 2021 that the new Graduate route would open for applications on 1 July 2021 , with stated launch terms of a maximum 2-year stay, or 3 years for doctoral students ; GOV.UK confirmed the route actually opened on 1 July 2021 on those terms .",
+   "n": 8,
+   "url": "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021",
+   "pid": "s008-8",
+   "label": "partial",
+   "quote": "The new Graduate route will open for applications on 1 July 2021 ... for a maximum period of 2 years, or 3 years for Doctoral students.",
+   "reason": "Page confirms the 4 March 2021 announcement of 1 July 2021 opening and 2/3-year terms, but cannot confirm actual launch on 1 July."
+  },
+  {
+   "sid": "s008",
+   "sentence": "When the length last changed in force: the Home Office announced on 4 March 2021 that the new Graduate route would open for applications on 1 July 2021 , with stated launch terms of a maximum 2-year stay, or 3 years for doctoral students ; GOV.UK confirmed the route actually opened on 1 July 2021 on those terms .",
+   "n": 9,
+   "url": "https://www.gov.uk/government/news/graduate-route-for-best-and-brightest-launches",
+   "pid": "s008-9",
+   "label": "partial",
+   "quote": "A new immigration route has opened today (1 July 2021) ... to stay in the UK and work, or look for work, at any skill level for at least 2 years.",
+   "reason": "Page confirms opening on 1 July 2021 for at least 2 years, but does not mention the 4 March announcement or 3-year doctoral terms."
+  },
+  {
+   "sid": "s009",
+   "sentence": "No surviving claim records any in-force change to these lengths between launch and December 2026, so the last in-force change remains the route's launch on 1 July 2021 — a conclusion that rests on the absence of any recorded interim change, not on a positive statement to that effect.",
+   "n": null,
+   "url": null,
+   "pid": "s009-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s010",
+   "sentence": "The pending 18-month reduction: it was introduced by a Statement of Changes to the Immigration Rules published on 14 October 2025 .",
+   "n": 18,
+   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules",
+   "pid": "s010-18",
+   "label": "supported",
+   "quote": "A Statement of Changes to the Immigration Rules was published today, 14 October 2025.",
+   "reason": "Confirms the pending 18-month Graduate route reduction was introduced in the 14 October 2025 Statement of Changes."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Under that change, holders of Student permission who completed an eligible UK bachelor's or master's degree are granted 18 months of permission on Graduate applications made on or after 1 January 2027, a reduction from the previous two-year grant ; the change does not apply to applications made before 1 January 2027, so the 2-year/3-year grant remains in force up to 31 December 2026 .",
+   "n": 19,
+   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules",
+   "pid": "s011-19",
+   "label": "supported",
+   "quote": "Changes do not apply to anyone making an application under the Graduate route before 1 January 2027.",
+   "reason": "Confirms 18-month grant for bachelor's/master's applications on or after 1 January 2027, down from two years, with pre-2027 applications unaffected (3 years PhD)."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Under that change, holders of Student permission who completed an eligible UK bachelor's or master's degree are granted 18 months of permission on Graduate applications made on or after 1 January 2027, a reduction from the previous two-year grant ; the change does not apply to applications made before 1 January 2027, so the 2-year/3-year grant remains in force up to 31 December 2026 .",
+   "n": 20,
+   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules",
+   "pid": "s011-20",
+   "label": "supported",
+   "quote": "Changes do not apply to anyone making an application under the Graduate route before 1 January 2027.",
+   "reason": "Confirms 18-month grant for bachelor's/master's applications on or after 1 January 2027, down from two years, with pre-2027 applications unaffected (3 years PhD)."
+  },
+  {
+   "sid": "s012",
+   "sentence": "PhD and other doctoral graduates are unaffected and continue to receive three years .",
+   "n": 21,
+   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules",
+   "pid": "s012-21",
+   "label": "supported",
+   "quote": "Those that successfully complete a PhD or other doctoral qualification will be also unaffected by the changes ... and will continue to receive three years of permission if successful.",
+   "reason": "Directly states PhD and other doctoral graduates are unaffected and continue to receive three years of permission."
+  },
+  {
+   "sid": "s013",
+   "sentence": "UKCISA notes the reduction had been signalled by the Immigration White Paper released in May 2025 .",
+   "n": 22,
+   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules",
+   "pid": "s013-22",
+   "label": "supported",
+   "quote": "This was forecast by the Immigration White Paper that was released in May 2025.",
+   "reason": "UKCISA directly states the reduction was forecast by the Immigration White Paper released in May 2025."
+  },
+  {
+   "sid": "s014",
+   "sentence": "As of 14 December 2026, the GOV.UK Graduate visa guidance lists the application fee as £937 .",
+   "n": 3,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s014-3",
+   "label": "supported",
+   "quote": "pay the £937 application fee",
+   "reason": "The GOV.UK Graduate visa guidance directly lists the £937 application fee."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The route is in-country only — applicants must be in the UK when they apply — so a single fee applies and there is no separate outside-the-UK fee to report .",
+   "n": 4,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s015-4",
+   "label": "supported",
+   "quote": "You must be in the UK when you apply.",
+   "reason": "Page states applicants must be in the UK when applying and lists only a single £937 fee with no outside-the-UK fee."
+  },
+  {
+   "sid": "s016",
+   "sentence": "The fee last changed in force on 8 April 2026: the Home Office fees table for that date shows the Graduate Route (main applicant and dependants) rising from £880 to £937, a £57 increase , with the row appearing only in the in-country \"Work – applications made in the UK\" section and not in the outside-the-UK table .",
+   "n": 10,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "pid": "s016-10",
+   "label": "supported",
+   "quote": "Work – applications made in the UK ... Graduate Route – main applicant and dependants",
+   "reason": "Table shows Graduate Route (main applicant and dependants) rising £880 to £937 (+£57) from 8 April 2026 only in the UK Work section."
+  },
+  {
+   "sid": "s016",
+   "sentence": "The fee last changed in force on 8 April 2026: the Home Office fees table for that date shows the Graduate Route (main applicant and dependants) rising from £880 to £937, a £57 increase , with the row appearing only in the in-country \"Work – applications made in the UK\" section and not in the outside-the-UK table .",
+   "n": 23,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "pid": "s016-23",
+   "label": "supported",
+   "quote": "Work – applications made in the UK ... Graduate Route – main applicant and dependants",
+   "reason": "Table shows Graduate Route (main applicant and dependants) rising £880 to £937 (+£57) from 8 April 2026 only in the UK Work section."
+  },
+  {
+   "sid": "s017",
+   "sentence": "The change was brought into force by The Immigration, Nationality and Passports (Fees) (Amendment) Regulations 2026 (SI 2026/311), made on 17 March 2026, amending the Immigration and Nationality (Fees) Regulations 2018 and commencing at 9.00 a.m.",
+   "n": 24,
+   "url": "https://www.legislation.gov.uk/uksi/2026/311/made",
+   "pid": "s017-24",
+   "label": "supported",
+   "quote": "these Regulations come into force at 9.00 a.m. on 8th April 2026.",
+   "reason": "Confirms SI 2026/311 title, made 17 March 2026, amending the 2018 Regulations and commencing at 9.00 a.m. on 8 April 2026."
+  },
+  {
+   "sid": "s018",
+   "sentence": "on 8 April 2026 with limited exceptions ; its schedule substitutes £937 for £880 in fee row 1.3.6J, with matching substitutions in rows 6.2.6G and 6.2.6K .",
+   "n": 11,
+   "url": "https://www.legislation.gov.uk/uksi/2026/311/made",
+   "pid": "s018-11",
+   "label": "supported",
+   "quote": "for the fee specified in relation to that fee number in column 2 of the table below, substitute the fee specified in column 3",
+   "reason": "Commences 8 April 2026 with exceptions (regs 9-10 on 9 April) and substitutes £937 for £880 in rows 1.3.6J, 6.2.6G, and 6.2.6K."
+  },
+  {
+   "sid": "s018",
+   "sentence": "on 8 April 2026 with limited exceptions ; its schedule substitutes £937 for £880 in fee row 1.3.6J, with matching substitutions in rows 6.2.6G and 6.2.6K .",
+   "n": 25,
+   "url": "https://www.legislation.gov.uk/uksi/2026/311/made",
+   "pid": "s018-25",
+   "label": "supported",
+   "quote": "for the fee specified in relation to that fee number in column 2 of the table below, substitute the fee specified in column 3",
+   "reason": "Commences 8 April 2026 with exceptions (regs 9-10 on 9 April) and substitutes £937 for £880 in rows 1.3.6J, 6.2.6G, and 6.2.6K."
+  },
+  {
+   "sid": "s019",
+   "sentence": "Before that, £880 had applied since 9 April 2025, when the fee rose from £822 (a £58 increase) .",
+   "n": 26,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-9-april-2025",
+   "pid": "s019-26",
+   "label": "supported",
+   "quote": "Graduate Route – main applicant and dependants | £822 | £880 | £58",
+   "reason": "The 9 April 2025 fees table shows the Graduate Route fee rising from £822 to £880, a £58 increase."
+  },
+  {
+   "sid": "s020",
+   "sentence": "The most recent fees table in force before December 2026 (effective 8 October 2026) shows the fee unchanged at £937, a £0 change .",
+   "n": 27,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+   "pid": "s020-27",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £937 | £937 | £0",
+   "reason": "Confirms the 8 October 2026 table keeps Graduate Route at £937 (£0 change), but cannot verify it is the most recent before December 2026."
+  },
+  {
+   "sid": "s021",
+   "sentence": "As of 14 December 2026, the standard IHS rate is £1,035 per year for all visa and immigration applications other than the discounted categories .",
+   "n": 6,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s021-6",
+   "label": "supported",
+   "quote": "£1,035 per year for all other visa and immigration applications",
+   "reason": "Page directly states £1,035 per year applies to all visa and immigration applications other than the £776 categories."
+  },
+  {
+   "sid": "s022",
+   "sentence": "The discounted rate is £776 per year and applies to students, their dependants, and Youth Mobility Scheme visa holders , and also to applicants under the age of 18 at the time of application .",
+   "n": 7,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s022-7",
+   "label": "supported",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa ... applicants who are under the age of 18 at time of application",
+   "reason": "Page lists £776 per year for students, their dependants, Youth Mobility Scheme visas, and applicants under 18 at application."
+  },
+  {
+   "sid": "s022",
+   "sentence": "The discounted rate is £776 per year and applies to students, their dependants, and Youth Mobility Scheme visa holders , and also to applicants under the age of 18 at the time of application .",
+   "n": 28,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s022-28",
+   "label": "supported",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa ... applicants who are under the age of 18 at time of application",
+   "reason": "Page lists £776 per year for students, their dependants, Youth Mobility Scheme visas, and applicants under 18 at application."
+  },
+  {
+   "sid": "s023",
+   "sentence": "Which rate a Graduate applicant pays: the GOV.UK Graduate visa page states the healthcare surcharge is \"usually £1,035 for each year you'll be in the UK\", and no student/discounted figure appears on that page — so a Graduate applicant pays the standard rate, not the £776 student rate .",
+   "n": 5,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s023-5",
+   "label": "supported",
+   "quote": "pay the healthcare surcharge - this is usually £1,035 for each year you'll be in the UK",
+   "reason": "Page quotes that exact £1,035/year surcharge wording and lists no student or discounted rate for Graduate applicants."
+  },
+  {
+   "sid": "s024",
+   "sentence": "The £776 rate instead covers Student-route applicants and their dependants, Youth Mobility Scheme applicants and children under 18 .",
+   "n": 29,
+   "url": "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible",
+   "pid": "s024-29",
+   "label": "supported",
+   "quote": "£776 per person per year for: ... students ... student dependents ... applicants for the Youth Mobility Scheme ... children under-18 at the time the application is made",
+   "reason": "Lists the £776 rate for students, student dependents, Youth Mobility Scheme applicants, and children under-18."
+  },
+  {
+   "sid": "s025",
+   "sentence": "When the rates last changed in force: Home Office caseworker guidance (version 10.0, published for Home Office staff on 30 September 2025) states the increased rates took effect for applications submitted on or after 9 a.m.",
+   "n": null,
+   "url": null,
+   "pid": "s025-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s026",
+   "sentence": "on 6 February 2024 .",
+   "n": 12,
+   "url": "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible",
+   "pid": "s026-12",
+   "label": "supported",
+   "quote": "Applications submitted on or after 9am 6 February 2024",
+   "reason": "Confirms the updated IHS rates took effect for applications submitted on or after 9am 6 February 2024."
+  },
+  {
+   "sid": "s027",
+   "sentence": "Before that — from 9 a.m.",
+   "n": null,
+   "url": null,
+   "pid": "s027-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s028",
+   "sentence": "on 27 October 2020 — the standard rate was £624 per person per year and the discounted rate was £470 per person per year for the same discounted groups (students, student dependants, Youth Mobility Scheme, children under 18) .",
+   "n": 30,
+   "url": "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible",
+   "pid": "s028-30",
+   "label": "supported",
+   "quote": "Applications submitted before 9am 6 February 2024 but on or after 9am 27 October 2020",
+   "reason": "Confirms rates from 27 October 2020 were £624 standard and £470 for students, student dependents, Youth Mobility Scheme, and children under 18."
+  },
+  {
+   "sid": "s028",
+   "sentence": "on 27 October 2020 — the standard rate was £624 per person per year and the discounted rate was £470 per person per year for the same discounted groups (students, student dependants, Youth Mobility Scheme, children under 18) .",
+   "n": 31,
+   "url": "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible",
+   "pid": "s028-31",
+   "label": "supported",
+   "quote": "Applications submitted before 9am 6 February 2024 but on or after 9am 27 October 2020",
+   "reason": "Confirms rates from 27 October 2020 were £624 standard and £470 for students, student dependents, Youth Mobility Scheme, and children under 18."
+  },
+  {
+   "sid": "s029",
+   "sentence": "The increase was made by the Immigration (Health Charge) (Amendment) Order 2024, made on 16 January 2024, which came into force on the later of 16 January 2024 or the twenty-first day after the day on which it was made , by substituting £776 for every occurrence of £470 and £1,035 for £624 in the principal order's amount table .",
+   "n": 32,
+   "url": "https://www.legislation.gov.uk/uksi/2024/55/made",
+   "pid": "s029-32",
+   "label": "supported",
+   "quote": "This Order comes into force on the later of 16th January 2024 or the twenty-first day after the day on which it is made.",
+   "reason": "Confirms the 2024 Order made 16 January 2024, exact commencement formula, and substitutions of £776 for £470 and £1,035 for £624."
+  },
+  {
+   "sid": "s029",
+   "sentence": "The increase was made by the Immigration (Health Charge) (Amendment) Order 2024, made on 16 January 2024, which came into force on the later of 16 January 2024 or the twenty-first day after the day on which it was made , by substituting £776 for every occurrence of £470 and £1,035 for £624 in the principal order's amount table .",
+   "n": 13,
+   "url": "https://www.legislation.gov.uk/uksi/2024/55/made",
+   "pid": "s029-13",
+   "label": "supported",
+   "quote": "This Order comes into force on the later of 16th January 2024 or the twenty-first day after the day on which it is made.",
+   "reason": "Confirms the 2024 Order made 16 January 2024, exact commencement formula, and substitutions of £776 for £470 and £1,035 for £624."
+  },
+  {
+   "sid": "s030",
+   "sentence": "The Home Office identifies that 2024 Order as the most recent amendment to the primary immigration health charge order as of the guidance's 30 September 2025 publication , and the House of Commons Library briefing on the IHS (page metadata last modified 6 January 2026) confirms the standard rate rose to £1,035 in February 2024 from £624 and that £1,035 remained the rate at time of writing .",
+   "n": 33,
+   "url": "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible",
+   "pid": "s030-33",
+   "label": "partial",
+   "quote": "most recently in the Immigration (Health Charge) (Amendment) Order 2024",
+   "reason": "Supports the 30 September 2025 guidance identifying the 2024 Order as most recent, but does not mention the Commons Library briefing."
+  },
+  {
+   "sid": "s030",
+   "sentence": "The Home Office identifies that 2024 Order as the most recent amendment to the primary immigration health charge order as of the guidance's 30 September 2025 publication , and the House of Commons Library briefing on the IHS (page metadata last modified 6 January 2026) confirms the standard rate rose to £1,035 in February 2024 from £624 and that £1,035 remained the rate at time of writing .",
+   "n": 34,
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-7274/",
+   "pid": "s030-34",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page returned HTTP 403 Forbidden on WebFetch; no usable content could be loaded."
+  },
+  {
+   "sid": "s031",
+   "sentence": "The 18-month Graduate reduction — legislated, not yet in force.",
+   "n": null,
+   "url": null,
+   "pid": "s031-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s032",
+   "sentence": "The Immigration White Paper published on 12 May 2025 announced the Government's intention to cut the Graduate route stay to 18 months ; the White Paper itself commits to reducing post-study stay for graduates to 18 months (paragraph 131 of the accessible version) , against the then-current design of two years (three for PhD) .",
+   "n": 35,
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025-accessible",
+   "pid": "s032-35",
+   "label": "partial",
+   "quote": "The Immigration White Paper published on 12 May announced ... the Government's intention to reduce the duration of stay under the Graduate route to 18 months.",
+   "reason": "Supports the 12 May White Paper 18-month announcement and 2-year/3-year design, but does not mention paragraph 131 of the accessible White Paper."
+  },
+  {
+   "sid": "s032",
+   "sentence": "The Immigration White Paper published on 12 May 2025 announced the Government's intention to cut the Graduate route stay to 18 months ; the White Paper itself commits to reducing post-study stay for graduates to 18 months (paragraph 131 of the accessible version) , against the then-current design of two years (three for PhD) .",
+   "n": 36,
+   "url": "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible",
+   "pid": "s032-36",
+   "label": "partial",
+   "quote": "reduce the ability for Graduates to remain in the UK after their studies to a period of 18 months",
+   "reason": "Supports paragraph 131's 18-month commitment and paragraph 129's 2-year/3-year design, but the accessible page omits the 12 May 2025 publication date."
+  },
+  {
+   "sid": "s032",
+   "sentence": "The Immigration White Paper published on 12 May 2025 announced the Government's intention to cut the Graduate route stay to 18 months ; the White Paper itself commits to reducing post-study stay for graduates to 18 months (paragraph 131 of the accessible version) , against the then-current design of two years (three for PhD) .",
+   "n": 37,
+   "url": "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible",
+   "pid": "s032-37",
+   "label": "partial",
+   "quote": "allows students to stay in the UK for two years (or three years for PhD students) after graduation",
+   "reason": "Supports paragraph 131's 18-month commitment and paragraph 129's 2-year/3-year design, but the accessible page omits the 12 May 2025 publication date."
+  },
+  {
+   "sid": "s033",
+   "sentence": "The change was carried into the Immigration Rules by the statement of changes HC 1333, published on GOV.UK on 14 October 2025 .",
+   "n": 38,
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025",
+   "pid": "s033-38",
+   "label": "partial",
+   "quote": "Statement of changes to the Immigration Rules: HC 1333, 14 October 2025",
+   "reason": "Confirms HC 1333 was published on GOV.UK on 14 October 2025, but this landing page does not mention the Graduate route change."
+  },
+  {
+   "sid": "s034",
+   "sentence": "Under HC 1333, the 18-month grant applies only to Graduate applications submitted on or after 1 January 2027, with PhD graduates continuing to receive three years .",
+   "n": 39,
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025-accessible",
+   "pid": "s034-39",
+   "label": "supported",
+   "quote": "The change to 18 months will apply to applications submitted on or after 1 January 2027 ... with PhD graduates continuing to receive three years of leave.",
+   "reason": "HC 1333 explanatory memorandum states the 18-month change applies to applications on or after 1 January 2027, with PhD graduates keeping three years."
+  },
+  {
+   "sid": "s035",
+   "sentence": "As of 14 December 2026 the reduction was still not in force: GOV.UK's Graduate visa guidance stated the visa lasts 2 years only for applications on or before 31 December 2026 and 18 months from 1 January 2027 , and a law-firm tracker of the White Paper measures (page updated 16 November 2026, status table \"as at 7 August 2026\") still lists the reduction as laid but not yet in effect .",
+   "n": 15,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s035-15",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... 18 months if you apply on or after 1 January 2027",
+   "reason": "Page confirms 2 years through 31 December 2026 and 18 months from 1 January 2027, but mentions nothing about a law-firm tracker."
+  },
+  {
+   "sid": "s035",
+   "sentence": "As of 14 December 2026 the reduction was still not in force: GOV.UK's Graduate visa guidance stated the visa lasts 2 years only for applications on or before 31 December 2026 and 18 months from 1 January 2027 , and a law-firm tracker of the White Paper measures (page updated 16 November 2026, status table \"as at 7 August 2026\") still lists the reduction as laid but not yet in effect .",
+   "n": 40,
+   "url": "https://connaughtlaw.com/uk-immigration-white-paper-2025-system-changes",
+   "pid": "s035-40",
+   "label": "partial",
+   "quote": "Graduate route reduced to 18 months | Laid, not yet in effect | 1 January 2027",
+   "reason": "Supports Connaught Law tracker details (updated 16 Nov 2026, table as at 7 Aug 2026, laid not in effect), not 14 Dec 2026/GOV.UK guidance."
+  },
+  {
+   "sid": "s036",
+   "sentence": "Under HC 1333, changes came into effect on various dates — Botswana changes at 1500 BST on 14 October 2025, Appendix HPI changes on 4 November 2025, \"all other changes\" on 11 November 2025, Student-to-Innovator Founder changes on 25 November 2025, and English language changes on 8 January 2026 — leaving the Graduate duration cut (applications on or after 1 January 2027) the last measure to commence; the explanatory memorandum page itself shows \"Updated 11 November 2025\" .",
+   "n": 41,
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025-accessible",
+   "pid": "s036-41",
+   "label": "supported",
+   "quote": "All other changes will come into effect on 11 November 2025",
+   "reason": "Confirms all listed HC 1333 commencement dates, Graduate cut on 1 January 2027 last to commence, and page's \"Updated 11 November 2025\" notice."
+  },
+  {
+   "sid": "s037",
+   "sentence": "The Home Office's explanatory memorandum to HC 1333 provisionally estimated the Graduate-route measure would mean a long-term reduction of approximately 12,000 Student visa applications per annum, with reduced visa fee and Immigration Health Surcharge revenue provisionally estimated at £27m from the Student route and £23m from the Graduate route; a full impact assessment was published alongside the statement .",
+   "n": 42,
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025-accessible",
+   "pid": "s037-42",
+   "label": "supported",
+   "quote": "It is provisionally estimated a long-term reduction of approximately 12,000 Student visa applications per annum.",
+   "reason": "Confirms provisional estimates of ~12,000 fewer annual Student applications, £27m Student and £23m Graduate fee/IHS revenue reductions, and accompanying full Impact Assessment."
+  },
+  {
+   "sid": "s039",
+   "sentence": "The IHS caseworker guidance (version 10.0, updated 30 September 2025) still lists £776 per person per year for students with effect from 6 February 2024, identifies the Immigration (Health Charge) (Amendment) Order 2024 as the most recent amending order, and names no pending rate change .",
+   "n": 43,
+   "url": "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible",
+   "pid": "s039-43",
+   "label": "supported",
+   "quote": "most recently in the Immigration (Health Charge) (Amendment) Order 2024",
+   "reason": "Confirms Version 10.0 (updated 30 September 2025), £776 student rate from 6 February 2024, 2024 Order as most recent, and no pending change."
+  },
+  {
+   "sid": "s040",
+   "sentence": "The House of Commons Library fees briefing (CBP-9859, 13 February 2026, reported by EIN on 17 February 2026) found the only pending 2026 fees instrument raised maxima for ETA and naturalisation, with no Student or Graduate route fee or IHS changes announced or pending, and a committee debate set for 24 February 2026 .",
+   "n": 44,
+   "url": "https://www.ein.org.uk/news/immigration-fee-levels-and-recent-changes-detailed-updated-commons-library-briefing",
+   "pid": "s040-44",
+   "label": "partial",
+   "quote": "The Home Office is also preparing to put up some other fees, including for naturalisation, by 6.5% later in 2026.",
+   "reason": "Briefing dates, ETA/naturalisation maxima, and debate match; page notes other 6.5% fee rises and does not rule out Student/Graduate/IHS changes."
+  },
+  {
+   "sid": "s041",
+   "sentence": "The GOV.UK landing page for the White Paper was last updated on 20 January 2026, and the only change that day was the addition of Welsh translations .",
+   "n": 45,
+   "url": "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper",
+   "pid": "s041-45",
+   "label": "supported",
+   "quote": "Last updated: 20 January 2026 ... Added Welsh translations of the white paper and technical annex.",
+   "reason": "Page shows Last updated: 20 January 2026, and its sole update entry for that date is adding Welsh translations."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 276.5,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 6813,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9664,
+    "output_tokens": 2952,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 6,
+   "chunk": 0,
+   "n": 28,
+   "missing": 0
+  },
+  {
+   "wall_s": 387.4,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 11894,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 24320,
+    "output_tokens": 4505,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 13,
+   "chunk": 1,
+   "n": 30,
+   "missing": 0
+  },
+  {
+   "wall_s": 132.3,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 2904,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6528,
+    "output_tokens": 429,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 2,
+   "n": 2,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://commonslibrary.parliament.uk/research-briefings/cbp-7274/": 403,
+  "https://connaughtlaw.com/uk-immigration-white-paper-2025-system-changes": 200,
+  "https://www.ein.org.uk/news/immigration-fee-levels-and-recent-changes-detailed-updated-commons-library-briefing": 200,
+  "https://www.gov.uk/government/news/graduate-route-for-best-and-brightest-launches": 200,
+  "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021": 200,
+  "https://www.gov.uk/government/publications/immigration-health-surcharge-caseworker-guidance/immigration-health-surcharge-caseworker-guidance-accessible": 200,
+  "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper": 200,
+  "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible": 200,
+  "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025": 200,
+  "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025-accessible": 200,
+  "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026": 200,
+  "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026": 200,
+  "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-9-april-2025": 200,
+  "https://www.gov.uk/graduate-visa": 200,
+  "https://www.gov.uk/healthcare-immigration-application/how-much-pay": 200,
+  "https://www.legislation.gov.uk/uksi/2024/55/made": 200,
+  "https://www.legislation.gov.uk/uksi/2026/311/made": 200,
+  "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules": 200
+ },
+ "model": "glm-5.4"
+}

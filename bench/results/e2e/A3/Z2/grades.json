@@ -1,0 +1,759 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "截至2026年12月14日，七项专项附加扣除的现行标准为：子女教育每个子女每月2000元、3岁以下婴幼儿照护每个婴幼儿每月2000元、赡养老人独生子女每月3000元（非独生子女分摊3000元额度、每人上限1500元）；继续教育（学历教育每月400元、职业资格当年3600元）、大病医疗（自付超15000元部分在80000元限额内据实扣除）、住房贷款利息（每月1000元、最长240个月）、住房租金（每月1500/1100/800元三档）仍执行2018年设立时的标准。",
+   "n": null,
+   "url": null,
+   "pid": "s001-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s002",
+   "sentence": "对这七项标准的最近一次调整是《国务院关于提高个人所得税有关专项附加扣除标准的通知》（国发〔2023〕13号），2023年8月28日成文、8月31日公布，调整自2023年1月1日起实施，且仅提高了3岁以下婴幼儿照护、子女教育、赡养老人三项。",
+   "n": null,
+   "url": null,
+   "pid": "s002-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s003",
+   "sentence": "需要说明：本报告关于\"2023年8月之后没有新的标准调整\"的判断基于现行有效文件与2026年税务机关问答，属否定性结论，未能穷尽核验全部部门发文（见\"Still unknown\"一节）。",
+   "n": null,
+   "url": null,
+   "pid": "s003-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s004",
+   "sentence": "七项扣除中的六项（子女教育、继续教育、大病医疗、住房贷款利息或住房租金、赡养老人）由《国务院关于印发个人所得税专项附加扣除暂行办法的通知》（国发〔2018〕41号）界定 ；该办法成文于2018年12月13日，财政部网站页面标注发布日期为2018年12月23日，自2019年1月1日起施行 。",
+   "n": 1,
+   "url": "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/201812/t20181223_3102091.htm",
+   "pid": "s004-1",
+   "label": "supported",
+   "quote": "本办法所称个人所得税专项附加扣除，是指个人所得税法规定的子女教育、继续教育、大病医疗、住房贷款利息或者住房租金、赡养老人等6项专项附加扣除。",
+   "reason": "MOF page shows 国发〔2018〕41号, the 6 deductions, 2018-12-13 signing date, 2018-12-23 MOF publish date, and 2019-01-01 effective date."
+  },
+  {
+   "sid": "s004",
+   "sentence": "七项扣除中的六项（子女教育、继续教育、大病医疗、住房贷款利息或住房租金、赡养老人）由《国务院关于印发个人所得税专项附加扣除暂行办法的通知》（国发〔2018〕41号）界定 ；该办法成文于2018年12月13日，财政部网站页面标注发布日期为2018年12月23日，自2019年1月1日起施行 。",
+   "n": 2,
+   "url": "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/201812/t20181223_3102091.htm",
+   "pid": "s004-2",
+   "label": "supported",
+   "quote": "本办法所称个人所得税专项附加扣除，是指个人所得税法规定的子女教育、继续教育、大病医疗、住房贷款利息或者住房租金、赡养老人等6项专项附加扣除。",
+   "reason": "MOF page shows 国发〔2018〕41号, the 6 deductions, 2018-12-13 signing date, 2018-12-23 MOF publish date, and 2019-01-01 effective date."
+  },
+  {
+   "sid": "s004",
+   "sentence": "七项扣除中的六项（子女教育、继续教育、大病医疗、住房贷款利息或住房租金、赡养老人）由《国务院关于印发个人所得税专项附加扣除暂行办法的通知》（国发〔2018〕41号）界定 ；该办法成文于2018年12月13日，财政部网站页面标注发布日期为2018年12月23日，自2019年1月1日起施行 。",
+   "n": 3,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2018-12/22/content_5351181.htm",
+   "pid": "s004-3",
+   "label": "partial",
+   "quote": "本办法所称个人所得税专项附加扣除，是指个人所得税法规定的子女教育、继续教育、大病医疗、住房贷款利息或者住房租金、赡养老人等6项专项附加扣除。",
+   "reason": "Confirms 国发〔2018〕41号, the 6 deductions, 2018-12-13 signing, and 2019-01-01 effective date, but lists gov.cn publish date 2018-12-22, not MOF 2018-12-23."
+  },
+  {
+   "sid": "s005",
+   "sentence": "第七项\"3岁以下婴幼儿照护\"由《国务院关于设立3岁以下婴幼儿照护个人所得税专项附加扣除的通知》（国发〔2022〕8号）设立，成文2022年3月19日、发布2022年3月28日 ，设立标准为每个婴幼儿每月1000元，自2022年1月1日起实施 。",
+   "n": 4,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2022-03/28/content_5682013.htm",
+   "pid": "s005-4",
+   "label": "supported",
+   "quote": "纳税人照护3岁以下婴幼儿子女的相关支出，按照每个婴幼儿每月1000元的标准定额扣除。",
+   "reason": "Page confirms 国发〔2022〕8号 establishing 3岁以下婴幼儿照护 deduction at 1,000 yuan/month, drafted 2022-03-19, published 2022-03-28, effective 2022-01-01."
+  },
+  {
+   "sid": "s005",
+   "sentence": "第七项\"3岁以下婴幼儿照护\"由《国务院关于设立3岁以下婴幼儿照护个人所得税专项附加扣除的通知》（国发〔2022〕8号）设立，成文2022年3月19日、发布2022年3月28日 ，设立标准为每个婴幼儿每月1000元，自2022年1月1日起实施 。",
+   "n": 5,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2022-03/28/content_5682013.htm",
+   "pid": "s005-5",
+   "label": "supported",
+   "quote": "纳税人照护3岁以下婴幼儿子女的相关支出，按照每个婴幼儿每月1000元的标准定额扣除。",
+   "reason": "Page confirms 国发〔2022〕8号 establishing 3岁以下婴幼儿照护 deduction at 1,000 yuan/month, drafted 2022-03-19, published 2022-03-28, effective 2022-01-01."
+  },
+  {
+   "sid": "s005",
+   "sentence": "第七项\"3岁以下婴幼儿照护\"由《国务院关于设立3岁以下婴幼儿照护个人所得税专项附加扣除的通知》（国发〔2022〕8号）设立，成文2022年3月19日、发布2022年3月28日 ，设立标准为每个婴幼儿每月1000元，自2022年1月1日起实施 。",
+   "n": 6,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2022-03/28/content_5682013.htm",
+   "pid": "s005-6",
+   "label": "supported",
+   "quote": "纳税人照护3岁以下婴幼儿子女的相关支出，按照每个婴幼儿每月1000元的标准定额扣除。",
+   "reason": "Page confirms 国发〔2022〕8号 establishing 3岁以下婴幼儿照护 deduction at 1,000 yuan/month, drafted 2022-03-19, published 2022-03-28, effective 2022-01-01."
+  },
+  {
+   "sid": "s005",
+   "sentence": "第七项\"3岁以下婴幼儿照护\"由《国务院关于设立3岁以下婴幼儿照护个人所得税专项附加扣除的通知》（国发〔2022〕8号）设立，成文2022年3月19日、发布2022年3月28日 ，设立标准为每个婴幼儿每月1000元，自2022年1月1日起实施 。",
+   "n": 7,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209849/content.html",
+   "pid": "s005-7",
+   "label": "partial",
+   "quote": "纳税人照护3岁以下婴幼儿子女的相关支出，按照每个婴幼儿每月1000元的标准定额扣除。",
+   "reason": "Confirms 国发〔2022〕8号, 2022-03-19 drafting date, 1,000 yuan/month standard, and 2022-01-01 effective date, but omits the 2022-03-28 publication date."
+  },
+  {
+   "sid": "s006",
+   "sentence": "现行标准：子女教育按每个子女每月2000元定额扣除 ；3岁以下婴幼儿照护按每个婴幼儿每月2000元定额扣除 。",
+   "n": 8,
+   "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm",
+   "pid": "s006-8",
+   "label": "supported",
+   "quote": "由每个子女每月1000元提高到2000元",
+   "reason": "国发〔2023〕13号 Articles 1 and 2 set both 3岁以下婴幼儿照护 and 子女教育 deductions at 2,000 yuan per child/infant per month."
+  },
+  {
+   "sid": "s006",
+   "sentence": "现行标准：子女教育按每个子女每月2000元定额扣除 ；3岁以下婴幼儿照护按每个婴幼儿每月2000元定额扣除 。",
+   "n": 9,
+   "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm",
+   "pid": "s006-9",
+   "label": "supported",
+   "quote": "由每个婴幼儿每月1000元提高到2000元",
+   "reason": "国发〔2023〕13号 Articles 1 and 2 set both 3岁以下婴幼儿照护 and 子女教育 deductions at 2,000 yuan per child/infant per month."
+  },
+  {
+   "sid": "s007",
+   "sentence": "两项均可由父母一方按扣除标准的100%扣除，或由双方各按50%扣除，具体扣除方式在一个纳税年度内不能变更 。",
+   "n": 10,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2018-12/22/content_5351181.htm",
+   "pid": "s007-10",
+   "label": "partial",
+   "quote": "父母可以选择由其中一方按扣除标准的100%扣除，也可以选择由双方分别按扣除标准的50%扣除，具体扣除方式在一个纳税年度内不能变更。",
+   "reason": "Article 6 states this exact 100%/50% parent split and annual lock-in rule only for 子女教育, not for two deductions."
+  },
+  {
+   "sid": "s007",
+   "sentence": "两项均可由父母一方按扣除标准的100%扣除，或由双方各按50%扣除，具体扣除方式在一个纳税年度内不能变更 。",
+   "n": 11,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2022-03/28/content_5682013.htm",
+   "pid": "s007-11",
+   "label": "partial",
+   "quote": "父母可以选择由其中一方按扣除标准的100%扣除，也可以选择由双方分别按扣除标准的50%扣除，具体扣除方式在一个纳税年度内不能变更。",
+   "reason": "Article 2 states this exact 100%/50% parent split and annual lock-in rule only for 3岁以下婴幼儿照护, not for two deductions."
+  },
+  {
+   "sid": "s008",
+   "sentence": "沿革：子女教育初始标准为每个子女每月1000元，由国发〔2018〕41号设定，随该办法自2019年1月1日起施行 ；3岁以下婴幼儿照护设立时的标准为每个婴幼儿每月1000元（国发〔2022〕8号）。",
+   "n": 12,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2018-12/22/content_5351181.htm",
+   "pid": "s008-12",
+   "label": "partial",
+   "quote": "纳税人的子女接受全日制学历教育的相关支出，按照每个子女每月1000元的标准定额扣除。",
+   "reason": "Supports 子女教育 1,000 yuan/month under 国发〔2018〕41号 effective 2019-01-01, but does not mention 3岁以下婴幼儿照护 or 国发〔2022〕8号."
+  },
+  {
+   "sid": "s008",
+   "sentence": "沿革：子女教育初始标准为每个子女每月1000元，由国发〔2018〕41号设定，随该办法自2019年1月1日起施行 ；3岁以下婴幼儿照护设立时的标准为每个婴幼儿每月1000元（国发〔2022〕8号）。",
+   "n": 3,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2018-12/22/content_5351181.htm",
+   "pid": "s008-3",
+   "label": "partial",
+   "quote": "纳税人的子女接受全日制学历教育的相关支出，按照每个子女每月1000元的标准定额扣除。",
+   "reason": "Supports 子女教育 1,000 yuan/month under 国发〔2018〕41号 effective 2019-01-01, but does not mention 3岁以下婴幼儿照护 or 国发〔2022〕8号."
+  },
+  {
+   "sid": "s008",
+   "sentence": "沿革：子女教育初始标准为每个子女每月1000元，由国发〔2018〕41号设定，随该办法自2019年1月1日起施行 ；3岁以下婴幼儿照护设立时的标准为每个婴幼儿每月1000元（国发〔2022〕8号）。",
+   "n": 5,
+   "url": "https://www.gov.cn/zhengce/zhengceku/2022-03/28/content_5682013.htm",
+   "pid": "s008-5",
+   "label": "partial",
+   "quote": "纳税人照护3岁以下婴幼儿子女的相关支出，按照每个婴幼儿每月1000元的标准定额扣除。",
+   "reason": "Supports 3岁以下婴幼儿照护 initial 1,000 yuan/month standard under 国发〔2022〕8号, but does not mention 子女教育, 国发〔2018〕41号, or 2019-01-01."
+  },
+  {
+   "sid": "s009",
+   "sentence": "最近一次调整：国发〔2023〕13号将两项标准均由每月1000元提高到2000元；该文件成文2023年8月28日、发布2023年8月31日，调整自2023年1月1日起实施 。",
+   "n": 13,
+   "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm",
+   "pid": "s009-13",
+   "label": "supported",
+   "quote": "由每个子女每月1000元提高到2000元",
+   "reason": "Page confirms 国发〔2023〕13号 raised both deductions from 1,000 to 2,000 yuan/month, drafted 2023-08-28, published 2023-08-31, effective 2023-01-01."
+  },
+  {
+   "sid": "s009",
+   "sentence": "最近一次调整：国发〔2023〕13号将两项标准均由每月1000元提高到2000元；该文件成文2023年8月28日、发布2023年8月31日，调整自2023年1月1日起实施 。",
+   "n": 14,
+   "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm",
+   "pid": "s009-14",
+   "label": "supported",
+   "quote": "自2023年1月1日起实施",
+   "reason": "Page confirms 国发〔2023〕13号 raised both deductions from 1,000 to 2,000 yuan/month, drafted 2023-08-28, published 2023-08-31, effective 2023-01-01."
+  },
+  {
+   "sid": "s010",
+   "sentence": "2023年之后：2024年10月的国办发〔2024〕48号仅要求\"落实好\"这两项现行政策并\"加大个人所得税抵扣力度\"，未提出新标准（成文2024年10月19日、发布2024年10月28日）；2026年3月8日国务院新闻办吹风会解读\"十五五\"规划《纲要（草案）》时，对个税专项附加扣除的表述仍为\"发挥……政策作用\"，未宣布调整标准 。",
+   "n": 15,
+   "url": "https://www.gov.cn/zhengce/zhengceku/202410/content_6983486.htm",
+   "pid": "s010-15",
+   "label": "partial",
+   "quote": "落实好3岁以下婴幼儿照护、子女教育个人所得税专项附加扣除政策。加大个人所得税抵扣力度。",
+   "reason": "Confirms 国办发〔2024〕48号 (drafted 2024-10-19, published 2024-10-28) wording and no new standard, but omits the 2026 SCIO briefing clause."
+  },
+  {
+   "sid": "s010",
+   "sentence": "2023年之后：2024年10月的国办发〔2024〕48号仅要求\"落实好\"这两项现行政策并\"加大个人所得税抵扣力度\"，未提出新标准（成文2024年10月19日、发布2024年10月28日）；2026年3月8日国务院新闻办吹风会解读\"十五五\"规划《纲要（草案）》时，对个税专项附加扣除的表述仍为\"发挥……政策作用\"，未宣布调整标准 。",
+   "n": 16,
+   "url": "https://www.gov.cn/zhengce/202603/content_7061666.htm",
+   "pid": "s010-16",
+   "label": "partial",
+   "quote": "三是减轻养育负担，发挥个人所得税专项附加扣除等政策作用",
+   "reason": "Confirms the 15th Five-Year Plan briefing wording and no adjustment, though briefing occurred 2026-03-07 (published 03-08), and omits 国办发〔2024〕48号."
+  },
+  {
+   "sid": "s011",
+   "sentence": "最近一次以官方渠道写明两项金额仍为2000元的，是2025年7月30日新华社报道与2025年9月2日人民日报报道（均经中国政府网转载）。",
+   "n": 17,
+   "url": "https://www.gov.cn/zhengce/202507/content_7034531.htm",
+   "pid": "s011-17",
+   "label": "partial",
+   "quote": "此前，国家已出台3岁以下婴幼儿照护个人所得税专项附加扣除政策，扣除标准为每孩每月2000元。",
+   "reason": "2025-07-30 Xinhua report on gov.cn states 2,000 yuan only for 婴幼儿照护 (not 子女教育), omits People's Daily report and 'most recent' claim."
+  },
+  {
+   "sid": "s011",
+   "sentence": "最近一次以官方渠道写明两项金额仍为2000元的，是2025年7月30日新华社报道与2025年9月2日人民日报报道（均经中国政府网转载）。",
+   "n": 18,
+   "url": "https://www.gov.cn/zhengce/202509/content_7038713.htm",
+   "pid": "s011-18",
+   "label": "partial",
+   "quote": "其中，前者指从婴幼儿出生的当月至满3周岁的前一个月，可按每个婴幼儿每月2000元的标准定额扣除；后者则覆盖学前教育至全日制学历教育，即无论是幼儿园还是小学乃至博士研究生教育阶段，均可享受每名子女每月2000元定额扣除。",
+   "reason": "2025-09-02 People's Daily report on gov.cn confirms 2,000 yuan for both deductions, but omits the 2025-07-30 Xinhua report and 'most recent' claim."
+  },
+  {
+   "sid": "s012",
+   "sentence": "学历（学位）继续教育在学历（学位）教育期间按每月400元定额扣除 ，同一学历（学位）继续教育的扣除期限最长为48个月 。",
+   "n": 19,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s012-19",
+   "label": "supported",
+   "quote": "在学历（学位）教育期间按照每月400元定额扣除。同一学历（学位）继续教育的扣除期限不能超过48个月。",
+   "reason": "Article 8 of the cited regulation states both 400 yuan/month and the 48-month maximum."
+  },
+  {
+   "sid": "s012",
+   "sentence": "学历（学位）继续教育在学历（学位）教育期间按每月400元定额扣除 ，同一学历（学位）继续教育的扣除期限最长为48个月 。",
+   "n": 20,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s012-20",
+   "label": "supported",
+   "quote": "在学历（学位）教育期间按照每月400元定额扣除。同一学历（学位）继续教育的扣除期限不能超过48个月。",
+   "reason": "Article 8 of the cited regulation states both 400 yuan/month and the 48-month maximum."
+  },
+  {
+   "sid": "s013",
+   "sentence": "职业资格继续教育（技能人员或专业技术人员职业资格）在取得相关证书的当年按3600元定额扣除 ；纳税人只能同时享受一个学历（学位）继续教育和一个职业资格继续教育，即同一年度取得多份职业资格证书不能重复扣除 ，2026年12月5日北京日报客户端（来源中央广播电视总台中国之声）的报道亦重申\"同一年度内只能享受一次职业资格类继续教育扣除\"及每月400元、48个月、3600元口径 。",
+   "n": 21,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s013-21",
+   "label": "partial",
+   "quote": "在取得相关证书的当年，按照3600元定额扣除。",
+   "reason": "Page states the 3600 yuan deduction, but does not mention the 2026 Beijing Daily report or the single-deduction-per-year limit."
+  },
+  {
+   "sid": "s013",
+   "sentence": "职业资格继续教育（技能人员或专业技术人员职业资格）在取得相关证书的当年按3600元定额扣除 ；纳税人只能同时享受一个学历（学位）继续教育和一个职业资格继续教育，即同一年度取得多份职业资格证书不能重复扣除 ，2026年12月5日北京日报客户端（来源中央广播电视总台中国之声）的报道亦重申\"同一年度内只能享受一次职业资格类继续教育扣除\"及每月400元、48个月、3600元口径 。",
+   "n": 22,
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479530.html",
+   "pid": "s013-22",
+   "label": "partial",
+   "quote": "只能同时享受一个学历（学位）继续教育和一个职业资格继续教育",
+   "reason": "Page confirms the 3600 yuan deduction and single-deduction rule, but does not mention the 2026 Beijing Daily report."
+  },
+  {
+   "sid": "s013",
+   "sentence": "职业资格继续教育（技能人员或专业技术人员职业资格）在取得相关证书的当年按3600元定额扣除 ；纳税人只能同时享受一个学历（学位）继续教育和一个职业资格继续教育，即同一年度取得多份职业资格证书不能重复扣除 ，2026年12月5日北京日报客户端（来源中央广播电视总台中国之声）的报道亦重申\"同一年度内只能享受一次职业资格类继续教育扣除\"及每月400元、48个月、3600元口径 。",
+   "n": 23,
+   "url": "https://xinwen.bjd.com.cn/content/s6b13f211e4b0e42f8f03c337.html",
+   "pid": "s013-23",
+   "label": "supported",
+   "quote": "这两类扣除可以叠加享受，但同一年度内，只能享受一次职业资格类继续教育专项附加扣除",
+   "reason": "2026-12-05 Beijing Daily report (source: CNR) states 400 yuan, 48 months, 3600 yuan, and once-per-year limit."
+  },
+  {
+   "sid": "s014",
+   "sentence": "同一年度既接受学历继续教育又取得职业资格证书的，两项扣除可叠加，全年合计8400元 。",
+   "n": 24,
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479530.html",
+   "pid": "s014-24",
+   "label": "supported",
+   "quote": "全年学历扣除4800元＋证书扣除3600元，当年共可扣除8400元。",
+   "reason": "Page confirms both continuing education deductions can be stacked for 8400 yuan total."
+  },
+  {
+   "sid": "s015",
+   "sentence": "大病医疗的现行口径：一个纳税年度内与基本医保相关的医药费用，扣除医保报销后个人负担（指医保目录范围内的自付部分）累计超过15000元的部分，在办理年度汇算清缴时于80000元限额内据实扣除 。",
+   "n": 25,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s015-25",
+   "label": "supported",
+   "quote": "扣除医保报销后个人负担（指医保目录范围内的自付部分）累计超过15000元的部分，由纳税人在办理年度汇算清缴时，在80000元限额内据实扣除。",
+   "reason": "Article 11 matches the scope, 15,000 yuan threshold, and 80,000 yuan cap."
+  },
+  {
+   "sid": "s016",
+   "sentence": "归属规则：纳税人本人的医药费用支出可选择由本人或其配偶扣除，未成年子女的医药费用支出可选择由其父母一方扣除，且分别计算扣除额 。",
+   "n": 26,
+   "url": "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/201812/t20181223_3102091.htm",
+   "pid": "s016-26",
+   "label": "supported",
+   "quote": "纳税人发生的医药费用支出可以选择由本人或者其配偶扣除；未成年子女发生的医药费用支出可以选择由其父母一方扣除。纳税人及其配偶、未成年子女发生的医药费用支出，按本办法第十一条规定分别计算扣除额。",
+   "reason": "Article 12 verbatim states taxpayer medical expenses may be deducted by self or spouse, minor children's by one parent, calculated separately."
+  },
+  {
+   "sid": "s017",
+   "sentence": "两项均由《个人所得税专项附加扣除暂行办法》设立，该办法由国务院2018年12月13日成文、自2019年1月1日起施行 。",
+   "n": 27,
+   "url": "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/201812/t20181223_3102091.htm",
+   "pid": "s017-27",
+   "label": "supported",
+   "quote": "本办法自2019年1月1日起施行。",
+   "reason": "Page presents 《个人所得税专项附加扣除暂行办法》 establishing housing loan interest and rent deductions, dated 2018-12-13 by State Council, effective 2019-01-01."
+  },
+  {
+   "sid": "s018",
+   "sentence": "最近一次标准调整（国发〔2023〕13号）仅提高3岁以下婴幼儿照护、子女教育、赡养老人三项，继续教育和大病医疗不在其列 ；截至本次核查，国家税务总局法规库收录的该办法标注\"全文有效\"，其中第八条（400元/48个月/3600元）和第十一条（15000元/80000元）仍为2018年发布时的原文，即这两项标准自设立以来未见修订 。",
+   "n": 28,
+   "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm",
+   "pid": "s018-28",
+   "label": "partial",
+   "quote": "国务院决定，提高3岁以下婴幼儿照护等三项个人所得税专项附加扣除标准。",
+   "reason": "Page confirms 国发〔2023〕13号 only adjusts those three items, but does not cover the STA database status or 2018 text."
+  },
+  {
+   "sid": "s018",
+   "sentence": "最近一次标准调整（国发〔2023〕13号）仅提高3岁以下婴幼儿照护、子女教育、赡养老人三项，继续教育和大病医疗不在其列 ；截至本次核查，国家税务总局法规库收录的该办法标注\"全文有效\"，其中第八条（400元/48个月/3600元）和第十一条（15000元/80000元）仍为2018年发布时的原文，即这两项标准自设立以来未见修订 。",
+   "n": 29,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s018-29",
+   "label": "partial",
+   "quote": "有效性：全文有效",
+   "reason": "Page confirms 全文有效 and the 2018 text of Articles 8 and 11, but does not mention 国发〔2023〕13号."
+  },
+  {
+   "sid": "s019",
+   "sentence": "现行依据是《个人所得税专项附加扣除暂行办法》（国发〔2018〕41号，成文2018年12月13日，自2019年1月1日起施行）。",
+   "n": 30,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s019-30",
+   "label": "supported",
+   "quote": "国发〔2018〕41号；成文日期：2018-12-13；施行日期：2019年1月1日",
+   "reason": "Page confirms title, document number, issuance date, and effective date."
+  },
+  {
+   "sid": "s020",
+   "sentence": "首套住房贷款利息在实际发生贷款利息的年度按每月1000元定额扣除，扣除期限最长不超过240个月 ；适用范围为纳税人本人或配偶单独或共同使用商业银行或住房公积金个人住房贷款，为本人或其配偶购买中国境内住房发生的第一套住房贷款利息支出 ，且纳税人只能享受一次首套住房贷款的利息扣除 。",
+   "n": 31,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s020-31",
+   "label": "supported",
+   "quote": "按照每月1000元的标准定额扣除，扣除期限最长不超过240个月；纳税人只能享受一次首套住房贷款的利息扣除",
+   "reason": "Article 14 states the 1000 yuan/month rate, 240-month limit, scope, and once-only rule."
+  },
+  {
+   "sid": "s020",
+   "sentence": "首套住房贷款利息在实际发生贷款利息的年度按每月1000元定额扣除，扣除期限最长不超过240个月 ；适用范围为纳税人本人或配偶单独或共同使用商业银行或住房公积金个人住房贷款，为本人或其配偶购买中国境内住房发生的第一套住房贷款利息支出 ，且纳税人只能享受一次首套住房贷款的利息扣除 。",
+   "n": 32,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s020-32",
+   "label": "supported",
+   "quote": "按照每月1000元的标准定额扣除，扣除期限最长不超过240个月；纳税人只能享受一次首套住房贷款的利息扣除",
+   "reason": "Article 14 states the 1000 yuan/month rate, 240-month limit, scope, and once-only rule."
+  },
+  {
+   "sid": "s020",
+   "sentence": "首套住房贷款利息在实际发生贷款利息的年度按每月1000元定额扣除，扣除期限最长不超过240个月 ；适用范围为纳税人本人或配偶单独或共同使用商业银行或住房公积金个人住房贷款，为本人或其配偶购买中国境内住房发生的第一套住房贷款利息支出 ，且纳税人只能享受一次首套住房贷款的利息扣除 。",
+   "n": 33,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s020-33",
+   "label": "supported",
+   "quote": "按照每月1000元的标准定额扣除，扣除期限最长不超过240个月；纳税人只能享受一次首套住房贷款的利息扣除",
+   "reason": "Article 14 states the 1000 yuan/month rate, 240-month limit, scope, and once-only rule."
+  },
+  {
+   "sid": "s021",
+   "sentence": "住房租金按城市分档：第一档为直辖市、省会（首府）城市、计划单列市以及国务院确定的其他城市，每月1500元 ；第二、三档按市辖区户籍人口划分，超过100万的城市每月1100元，不超过100万的城市每月800元 。",
+   "n": 34,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s021-34",
+   "label": "supported",
+   "quote": "直辖市、省会（首府）城市、计划单列市以及国务院确定的其他城市，扣除标准为每月1500元；市辖区户籍人口超过100万的城市，扣除标准为每月1100元；不超过100万的城市，扣除标准为每月800元",
+   "reason": "Article 17 states all three city tiers and their 1500/1100/800 yuan monthly rates."
+  },
+  {
+   "sid": "s021",
+   "sentence": "住房租金按城市分档：第一档为直辖市、省会（首府）城市、计划单列市以及国务院确定的其他城市，每月1500元 ；第二、三档按市辖区户籍人口划分，超过100万的城市每月1100元，不超过100万的城市每月800元 。",
+   "n": 35,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s021-35",
+   "label": "supported",
+   "quote": "直辖市、省会（首府）城市、计划单列市以及国务院确定的其他城市，扣除标准为每月1500元；市辖区户籍人口超过100万的城市，扣除标准为每月1100元；不超过100万的城市，扣除标准为每月800元",
+   "reason": "Article 17 states all three city tiers and their 1500/1100/800 yuan monthly rates."
+  },
+  {
+   "sid": "s022",
+   "sentence": "两项互斥：纳税人及其配偶在一个纳税年度内不能同时分别享受住房贷款利息和住房租金专项附加扣除 。",
+   "n": 36,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s022-36",
+   "label": "supported",
+   "quote": "纳税人及其配偶在一个纳税年度内不能同时分别享受住房贷款利息和住房租金专项附加扣除。",
+   "reason": "Article 20 states this mutual exclusivity verbatim."
+  },
+  {
+   "sid": "s023",
+   "sentence": "这两项未被纳入最近一次调整：国发〔2023〕13号（成文2023年8月28日）仅调整3岁以下婴幼儿照护、子女教育、赡养老人三项 ，该调整自2023年1月1日起实施 。",
+   "n": 37,
+   "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm",
+   "pid": "s023-37",
+   "label": "supported",
+   "quote": "五、上述调整后的扣除标准自2023年1月1日起实施。国务院 2023年8月28日",
+   "reason": "Page confirms 国发〔2023〕13号, 2023-08-28 date, the three adjusted items, and 2023-01-01 effective date."
+  },
+  {
+   "sid": "s023",
+   "sentence": "这两项未被纳入最近一次调整：国发〔2023〕13号（成文2023年8月28日）仅调整3岁以下婴幼儿照护、子女教育、赡养老人三项 ，该调整自2023年1月1日起实施 。",
+   "n": 38,
+   "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm",
+   "pid": "s023-38",
+   "label": "supported",
+   "quote": "五、上述调整后的扣除标准自2023年1月1日起实施。国务院 2023年8月28日",
+   "reason": "Page confirms 国发〔2023〕13号, 2023-08-28 date, the three adjusted items, and 2023-01-01 effective date."
+  },
+  {
+   "sid": "s024",
+   "sentence": "截至2026年2月28日，上海市税务局热点问答仍确认首套住房贷款利息按每月1000元定额扣除、期限最长不超过240个月 ；2025年12月8日\"上海发布\"提醒2026年度专项附加扣除信息确认开始，所载标准均沿用现行办法 ；截至2026年12月14日，国家税务总局法规库仍将该办法（含住房两项条款）标注为\"全文有效\" 。",
+   "n": 39,
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479564.html",
+   "pid": "s024-39",
+   "label": "partial",
+   "quote": "发布时间：2026-02-28；扣除标准：1000元/月；最长不超过240个月",
+   "reason": "Page confirms the 2026-02-28 Shanghai Tax Bureau Q&A on housing loan interest, but not the other two clauses."
+  },
+  {
+   "sid": "s024",
+   "sentence": "截至2026年2月28日，上海市税务局热点问答仍确认首套住房贷款利息按每月1000元定额扣除、期限最长不超过240个月 ；2025年12月8日\"上海发布\"提醒2026年度专项附加扣除信息确认开始，所载标准均沿用现行办法 ；截至2026年12月14日，国家税务总局法规库仍将该办法（含住房两项条款）标注为\"全文有效\" 。",
+   "n": 40,
+   "url": "https://www.shanghai.gov.cn/xbhygq/20251208/7da42bb77eb14441b7430348922de9fa.html",
+   "pid": "s024-40",
+   "label": "partial",
+   "quote": "发布日期：2025-12-08；来源：上海发布；2026年度个人所得税专项附加扣除已开始",
+   "reason": "Page confirms the 2025-12-08 Shanghai Fabu reminder, but not the Shanghai Tax Bureau or STA database clauses."
+  },
+  {
+   "sid": "s024",
+   "sentence": "截至2026年2月28日，上海市税务局热点问答仍确认首套住房贷款利息按每月1000元定额扣除、期限最长不超过240个月 ；2025年12月8日\"上海发布\"提醒2026年度专项附加扣除信息确认开始，所载标准均沿用现行办法 ；截至2026年12月14日，国家税务总局法规库仍将该办法（含住房两项条款）标注为\"全文有效\" 。",
+   "n": 41,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "pid": "s024-41",
+   "label": "partial",
+   "quote": "有效性：全文有效",
+   "reason": "Page confirms the regulation is marked 全文有效, but does not mention the Shanghai Tax Bureau or Shanghai Fabu notices."
+  },
+  {
+   "sid": "s025",
+   "sentence": "现行标准：纳税人为独生子女的，按每月3000元的标准定额扣除 ；非独生子女由其与兄弟姐妹分摊每月3000元的扣除额度，每人分摊额度不能超过每月1500元 。",
+   "n": 42,
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479540.html",
+   "pid": "s025-42",
+   "label": "supported",
+   "quote": "与兄弟姐妹分摊每月3000元的扣除额度，每人分摊的额度不能超过每月1500元。",
+   "reason": "Page confirms 3000 yuan/month for only children and 3000 split with 1500 cap for non-only children."
+  },
+  {
+   "sid": "s025",
+   "sentence": "现行标准：纳税人为独生子女的，按每月3000元的标准定额扣除 ；非独生子女由其与兄弟姐妹分摊每月3000元的扣除额度，每人分摊额度不能超过每月1500元 。",
+   "n": 43,
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479540.html",
+   "pid": "s025-43",
+   "label": "supported",
+   "quote": "与兄弟姐妹分摊每月3000元的扣除额度，每人分摊的额度不能超过每月1500元。",
+   "reason": "Page confirms 3000 yuan/month for only children and 3000 split with 1500 cap for non-only children."
+  },
+  {
+   "sid": "s026",
+   "sentence": "额度可由赡养人均摊或约定分摊，也可由被赡养人指定分摊；约定或指定分摊须签订书面分摊协议，具体分摊方式和额度在一个纳税年度内不能变更 。",
+   "n": 44,
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479540.html",
+   "pid": "s026-44",
+   "label": "supported",
+   "quote": "约定或者指定分摊的须签订书面分摊协议，指定分摊优于约定分摊。具体分摊方式和额度在一个纳税年度内不能变更。",
+   "reason": "Page states equal/agreed/designated allocation, written agreement requirement, and no changes within a tax year."
+  },
+  {
+   "sid": "s027",
+   "sentence": "最近一次调整由国发〔2023〕13号作出：赡养老人扣除标准由每月2000元提高到3000元 ，自2023年1月1日起实施 。",
+   "n": 45,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "pid": "s027-45",
+   "label": "partial",
+   "quote": "国发〔2023〕13号 ... 三、赡养老人专项附加扣除标准，由每月2000元提高到3000元。 ... 五、上述调整后的扣除标准自2023年1月1日起实施。",
+   "reason": "Confirms Guofa [2023] 13 raised elderly-care deduction from 2000 to 3000 yuan/month effective 2023-01-01, but never states it is the latest adjustment."
+  },
+  {
+   "sid": "s027",
+   "sentence": "最近一次调整由国发〔2023〕13号作出：赡养老人扣除标准由每月2000元提高到3000元 ，自2023年1月1日起实施 。",
+   "n": 46,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "pid": "s027-46",
+   "label": "partial",
+   "quote": "国发〔2023〕13号 ... 三、赡养老人专项附加扣除标准，由每月2000元提高到3000元。 ... 五、上述调整后的扣除标准自2023年1月1日起实施。",
+   "reason": "Confirms Guofa [2023] 13 raised elderly-care deduction from 2000 to 3000 yuan/month effective 2023-01-01, but never states it is the latest adjustment."
+  },
+  {
+   "sid": "s028",
+   "sentence": "调整前（国发〔2018〕41号第二十二条）的标准为：独生子女按每月2000元定额扣除；非独生子女分摊每月2000元的扣除额度、每人分摊额度不超过每月1000元 。",
+   "n": 47,
+   "url": "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/201812/t20181223_3102091.htm",
+   "pid": "s028-47",
+   "label": "supported",
+   "quote": "（一）纳税人为独生子女的，按照每月2000元的标准定额扣除；（二）纳税人为非独生子女的，由其与兄弟姐妹分摊每月2000元的扣除额度，每人分摊的额度不能超过每月1000元。",
+   "reason": "国发〔2018〕41号 Article 22 verbatim specifies 2,000 yuan/month for only children and shared 2,000 yuan/month (max 1,000/person) for non-only children."
+  },
+  {
+   "sid": "s029",
+   "sentence": "对这七项专项附加扣除标准的最近一次调整是《国务院关于提高个人所得税有关专项附加扣除标准的通知》（国发〔2023〕13号）：3岁以下婴幼儿照护、子女教育两项由每月1000元提高到2000元，赡养老人由每月2000元提高到3000元，并规定这三项涉及的其他事项仍按《个人所得税专项附加扣除暂行办法》有关规定执行 。",
+   "n": 48,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "pid": "s029-48",
+   "label": "partial",
+   "quote": "一、3岁以下婴幼儿照护专项附加扣除标准，由每个婴幼儿每月1000元提高到2000元。二、子女教育专项附加扣除标准，由每个子女每月1000元提高到2000元。三、赡养老人专项附加扣除标准，由每月2000元提高到3000元。 ... 四、3岁以下婴幼儿照护、子女教育、赡养老人专项附加扣除涉及的其他事项，按照《个人所得税专项附加扣除暂行办法》有关规定执行。",
+   "reason": "Confirms the title, number, three raised standards, and Interim Measures clause, but never states it is the latest adjustment to seven deductions."
+  },
+  {
+   "sid": "s029",
+   "sentence": "对这七项专项附加扣除标准的最近一次调整是《国务院关于提高个人所得税有关专项附加扣除标准的通知》（国发〔2023〕13号）：3岁以下婴幼儿照护、子女教育两项由每月1000元提高到2000元，赡养老人由每月2000元提高到3000元，并规定这三项涉及的其他事项仍按《个人所得税专项附加扣除暂行办法》有关规定执行 。",
+   "n": 28,
+   "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm",
+   "pid": "s029-28",
+   "label": "supported",
+   "quote": "四、3岁以下婴幼儿照护、子女教育、赡养老人专项附加扣除涉及的其他事项，按照《个人所得税专项附加扣除暂行办法》有关规定执行。",
+   "reason": "Page states the title, document number, 1000→2000 and 2000→3000 raises, and Article 4."
+  },
+  {
+   "sid": "s030",
+   "sentence": "该文件成文日期为2023年8月28日 ，新华社于2023年8月31日报道国务院印发该通知 ；调整后的扣除标准自2023年1月1日起实施 。",
+   "n": 49,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "pid": "s030-49",
+   "label": "partial",
+   "quote": "成文日期：2023-08-28 ... 五、上述调整后的扣除标准自2023年1月1日起实施。",
+   "reason": "Confirms the 2023-08-28 document date and 2023-01-01 effective date, but does not mention Xinhua or its August 31, 2023 report."
+  },
+  {
+   "sid": "s030",
+   "sentence": "该文件成文日期为2023年8月28日 ，新华社于2023年8月31日报道国务院印发该通知 ；调整后的扣除标准自2023年1月1日起实施 。",
+   "n": 14,
+   "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm",
+   "pid": "s030-14",
+   "label": "partial",
+   "quote": "自2023年1月1日起实施",
+   "reason": "Confirms 2023-08-28 drafting date, 2023-08-31 gov.cn publication date, and 2023-01-01 effective date, but never mentions Xinhua reporting it."
+  },
+  {
+   "sid": "s030",
+   "sentence": "该文件成文日期为2023年8月28日 ，新华社于2023年8月31日报道国务院印发该通知 ；调整后的扣除标准自2023年1月1日起实施 。",
+   "n": 50,
+   "url": "http://www.news.cn/fortune/2023-08/31/c_1129838200.htm",
+   "pid": "s030-50",
+   "label": "partial",
+   "quote": "国务院印发《关于提高个人所得税有关专项附加扣除标准的通知》 ... 2023-08-31 17:11:26 ... 新华社北京8月31日电 ... 自2023年1月1日起",
+   "reason": "Confirms Xinhua's August 31, 2023 report on the notice and the 2023-01-01 effective date, but does not mention the 2023-08-28 document date."
+  },
+  {
+   "sid": "s030",
+   "sentence": "该文件成文日期为2023年8月28日 ，新华社于2023年8月31日报道国务院印发该通知 ；调整后的扣除标准自2023年1月1日起实施 。",
+   "n": 46,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "pid": "s030-46",
+   "label": "partial",
+   "quote": "成文日期：2023-08-28 ... 五、上述调整后的扣除标准自2023年1月1日起实施。",
+   "reason": "Confirms the 2023-08-28 document date and 2023-01-01 effective date, but does not mention Xinhua or its August 31, 2023 report."
+  },
+  {
+   "sid": "s030",
+   "sentence": "该文件成文日期为2023年8月28日 ，新华社于2023年8月31日报道国务院印发该通知 ；调整后的扣除标准自2023年1月1日起实施 。",
+   "n": 13,
+   "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm",
+   "pid": "s030-13",
+   "label": "partial",
+   "quote": "自2023年1月1日起实施",
+   "reason": "Confirms 2023-08-28 drafting date, 2023-08-31 gov.cn publication date, and 2023-01-01 effective date, but never mentions Xinhua reporting it."
+  },
+  {
+   "sid": "s030",
+   "sentence": "该文件成文日期为2023年8月28日 ，新华社于2023年8月31日报道国务院印发该通知 ；调整后的扣除标准自2023年1月1日起实施 。",
+   "n": 38,
+   "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm",
+   "pid": "s030-38",
+   "label": "partial",
+   "quote": "五、上述调整后的扣除标准自2023年1月1日起实施。国务院 2023年8月28日",
+   "reason": "Page confirms 2023-08-28 issuance date and 2023-01-01 effective date, but does not mention Xinhua reporting on 2023-08-31."
+  },
+  {
+   "sid": "s031",
+   "sentence": "继续教育、大病医疗、住房贷款利息、住房租金四项不在此次调整之列 。",
+   "n": 28,
+   "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm",
+   "pid": "s031-28",
+   "label": "supported",
+   "quote": "国务院决定，提高3岁以下婴幼儿照护等三项个人所得税专项附加扣除标准。",
+   "reason": "Notice only adjusts the three listed items, excluding the other four."
+  },
+  {
+   "sid": "s031",
+   "sentence": "继续教育、大病医疗、住房贷款利息、住房租金四项不在此次调整之列 。",
+   "n": 37,
+   "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm",
+   "pid": "s031-37",
+   "label": "supported",
+   "quote": "国务院决定，提高3岁以下婴幼儿照护等三项个人所得税专项附加扣除标准。",
+   "reason": "Notice only adjusts the three listed items, excluding the other four."
+  },
+  {
+   "sid": "s032",
+   "sentence": "截至2026年12月14日访问时，国家税务总局法规库将该通知标注为\"全文有效\" 。",
+   "n": 49,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "pid": "s032-49",
+   "label": "supported",
+   "quote": "国务院关于提高个人所得税有关专项附加扣除标准的通知 ... 全文有效",
+   "reason": "The State Taxation Administration regulation database page explicitly labels this notice as '全文有效' as accessed on 2026-12-14."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 686.4,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 9835,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9280,
+    "output_tokens": 3879,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 12,
+   "chunk": 0,
+   "n": 25,
+   "missing": 0
+  },
+  {
+   "wall_s": 149.9,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 8599,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9728,
+    "output_tokens": 2876,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 8,
+   "chunk": 1,
+   "n": 28,
+   "missing": 0
+  },
+  {
+   "wall_s": 148.6,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 3062,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7040,
+    "output_tokens": 1044,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 2,
+   "n": 7,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/201812/t20181223_3102091.htm": 200,
+  "http://www.news.cn/fortune/2023-08/31/c_1129838200.htm": 200,
+  "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209849/content.html": 200,
+  "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html": 200,
+  "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html": 200,
+  "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479530.html": 200,
+  "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479540.html": 200,
+  "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479564.html": 200,
+  "https://www.gov.cn/zhengce/202507/content_7034531.htm": 200,
+  "https://www.gov.cn/zhengce/202509/content_7038713.htm": 200,
+  "https://www.gov.cn/zhengce/202603/content_7061666.htm": 200,
+  "https://www.gov.cn/zhengce/zhengceku/2018-12/22/content_5351181.htm": 200,
+  "https://www.gov.cn/zhengce/zhengceku/2022-03/28/content_5682013.htm": 200,
+  "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm": 200,
+  "https://www.gov.cn/zhengce/zhengceku/202410/content_6983486.htm": 200,
+  "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202308/t20230831_3905100.htm": 200,
+  "https://www.shanghai.gov.cn/xbhygq/20251208/7da42bb77eb14441b7430348922de9fa.html": 200,
+  "https://xinwen.bjd.com.cn/content/s6b13f211e4b0e42f8f03c337.html": 200
+ },
+ "model": "glm-5.4"
+}

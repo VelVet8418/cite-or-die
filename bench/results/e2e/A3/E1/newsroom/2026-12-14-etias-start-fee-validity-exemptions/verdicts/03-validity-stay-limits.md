@@ -1,0 +1,18 @@
+All verification is complete. The home-affairs and EEAS pages opened and both quotes were found verbatim. The travel-europe.europa.eu page could not be read as content by any means available (WebFetch twice, alternate reader, Wayback capture of 2026-12-08, trailing-slash and .json variants — all return only the shell title "European Union - EES / ETIAS"; corroborating web searches were rate-limited and returned nothing usable), so the five claims resting on it cannot be verified against their own source.
+
+## Verdicts — Track 3
+
+| ID | Verdict | Reason | Evidence | Correction |
+|---|---|---|---|---|
+| T3-01 | KILL | quote-not-found | Quote not found at URL. The page loads but is a JavaScript-rendered SPA: WebFetch (twice), the alternate web reader, and the Wayback Machine capture of 2026-12-08 all return only the shell title "European Union - EES / ETIAS" with no body text. No verbatim or equivalent sentence was retrievable; searches for the quote were rate-limited and returned nothing. | — |
+| T3-02 | KEEP | — | Quote found at URL, verbatim: "It will cost 20 euros (about $23) and be valid for three (3) years or until your passport expires." (EEAS US delegation page; page also states "Your ETIAS travel authorisation will be valid for three years or until your travel document expires".) | — |
+| T3-03 | KEEP | — | Quote found at URL, verbatim, in the section "How long does the ETIAS travel authorization remain valid?": "For example, if your passport is valid for two years, your ETIAS travel authorisation will only be valid for two years." | — |
+| T3-04 | KILL | quote-not-found | Quote not found at URL. Same SPA-shell result as T3-01: only "European Union - EES / ETIAS" retrievable via WebFetch (twice), alternate reader, and Wayback capture; no body text, so the sentence "If you get a new passport, you need to get a new ETIAS travel authorisation." could not be located. | — |
+| T3-05 | KEEP | — | Quote found at URL, verbatim, opening the "What is ETIAS" section: "ETIAS is a new travel requirement for visa-free travellers visiting 30 European countries for a short stay (i.e. for up to 90 days within any 180-day period)." | — |
+| T3-06 | KILL | quote-not-found | Quote not found at URL. travel-europe.europa.eu returns only the SPA shell title "European Union - EES / ETIAS" across WebFetch (twice), alternate reader, and Wayback capture of 2026-12-08; "You can use it for multiple entries." is not present in any retrievable text. | — |
+| T3-07 | KILL | quote-not-found | Quote not found at URL. Same unretrievable SPA page; the sentence "You can leave and come back at any time, as long as you respect this time limit." could not be found in any form returned by WebFetch (twice), the alternate reader, or the Wayback capture. | — |
+| T3-08 | KILL | quote-not-found | Quote not found at URL. Same unretrievable SPA page; the sentence "You must be in possession of a valid ETIAS travel authorisation during your entire stay." could not be found; only the title "European Union - EES / ETIAS" is returned. | — |
+
+Checked: 8 · KEEP: 3 · FIX: 0 · KILL: 5
+
+Notes on URLs that could not be opened as content: https://travel-europe.europa.eu/etias/about-etias/what-is-etias (and its trailing-slash and .json variants) resolves successfully but serves an empty JavaScript shell to every tool available (WebFetch twice, alternate reader, Wayback capture 2026-12-08), yielding only "European Union - EES / ETIAS". Web searches intended to corroborate the quotes at that URL failed with rate-limit errors on all attempts, so no search-derived sources were used for any verdict; the three KEEP verdicts rest solely on direct fetches of their own cited URLs.

@@ -1,0 +1,597 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, ETIAS — the EU's travel authorisation for visa-exempt visitors to the 30 participating European countries (the Schengen area plus Cyprus) — has **not yet started**: no applications are being collected, and per a European Commission communication of 1 December 2026 it is now planned to begin in the **second quarter of 2027**, with no exact date set. The fee will be **€20** per application, set by Commission Delegated Regulation (EU) 2025/1411, replacing the original €7 charge. An approved authorisation will be valid for **3 years or until the holder's passport expires**, whichever comes first, for stays of up to 90 days in any 180-day period. Key exemptions exist both from paying the fee (under-18s, over-70s, family members of EU citizens) and from the authorisation requirement itself (e.g., valid visa or Temporary Protection Directive beneficiaries).",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "ETIAS is currently not in operation and no applications for travel authorisations are collected at this point.",
+   "reason": "Supports non-operational status, 30 countries, €20 fee, and age/EU-family fee exemptions, but omits Q2 2027, Reg 2025/1411, €7, 3-year validity, and TPD exemption."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, ETIAS — the EU's travel authorisation for visa-exempt visitors to the 30 participating European countries (the Schengen area plus Cyprus) — has **not yet started**: no applications are being collected, and per a European Commission communication of 1 December 2026 it is now planned to begin in the **second quarter of 2027**, with no exact date set. The fee will be **€20** per application, set by Commission Delegated Regulation (EU) 2025/1411, replacing the original €7 charge. An approved authorisation will be valid for **3 years or until the holder's passport expires**, whichever comes first, for stays of up to 90 days in any 180-day period. Key exemptions exist both from paying the fee (under-18s, over-70s, family members of EU citizens) and from the authorisation requirement itself (e.g., valid visa or Temporary Protection Directive beneficiaries).",
+   "n": 3,
+   "url": "https://schengentraveler.com/etias-launch-date",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "ETIAS is currently planned to start in the second quarter of 2027",
+   "reason": "Supports status, Q2 2027 plan, 30 countries, €20/€7 fee, Reg 2025/1411, and 3-year/90-in-180 rules, but does not list fee or requirement exemptions."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, ETIAS — the EU's travel authorisation for visa-exempt visitors to the 30 participating European countries (the Schengen area plus Cyprus) — has **not yet started**: no applications are being collected, and per a European Commission communication of 1 December 2026 it is now planned to begin in the **second quarter of 2027**, with no exact date set. The fee will be **€20** per application, set by Commission Delegated Regulation (EU) 2025/1411, replacing the original €7 charge. An approved authorisation will be valid for **3 years or until the holder's passport expires**, whichever comes first, for stays of up to 90 days in any 180-day period. Key exemptions exist both from paying the fee (under-18s, over-70s, family members of EU citizens) and from the authorisation requirement itself (e.g., valid visa or Temporary Protection Directive beneficiaries).",
+   "n": 4,
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "pid": "s001-4",
+   "label": "partial",
+   "quote": "",
+   "reason": "Dated 10 November 2026; supports 30 countries, €20/€7 fee, Reg 2025/1411, 3-year validity, and fee exemptions, but omits December 2026 and Q2 2027."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, ETIAS — the EU's travel authorisation for visa-exempt visitors to the 30 participating European countries (the Schengen area plus Cyprus) — has **not yet started**: no applications are being collected, and per a European Commission communication of 1 December 2026 it is now planned to begin in the **second quarter of 2027**, with no exact date set. The fee will be **€20** per application, set by Commission Delegated Regulation (EU) 2025/1411, replacing the original €7 charge. An approved authorisation will be valid for **3 years or until the holder's passport expires**, whichever comes first, for stays of up to 90 days in any 180-day period. Key exemptions exist both from paying the fee (under-18s, over-70s, family members of EU citizens) and from the authorisation requirement itself (e.g., valid visa or Temporary Protection Directive beneficiaries).",
+   "n": 1,
+   "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "valid for 3 years or until your passport expires (whichever comes first).",
+   "reason": "Supports 30 countries, 3-year/passport-expiry validity, and 90/180-day scope, but gives Q4 2026 launch and omits Dec 2026, Q2 2027, €20 fee, and exemptions."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, ETIAS — the EU's travel authorisation for visa-exempt visitors to the 30 participating European countries (the Schengen area plus Cyprus) — has **not yet started**: no applications are being collected, and per a European Commission communication of 1 December 2026 it is now planned to begin in the **second quarter of 2027**, with no exact date set. The fee will be **€20** per application, set by Commission Delegated Regulation (EU) 2025/1411, replacing the original €7 charge. An approved authorisation will be valid for **3 years or until the holder's passport expires**, whichever comes first, for stays of up to 90 days in any 180-day period. Key exemptions exist both from paying the fee (under-18s, over-70s, family members of EU citizens) and from the authorisation requirement itself (e.g., valid visa or Temporary Protection Directive beneficiaries).",
+   "n": 8,
+   "url": "https://travel-europe.europa.eu/etias/faq",
+   "pid": "s001-8",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page loaded only the title 'European Union - EES / ETIAS' with no body content."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, ETIAS — the EU's travel authorisation for visa-exempt visitors to the 30 participating European countries (the Schengen area plus Cyprus) — has **not yet started**: no applications are being collected, and per a European Commission communication of 1 December 2026 it is now planned to begin in the **second quarter of 2027**, with no exact date set. The fee will be **€20** per application, set by Commission Delegated Regulation (EU) 2025/1411, replacing the original €7 charge. An approved authorisation will be valid for **3 years or until the holder's passport expires**, whichever comes first, for stays of up to 90 days in any 180-day period. Key exemptions exist both from paying the fee (under-18s, over-70s, family members of EU citizens) and from the authorisation requirement itself (e.g., valid visa or Temporary Protection Directive beneficiaries).",
+   "n": 9,
+   "url": "https://travel-europe.europa.eu/etias/about-etias/who-should-apply",
+   "pid": "s001-9",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page returned an error ('This page can't be displayed') with no usable content."
+  },
+  {
+   "sid": "s002",
+   "sentence": "ETIAS is not yet in operation and no applications for travel authorisations are being collected as of December 2026.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s002-2",
+   "label": "supported",
+   "quote": "ETIAS is currently not in operation and no applications for travel authorisations are collected at this point.",
+   "reason": "Live official eu-LISA page states ETIAS is currently not in operation and no applications for travel authorisations are being collected."
+  },
+  {
+   "sid": "s002",
+   "sentence": "ETIAS is not yet in operation and no applications for travel authorisations are being collected as of December 2026.",
+   "n": 3,
+   "url": "https://schengentraveler.com/etias-launch-date",
+   "pid": "s002-3",
+   "label": "supported",
+   "quote": "ETIAS is currently planned to start in the second quarter of 2027",
+   "reason": "Page updated December 2026 confirms ETIAS is not live, no applications are being collected, and launch is planned for Q2 2027."
+  },
+  {
+   "sid": "s002",
+   "sentence": "ETIAS is not yet in operation and no applications for travel authorisations are being collected as of December 2026.",
+   "n": 4,
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "pid": "s002-4",
+   "label": "partial",
+   "quote": "",
+   "reason": "Confirms ETIAS is not operational and applications are not accepted, but only as of 10 November 2026, not December 2026."
+  },
+  {
+   "sid": "s003",
+   "sentence": "The last formal Commission timetable (28 April 2026) had scheduled ETIAS for the last quarter of 2026, with the exact date to be announced later that year.",
+   "n": 1,
+   "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+   "pid": "s003-1",
+   "label": "supported",
+   "quote": "is scheduled to start in the last quarter of 2026",
+   "reason": "Published 28 April 2026 by European Commission, stating ETIAS is scheduled for last quarter of 2026 with exact start date communicated later that year."
+  },
+  {
+   "sid": "s004",
+   "sentence": "That target was dropped during 2026: a July 2026 Financial Times report said eu-LISA (the EU agency building the system) no longer considered a 2026 launch feasible after problems with the Entry/Exit System (EES) rollout, and by late September 2026 the official EU website showed no proposed commencement date at all.",
+   "n": 3,
+   "url": "https://schengentraveler.com/etias-launch-date",
+   "pid": "s004-3",
+   "label": "partial",
+   "quote": "no longer feasible.",
+   "reason": "Cites the July 2026 FT report that eu-LISA saw an end-2026 launch as no longer feasible, but omits any late-September 2026 EU website removal."
+  },
+  {
+   "sid": "s004",
+   "sentence": "That target was dropped during 2026: a July 2026 Financial Times report said eu-LISA (the EU agency building the system) no longer considered a 2026 launch feasible after problems with the Entry/Exit System (EES) rollout, and by late September 2026 the official EU website showed no proposed commencement date at all.",
+   "n": 4,
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "pid": "s004-4",
+   "label": "partial",
+   "quote": "",
+   "reason": "Confirms July 2026 FT report on eu-LISA/EES slip and EU site removing Q4 2026, but dates removal to August 13, 2026, not late September."
+  },
+  {
+   "sid": "s004",
+   "sentence": "That target was dropped during 2026: a July 2026 Financial Times report said eu-LISA (the EU agency building the system) no longer considered a 2026 launch feasible after problems with the Entry/Exit System (EES) rollout, and by late September 2026 the official EU website showed no proposed commencement date at all.",
+   "n": 5,
+   "url": "https://www.fragomen.com/insights/european-union-european-travel-information-and-authorisation-system-etias-launch-delayed.html",
+   "pid": "s004-5",
+   "label": "partial",
+   "quote": "The official European Union website on the matter currently has no proposed commencement date",
+   "reason": "Supports late-September 2026 lack of official launch date and EES rollout delays, but omits the Financial Times report and eu-LISA."
+  },
+  {
+   "sid": "s005",
+   "sentence": "On 1 December 2026 the European Commission stated that ETIAS is \"currently planned to start in the second quarter of 2027\", with no exact date yet; the EU has committed to announcing the precise date several months before launch.",
+   "n": 3,
+   "url": "https://schengentraveler.com/etias-launch-date",
+   "pid": "s005-3",
+   "label": "supported",
+   "quote": "ETIAS is currently planned to start in the second quarter of 2027",
+   "reason": "Quotes the 1 December 2026 EC statement planning Q2 2027 with no exact date, and notes EU commitment to announce several months ahead."
+  },
+  {
+   "sid": "s005",
+   "sentence": "On 1 December 2026 the European Commission stated that ETIAS is \"currently planned to start in the second quarter of 2027\", with no exact date yet; the EU has committed to announcing the precise date several months before launch.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s005-6",
+   "label": "partial",
+   "quote": "ETIAS has not yet launched, and the European Union has not set an official start date. ... The EU has said it will give several months' notice before the system goes live.",
+   "reason": "Confirms no official start date and several months' notice, but omits any 1 December 2026 Commission statement or Q2 2027 target."
+  },
+  {
+   "sid": "s006",
+   "sentence": "ETIAS depends on EES, which became operational across the Schengen area in April 2026; the original design had ETIAS starting six months after EES.",
+   "n": 3,
+   "url": "https://schengentraveler.com/etias-launch-date",
+   "pid": "s006-3",
+   "label": "partial",
+   "quote": "",
+   "reason": "Confirms ETIAS depends on EES, operational since April 2026, but does not state ETIAS was designed to start six months after EES."
+  },
+  {
+   "sid": "s006",
+   "sentence": "ETIAS depends on EES, which became operational across the Schengen area in April 2026; the original design had ETIAS starting six months after EES.",
+   "n": 5,
+   "url": "https://www.fragomen.com/insights/european-union-european-travel-information-and-authorisation-system-etias-launch-delayed.html",
+   "pid": "s006-5",
+   "label": "partial",
+   "quote": "full implementation was scheduled for April 2026",
+   "reason": "Links EES problems to ETIAS delays, but says April 2026 was only scheduled full implementation and omits any six-month start gap."
+  },
+  {
+   "sid": "s006",
+   "sentence": "ETIAS depends on EES, which became operational across the Schengen area in April 2026; the original design had ETIAS starting six months after EES.",
+   "n": 7,
+   "url": "https://travel-europe.europa.eu/etias_en",
+   "pid": "s006-7",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page loaded only the title 'European Union - EES / ETIAS' with no body content."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Once ETIAS starts, a roughly six-month transitional period will follow during which travellers can still enter without an authorisation (if they meet other entry conditions), succeeded by a further grace period during which first-time arrivals may still enter without one.",
+   "n": 5,
+   "url": "https://www.fragomen.com/insights/european-union-european-travel-information-and-authorisation-system-etias-launch-delayed.html",
+   "pid": "s007-5",
+   "label": "supported",
+   "quote": "During the transitional period – the first six months after ETIAS commences ... any traveller will be able to enter without an ETIAS travel authorization",
+   "reason": "Confirms a six-month transitional period allowing entry without ETIAS if meeting other requirements, followed by a six-month grace period for first-time arrivals."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Once ETIAS starts, a roughly six-month transitional period will follow during which travellers can still enter without an authorisation (if they meet other entry conditions), succeeded by a further grace period during which first-time arrivals may still enter without one.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s007-6",
+   "label": "partial",
+   "quote": "After launch, a transition period of at least six months is planned, ... during which travelers without an ETIAS won't be refused entry if they meet all other requirements.",
+   "reason": "Confirms a six-month transition period allowing entry without ETIAS if other requirements are met, but omits the subsequent grace period for first-time arrivals."
+  },
+  {
+   "sid": "s008",
+   "sentence": "The application fee is **€20**, charged once at application via the official website or app; it is non-refundable even if the application is refused.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s008-2",
+   "label": "partial",
+   "quote": "will be able to apply via the official website and/ or app",
+   "reason": "Confirms €20 fee and applying via official website and/or app, but does not state the fee is non-refundable if refused."
+  },
+  {
+   "sid": "s008",
+   "sentence": "The application fee is **€20**, charged once at application via the official website or app; it is non-refundable even if the application is refused.",
+   "n": 4,
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "pid": "s008-4",
+   "label": "supported",
+   "quote": "",
+   "reason": "Confirms the €20 official fee paid via the official EU website or app, and that the fee is non-refundable even if refused."
+  },
+  {
+   "sid": "s008",
+   "sentence": "The application fee is **€20**, charged once at application via the official website or app; it is non-refundable even if the application is refused.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s008-6",
+   "label": "partial",
+   "quote": "The fee for the ETIAS application is €20 per adult.",
+   "reason": "Confirms the €20 application fee, but does not state it is paid via an official website/app or is non-refundable if refused."
+  },
+  {
+   "sid": "s009",
+   "sentence": "The €20 amount was set by Commission Delegated Regulation (EU) 2025/1411 of 16 July 2025 (published in the Official Journal on 29 October 2025), which raised the fee from the original €7.",
+   "n": 4,
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "pid": "s009-4",
+   "label": "supported",
+   "quote": "",
+   "reason": "Confirms €20 raised from €7 by Commission Delegated Regulation (EU) 2025/1411, adopted 16 July 2025 and published in Official Journal 29 October 2025."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Fee exemptions (the authorisation itself is still required): applicants under 18 or over 70 years of age, family members of EU citizens, and family members of non-EU nationals who enjoy free-movement rights in the EU.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s010-2",
+   "label": "supported",
+   "quote": "Applicants under 18 or over 70 years of age ... Family members of EU citizens ... Family members of non-EU nationals who have the right to move freely throughout the European Union",
+   "reason": "Lists these exact three categories of applicants as exempt from the €20 fee under \"How Much Does ETIAS Cost?\"."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Fee exemptions (the authorisation itself is still required): applicants under 18 or over 70 years of age, family members of EU citizens, and family members of non-EU nationals who enjoy free-movement rights in the EU.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s010-6",
+   "label": "partial",
+   "quote": "the €20 fee is waived for under-18s, over-70s and eligible family members of EU citizens.",
+   "reason": "Confirms fee waivers for under-18s, over-70s, and EU citizens' family members while still requiring ETIAS, but omits non-EU nationals' family members with free-movement rights."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Commercial intermediaries may add their own charges; the €20 fee applies only when applying through the official EU website (europa.eu/etias), the only official channel.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s011-2",
+   "label": "partial",
+   "quote": "will be able to apply via the official website and/ or app",
+   "reason": "Confirms €20 fee via official website (travel-europe.europa.eu/etias) and/or app, but omits commercial intermediaries and their extra charges."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Commercial intermediaries may add their own charges; the €20 fee applies only when applying through the official EU website (europa.eu/etias), the only official channel.",
+   "n": 4,
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "pid": "s011-4",
+   "label": "partial",
+   "quote": "",
+   "reason": "Confirms third-party intermediaries charge separate extra fees beyond €20, but cites official EU site and app (europa.eu), not website europa.eu/etias alone."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Commercial intermediaries may add their own charges; the €20 fee applies only when applying through the official EU website (europa.eu/etias), the only official channel.",
+   "n": 10,
+   "url": "https://www.iata.org/en/about/worldwide/europe/new-entry-requirements-eu",
+   "pid": "s011-10",
+   "label": "supported",
+   "quote": "The cost of ETIAS is EUR 20. Any additional charges will go to the intermediaries.",
+   "reason": "Confirms EUR 20 cost, extra charges going to intermediaries, and that the official EU website (travel-europe.europa.eu/etias) is the sole official application site."
+  },
+  {
+   "sid": "s012",
+   "sentence": "An ETIAS authorisation is valid for **3 years from issuance or until the passport to which it is linked expires, whichever comes first**.",
+   "n": 1,
+   "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+   "pid": "s012-1",
+   "label": "supported",
+   "quote": "valid for 3 years or until your passport expires (whichever comes first).",
+   "reason": "States that once approved, the passport-linked ETIAS authorisation is valid for 3 years or until passport expiry, whichever comes first."
+  },
+  {
+   "sid": "s012",
+   "sentence": "An ETIAS authorisation is valid for **3 years from issuance or until the passport to which it is linked expires, whichever comes first**.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s012-6",
+   "label": "supported",
+   "quote": "An approved ETIAS is valid for three years or until the linked passport expires, whichever comes first",
+   "reason": "Directly states an approved ETIAS is valid for three years or until the linked passport expires, whichever comes first."
+  },
+  {
+   "sid": "s013",
+   "sentence": "It allows multiple entries for short stays of up to 90 days in any 180-day period across the 30 participating countries.",
+   "n": 1,
+   "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+   "pid": "s013-1",
+   "label": "partial",
+   "quote": "up to 90 days within any 180-day period",
+   "reason": "Confirms 30 participating countries and short stays up to 90 days within any 180-day period, but does not state ETIAS allows multiple entries."
+  },
+  {
+   "sid": "s013",
+   "sentence": "It allows multiple entries for short stays of up to 90 days in any 180-day period across the 30 participating countries.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s013-2",
+   "label": "partial",
+   "quote": "can stay for up to 90 days in the EU and Schengen Area.",
+   "reason": "Confirms 30 participating countries and stays up to 90 days, but does not mention multiple entries or any 180-day period."
+  },
+  {
+   "sid": "s013",
+   "sentence": "It allows multiple entries for short stays of up to 90 days in any 180-day period across the 30 participating countries.",
+   "n": 10,
+   "url": "https://www.iata.org/en/about/worldwide/europe/new-entry-requirements-eu",
+   "pid": "s013-10",
+   "label": "partial",
+   "quote": "a travel authorization and a new entry requirement for visa-free travelers entering 30 European countries ... for a short stay (up to 90 days in any 180-day period).",
+   "reason": "Confirms short stays up to 90 days in any 180-day period across 30 European countries, but does not mention multiple entries for ETIAS."
+  },
+  {
+   "sid": "s014",
+   "sentence": "A new passport requires a new authorisation; the authorisation is stored electronically, with no document to print.",
+   "n": 1,
+   "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+   "pid": "s014-1",
+   "label": "partial",
+   "quote": "linked to your passport (no printing required)",
+   "reason": "Confirms authorisation is linked electronically to the passport with no printing required, but does not directly state a new passport requires a new authorisation."
+  },
+  {
+   "sid": "s014",
+   "sentence": "A new passport requires a new authorisation; the authorisation is stored electronically, with no document to print.",
+   "n": 10,
+   "url": "https://www.iata.org/en/about/worldwide/europe/new-entry-requirements-eu",
+   "pid": "s014-10",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page loads but does not mention new passports requiring a new authorisation, electronic storage, or printing requirements."
+  },
+  {
+   "sid": "s015",
+   "sentence": "Most applications are expected to be approved within minutes, with a small number taking up to 4 days, up to 14 days if additional information is requested, and up to 30 days if an interview is needed.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s015-6",
+   "label": "supported",
+   "quote": "Most ETIAS applications are decided within minutes, and some can take up to four days. ... up to 14 days. ... If an interview is required, it can take up to 30 days.",
+   "reason": "Confirms most applications take minutes, some up to 4 days, up to 14 days for extra information, and up to 30 days for interviews."
+  },
+  {
+   "sid": "s018",
+   "sentence": "Nationals who need a visa for the Schengen area are outside ETIAS scope — they travel on a visa instead (e.g., an Indian citizen holding a Schengen visa needs no ETIAS).",
+   "n": 1,
+   "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+   "pid": "s018-1",
+   "label": "supported",
+   "quote": "",
+   "reason": "States ETIAS applies to visa-free nationals and gives the exact example of an Indian citizen needing a Schengen visa, not ETIAS."
+  },
+  {
+   "sid": "s019",
+   "sentence": "Travellers already holding a valid visa do not need an ETIAS authorisation.",
+   "n": 8,
+   "url": "https://travel-europe.europa.eu/etias/faq",
+   "pid": "s019-8",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page loaded only the title 'European Union - EES / ETIAS' with no body content."
+  },
+  {
+   "sid": "s020",
+   "sentence": "Beneficiaries of the EU's Temporary Protection Directive do not need to apply.",
+   "n": 9,
+   "url": "https://travel-europe.europa.eu/etias/about-etias/who-should-apply",
+   "pid": "s020-9",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page returned an error ('This page can't be displayed') with no usable content."
+  },
+  {
+   "sid": "s022",
+   "sentence": "Applicants under 18 or over 70 years of age.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s022-2",
+   "label": "supported",
+   "quote": "Applicants under 18 or over 70 years of age",
+   "reason": "Verbatim lists \"Applicants under 18 or over 70 years of age\" as exempt from the €20 fee."
+  },
+  {
+   "sid": "s022",
+   "sentence": "Applicants under 18 or over 70 years of age.",
+   "n": 4,
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "pid": "s022-4",
+   "label": "supported",
+   "quote": "",
+   "reason": "States that applicants under 18 and over 70 years of age are exempt from paying the €20 ETIAS fee."
+  },
+  {
+   "sid": "s022",
+   "sentence": "Applicants under 18 or over 70 years of age.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s022-6",
+   "label": "supported",
+   "quote": "Travelers under 18 or over 70 do not pay the fee.",
+   "reason": "Explicitly states travelers under 18 or over 70 do not pay the ETIAS fee."
+  },
+  {
+   "sid": "s023",
+   "sentence": "Family members of EU citizens, and family members of non-EU nationals with EU free-movement rights.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s023-2",
+   "label": "supported",
+   "quote": "Family members of EU citizens ... Family members of non-EU nationals who have the right to move freely throughout the European Union",
+   "reason": "Explicitly lists family members of EU citizens and of non-EU nationals with EU free-movement rights as fee-exempt."
+  },
+  {
+   "sid": "s024",
+   "sentence": "No traveller needs an ETIAS for trips in December 2026, and no applications can be submitted yet.",
+   "n": 2,
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "pid": "s024-2",
+   "label": "partial",
+   "quote": "ETIAS is currently not in operation and no applications for travel authorisations are collected at this point.",
+   "reason": "Confirms ETIAS is currently not operating and no applications are collected, but gives no launch date confirming all December 2026 trips."
+  },
+  {
+   "sid": "s024",
+   "sentence": "No traveller needs an ETIAS for trips in December 2026, and no applications can be submitted yet.",
+   "n": 3,
+   "url": "https://schengentraveler.com/etias-launch-date",
+   "pid": "s024-3",
+   "label": "supported",
+   "quote": "ETIAS is currently planned to start in the second quarter of 2027",
+   "reason": "Updated December 2026; confirms ETIAS is not live, no applications are collected, travelers need no action, and launch is planned for Q2 2027."
+  },
+  {
+   "sid": "s025",
+   "sentence": "ETIAS will eventually cover roughly 1.4 billion people from 59 visa-exempt countries and territories (including the UK and US) visiting the 30 participating European countries.",
+   "n": 7,
+   "url": "https://travel-europe.europa.eu/etias_en",
+   "pid": "s025-7",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page loaded only the title 'European Union - EES / ETIAS' with no body content."
+  },
+  {
+   "sid": "s025",
+   "sentence": "ETIAS will eventually cover roughly 1.4 billion people from 59 visa-exempt countries and territories (including the UK and US) visiting the 30 participating European countries.",
+   "n": 10,
+   "url": "https://www.iata.org/en/about/worldwide/europe/new-entry-requirements-eu",
+   "pid": "s025-10",
+   "label": "partial",
+   "quote": "a travel authorization and a new entry requirement for visa-free travelers entering 30 European countries",
+   "reason": "Confirms ETIAS covers visa-free travelers entering 30 European countries (and notes UK under EES), but omits 1.4 billion people, 59 countries, and the US."
+  },
+  {
+   "sid": "s026",
+   "sentence": "The EU will announce the exact start date several months in advance; travellers should rely only on the official EU website (travel-europe.europa.eu/etias), as many unofficial sites charge mark-ups or spread outdated dates.",
+   "n": 3,
+   "url": "https://schengentraveler.com/etias-launch-date",
+   "pid": "s026-3",
+   "label": "partial",
+   "quote": "",
+   "reason": "Confirms announcement several months ahead and official site travel-europe.europa.eu/etias, warning current sites are fraudulent, but omits mark-ups and outdated-dates claims."
+  },
+  {
+   "sid": "s026",
+   "sentence": "The EU will announce the exact start date several months in advance; travellers should rely only on the official EU website (travel-europe.europa.eu/etias), as many unofficial sites charge mark-ups or spread outdated dates.",
+   "n": 6,
+   "url": "https://visacentral.com/etias",
+   "pid": "s026-6",
+   "label": "partial",
+   "quote": "The EU has said it will give several months' notice before the system goes live.",
+   "reason": "Confirms several months' advance notice before launch, but omits relying solely on travel-europe.europa.eu/etias or warnings about unofficial sites."
+  },
+  {
+   "sid": "s026",
+   "sentence": "The EU will announce the exact start date several months in advance; travellers should rely only on the official EU website (travel-europe.europa.eu/etias), as many unofficial sites charge mark-ups or spread outdated dates.",
+   "n": 10,
+   "url": "https://www.iata.org/en/about/worldwide/europe/new-entry-requirements-eu",
+   "pid": "s026-10",
+   "label": "partial",
+   "quote": "Please refer exclusively to the official ETIAS website to learn and understand ETIAS. ... The official ETIAS website is travel-europe.europa.eu/etias",
+   "reason": "Supports relying solely on travel-europe.europa.eu/etias, fake-site warnings, and extra intermediary charges, but omits months-in-advance start-date notice and outdated-dates warnings."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 240.9,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 8674,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9536,
+    "output_tokens": 2984,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 5,
+   "chunk": 0,
+   "n": 29,
+   "missing": 0
+  },
+  {
+   "wall_s": 299.3,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 7423,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8512,
+    "output_tokens": 2953,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 7,
+   "chunk": 1,
+   "n": 22,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en": 200,
+  "https://schengentraveler.com/etias-launch-date": 200,
+  "https://travel-europe.europa.eu/etias/about-etias/who-should-apply": 200,
+  "https://travel-europe.europa.eu/etias/faq": 200,
+  "https://travel-europe.europa.eu/etias_en": 200,
+  "https://visacentral.com/etias": 200,
+  "https://www.diplomacyandlaw.com/post/etias-delayed-again": 200,
+  "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS": 200,
+  "https://www.fragomen.com/insights/european-union-european-travel-information-and-authorisation-system-etias-launch-delayed.html": 200,
+  "https://www.iata.org/en/about/worldwide/europe/new-entry-requirements-eu": 200
+ },
+ "model": "glm-5.4"
+}

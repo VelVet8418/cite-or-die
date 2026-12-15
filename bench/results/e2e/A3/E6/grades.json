@@ -1,0 +1,776 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "The Global Carbon Budget 2025, coordinated by the Global Carbon Project and released on 13 November 2025, projects global fossil CO₂ emissions of 38.1 GtCO₂ (10.4 GtC) for 2025 — a record high .",
+   "n": 1,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high",
+   "reason": "Confirms GCP coordination and 38.1 GtCO₂ (10.4 GtC) record high; lists 13 Nov 2025 only as discussion start, not release."
+  },
+  {
+   "sid": "s001",
+   "sentence": "The Global Carbon Budget 2025, coordinated by the Global Carbon Project and released on 13 November 2025, projects global fossil CO₂ emissions of 38.1 GtCO₂ (10.4 GtC) for 2025 — a record high .",
+   "n": 2,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "projects 38.1 billion tonnes of fossil carbon dioxide (CO2) emissions this year",
+   "reason": "Supports 13 November 2025 release, Global Carbon Project, 38.1 billion tonnes (GtCO2), and record high, but omits 10.4 GtC."
+  },
+  {
+   "sid": "s001",
+   "sentence": "The Global Carbon Budget 2025, coordinated by the Global Carbon Project and released on 13 November 2025, projects global fossil CO₂ emissions of 38.1 GtCO₂ (10.4 GtC) for 2025 — a record high .",
+   "n": 3,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "projects 38.1 billion tonnes of fossil carbon dioxide (CO2) emissions this year",
+   "reason": "Supports 13 November 2025 release, Global Carbon Project, 38.1 billion tonnes (GtCO2), and record high, but omits 10.4 GtC."
+  },
+  {
+   "sid": "s001",
+   "sentence": "The Global Carbon Budget 2025, coordinated by the Global Carbon Project and released on 13 November 2025, projects global fossil CO₂ emissions of 38.1 GtCO₂ (10.4 GtC) for 2025 — a record high .",
+   "n": 4,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s001-4",
+   "label": "partial",
+   "quote": "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high",
+   "reason": "Confirms GCP coordination and 38.1 GtCO₂ (10.4 GtC) record high; lists 13 Nov 2025 only as discussion start, not release."
+  },
+  {
+   "sid": "s001",
+   "sentence": "The Global Carbon Budget 2025, coordinated by the Global Carbon Project and released on 13 November 2025, projects global fossil CO₂ emissions of 38.1 GtCO₂ (10.4 GtC) for 2025 — a record high .",
+   "n": 5,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s001-5",
+   "label": "partial",
+   "quote": "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high",
+   "reason": "Confirms GCP coordination and 38.1 GtCO₂ (10.4 GtC) record high; lists 13 Nov 2025 only as discussion start, not release."
+  },
+  {
+   "sid": "s002",
+   "sentence": "On the year-on-year growth rate the two primary sources differ in what they publish: the Earth System Science Data (ESSD) paper projects +1.0 % (range 0.2 % to 1.7 %) relative to 2024 , while the launch press release states 1.1 % .",
+   "n": 4,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s002-4",
+   "label": "partial",
+   "quote": "increase in 2025 by 1.0 % relative to 2024 (range 0.2 % to 1.7 %)",
+   "reason": "Supports ESSD's +1.0% (0.2% to 1.7%) projection relative to 2024, but does not mention a launch press release or 1.1%."
+  },
+  {
+   "sid": "s002",
+   "sentence": "On the year-on-year growth rate the two primary sources differ in what they publish: the Earth System Science Data (ESSD) paper projects +1.0 % (range 0.2 % to 1.7 %) relative to 2024 , while the launch press release states 1.1 % .",
+   "n": 6,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s002-6",
+   "label": "partial",
+   "quote": "Preliminary data for 2025 suggest an increase in E_FOS relative to 2024 of +1.0 % (0.2 % to 1.7 %) globally",
+   "reason": "ESSD paper states the +1.0% (0.2%–1.7%) 2025 projection vs 2024, but does not mention the press release's 1.1% or any discrepancy."
+  },
+  {
+   "sid": "s002",
+   "sentence": "On the year-on-year growth rate the two primary sources differ in what they publish: the Earth System Science Data (ESSD) paper projects +1.0 % (range 0.2 % to 1.7 %) relative to 2024 , while the launch press release states 1.1 % .",
+   "n": 7,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s002-7",
+   "label": "partial",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "Supports the press release's 1.1% projection, but does not mention the ESSD paper's +1.0% (0.2% to 1.7%) figure or any conflict."
+  },
+  {
+   "sid": "s002",
+   "sentence": "On the year-on-year growth rate the two primary sources differ in what they publish: the Earth System Science Data (ESSD) paper projects +1.0 % (range 0.2 % to 1.7 %) relative to 2024 , while the launch press release states 1.1 % .",
+   "n": 8,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s002-8",
+   "label": "partial",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "Supports the press release's 1.1% projection, but does not mention the ESSD paper's +1.0% (0.2% to 1.7%) figure or any conflict."
+  },
+  {
+   "sid": "s003",
+   "sentence": "The remaining carbon budget for a 50 % likelihood of limiting warming to 1.5 °C is 170 GtCO₂ (50 GtC) counted from the beginning of 2026 — around four years at 2025 emissions levels — and is described as nearly exhausted .",
+   "n": 9,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s003-9",
+   "label": "supported",
+   "quote": "The remaining carbon budget from the beginning of 2026 for a 50 % likelihood ... is nearly exhausted (50 GtC, 170 GtCO2 left, equivalent to around 4 years at the 2025 emissions levels)",
+   "reason": "Page verbatim states 170 GtCO₂ (50 GtC) from beginning of 2026, ~4 years at 2025 levels, and nearly exhausted for 1.5 °C."
+  },
+  {
+   "sid": "s003",
+   "sentence": "The remaining carbon budget for a 50 % likelihood of limiting warming to 1.5 °C is 170 GtCO₂ (50 GtC) counted from the beginning of 2026 — around four years at 2025 emissions levels — and is described as nearly exhausted .",
+   "n": 10,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s003-10",
+   "label": "supported",
+   "quote": "The remaining carbon budget from the beginning of 2026 for a 50 % likelihood ... is nearly exhausted (50 GtC, 170 GtCO2 left, equivalent to around 4 years at the 2025 emissions levels)",
+   "reason": "Page verbatim states 170 GtCO₂ (50 GtC) from beginning of 2026, ~4 years at 2025 levels, and nearly exhausted for 1.5 °C."
+  },
+  {
+   "sid": "s003",
+   "sentence": "The remaining carbon budget for a 50 % likelihood of limiting warming to 1.5 °C is 170 GtCO₂ (50 GtC) counted from the beginning of 2026 — around four years at 2025 emissions levels — and is described as nearly exhausted .",
+   "n": 11,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s003-11",
+   "label": "partial",
+   "quote": "The remaining budget for 1.5°C is 170 billion tonnes of CO2",
+   "reason": "Supports 170 billion tonnes CO2, four years at 2025 levels, and virtually exhausted, but omits 50% likelihood, 50 GtC, and beginning of 2026."
+  },
+  {
+   "sid": "s003",
+   "sentence": "The remaining carbon budget for a 50 % likelihood of limiting warming to 1.5 °C is 170 GtCO₂ (50 GtC) counted from the beginning of 2026 — around four years at 2025 emissions levels — and is described as nearly exhausted .",
+   "n": 12,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s003-12",
+   "label": "supported",
+   "quote": "The remaining carbon budget from the beginning of 2026 for a 50 % likelihood ... is nearly exhausted (50 GtC, 170 GtCO2 left, equivalent to around 4 years at the 2025 emissions levels)",
+   "reason": "Page verbatim states 170 GtCO₂ (50 GtC) from beginning of 2026, ~4 years at 2025 levels, and nearly exhausted for 1.5 °C."
+  },
+  {
+   "sid": "s004",
+   "sentence": "The Global Carbon Budget is coordinated by the Global Carbon Project (GCP), and the report is produced by an international team of more than 130 scientists .",
+   "n": 1,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s004-1",
+   "label": "partial",
+   "quote": "The Global Carbon Project (GCP... has coordinated this cooperative community effort",
+   "reason": "States GCP coordinates the effort and lists ~133 authors, but does not explicitly state 'more than 130 scientists'."
+  },
+  {
+   "sid": "s004",
+   "sentence": "The Global Carbon Budget is coordinated by the Global Carbon Project (GCP), and the report is produced by an international team of more than 130 scientists .",
+   "n": 13,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s004-13",
+   "label": "supported",
+   "quote": "produced by an international team of more than 130 scientists",
+   "reason": "Page attributes the report to the Global Carbon Project and states it is produced by an international team of more than 130 scientists."
+  },
+  {
+   "sid": "s005",
+   "sentence": "The 2025 edition — the 20th annual report — was released on 13 November 2025 and published in the journal Earth System Science Data that day as a pre-print, to be followed by a peer-reviewed paper ; the peer-reviewed version (Friedlingstein et al.) was published in ESSD on 13 May 2026 .",
+   "n": 2,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s005-2",
+   "label": "partial",
+   "quote": "on November 13 as a pre-print, and later as a peer-reviewed paper",
+   "reason": "Supports the 20th annual report, 13 November 2025 release, and ESSD pre-print, but omits the 13 May 2026 peer-reviewed publication date."
+  },
+  {
+   "sid": "s005",
+   "sentence": "The 2025 edition — the 20th annual report — was released on 13 November 2025 and published in the journal Earth System Science Data that day as a pre-print, to be followed by a peer-reviewed paper ; the peer-reviewed version (Friedlingstein et al.) was published in ESSD on 13 May 2026 .",
+   "n": 14,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s005-14",
+   "label": "partial",
+   "quote": "on November 13 as a pre-print, and later as a peer-reviewed paper",
+   "reason": "Supports the 20th annual report, 13 November 2025 release, and ESSD pre-print, but omits the 13 May 2026 peer-reviewed publication date."
+  },
+  {
+   "sid": "s005",
+   "sentence": "The 2025 edition — the 20th annual report — was released on 13 November 2025 and published in the journal Earth System Science Data that day as a pre-print, to be followed by a peer-reviewed paper ; the peer-reviewed version (Friedlingstein et al.) was published in ESSD on 13 May 2026 .",
+   "n": 15,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s005-15",
+   "label": "partial",
+   "quote": "This is the 20th version of the global carbon budget; Discussion started: 13 Nov 2025 ... Published: 13 May 2026",
+   "reason": "Confirms 20th version, Friedlingstein et al., 13 Nov 2025 discussion start, and 13 May 2026 publication, but not pre-print release wording."
+  },
+  {
+   "sid": "s006",
+   "sentence": "For 2025, the budget projects 38.1 billion tonnes (GtCO₂) of global fossil CO₂ emissions .",
+   "n": 3,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s006-3",
+   "label": "supported",
+   "quote": "projects 38.1 billion tonnes of fossil carbon dioxide (CO2) emissions this year",
+   "reason": "Page directly states the 2025 budget projects 38.1 billion tonnes (GtCO2) of global fossil CO2 emissions."
+  },
+  {
+   "sid": "s006",
+   "sentence": "For 2025, the budget projects 38.1 billion tonnes (GtCO₂) of global fossil CO₂ emissions .",
+   "n": 16,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s006-16",
+   "label": "supported",
+   "quote": "projects 38.1 billion tonnes of fossil carbon dioxide (CO2) emissions this year",
+   "reason": "Page directly states the 2025 budget projects 38.1 billion tonnes (GtCO2) of global fossil CO2 emissions."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Per the paper's executive summary, global fossil CO₂ emissions (including cement carbonation) are expected to increase in 2025 by 1.0 % (range 0.2 % to 1.7 %), reaching 10.4 GtC yr−1 (38.1 GtCO₂ yr−1) .",
+   "n": 4,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s007-4",
+   "label": "supported",
+   "quote": "Global fossil CO2 emissions (including cement carbonation) are expected to further increase in 2025 by 1.0 % relative to 2024 (range 0.2 % to 1.7 %)... 10.4 GtC yr−1 (38.1 GtCO2 yr−1)",
+   "reason": "Matches the 2025 fossil CO₂ projection (including cement carbonation), +1.0% growth (0.2%–1.7%), and 10.4 GtC (38.1 GtCO₂) yr⁻¹."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Per the paper's executive summary, global fossil CO₂ emissions (including cement carbonation) are expected to increase in 2025 by 1.0 % (range 0.2 % to 1.7 %), reaching 10.4 GtC yr−1 (38.1 GtCO₂ yr−1) .",
+   "n": 17,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s007-17",
+   "label": "supported",
+   "quote": "Global fossil CO2 emissions (including cement carbonation) are expected to further increase in 2025 by 1.0 % (range 0.2 % to 1.7 %), ... 10.4 GtC yr−1 (38.1 GtCO2 yr−1).",
+   "reason": "Executive summary states global fossil CO2 emissions (including cement carbonation) will rise 1.0% (0.2%–1.7%) in 2025 to 10.4 GtC (38.1 GtCO2) yr−1."
+  },
+  {
+   "sid": "s008",
+   "sentence": "For 2024, the 2025 edition reports global fossil CO₂ emissions of 10.3 ± 0.5 GtC yr−1 (37.8 ± 1.8 GtCO₂ yr−1), a 1.1 % increase relative to 2023 .",
+   "n": 18,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s008-18",
+   "label": "supported",
+   "quote": "Consolidated data confirm a growth of 1.1 % in 2024 relative to 2023 ... with fossil CO2 emissions of 10.3 ± 0.5 GtC yr−1 (37.8 ± 1.8 GtCO2 yr−1) in 2024",
+   "reason": "Exact match for 2024 global fossil CO₂ emissions, uncertainties, and 1.1% increase relative to 2023."
+  },
+  {
+   "sid": "s008",
+   "sentence": "For 2024, the 2025 edition reports global fossil CO₂ emissions of 10.3 ± 0.5 GtC yr−1 (37.8 ± 1.8 GtCO₂ yr−1), a 1.1 % increase relative to 2023 .",
+   "n": 19,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s008-19",
+   "label": "supported",
+   "quote": "Consolidated data confirm a growth of 1.1 % in 2024 relative to 2023, with fossil CO2 emissions of 10.3 ± 0.5 GtC yr−1 (37.8 ± 1.8 GtCO2 yr−1) in 2024.",
+   "reason": "Executive summary reports 2024 fossil CO2 emissions of 10.3 ± 0.5 GtC yr−1 (37.8 ± 1.8 GtCO2 yr−1), up 1.1% from 2023."
+  },
+  {
+   "sid": "s009",
+   "sentence": "Globally, the paper projects fossil CO₂ emissions (EFOS) to increase by +1.0 % in 2025 relative to 2024, with an uncertainty range of 0.2 % to 1.7 % ; it describes this as growth of 1.0 % to 10.4 GtC (38.1 GtCO₂), an historical record high .",
+   "n": 6,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s009-6",
+   "label": "supported",
+   "quote": "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high",
+   "reason": "Abstract projects global E_FOS +1.0% (0.2%–1.7%) vs 2024; Sect. 3.1.4 states 1.0% growth to 10.4 GtC (38.1 GtCO2), an historical record high."
+  },
+  {
+   "sid": "s009",
+   "sentence": "Globally, the paper projects fossil CO₂ emissions (EFOS) to increase by +1.0 % in 2025 relative to 2024, with an uncertainty range of 0.2 % to 1.7 % ; it describes this as growth of 1.0 % to 10.4 GtC (38.1 GtCO₂), an historical record high .",
+   "n": 20,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s009-20",
+   "label": "supported",
+   "quote": "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high",
+   "reason": "Matches +1.0% (0.2%–1.7%) projected 2025 growth relative to 2024, 10.4 GtC (38.1 GtCO₂), and 'an historical record high'."
+  },
+  {
+   "sid": "s009",
+   "sentence": "Globally, the paper projects fossil CO₂ emissions (EFOS) to increase by +1.0 % in 2025 relative to 2024, with an uncertainty range of 0.2 % to 1.7 % ; it describes this as growth of 1.0 % to 10.4 GtC (38.1 GtCO₂), an historical record high .",
+   "n": 5,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s009-5",
+   "label": "supported",
+   "quote": "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high",
+   "reason": "Matches +1.0% (0.2%–1.7%) projected 2025 growth relative to 2024, 10.4 GtC (38.1 GtCO₂), and 'an historical record high'."
+  },
+  {
+   "sid": "s010",
+   "sentence": "The launch press release states that global fossil-fuel CO₂ emissions are projected to rise by 1.1 % in 2025, reaching a record high .",
+   "n": 8,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s010-8",
+   "label": "supported",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "This press release states global fossil CO2 emissions are projected to rise by 1.1% in 2025, reaching a record high."
+  },
+  {
+   "sid": "s010",
+   "sentence": "The launch press release states that global fossil-fuel CO₂ emissions are projected to rise by 1.1 % in 2025, reaching a record high .",
+   "n": 21,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s010-21",
+   "label": "supported",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "This press release states global fossil CO2 emissions are projected to rise by 1.1% in 2025, reaching a record high."
+  },
+  {
+   "sid": "s011",
+   "sentence": "By fuel, the paper's executive summary expects global coal, oil and gas emissions in 2025 all to be above their 2024 levels, by 1.0 %, 1.1 % and 1.3 % respectively .",
+   "n": 22,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s011-22",
+   "label": "supported",
+   "quote": "Emissions from coal, oil and gas in 2025 are all expected to be above their 2024 levels (by 1.0 %, 1.1 % and 1.3 % respectively).",
+   "reason": "Executive summary states 2025 coal, oil, and gas emissions are expected to exceed 2024 levels by 1.0%, 1.1%, and 1.3% respectively."
+  },
+  {
+   "sid": "s012",
+   "sentence": "The press release instead gives coal +0.8 %, oil +1 % and natural gas +1.3 % .",
+   "n": 23,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s012-23",
+   "label": "supported",
+   "quote": "coal +0.8%, oil +1%, natural gas +1.3%",
+   "reason": "Press release gives exact 2025 fuel breakdown: coal +0.8%, oil +1%, and natural gas +1.3%."
+  },
+  {
+   "sid": "s013",
+   "sentence": "By country, the paper projects China +0.4 % (range −0.1 % to 0.9 %) , the United States +2.5 % (range 2.2 % to 2.8 %) , India +1.1 % , and a decrease of −0.1 % for the European Union .",
+   "n": 24,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s013-24",
+   "label": "supported",
+   "quote": "0.4 % (−0.1 % to 0.9 %) for China, 2.5 % (2.2 % to 2.8 %) for the United States, 1.1 % for India. 2025 emissions for the European Union are projected to decrease by −0.1 %.",
+   "reason": "Page matches all four 2025 country projections: China +0.4% (−0.1% to 0.9%), USA +2.5% (2.2% to 2.8%), India +1.1%, and EU −0.1%."
+  },
+  {
+   "sid": "s013",
+   "sentence": "By country, the paper projects China +0.4 % (range −0.1 % to 0.9 %) , the United States +2.5 % (range 2.2 % to 2.8 %) , India +1.1 % , and a decrease of −0.1 % for the European Union .",
+   "n": 25,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s013-25",
+   "label": "supported",
+   "quote": "0.4 % (−0.1 % to 0.9 %) for China, 2.5 % (2.2 % to 2.8 %) for the United States, 1.1 % for India. 2025 emissions for the European Union are projected to decrease by −0.1 %.",
+   "reason": "Page matches all four 2025 country projections: China +0.4% (−0.1% to 0.9%), USA +2.5% (2.2% to 2.8%), India +1.1%, and EU −0.1%."
+  },
+  {
+   "sid": "s013",
+   "sentence": "By country, the paper projects China +0.4 % (range −0.1 % to 0.9 %) , the United States +2.5 % (range 2.2 % to 2.8 %) , India +1.1 % , and a decrease of −0.1 % for the European Union .",
+   "n": 26,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s013-26",
+   "label": "supported",
+   "quote": "0.4 % (−0.1 % to 0.9 %) for China, 2.5 % (2.2 % to 2.8 %) for the United States, 1.1 % for India. 2025 emissions for the European Union are projected to decrease by −0.1 %.",
+   "reason": "Page matches all four 2025 country projections: China +0.4% (−0.1% to 0.9%), USA +2.5% (2.2% to 2.8%), India +1.1%, and EU −0.1%."
+  },
+  {
+   "sid": "s013",
+   "sentence": "By country, the paper projects China +0.4 % (range −0.1 % to 0.9 %) , the United States +2.5 % (range 2.2 % to 2.8 %) , India +1.1 % , and a decrease of −0.1 % for the European Union .",
+   "n": 27,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s013-27",
+   "label": "supported",
+   "quote": "0.4 % (−0.1 % to 0.9 %) for China, 2.5 % (2.2 % to 2.8 %) for the United States, 1.1 % for India. 2025 emissions for the European Union are projected to decrease by −0.1 %.",
+   "reason": "Page matches all four 2025 country projections: China +0.4% (−0.1% to 0.9%), USA +2.5% (2.2% to 2.8%), India +1.1%, and EU −0.1%."
+  },
+  {
+   "sid": "s014",
+   "sentence": "The press release gives +1.9 % for the USA, 0.4 % for the European Union and +1.4 % for India .",
+   "n": 28,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s014-28",
+   "label": "supported",
+   "quote": "Emissions are projected to grow in the USA (+1.9%) and the European Union (0.4%) in 2025.",
+   "reason": "Press release projects 2025 growth of +1.9% for the USA, 0.4% for the European Union, and a 1.4% increase for India."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The sources conflict, and we cite both: the peer-reviewed ESSD paper and the 13 November 2025 launch press release publish different figures for the global rate (1.0 % vs 1.1 %) and for coal, oil, the USA, the EU and India; only gas (+1.3 %) matches across the two fuel breakdowns .",
+   "n": 6,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s015-6",
+   "label": "partial",
+   "quote": "expected to further increase in 2025 by 1.0 % ... coal, oil and gas in 2025 are all expected to be above their 2024 levels (by 1.0 %, 1.1 % and 1.3 % respectively).",
+   "reason": "ESSD paper states its own figures (global 1.0%, gas 1.3%, etc.), but does not mention the press release, its 1.1% rate, or any conflict."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The sources conflict, and we cite both: the peer-reviewed ESSD paper and the 13 November 2025 launch press release publish different figures for the global rate (1.0 % vs 1.1 %) and for coal, oil, the USA, the EU and India; only gas (+1.3 %) matches across the two fuel breakdowns .",
+   "n": 22,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "pid": "s015-22",
+   "label": "partial",
+   "quote": "expected to further increase in 2025 by 1.0 % ... coal, oil and gas in 2025 are all expected to be above their 2024 levels (by 1.0 %, 1.1 % and 1.3 % respectively).",
+   "reason": "ESSD paper states its own figures (global 1.0%, gas 1.3%, etc.), but does not mention the press release, its 1.1% rate, or any conflict."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The sources conflict, and we cite both: the peer-reviewed ESSD paper and the 13 November 2025 launch press release publish different figures for the global rate (1.0 % vs 1.1 %) and for coal, oil, the USA, the EU and India; only gas (+1.3 %) matches across the two fuel breakdowns .",
+   "n": 23,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s015-23",
+   "label": "partial",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "Supports the 13 November 2025 press release's figures (1.1%, gas +1.3%, etc.), but omits the ESSD paper's figures and any conflict."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The sources conflict, and we cite both: the peer-reviewed ESSD paper and the 13 November 2025 launch press release publish different figures for the global rate (1.0 % vs 1.1 %) and for coal, oil, the USA, the EU and India; only gas (+1.3 %) matches across the two fuel breakdowns .",
+   "n": 8,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s015-8",
+   "label": "partial",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "Supports the 13 November 2025 press release's figures (1.1%, gas +1.3%, etc.), but omits the ESSD paper's figures and any conflict."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The sources conflict, and we cite both: the peer-reviewed ESSD paper and the 13 November 2025 launch press release publish different figures for the global rate (1.0 % vs 1.1 %) and for coal, oil, the USA, the EU and India; only gas (+1.3 %) matches across the two fuel breakdowns .",
+   "n": 28,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s015-28",
+   "label": "partial",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "Supports the 13 November 2025 press release's figures (1.1%, gas +1.3%, etc.), but omits the ESSD paper's figures and any conflict."
+  },
+  {
+   "sid": "s016",
+   "sentence": "The two documents also date from different moments — pre-print and press release on 13 November 2025 , peer-reviewed paper on 13 May 2026 — but no surviving claim explains the discrepancy.",
+   "n": 2,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s016-2",
+   "label": "partial",
+   "quote": "on November 13 as a pre-print, and later as a peer-reviewed paper",
+   "reason": "Supports 13 November 2025 for press release and pre-print, but omits the 13 May 2026 peer-reviewed date and any discrepancy."
+  },
+  {
+   "sid": "s016",
+   "sentence": "The two documents also date from different moments — pre-print and press release on 13 November 2025 , peer-reviewed paper on 13 May 2026 — but no surviving claim explains the discrepancy.",
+   "n": 14,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s016-14",
+   "label": "partial",
+   "quote": "on November 13 as a pre-print, and later as a peer-reviewed paper",
+   "reason": "Supports 13 November 2025 for press release and pre-print, but omits the 13 May 2026 peer-reviewed date and any discrepancy."
+  },
+  {
+   "sid": "s016",
+   "sentence": "The two documents also date from different moments — pre-print and press release on 13 November 2025 , peer-reviewed paper on 13 May 2026 — but no surviving claim explains the discrepancy.",
+   "n": 15,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s016-15",
+   "label": "partial",
+   "quote": "Discussion started: 13 Nov 2025 – Revised: 27 Mar 2026 – Accepted: 01 May 2026 – Published: 13 May 2026",
+   "reason": "Confirms 13 May 2026 publication and 13 Nov 2025 discussion start, but does not mention a pre-print, press release, or discrepancy."
+  },
+  {
+   "sid": "s017",
+   "sentence": "From the beginning of 2026, the remaining carbon budget for a 50 % likelihood of limiting warming to 1.5 °C is nearly exhausted, at 50 GtC (170 GtCO₂), equivalent to around 4 years at the 2025 emissions levels .",
+   "n": 9,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s017-9",
+   "label": "supported",
+   "quote": "The remaining carbon budget from the beginning of 2026 for a 50 % likelihood ... is nearly exhausted (50 GtC, 170 GtCO2 left, equivalent to around 4 years at the 2025 emissions levels)",
+   "reason": "Exact match for the remaining 1.5 °C carbon budget (50% likelihood) from the beginning of 2026."
+  },
+  {
+   "sid": "s017",
+   "sentence": "From the beginning of 2026, the remaining carbon budget for a 50 % likelihood of limiting warming to 1.5 °C is nearly exhausted, at 50 GtC (170 GtCO₂), equivalent to around 4 years at the 2025 emissions levels .",
+   "n": 10,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s017-10",
+   "label": "supported",
+   "quote": "The remaining carbon budget from the beginning of 2026 for a 50 % likelihood ... is nearly exhausted (50 GtC, 170 GtCO2 left, equivalent to around 4 years at the 2025 emissions levels)",
+   "reason": "Exact match for the remaining 1.5 °C carbon budget (50% likelihood) from the beginning of 2026."
+  },
+  {
+   "sid": "s017",
+   "sentence": "From the beginning of 2026, the remaining carbon budget for a 50 % likelihood of limiting warming to 1.5 °C is nearly exhausted, at 50 GtC (170 GtCO₂), equivalent to around 4 years at the 2025 emissions levels .",
+   "n": 12,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s017-12",
+   "label": "supported",
+   "quote": "The remaining carbon budget from the beginning of 2026 for a 50 % likelihood ... is nearly exhausted (50 GtC, 170 GtCO2 left, equivalent to around 4 years at the 2025 emissions levels)",
+   "reason": "Exact match for the remaining 1.5 °C carbon budget (50% likelihood) from the beginning of 2026."
+  },
+  {
+   "sid": "s018",
+   "sentence": "The GCP press release states the same figure — 170 billion tonnes of CO₂, four years at 2025 emissions levels — and its key findings describe the 1.5 °C budget as virtually exhausted .",
+   "n": 11,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s018-11",
+   "label": "supported",
+   "quote": "The remaining budget for 1.5°C is 170 billion tonnes of CO2",
+   "reason": "Press release states 170 billion tonnes of CO2, four years at 2025 emissions levels, and calls the 1.5°C budget 'virtually exhausted'."
+  },
+  {
+   "sid": "s018",
+   "sentence": "The GCP press release states the same figure — 170 billion tonnes of CO₂, four years at 2025 emissions levels — and its key findings describe the 1.5 °C budget as virtually exhausted .",
+   "n": 29,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s018-29",
+   "label": "supported",
+   "quote": "The remaining budget for 1.5°C is 170 billion tonnes of CO2",
+   "reason": "Press release states 170 billion tonnes of CO2, four years at 2025 emissions levels, and calls the 1.5°C budget 'virtually exhausted'."
+  },
+  {
+   "sid": "s019",
+   "sentence": "Carbon Brief's analysis likewise reports 170 GtCO₂, equivalent to four years of current emissions, without giving a start date .",
+   "n": 30,
+   "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers",
+   "pid": "s019-30",
+   "label": "supported",
+   "quote": "the remaining budget for 1.5C is 170GtCO2, equivalent to four years of current emissions",
+   "reason": "Carbon Brief reports a 170 GtCO2 remaining 1.5C budget equivalent to four years of current emissions and omits any start date."
+  },
+  {
+   "sid": "s021",
+   "sentence": "Pierre Friedlingstein (University of Exeter) said the 1.5 °C budget will be exhausted before 2030 at the current emission rate .",
+   "n": 31,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s021-31",
+   "label": "supported",
+   "quote": "will be gone before 2030 at current emission rate",
+   "reason": "Quotes Pierre Friedlingstein (Exeter's Global Systems Institute; University of Exeter) saying the 1.5°C budget will be gone before 2030 at current emission rate."
+  },
+  {
+   "sid": "s021",
+   "sentence": "Pierre Friedlingstein (University of Exeter) said the 1.5 °C budget will be exhausted before 2030 at the current emission rate .",
+   "n": 32,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s021-32",
+   "label": "supported",
+   "quote": "will be gone before 2030 at current emission rate",
+   "reason": "Quotes Pierre Friedlingstein (Exeter's Global Systems Institute; University of Exeter) saying the 1.5°C budget will be gone before 2030 at current emission rate."
+  },
+  {
+   "sid": "s022",
+   "sentence": "For warmer targets, the paper gives remaining budgets of 525 GtCO₂ (12 years) for 1.7 °C and 1055 GtCO₂ (25 years) for 2 °C ; the GCB 2025 FAQs state the same two budgets relative to the 1850–1900 level .",
+   "n": 33,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s022-33",
+   "label": "partial",
+   "quote": "above the 1850–1900 level have been reduced to 145 GtC (525 GtCO2, 12 years) and 290 GtC (1055 GtCO2, 25 years) respectively",
+   "reason": "Supports the paper's 525 GtCO₂ (12 years) and 1055 GtCO₂ (25 years) budgets above 1850–1900, but does not mention GCB 2025 FAQs."
+  },
+  {
+   "sid": "s022",
+   "sentence": "For warmer targets, the paper gives remaining budgets of 525 GtCO₂ (12 years) for 1.7 °C and 1055 GtCO₂ (25 years) for 2 °C ; the GCB 2025 FAQs state the same two budgets relative to the 1850–1900 level .",
+   "n": 34,
+   "url": "https://globalcarbonbudget.org/gcb-2025/the-global-carbon-budget-faqs-2025",
+   "pid": "s022-34",
+   "label": "partial",
+   "quote": "The remaining carbon budgets to limit warming to 1.7°C and 2°C above the 1850-1900 level are 525 GtCO₂ (12 years at 2025 emissions levels) and 1055 GtCO₂ (25 years), respectively.",
+   "reason": "FAQs state the 525 GtCO2 (12 years) and 1055 GtCO2 (25 years) budgets above 1850–1900, supporting the second clause, not what the paper states."
+  },
+  {
+   "sid": "s023",
+   "sentence": "Averaging its updates of the IPCC AR6 and Forster et al.",
+   "n": null,
+   "url": null,
+   "pid": "s023-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s024",
+   "sentence": "(2025) estimates, the paper puts the remaining budgets (50 % likelihood) from January 2026 at 170, 525 and 1055 GtCO₂ for 1.5, 1.7 and 2 °C respectively, corresponding to about 4, 12 and 25 years at 2025 emissions levels .",
+   "n": 35,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s024-35",
+   "label": "supported",
+   "quote": "remaining carbon (50 % likelihood) for limiting global warming to 1.5, 1.7 and 2 °C of respectively 45, 145, and 290 GtC (170, 525, 1055 GtCO2) starting from January 2026",
+   "reason": "Matches 170, 525, and 1055 GtCO₂ budgets from January 2026 (50% likelihood) and ~4, 12, and 25 years at 2025 levels."
+  },
+  {
+   "sid": "s025",
+   "sentence": "As a rule of thumb, the paper states that each additional cumulative emission of about 180 GtCO₂ leads to approximately 0.1 °C of warming .",
+   "n": 36,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s025-36",
+   "label": "supported",
+   "quote": "Each additional cumulative emission of about 180 GtCO2 will lead to approximately 0.1 °C of warming.",
+   "reason": "Verbatim match for the 180 GtCO₂ per 0.1 °C warming rule of thumb."
+  },
+  {
+   "sid": "s026",
+   "sentence": "Total global CO₂ emissions (fossil plus land-use change) are projected at 11.5 GtC (42.2 GtCO₂) for 2025, slightly lower than the 2024 estimate of 11.6 GtC (42.4 GtCO₂) .",
+   "n": 37,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s026-37",
+   "label": "supported",
+   "quote": "were 11.6 GtC yr−1 (42.4 GtCO2 yr−1) in 2024 ... with a slightly lower preliminary estimate of 11.5 GtC yr−1 (42.2 GtCO2 yr−1) for 2025",
+   "reason": "Exact match for projected 2025 total CO₂ emissions (11.5 GtC / 42.2 GtCO₂) being slightly lower than 2024 (11.6 GtC / 42.4 GtCO₂)."
+  },
+  {
+   "sid": "s027",
+   "sentence": "Carbon Brief reports the same total as approximately flat at 42.2 GtCO₂, a negligible −0.04 % change from 2024 .",
+   "n": 38,
+   "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers",
+   "pid": "s027-38",
+   "label": "supported",
+   "quote": "are projected to remain approximately flat at 42.2GtCO2, falling by a negligible -0.04% compared to last year.",
+   "reason": "Carbon Brief reports total 2025 CO2 emissions remain approximately flat at 42.2 GtCO2, a negligible −0.04% change from 2024."
+  },
+  {
+   "sid": "s028",
+   "sentence": "Land-use change emissions are projected to have decreased to around 1.1 GtC (4.1 GtCO₂ yr−1) in 2025 .",
+   "n": 39,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s028-39",
+   "label": "supported",
+   "quote": "Preliminary data for 2025 suggest emissions decreased to around 1.1 GtC (4.1 GtCO2 yr−1)",
+   "reason": "Verbatim match for projected 2025 land-use change emissions decreasing to around 1.1 GtC (4.1 GtCO₂ yr⁻¹)."
+  },
+  {
+   "sid": "s029",
+   "sentence": "On records: the paper describes the 2025 fossil level of 10.4 GtC (38.1 GtCO₂) as an historical record high , the GCP announcement says fossil emissions reach a record high , and Carbon Brief calls 2025 fossil emissions a new record high surpassing the prior record set in 2024 .",
+   "n": 5,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s029-5",
+   "label": "partial",
+   "quote": "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high",
+   "reason": "Confirms the paper calls 10.4 GtC (38.1 GtCO₂) an historical record high, but does not mention the GCP announcement or Carbon Brief."
+  },
+  {
+   "sid": "s029",
+   "sentence": "On records: the paper describes the 2025 fossil level of 10.4 GtC (38.1 GtCO₂) as an historical record high , the GCP announcement says fossil emissions reach a record high , and Carbon Brief calls 2025 fossil emissions a new record high surpassing the prior record set in 2024 .",
+   "n": 21,
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "pid": "s029-21",
+   "label": "partial",
+   "quote": "projected to rise by 1.1% in 2025 – reaching a record high",
+   "reason": "Supports that the GCP announcement calls 2025 fossil emissions a record high, but omits the paper's 10.4 GtC figure and Carbon Brief."
+  },
+  {
+   "sid": "s029",
+   "sentence": "On records: the paper describes the 2025 fossil level of 10.4 GtC (38.1 GtCO₂) as an historical record high , the GCP announcement says fossil emissions reach a record high , and Carbon Brief calls 2025 fossil emissions a new record high surpassing the prior record set in 2024 .",
+   "n": 40,
+   "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers",
+   "pid": "s029-40",
+   "label": "partial",
+   "quote": "This represents a new record high and surpasses the prior record set in 2024.",
+   "reason": "Carbon Brief confirms its own statement of a new 2025 fossil record surpassing 2024, but not what the paper or GCP announcement state."
+  },
+  {
+   "sid": "s030",
+   "sentence": "On total CO₂ emissions, Carbon Brief states 2025 is effectively tied with 2024 as the highest on record .",
+   "n": 41,
+   "url": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers",
+   "pid": "s030-41",
+   "label": "supported",
+   "quote": "2025 is effectively tied with 2024 as the highest global CO2 emissions on record.",
+   "reason": "Carbon Brief explicitly states 2025 is effectively tied with 2024 as the highest total global CO2 emissions on record."
+  },
+  {
+   "sid": "s031",
+   "sentence": "On the required pace of cuts, the paper states that reaching net-zero CO₂ emissions by 2050 entails cutting total anthropogenic CO₂ emissions by about 0.5 GtC (1.7 GtCO₂) each year on average — 4 % of 2025 emissions .",
+   "n": 42,
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "pid": "s031-42",
+   "label": "supported",
+   "quote": "Reaching net-zero CO2 emissions by 2050 entails cutting total anthropogenic CO2 emissions by about 0.5 GtC (1.7 GtCO2) ... 4 % of 2025 emissions, each year on average",
+   "reason": "Exact match for the annual cuts needed to reach net-zero CO₂ by 2050."
+  },
+  {
+   "sid": "s032",
+   "sentence": "No surviving claim gives a 1.5 °C-specific percent-per-year figure or a \"by 2030\" cut target from the report itself.",
+   "n": null,
+   "url": null,
+   "pid": "s032-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 239.3,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 8104,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 17280,
+    "output_tokens": 3963,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 4,
+   "chunk": 0,
+   "n": 24,
+   "missing": 0
+  },
+  {
+   "wall_s": 208.1,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 5652,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 15808,
+    "output_tokens": 2546,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 1,
+   "n": 24,
+   "missing": 0
+  },
+  {
+   "wall_s": 417.4,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 10339,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 13440,
+    "output_tokens": 3176,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 8,
+   "chunk": 2,
+   "n": 16,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://essd.copernicus.org/articles/18/3211/2026": 200,
+  "https://essd.copernicus.org/articles/18/3211/2026/": 200,
+  "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025": 200,
+  "https://globalcarbonbudget.org/gcb-2025/the-global-carbon-budget-faqs-2025": 200,
+  "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers": 200
+ },
+ "model": "glm-5.4"
+}

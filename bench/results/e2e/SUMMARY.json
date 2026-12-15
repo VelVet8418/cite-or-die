@@ -1,0 +1,341 @@
+{
+ "arms": {
+  "A1": {
+   "n_sentences": 227,
+   "n_supported": 114,
+   "support_rate": 0.5022026431718062,
+   "support_rate_ci": [
+    0.3827751196172249,
+    0.6079295154185022
+   ],
+   "macro_rate_empty_as_zero": 0.4807049628038031,
+   "n_partial": 83,
+   "n_unsupported": 10,
+   "n_dead": 53,
+   "n_uncited": 10,
+   "n_ungraded_pairs": 0,
+   "n_empty": 0,
+   "per_question": {
+    "E1": {
+     "n_sentences": 23,
+     "n_supported": 14,
+     "rate": 0.6086956521739131
+    },
+    "E2": {
+     "n_sentences": 24,
+     "n_supported": 19,
+     "rate": 0.7916666666666666
+    },
+    "E3": {
+     "n_sentences": 29,
+     "n_supported": 18,
+     "rate": 0.6206896551724138
+    },
+    "E4": {
+     "n_sentences": 20,
+     "n_supported": 11,
+     "rate": 0.55
+    },
+    "E5": {
+     "n_sentences": 17,
+     "n_supported": 6,
+     "rate": 0.35294117647058826
+    },
+    "E6": {
+     "n_sentences": 10,
+     "n_supported": 8,
+     "rate": 0.8
+    },
+    "Z1": {
+     "n_sentences": 22,
+     "n_supported": 6,
+     "rate": 0.2727272727272727
+    },
+    "Z2": {
+     "n_sentences": 14,
+     "n_supported": 2,
+     "rate": 0.14285714285714285
+    },
+    "Z3": {
+     "n_sentences": 12,
+     "n_supported": 7,
+     "rate": 0.5833333333333334
+    },
+    "Z4": {
+     "n_sentences": 12,
+     "n_supported": 0,
+     "rate": 0.0
+    },
+    "Z5": {
+     "n_sentences": 21,
+     "n_supported": 11,
+     "rate": 0.5238095238095238
+    },
+    "Z6": {
+     "n_sentences": 23,
+     "n_supported": 12,
+     "rate": 0.5217391304347826
+    }
+   }
+  },
+  "A2": {
+   "n_sentences": 236,
+   "n_supported": 145,
+   "support_rate": 0.614406779661017,
+   "support_rate_ci": [
+    0.5060240963855421,
+    0.7244094488188977
+   ],
+   "macro_rate_empty_as_zero": 0.608168837335504,
+   "n_partial": 66,
+   "n_unsupported": 7,
+   "n_dead": 40,
+   "n_uncited": 14,
+   "n_ungraded_pairs": 0,
+   "n_empty": 0,
+   "per_question": {
+    "E1": {
+     "n_sentences": 24,
+     "n_supported": 20,
+     "rate": 0.8333333333333334
+    },
+    "E2": {
+     "n_sentences": 26,
+     "n_supported": 14,
+     "rate": 0.5384615384615384
+    },
+    "E3": {
+     "n_sentences": 27,
+     "n_supported": 13,
+     "rate": 0.48148148148148145
+    },
+    "E4": {
+     "n_sentences": 21,
+     "n_supported": 13,
+     "rate": 0.6190476190476191
+    },
+    "E5": {
+     "n_sentences": 14,
+     "n_supported": 4,
+     "rate": 0.2857142857142857
+    },
+    "E6": {
+     "n_sentences": 18,
+     "n_supported": 16,
+     "rate": 0.8888888888888888
+    },
+    "Z1": {
+     "n_sentences": 24,
+     "n_supported": 10,
+     "rate": 0.4166666666666667
+    },
+    "Z2": {
+     "n_sentences": 21,
+     "n_supported": 19,
+     "rate": 0.9047619047619048
+    },
+    "Z3": {
+     "n_sentences": 21,
+     "n_supported": 15,
+     "rate": 0.7142857142857143
+    },
+    "Z4": {
+     "n_sentences": 15,
+     "n_supported": 5,
+     "rate": 0.3333333333333333
+    },
+    "Z5": {
+     "n_sentences": 12,
+     "n_supported": 8,
+     "rate": 0.6666666666666666
+    },
+    "Z6": {
+     "n_sentences": 13,
+     "n_supported": 8,
+     "rate": 0.6153846153846154
+    }
+   }
+  },
+  "A3": {
+   "n_sentences": 478,
+   "n_supported": 247,
+   "support_rate": 0.5167364016736402,
+   "support_rate_ci": [
+    0.4155455904334828,
+    0.6238738738738738
+   ],
+   "macro_rate_empty_as_zero": 0.5362277135613545,
+   "n_partial": 103,
+   "n_unsupported": 8,
+   "n_dead": 118,
+   "n_uncited": 73,
+   "n_ungraded_pairs": 0,
+   "n_empty": 0,
+   "per_question": {
+    "E1": {
+     "n_sentences": 22,
+     "n_supported": 11,
+     "rate": 0.5
+    },
+    "E2": {
+     "n_sentences": 39,
+     "n_supported": 20,
+     "rate": 0.5128205128205128
+    },
+    "E3": {
+     "n_sentences": 59,
+     "n_supported": 33,
+     "rate": 0.559322033898305
+    },
+    "E4": {
+     "n_sentences": 40,
+     "n_supported": 31,
+     "rate": 0.775
+    },
+    "E5": {
+     "n_sentences": 39,
+     "n_supported": 25,
+     "rate": 0.6410256410256411
+    },
+    "E6": {
+     "n_sentences": 31,
+     "n_supported": 22,
+     "rate": 0.7096774193548387
+    },
+    "Z1": {
+     "n_sentences": 27,
+     "n_supported": 8,
+     "rate": 0.2962962962962963
+    },
+    "Z2": {
+     "n_sentences": 32,
+     "n_supported": 21,
+     "rate": 0.65625
+    },
+    "Z3": {
+     "n_sentences": 39,
+     "n_supported": 25,
+     "rate": 0.6410256410256411
+    },
+    "Z4": {
+     "n_sentences": 26,
+     "n_supported": 11,
+     "rate": 0.4230769230769231
+    },
+    "Z5": {
+     "n_sentences": 28,
+     "n_supported": 12,
+     "rate": 0.42857142857142855
+    },
+    "Z6": {
+     "n_sentences": 96,
+     "n_supported": 28,
+     "rate": 0.2916666666666667
+    }
+   }
+  }
+ },
+ "cost": {
+  "A1": {
+   "n_answers": 12,
+   "n_ok": 12,
+   "mean_wall_min": 9.0,
+   "mean_tokens_in": 344935,
+   "mean_tokens_out": 15754
+  },
+  "A2": {
+   "n_answers": 12,
+   "n_ok": 12,
+   "mean_wall_min": 13.6,
+   "mean_tokens_in": 543750,
+   "mean_tokens_out": 22018
+  },
+  "A3": {
+   "n_answers": 12,
+   "n_ok": 12,
+   "mean_wall_min": 39.1,
+   "mean_tokens_in": 199944,
+   "mean_tokens_out": 12599
+  }
+ },
+ "a3_ledgers": {
+  "E1": {
+   "claims": 44,
+   "keep": 39,
+   "fix": 0,
+   "kill": 5
+  },
+  "E2": {
+   "claims": 40,
+   "keep": 40,
+   "fix": 0,
+   "kill": 0
+  },
+  "E3": {
+   "claims": 62,
+   "keep": 59,
+   "fix": 3,
+   "kill": 0
+  },
+  "E4": {
+   "claims": 52,
+   "keep": 51,
+   "fix": 1,
+   "kill": 0
+  },
+  "E5": {
+   "claims": 45,
+   "keep": 43,
+   "fix": 2,
+   "kill": 0
+  },
+  "E6": {
+   "claims": 42,
+   "keep": 42,
+   "fix": 0,
+   "kill": 0
+  },
+  "Z1": {
+   "claims": 38,
+   "keep": 38,
+   "fix": 0,
+   "kill": 0
+  },
+  "Z2": {
+   "claims": 50,
+   "keep": 50,
+   "fix": 0,
+   "kill": 0
+  },
+  "Z3": {
+   "claims": 49,
+   "keep": 47,
+   "fix": 2,
+   "kill": 0
+  },
+  "Z4": {
+   "claims": 32,
+   "keep": 26,
+   "fix": 1,
+   "kill": 5
+  },
+  "Z5": {
+   "claims": 41,
+   "keep": 37,
+   "fix": 4,
+   "kill": 0
+  },
+  "Z6": {
+   "claims": 46,
+   "keep": 39,
+   "fix": 1,
+   "kill": 6
+  }
+ },
+ "audit": {
+  "n": 154,
+  "agreement": 0.8636363636363636,
+  "agreement_supported_vs_not": 0.922077922077922,
+  "auditor": "sonnet"
+ }
+}

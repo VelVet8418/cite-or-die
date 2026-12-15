@@ -1,0 +1,45 @@
+{
+ "arm": "A2",
+ "qid": "E2",
+ "question": "What are the 2026 US federal income-tax brackets and standard deduction for single filers, and the 2026 401(k) and IRA contribution limits?",
+ "model_cfg": "glm-5.3",
+ "status": "ok",
+ "exit": 0,
+ "wall_s": 312.9,
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "model_ok": true,
+ "fallback": false,
+ "api_retries": 6,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 70280,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 153536,
+  "output_tokens": 15397,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "cost_usd_reported": 2.131347,
+ "report_chars": 4533,
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "date": "2026-12-14 03:17",
+ "attempts": 1
+}

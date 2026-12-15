@@ -1,0 +1,247 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "截至 2026 年 12 月，中国空间站（\"天宫\"）已执行 **12 次**载人飞行任务（神舟十二号至神舟二十四号，其中神舟二十二号以无人状态发射、不单独计入载人任务统计），累计运送 36 人次、29 名航天员到访。",
+   "n": 4,
+   "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%AB%E7%A9%BA%E9%97%B4%E7%AB%99%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8",
+   "pid": "s001-4",
+   "label": "supported",
+   "quote": "截至2026年11月，共进行12次，运送36人次、29名航天员到访空间站。",
+   "reason": "Page reports 12 manned flights (SZ-12 to SZ-24, excluding unmanned SZ-22), 36 person-times, 29 astronauts; live SZ-24 timer reflects December 2026."
+  },
+  {
+   "sid": "s002",
+   "sentence": "目前在轨驻留 3 人：**神舟二十四号乘组的汤洪波（指令长）、武毅**，以及从神舟二十三号任务留轨、执行一年期在轨驻留试验的**朱杨柱**。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s002-1",
+   "label": "partial",
+   "quote": "乘组由汤洪波（指令长、航天驾驶员）、武毅（航天飞行工程师）和巴基斯坦航天员穆罕默德·齐尚·阿里（载荷专家）组成。朱杨柱将执行一年期在轨驻留试验。",
+   "reason": "Pre-launch Nov 25 article confirms crew roles and Zhu Yangzhu's 1-year stay plan, but cannot confirm they are currently in orbit."
+  },
+  {
+   "sid": "s002",
+   "sentence": "目前在轨驻留 3 人：**神舟二十四号乘组的汤洪波（指令长）、武毅**，以及从神舟二十三号任务留轨、执行一年期在轨驻留试验的**朱杨柱**。",
+   "n": 4,
+   "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%AB%E7%A9%BA%E9%97%B4%E7%AB%99%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8",
+   "pid": "s002-4",
+   "label": "partial",
+   "quote": "在轨：神舟二十四号乘组（汤洪波、武毅、朱杨柱）；首次将和前批次乘组成员一同长期驻留的任务。",
+   "reason": "Page lists Tang Hongbo, Wu Yi, and Zhu Yangzhu in orbit, with Zhu staying from SZ-23, but omits commander role and 1-year experiment."
+  },
+  {
+   "sid": "s003",
+   "sentence": "神舟二十四号 3 名航天员（含巴基斯坦航天员）已于 **2026 年 11 月 25 日 14 时 35 分**进驻空间站；随后巴基斯坦航天员齐尚·阿里随神舟二十三号于 11 月 30 日返回地面。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s003-1",
+   "label": "partial",
+   "quote": "神舟二十四号航天员乘组11月25日出征太空；巴基斯坦航天员完成短期任务后，将与张志远、黎家盈乘神舟二十三号返回。",
+   "reason": "Pre-launch Nov 25 article confirms the 3-person crew and planned SZ-23 return for Ali, but omits actual Nov 25 entry and Nov 30 return."
+  },
+  {
+   "sid": "s003",
+   "sentence": "神舟二十四号 3 名航天员（含巴基斯坦航天员）已于 **2026 年 11 月 25 日 14 时 35 分**进驻空间站；随后巴基斯坦航天员齐尚·阿里随神舟二十三号于 11 月 30 日返回地面。",
+   "n": 2,
+   "url": "https://news.ifeng.com/c/8yMgm7yuBCj",
+   "pid": "s003-2",
+   "label": "partial",
+   "quote": "25日14时35分，神舟二十三号乘组打开舱门迎接；巴基斯坦航天员完成短期联合飞行任务后将随神二十三飞船返回。",
+   "reason": "Nov 26 article confirms SZ-24's three astronauts entered at Nov 25 14:35 and Ali will return on SZ-23, but not the Nov 30 return."
+  },
+  {
+   "sid": "s003",
+   "sentence": "神舟二十四号 3 名航天员（含巴基斯坦航天员）已于 **2026 年 11 月 25 日 14 时 35 分**进驻空间站；随后巴基斯坦航天员齐尚·阿里随神舟二十三号于 11 月 30 日返回地面。",
+   "n": 3,
+   "url": "https://finance.people.com.cn/n1/2026/1130/c1004-40842528.html",
+   "pid": "s003-3",
+   "label": "partial",
+   "quote": "11月30日5时21分，神舟二十三号返回舱在东风着陆场成功着陆，航天员张志远、黎家盈、穆罕默德·齐尚·阿里状态良好。",
+   "reason": "Nov 30 article confirms Ali returned aboard SZ-23 on Nov 30, but does not mention SZ-24 astronauts entering the station on Nov 25."
+  },
+  {
+   "sid": "s004",
+   "sentence": "按阶段划分：空间站关键技术验证阶段 2 次（神舟十二、十三号）、建造阶段 2 次（神舟十四、十五号）、应用与发展阶段 8 次（神舟十六至二十一号、二十三号、二十四号）。",
+   "n": 4,
+   "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%AB%E7%A9%BA%E9%97%B4%E7%AB%99%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8",
+   "pid": "s004-4",
+   "label": "supported",
+   "quote": "关键技术验证阶段：神舟十二号、十三号；建造阶段：神舟十四号、十五号；应用与发展阶段：十六号至二十四号（神舟二十二号不单独计入）",
+   "reason": "Page's phase list and mission table match all three phases, counts (2, 2, 8), and mission numbers, excluding unmanned SZ-22."
+  },
+  {
+   "sid": "s005",
+   "sentence": "最新一次任务——神舟二十四号，官方定位为\"空间站应用与发展阶段的第八次载人飞行任务，也是载人航天工程第四十一次飞行任务\"。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s005-1",
+   "label": "supported",
+   "quote": "这是空间站应用与发展阶段第八次载人飞行，也是工程第四十一次飞行任务。",
+   "reason": "Article quotes CMSA official stating SZ-24 is the 8th manned flight in the application-and-development phase and 41st project flight."
+  },
+  {
+   "sid": "s006",
+   "sentence": "神舟二十二号飞船于 2025 年 11 月 25 日以无人状态执行应急发射任务，2026 年 5 月 29 日搭载神舟二十一号乘组返回，官方不将其单独计入载人任务统计，因此 12 次的计数不含该次飞行。",
+   "n": 4,
+   "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%AB%E7%A9%BA%E9%97%B4%E7%AB%99%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8",
+   "pid": "s006-4",
+   "label": "supported",
+   "quote": "以无人状态执行首次应急发射任务，返回时搭载神舟二十一号乘组。视为神舟二十一号任务的一部分，不单独计入‘载人航天任务统计’。",
+   "reason": "Page confirms SZ-22's Nov 25, 2025 unmanned emergency launch, May 29, 2026 return with SZ-21 crew, and exclusion from the 12-mission count."
+  },
+  {
+   "sid": "s007",
+   "sentence": "12 次任务累计运送 36 人次、29 名航天员到访空间站。",
+   "n": 4,
+   "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%AB%E7%A9%BA%E9%97%B4%E7%AB%99%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8",
+   "pid": "s007-4",
+   "label": "supported",
+   "quote": "截至2026年11月，共进行12次，运送36人次、29名航天员到访空间站。",
+   "reason": "Page verbatim states 12 manned missions carrying 36 person-times and 29 astronauts to the space station."
+  },
+  {
+   "sid": "s008",
+   "sentence": "神舟二十四号载人飞船于 2026 年 11 月 25 日 8 时 18 分发射升空，发射任务取得圆满成功；当日 11 时 56 分飞船采用 3.5 小时自主快速交会对接策略，对接于空间站天和核心舱前向端口。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s008-1",
+   "label": "partial",
+   "quote": "飞船瞄准北京时间11月25日08时18分发射；飞船入轨后优先采用3.5小时自主快速交会对接，对接天和核心舱前向端口。",
+   "reason": "Pre-launch article gives planned Nov 25 8:18 launch and 3.5-hour docking to Tianhe forward port, but not launch success or 11:56 docking."
+  },
+  {
+   "sid": "s008",
+   "sentence": "神舟二十四号载人飞船于 2026 年 11 月 25 日 8 时 18 分发射升空，发射任务取得圆满成功；当日 11 时 56 分飞船采用 3.5 小时自主快速交会对接策略，对接于空间站天和核心舱前向端口。",
+   "n": 2,
+   "url": "https://news.ifeng.com/c/8yMgm7yuBCj",
+   "pid": "s008-2",
+   "label": "partial",
+   "quote": "神舟二十四号载人飞船于11月25日发射成功；飞船于北京时间11月25日11时56分对接天和核心舱前向端口。",
+   "reason": "Article confirms Nov 25 launch success and 11:56 docking at Tianhe forward port, but omits the 8:18 launch time and 3.5-hour docking strategy."
+  },
+  {
+   "sid": "s009",
+   "sentence": "11 月 25 日 14 时 35 分，在轨执行任务的神舟二十三号乘组打开\"家门\"，神舟二十四号 3 名航天员顺利进驻，两乘组 6 人在轨轮换——这是中国航天史上第 9 次\"太空会师\"。",
+   "n": 2,
+   "url": "https://news.ifeng.com/c/8yMgm7yuBCj",
+   "pid": "s009-2",
+   "label": "supported",
+   "quote": "25日14时35分，神舟二十三号乘组打开舱门迎接，报道称这是中国航天史上第9次“太空会师”，随后6名航天员合影留念，并将在轨轮换。",
+   "reason": "Article confirms Nov 25 14:35 hatch opening by SZ-23, SZ-24's three astronauts entering, 6-person in-orbit handover, and China's 9th space rendezvous."
+  },
+  {
+   "sid": "s010",
+   "sentence": "发射乘组构成：**汤洪波**（指令长、航天驾驶员，曾执行神舟十二号、神舟十七号任务，累计在轨 279 天，成为首位三次到访\"天宫\"的航天员）、**武毅**（航天飞行工程师，2020 年入选的第三批航天员，首次执行飞行任务）、巴基斯坦航天员**穆罕默德·齐尚·阿里**（载荷专家）。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s010-1",
+   "label": "partial",
+   "quote": "乘组由汤洪波（指令长、航天驾驶员）、武毅（航天飞行工程师）和巴基斯坦航天员穆罕默德·齐尚·阿里（载荷专家）组成；汤洪波曾执行神舟十二号、十七号任务，累计279天在轨。",
+   "reason": "Article confirms all three astronauts' roles, backgrounds, and Tang's 279 days, but does not state Tang is first to visit Tiangong three times."
+  },
+  {
+   "sid": "s011",
+   "sentence": "阿里是\"天宫\"迎来的首位外籍航天员，此次任务为中国载人航天工程首次中外航天员联合飞行，中外航天员实现了首次\"太空握手\"；按计划开展 90 项科学实验和技术试验项目（含中巴合作的蓝藻空间培养实验）。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s011-1",
+   "label": "partial",
+   "quote": "中国空间站首次迎来外籍航天员；中国载人航天工程历史上首次中外航天员联合飞行；计划开展90项实验，将在轨实施光合微生物蓝藻实验。",
+   "reason": "Pre-launch article confirms first foreign astronaut, first Sino-foreign joint flight, and 90 experiments including cyanobacteria, but not the subsequent space handshake."
+  },
+  {
+   "sid": "s011",
+   "sentence": "阿里是\"天宫\"迎来的首位外籍航天员，此次任务为中国载人航天工程首次中外航天员联合飞行，中外航天员实现了首次\"太空握手\"；按计划开展 90 项科学实验和技术试验项目（含中巴合作的蓝藻空间培养实验）。",
+   "n": 2,
+   "url": "https://news.ifeng.com/c/8yMgm7yuBCj",
+   "pid": "s011-2",
+   "label": "supported",
+   "quote": "中外航天员实现首次“太空握手”；“天宫”首次迎来外籍航天员；任务期间计划开展90项科学实验和技术试验项目，提及蓝藻空间培养实验。",
+   "reason": "Article confirms Ali as first foreign astronaut to Tiangong, first space handshake, joint flight, 90 planned experiments, and cyanobacteria space culture experiment."
+  },
+  {
+   "sid": "s012",
+   "sentence": "按轮换安排，阿里完成短期任务后与神舟二十三号乘组的张志远、黎家盈（来自香港特别行政区）共同搭乘神舟二十三号飞船返回：2026 年 11 月 30 日 5 时 21 分，返回舱在东风着陆场成功着陆，神舟二十三号载人飞行任务取得圆满成功、首次中外航天员联合飞行顺利完成；张志远、黎家盈在轨驻留 189 天，阿里在轨 5 天。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s012-1",
+   "label": "partial",
+   "quote": "巴基斯坦航天员完成短期任务后，将与张志远、黎家盈乘神舟二十三号返回。",
+   "reason": "Pre-launch article confirms Ali will return with Zhang Zhiyuan and Li Jiaying on SZ-23, but omits Hong Kong origin, Nov 30 landing, and durations."
+  },
+  {
+   "sid": "s012",
+   "sentence": "按轮换安排，阿里完成短期任务后与神舟二十三号乘组的张志远、黎家盈（来自香港特别行政区）共同搭乘神舟二十三号飞船返回：2026 年 11 月 30 日 5 时 21 分，返回舱在东风着陆场成功着陆，神舟二十三号载人飞行任务取得圆满成功、首次中外航天员联合飞行顺利完成；张志远、黎家盈在轨驻留 189 天，阿里在轨 5 天。",
+   "n": 3,
+   "url": "https://finance.people.com.cn/n1/2026/1130/c1004-40842528.html",
+   "pid": "s012-3",
+   "label": "supported",
+   "quote": "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成；11月30日5时21分在东风着陆场着陆，张志远、黎家盈在轨驻留189天，阿里在轨驻留5天。",
+   "reason": "Article confirms Ali, Zhang Zhiyuan, and Hong Kong's Li Jiaying landed on SZ-23 at Dongfeng on Nov 30 5:21 after 189 and 5 days."
+  },
+  {
+   "sid": "s013",
+   "sentence": "此后空间站在轨乘组为 3 人：汤洪波、武毅、朱杨柱——朱杨柱于 2026 年 5 月随神舟二十三号进驻，按安排执行一年期在轨驻留试验，将成为神舟二十四号任务的返回乘组成员之一。",
+   "n": 1,
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "pid": "s013-1",
+   "label": "partial",
+   "quote": "神舟二十三号乘组航天员朱杨柱将执行一年期在轨驻留试验；神舟二十三号乘组自5月25日进驻以来...",
+   "reason": "Pre-launch article confirms Zhu Yangzhu's May 2026 entry and 1-year stay plan, but not the post-Nov-30 status or SZ-24 return crew assignment."
+  },
+  {
+   "sid": "s013",
+   "sentence": "此后空间站在轨乘组为 3 人：汤洪波、武毅、朱杨柱——朱杨柱于 2026 年 5 月随神舟二十三号进驻，按安排执行一年期在轨驻留试验，将成为神舟二十四号任务的返回乘组成员之一。",
+   "n": 4,
+   "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%AB%E7%A9%BA%E9%97%B4%E7%AB%99%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8",
+   "pid": "s013-4",
+   "label": "partial",
+   "quote": "神舟二十三号2026-05-24发射（朱杨柱等）；神舟二十四号返回乘组：汤洪波、武毅、朱杨柱；首次将和前批次乘组成员一同长期驻留的任务。",
+   "reason": "Page confirms the three in-orbit astronauts, Zhu Yangzhu's May 2026 SZ-23 launch, and SZ-24 return assignment, but omits the 1-year stay experiment."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 293.4,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 7922,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9088,
+    "output_tokens": 2481,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 5,
+   "chunk": 0,
+   "n": 20,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html": 200,
+  "https://finance.people.com.cn/n1/2026/1130/c1004-40842528.html": 200,
+  "https://news.ifeng.com/c/8yMgm7yuBCj": 200,
+  "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%AB%E7%A9%BA%E9%97%B4%E7%AB%99%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8": 429
+ },
+ "model": "glm-5.4"
+}

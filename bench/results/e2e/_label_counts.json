@@ -1,0 +1,23 @@
+{
+ "A1": {
+  "partial": 203,
+  "dead-link": 53,
+  "supported": 128,
+  "unsupported": 15,
+  "uncited": 10
+ },
+ "A2": {
+  "partial": 183,
+  "supported": 172,
+  "dead-link": 40,
+  "uncited": 14,
+  "unsupported": 15
+ },
+ "A3": {
+  "supported": 347,
+  "dead-link": 118,
+  "partial": 255,
+  "uncited": 73,
+  "unsupported": 10
+ }
+}

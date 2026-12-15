@@ -1,0 +1,1446 @@
+{
+ "n": 154,
+ "agreement": 0.8636363636363636,
+ "agreement_supported_vs_not": 0.922077922077922,
+ "table": [
+  {
+   "arm": "A2",
+   "qid": "E4",
+   "pid": "s006-1",
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E6",
+   "pid": "s003-3",
+   "url": "https://essd.copernicus.org/articles/18/3211/2026/",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E5",
+   "pid": "s001-6",
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E5",
+   "pid": "s010-3",
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z5",
+   "pid": "s003-5",
+   "url": "http://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202607/t20260706_1442870.html",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z5",
+   "pid": "s001-2",
+   "url": "https://www.news.cn/20260603/8c64a5880000444d9f3ce86864b064e1/c.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s010-18",
+   "url": "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E3",
+   "pid": "s056-23",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-51",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s002-8",
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E5",
+   "pid": "s022-7",
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z2",
+   "pid": "s013-22",
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479530.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s013-21",
+   "url": "https://www.cac.gov.cn/2025-01/08/c_1738034725920930.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E1",
+   "pid": "s011-4",
+   "url": "https://www.diplomacyandlaw.com/post/etias-delayed-again",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E4",
+   "pid": "s014-4",
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z2",
+   "pid": "s003-1",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "grader": "unsupported",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z4",
+   "pid": "s007-3",
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s041-37",
+   "url": "https://app.xinhuanet.com/news/article.html?articleId=202611254490bcf4b2474c998305a12a98db0291",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E3",
+   "pid": "s021-8",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E2",
+   "pid": "s030-2",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s038-33",
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s001-5",
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z5",
+   "pid": "s002-5",
+   "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+   "grader": "partial",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E5",
+   "pid": "s009-9",
+   "url": "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E6",
+   "pid": "s031-42",
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E5",
+   "pid": "s010-8",
+   "url": "https://www.ukcisa.org.uk/news/increases-to-the-immigration-health-surcharge",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s019-29",
+   "url": "https://www.cdc.gov/measles/elimination.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E2",
+   "pid": "s023-21",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E5",
+   "pid": "s035-15",
+   "url": "https://www.gov.uk/graduate-visa",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s001-3",
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s031-43",
+   "url": "https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E4",
+   "pid": "s003-1",
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "grader": "partial",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z2",
+   "pid": "s001-1",
+   "url": "https://www.gov.cn/zhengce/content/2018-12/22/content_5351181.htm",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E6",
+   "pid": "s013-1",
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025/",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E6",
+   "pid": "s021-32",
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E5",
+   "pid": "s006-4",
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E5",
+   "pid": "s001-3",
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s038-7",
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E6",
+   "pid": "s004-13",
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s011-9",
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "grader": "partial",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s034-24",
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s020-31",
+   "url": "https://www.cac.gov.cn/2026-07/15/c_1785861480767004.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z6",
+   "pid": "s009-3",
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+   "grader": "partial",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E3",
+   "pid": "s024-2",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z2",
+   "pid": "s017-1",
+   "url": "https://www.gov.cn/zhengce/content/2018-12/22/content_5351181.htm",
+   "grader": "partial",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z2",
+   "pid": "s025-43",
+   "url": "https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479540.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z1",
+   "pid": "s022-2",
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "grader": "unsupported",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z3",
+   "pid": "s004-1",
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z2",
+   "pid": "s018-29",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z1",
+   "pid": "s006-10",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s007-1",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "grader": "partial",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A1",
+   "qid": "E1",
+   "pid": "s004-5",
+   "url": "https://www.fragomen.com/insights/european-union-european-travel-information-and-authorisation-system-etias-launch-delayed.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E5",
+   "pid": "s014-4",
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E1",
+   "pid": "s010-6",
+   "url": "https://visacentral.com/etias",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E5",
+   "pid": "s014-2",
+   "url": "https://www.gov.uk/graduate-visa/how-much-it-costs",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s024-14",
+   "url": "https://artificialintelligenceact.eu/article/113/",
+   "grader": "partial",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z1",
+   "pid": "s004-1",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "grader": "partial",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z5",
+   "pid": "s009-4",
+   "url": "http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202601/t20260121_1427110.html",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "E1",
+   "pid": "s011-20",
+   "url": "https://eur-lex.europa.eu/eli/reg/2018/1240/oj",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "E2",
+   "pid": "s002-5",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z2",
+   "pid": "s007-11",
+   "url": "https://www.gov.cn/zhengce/zhengceku/2022-03/28/content_5682013.htm",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s025-1",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "grader": "supported",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z5",
+   "pid": "s010-18",
+   "url": "https://news.eol.cn/zbzl/202106/t20210610_2121228.shtml",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s020-30",
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s040-50",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s023-34",
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "grader": "unsupported",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E5",
+   "pid": "s011-20",
+   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E2",
+   "pid": "s013-2",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z3",
+   "pid": "s003-2",
+   "url": "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm",
+   "grader": "unsupported",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z2",
+   "pid": "s009-2",
+   "url": "https://www.gov.cn/zhengce/content/2018-12/22/content_5351181.htm",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z3",
+   "pid": "s011-3",
+   "url": "https://www.cac.gov.cn/2026-05/13/c_1780413225190669.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s014-11",
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E4",
+   "pid": "s005-1",
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z5",
+   "pid": "s010-17",
+   "url": "https://news.eol.cn/zbzl/202106/t20210610_2121228.shtml",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E1",
+   "pid": "s025-37",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1240",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "E1",
+   "pid": "s007-5",
+   "url": "https://www.eeas.europa.eu/eeas/coming-visa-free-country-and-travelling-europe_en",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E2",
+   "pid": "s044-11",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s032-44",
+   "url": "https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E1",
+   "pid": "s004-1",
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E2",
+   "pid": "s001-2",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z3",
+   "pid": "s012-2",
+   "url": "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s044-12",
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_22",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E4",
+   "pid": "s011-4",
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E4",
+   "pid": "s015-6",
+   "url": "https://healthpolicy-watch.news/three-countries-lose-measles-free-status",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z4",
+   "pid": "s003-1",
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s021-2",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E4",
+   "pid": "s013-5",
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E4",
+   "pid": "s015-6",
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E3",
+   "pid": "s057-61",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1755/oj/eng",
+   "grader": "supported",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E4",
+   "pid": "s003-2",
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E3",
+   "pid": "s012-19",
+   "url": "https://digital-strategy.ec.europa.eu/en/faqs/template-general-purpose-ai-model-providers-summarise-their-training-content",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z4",
+   "pid": "s011-1",
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E2",
+   "pid": "s020-4",
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "E3",
+   "pid": "s001-7",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z5",
+   "pid": "s003-7",
+   "url": "http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202601/t20260121_1427110.html",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z6",
+   "pid": "s006-9",
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%80%E5%8F%B7",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "Z2",
+   "pid": "s002-1",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E5",
+   "pid": "s032-36",
+   "url": "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z1",
+   "pid": "s003-2",
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "grader": "partial",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E4",
+   "pid": "s021-5",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/european-countries-including-uk-lose-measles-elimination-status-2026-01-26",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s020-31",
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s034-45",
+   "url": "https://immunizationdata.who.int/global/wiise-detail-page/measles-reported-cases-and-incidence",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s008-18",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z4",
+   "pid": "s019-8",
+   "url": "https://www.cls.cn/detail/2520714",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z2",
+   "pid": "s006-1",
+   "url": "https://www.gov.cn/zhengce/content/2018-12/22/content_5351181.htm",
+   "grader": "supported",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E1",
+   "pid": "s025-4",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1240",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z1",
+   "pid": "s008-1",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E3",
+   "pid": "s054-58",
+   "url": "https://artificialintelligenceact.eu/ai-act-explorer/scientific-panel",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s029-42",
+   "url": "https://www.cac.gov.cn/2018-11/15/c_1123716072.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z1",
+   "pid": "s024-6",
+   "url": "https://www.stats.gov.cn/sj/ndsj/",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z6",
+   "pid": "s003-1",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192993.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z5",
+   "pid": "s013-8",
+   "url": "https://m.bjnews.com.cn/detail/1783484112168176.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s009-6",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-scope-obligations-providers-general-purpose-ai-models-under-ai-act",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z2",
+   "pid": "s009-13",
+   "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6901207.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E3",
+   "pid": "s001-3",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E6",
+   "pid": "s014-1",
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025/",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E2",
+   "pid": "s001-4",
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s030-8",
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "grader": "partial",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s059-40",
+   "url": "https://www.12371.cn/2023/10/27/ARTI1698362789536666.shtml",
+   "grader": "partial",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s008-8",
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s030-23",
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z5",
+   "pid": "s002-4",
+   "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0505/88114.html",
+   "grader": "unsupported",
+   "audit": "unsupported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s003-1",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "grader": "supported",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z4",
+   "pid": "s015-3",
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E2",
+   "pid": "s015-1",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z2",
+   "pid": "s005-7",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209849/content.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s001-2",
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z5",
+   "pid": "s027-40",
+   "url": "http://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202607/t20260706_1442870.html",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E4",
+   "pid": "s007-3",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "E6",
+   "pid": "s026-37",
+   "url": "https://essd.copernicus.org/articles/18/3211/2026",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s009-3",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E6",
+   "pid": "s003-1",
+   "url": "https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025/",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s009-8",
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z1",
+   "pid": "s001-2",
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E2",
+   "pid": "s004-2",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A2",
+   "qid": "E5",
+   "pid": "s003-2",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z6",
+   "pid": "s023-16",
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "grader": "partial",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E1",
+   "pid": "s021-10",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z3",
+   "pid": "s025-1",
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s011-2",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "grader": "supported",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z3",
+   "pid": "s026-38",
+   "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "Z4",
+   "pid": "s009-3",
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E5",
+   "pid": "s017-24",
+   "url": "https://www.legislation.gov.uk/uksi/2026/311/made",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z4",
+   "pid": "s026-25",
+   "url": "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202506/t20250605_1960056.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "E4",
+   "pid": "s006-3",
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s026-12",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A1",
+   "qid": "E1",
+   "pid": "s002-2",
+   "url": "https://www.eulisa.europa.eu/Activities/Large-Scale-It-Systems/ETIAS",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E5",
+   "pid": "s005-6",
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s013-13",
+   "url": "https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z1",
+   "pid": "s007-13",
+   "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+   "grader": "supported",
+   "audit": "supported"
+  },
+  {
+   "arm": "A2",
+   "qid": "E3",
+   "pid": "s010-3",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "grader": "partial",
+   "audit": "partial"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z1",
+   "pid": "s019-4",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900640.html",
+   "grader": "partial",
+   "audit": "supported"
+  },
+  {
+   "arm": "A1",
+   "qid": "E2",
+   "pid": "s014-2",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "grader": "dead-link",
+   "audit": "dead-link"
+  },
+  {
+   "arm": "A3",
+   "qid": "E6",
+   "pid": "s022-34",
+   "url": "https://globalcarbonbudget.org/gcb-2025/the-global-carbon-budget-faqs-2025",
+   "grader": "partial",
+   "audit": "supported"
+  },
+  {
+   "arm": "A3",
+   "qid": "Z5",
+   "pid": "s023-36",
+   "url": "http://zsksy.guizhou.gov.cn/wjfb/sjytwj/2025/202511/t20251124_88974754.html",
+   "grader": "supported",
+   "audit": "partial"
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 153.8,
+   "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "usage": {
+    "input_tokens": 371,
+    "cache_creation_input_tokens": 26456,
+    "cache_read_input_tokens": 16083,
+    "output_tokens": 6647,
+    "output_tokens_details": {
+     "thinking_tokens": 1076
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 26456,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 14,
+   "chunk": 0,
+   "n": 30,
+   "missing": 0
+  },
+  {
+   "wall_s": 122.9,
+   "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "usage": {
+    "input_tokens": 373,
+    "cache_creation_input_tokens": 34622,
+    "cache_read_input_tokens": 30667,
+    "output_tokens": 8762,
+    "output_tokens_details": {
+     "thinking_tokens": 2937
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 34622,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 17,
+   "chunk": 1,
+   "n": 30,
+   "missing": 0
+  },
+  {
+   "wall_s": 97.4,
+   "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "usage": {
+    "input_tokens": 371,
+    "cache_creation_input_tokens": 18320,
+    "cache_read_input_tokens": 25641,
+    "output_tokens": 7249,
+    "output_tokens_details": {
+     "thinking_tokens": 2169
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 18320,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 13,
+   "chunk": 2,
+   "n": 29,
+   "missing": 0
+  },
+  {
+   "wall_s": 73.8,
+   "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "usage": {
+    "input_tokens": 371,
+    "cache_creation_input_tokens": 16631,
+    "cache_read_input_tokens": 32258,
+    "output_tokens": 8296,
+    "output_tokens_details": {
+     "thinking_tokens": 2092
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 16631,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 22,
+   "chunk": 3,
+   "n": 30,
+   "missing": 0
+  },
+  {
+   "wall_s": 73.9,
+   "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "usage": {
+    "input_tokens": 369,
+    "cache_creation_input_tokens": 18340,
+    "cache_read_input_tokens": 13023,
+    "output_tokens": 10003,
+    "output_tokens_details": {
+     "thinking_tokens": 2452
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 18340,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 29,
+   "chunk": 4,
+   "n": 30,
+   "missing": 0
+  },
+  {
+   "wall_s": 37.4,
+   "models": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5"
+   ],
+   "usage": {
+    "input_tokens": 369,
+    "cache_creation_input_tokens": 5449,
+    "cache_read_input_tokens": 9015,
+    "output_tokens": 1804,
+    "output_tokens_details": {
+     "thinking_tokens": 240
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5449,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 6,
+   "chunk": 5,
+   "n": 5,
+   "missing": 0
+  }
+ ],
+ "auditor": "sonnet"
+}

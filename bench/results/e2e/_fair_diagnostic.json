@@ -1,0 +1,32 @@
+{
+ "A1": {
+  "preregistered_n": 227,
+  "preregistered_sup": 114,
+  "preregistered": 50.2,
+  "fair_n": 211,
+  "fair_sup": 114,
+  "fair": 54.0,
+  "excluded_bibliography": 0,
+  "excluded_all_dead": 16
+ },
+ "A2": {
+  "preregistered_n": 236,
+  "preregistered_sup": 145,
+  "preregistered": 61.4,
+  "fair_n": 228,
+  "fair_sup": 145,
+  "fair": 63.6,
+  "excluded_bibliography": 0,
+  "excluded_all_dead": 8
+ },
+ "A3": {
+  "preregistered_n": 478,
+  "preregistered_sup": 247,
+  "preregistered": 51.7,
+  "fair_n": 389,
+  "fair_sup": 247,
+  "fair": 63.5,
+  "excluded_bibliography": 41,
+  "excluded_all_dead": 48
+ }
+}
