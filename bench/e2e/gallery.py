@@ -11,16 +11,12 @@ import re
 import shutil
 from pathlib import Path
 
+from bench.lib.scrub import scrub  # one definition, shared with `python -m bench.lib.scrub`
+
 from bench.e2e.questions import GALLERY
 
 TEXT_EXT = {".md", ".json", ".jsonl", ".txt"}
-PATH_RE = re.compile(r"[A-Za-z]:[\\/]+Users[\\/]+[^\\/\s\"'`]+(?:[\\/]+[^\s\"'`|)\]]*)?")
-PRESIGNED_RE = re.compile(r"(https?://[^\s\"'`)\]]+?)\?[^\s\"'`)\]]*(?:Signature|X-Amz-|Expires=|OSSAccessKeyId|token=)[^\s\"'`)\]]*", re.I)
 
-
-def scrub(text: str) -> str:
-    text = PRESIGNED_RE.sub(r"\1?<presigned-query-removed>", text)
-    return PATH_RE.sub("<workdir>", text)
 
 
 def ledger_header_and_rows(ledger: str) -> dict[str, int]:
