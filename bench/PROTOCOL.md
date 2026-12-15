@@ -75,7 +75,7 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
   - the 3-way confusion matrix;
   - mean tokens in and out, and mean wall time per claim.
 
-**Publication.** All records, stream logs and scores are committed under `bench/results/`, including configurations that lose. The scores are not tuned, re-run or selected after the fact. Before publishing, personal paths are stripped from the logs, and the logs contain no secrets.
+**Publication.** All records and scores are committed under `bench/results/`, including configurations that lose, and every published number can be recomputed from them alone (`score.py` reads the records, never the transcripts). The raw session transcripts (`*.stream.jsonl`, about 1.1 GB) ship as a release asset rather than in the tree — see amendment 5. The scores are not tuned, re-run or selected after the fact. Before publishing, local paths and presigned query strings are stripped by `python -m bench.lib.scrub`, and the records contain no secrets.
 
 ## Amendments
 
@@ -111,6 +111,13 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
    **Adoption rule, fixed before the run.** The abstain rule becomes the plugin's default fact-checker prompt **iff H1 and H3 both hold and binary accuracy falls by no more than 6.0 points** (i.e. stays ≥ 76.8%). 6.0 points is the width of B3's own 95% CI (79.7–85.7); paying more than the measurement uncertainty of the number being replaced is too much. If the rule is not adopted, B6 is published anyway, as a negative or mixed result, with every record.
 
    **B3's published numbers do not change.** B6 is an additional configuration, not a re-run, and nothing in this amendment touches `prompt.md`, B1–B5, or any score already committed.
+
+5. **2026-12-15, after B1–B5 were scored and while B6 was running: raw transcripts move from the git tree to a release asset.**
+   - **What changed.** `bench/results/**/*.stream.jsonl` is no longer committed. Everything else — every per-claim record, every score file, every report and ledger — stays in the tree.
+   - **Why.** The transcripts are 1.07 GB, 99.4% of the results directory, against 6.1 MB for the records and scores that the numbers actually come from. `bench/deepfact/score.py` reads only the records, so dropping the transcripts from the tree removes nothing that is needed to recompute a published number.
+   - **Consistency.** B4 and B5 transcripts had already been committed while B1–B3 and Bench A had not. One rule now covers all of them: none are in the tree, all are in the release asset.
+   - **What this does not change.** No record, score or reported number is affected, and no result is withheld: the transcripts are published, just not inside the repository.
+
 
 ## Bench A — end-to-end, three arms (frozen 2026-12-13, about 20:15 UTC+8, before any Bench A run)
 

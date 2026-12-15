@@ -2,29 +2,39 @@
  "uid": "health_The-Eff#195#601",
  "cfg": "B4",
  "model_cfg": "opus",
- "exit": 1,
- "wall_s": 187.0,
- "verdict": null,
- "models": [],
+ "exit": 0,
+ "wall_s": 179.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://academic.oup.com/jid/article/224/9/1581/6178385",
+  "quote": "Three of the 12 participants acquired HIV during the oral lead-in phase (group C). ... adherence to oral CAB was poor in one-third of the participants with incident infection",
+  "reason": "In the cited HPTN 083 paper, some CAB-arm infections fall in group C (infected during oral lead-in, with poor oral CAB adherence or no quantifiable drug) and group B (no CAB injections, or last injection ≥6 months before the first HIV-positive visit). This matches non-adherence in the lead-in and missed or long-lapsed injections."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
  "fallback": false,
- "model_ok": false,
- "api_retries": 10,
- "n_tool_calls": 0,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 9,
  "usage": {
+  "input_tokens": 421,
+  "cache_creation_input_tokens": 124825,
+  "cache_read_input_tokens": 194140,
+  "output_tokens": 3271,
   "output_tokens_details": {
-   "thinking_tokens": 0
+   "thinking_tokens": 841
   },
-  "input_tokens": 0,
-  "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 0,
-  "output_tokens": 0,
   "server_tool_use": {
    "web_search_requests": 0,
    "web_fetch_requests": 0
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 124825,
    "ephemeral_5m_input_tokens": 0
   },
   "inference_geo": "",
@@ -32,9 +42,9 @@
   "speed": "standard",
   "fallback_credit": null
  },
- "num_turns": 1,
+ "num_turns": 10,
  "contaminated": [],
- "status": "failed",
+ "status": "ok",
  "stderr_tail": "",
- "attempts": 2
+ "attempts": 1
 }

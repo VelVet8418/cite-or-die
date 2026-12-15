@@ -2,39 +2,49 @@
  "uid": "health_The-Eff#194#600",
  "cfg": "B4",
  "model_cfg": "opus",
- "exit": 1,
- "wall_s": 174.8,
- "verdict": null,
- "models": [],
+ "exit": 0,
+ "wall_s": 77.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599849/",
+  "quote": "In many cases (5 in CAB arm and 37 in TDF/FTC arm), infection was associated with low or unquantifiable study drug concentrations.",
+  "reason": "The cited HPTN 083 characterization paper states that 5 of the 12 incident infections in the cabotegravir arm were associated with low or unquantifiable drug concentrations. That matches the claim that a subset of infections was linked to suboptimal drug exposure."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
  "fallback": false,
- "model_ok": false,
- "api_retries": 10,
- "n_tool_calls": 0,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
  "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 74464,
+  "cache_read_input_tokens": 35839,
+  "output_tokens": 1032,
   "output_tokens_details": {
-   "thinking_tokens": 0
+   "thinking_tokens": 242
   },
-  "input_tokens": 0,
-  "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 0,
-  "output_tokens": 0,
   "server_tool_use": {
    "web_search_requests": 0,
    "web_fetch_requests": 0
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 74464,
    "ephemeral_5m_input_tokens": 0
   },
-  "inference_geo": "",
+  "inference_geo": "global",
   "iterations": [],
   "speed": "standard",
   "fallback_credit": null
  },
- "num_turns": 1,
+ "num_turns": 3,
  "contaminated": [],
- "status": "failed",
+ "status": "ok",
  "stderr_tail": "",
- "attempts": 2
+ "attempts": 1
 }

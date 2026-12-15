@@ -1,45 +1,45 @@
 {
  "n": 150,
- "n_ok": 141,
+ "n_ok": 150,
  "n_timeout": 0,
- "n_failed": 9,
+ "n_failed": 0,
  "n_missing": 0,
  "n_contaminated": 0,
  "n_fallback": 8,
- "acc_binary": 0.6666666666666666,
+ "acc_binary": 0.7133333333333334,
  "acc_binary_ci": [
-  0.5933333333333334,
-  0.74
+  0.64,
+  0.7866666666666666
  ],
- "sup_precision": 0.8571428571428571,
- "sup_recall": 0.5934065934065934,
- "sup_f1": 0.7012987012987013,
- "macro_f1_3way": 0.48300237518919314,
- "acc_adversarial": 0.7741935483870968,
+ "sup_precision": 0.8529411764705882,
+ "sup_recall": 0.6373626373626373,
+ "sup_f1": 0.7295597484276729,
+ "macro_f1_3way": 0.5011444166248505,
+ "acc_adversarial": 0.8387096774193549,
  "n_adversarial": 31,
- "acc_completed_only": 0.7092198581560284,
- "acc_excl_fallback": 0.6549295774647887,
+ "acc_completed_only": 0.7133333333333334,
+ "acc_excl_fallback": 0.704225352112676,
  "confusion_3way": {
   "supported": {
-   "supported": 54,
+   "supported": 58,
    "contradictory": 12,
-   "inconclusive": 20,
-   "NONE": 5
+   "inconclusive": 21,
+   "NONE": 0
   },
   "contradictory": {
    "supported": 6,
-   "contradictory": 20,
+   "contradictory": 22,
    "inconclusive": 11,
-   "NONE": 2
+   "NONE": 0
   },
   "inconclusive": {
-   "supported": 3,
-   "contradictory": 8,
+   "supported": 4,
+   "contradictory": 9,
    "inconclusive": 7,
-   "NONE": 2
+   "NONE": 0
   }
  },
- "mean_tokens_in": 125027.24,
- "mean_tokens_out": 2005.26,
- "mean_wall_s": 161.598
+ "mean_tokens_in": 136006.77333333335,
+ "mean_tokens_out": 2117.24,
+ "mean_wall_s": 155.958
 }

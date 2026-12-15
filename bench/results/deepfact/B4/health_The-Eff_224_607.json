@@ -2,39 +2,49 @@
  "uid": "health_The-Eff#224#607",
  "cfg": "B4",
  "model_cfg": "opus",
- "exit": 1,
- "wall_s": 193.0,
- "verdict": null,
- "models": [],
+ "exit": 0,
+ "wall_s": 98.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10205624/",
+  "quote": "This could potentially compromise use of the specific PrEP agent or other drugs in the same drug class",
+  "reason": "The primary paper on INSTI resistance with CAB-LA PrEP says PrEP-selected resistance could compromise that drug class, including in later HIV treatment regimens, and that reducing INSTI resistance is critical because guidelines favour INSTI-based first-line ART. This matches the hedged claim."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
  "fallback": false,
- "model_ok": false,
- "api_retries": 10,
- "n_tool_calls": 0,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
  "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 33207,
+  "cache_read_input_tokens": 76755,
+  "output_tokens": 1068,
   "output_tokens_details": {
-   "thinking_tokens": 0
+   "thinking_tokens": 184
   },
-  "input_tokens": 0,
-  "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 0,
-  "output_tokens": 0,
   "server_tool_use": {
    "web_search_requests": 0,
    "web_fetch_requests": 0
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 33207,
    "ephemeral_5m_input_tokens": 0
   },
-  "inference_geo": "",
+  "inference_geo": "global",
   "iterations": [],
   "speed": "standard",
   "fallback_credit": null
  },
- "num_turns": 1,
+ "num_turns": 3,
  "contaminated": [],
- "status": "failed",
+ "status": "ok",
  "stderr_tail": "",
- "attempts": 2
+ "attempts": 1
 }
