@@ -1,0 +1,50 @@
+{
+ "uid": "health_Rea-Wor#10#47",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 117.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention",
+  "quote": "With just two doses per year, LEN is a transformative step forward in protecting people at risk of HIV. ... a highly effective, long-acting alternative to daily oral pills and other shorter-acting options.",
+  "reason": "Authoritative WHO guidance and peer-reviewed literature characterize long-acting injectable antiretroviral PrEP as a transformative step in HIV prevention that offers an alternative to daily oral regimens."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 8105,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23040,
+  "output_tokens": 447,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 2
+}

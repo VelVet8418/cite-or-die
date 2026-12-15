@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#21#542",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 25.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "AI systems and data are particularly vulnerable to cyber-attacks. ... contractors and project owners are vulnerable to financial phishing scams and hackers",
+  "reason": "The PlanHub page (dated March 3, 2023) does discuss construction cyber vulnerability, but it attributes it to data integrity risks and financial exposure, and nowhere mentions IoT devices, interconnected systems, or cloud-based BIM platforms as threat vectors — the claim's causal detail is not supported by the cited source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 8025,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 6912,
+  "output_tokens": 1047,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

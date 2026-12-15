@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#33#197",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 248.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/2106.00487",
+  "quote": "the performance of traditional methods suffers dramatic drop ... In contrast, the performance our DNA-Net is stable.",
+  "reason": "The claim reverses the direction found in the literature: DNA-Net (TIP 2022) states traditional methods' performance suffers dramatic drops across scene variations while deep networks are stable and robust to scene variations, and MSHNet says traditional methods cannot generalize to environment changes while deep methods are more robust. No study quantifies greater SCRG/BSF variance for deep detectors on IRSTD-1k (deep segmentation papers don't even report SCRG/BSF), so the sentence should be flipped to say deep detectors show lower variance/more stability."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 25019,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 65280,
+  "output_tokens": 5838,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

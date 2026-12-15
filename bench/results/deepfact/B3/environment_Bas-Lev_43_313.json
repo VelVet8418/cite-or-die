@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#43#313",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 75.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.science.org/doi/10.1126/sciadv.abq8015",
+  "quote": "We generated a global map of soil ARG abundance, where the identified microbial hosts, agricultural activities, and anthropogenic factors explained ARG hot spots in India, East Asia, Western Europe, and the United States.",
+  "reason": "The cited paper (Zheng et al. 2022 Sci. Adv.) explicitly names the United States (eastern United States) among global soil ARG hot spots in its abstract, results, and discussion, and supports the livestock linkage by reporting livestock production as the most important anthropogenic driver of soil ARG abundance."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 88386,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 60864,
+  "output_tokens": 3155,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

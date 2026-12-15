@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#58#250",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 181.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.mdpi.com/2072-4292/17/13/2264",
+  "quote": "We used three benchmark datasets, including SIRST [14], NUDT-SIRST [17] and IRSTD-1k [16] ... low-rank-based IPI [9] and MSLSTIPT [4]",
+  "reason": "The claim of a persisting absence of standardized benchmarks for LRSD methods is contradicted by the field's widely used public benchmarks (SIRST, NUDT-SIRST, IRSTD-1k), on which low-rank/sparse-decomposition methods (e.g., IPI, MSLSTIPT) are routinely evaluated. The forecast that this will 'continue impacting the field in coming years' is unverifiable speculation, and the 10,000×10,000 'high-resolution sequences' framing is supported by no cited source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 21298,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 20288,
+  "output_tokens": 6393,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#53#263",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 211.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/13/11/6582",
+  "quote": "CNNs are of prime importance in the context of deep-learning-based video analysis. ... CNNs can be applied to video data in the same way as image data, where every frame is treated as a separate image.",
+  "reason": "A peer-reviewed review of deep-learning-based video analysis states CNNs are 'of prime importance' and that they operate by treating every frame as a separate image (the single-frame paradigm), and a TPAMI survey confirms CNNs are the most extensively studied deep network type; both quotes support the claim as worded."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 20257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 116992,
+  "output_tokens": 6121,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

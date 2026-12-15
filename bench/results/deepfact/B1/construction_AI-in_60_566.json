@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#60#566",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1205.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1996-1073/17/1/182",
+  "quote": "Although the study explored a variety of AI technologies for various construction projects, further research is needed to figure out how to simplify these complicated systems and processes to establish an integrated AI system for the construction sector. Therefore, an implementation framework is crucial to soften the introduction of a system and bridge the adoption gap by addressing low accuracy due to a scarcity of available data, model generalizability, incorrect image classification of structures, high requirements for sophisticated algorithms, and limited computing speed across the existing construction value chain.",
+  "reason": "The sentence is a signpost about the report's own content, and its only checkable substance holds: a peer-reviewed review of AI in construction lists several distinct knowledge gaps, and the report's own citation [8] adds a fragmented understanding of SME versus large-firm AI adoption. No source contradicts it, though whether the three specific gaps the report then lists are real is left to the following sentences."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 34,
+ "usage": {
+  "input_tokens": 37555,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 174464,
+  "output_tokens": 17834,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 35,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

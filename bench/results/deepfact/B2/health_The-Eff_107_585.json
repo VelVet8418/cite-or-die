@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#107#585",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 204.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37783219&resultType=core&format=json",
+  "quote": "suggest that injectable cabotegravir is a safe and effective pre-exposure prophylaxis option for transgender women",
+  "reason": "Peer-reviewed subgroup analyses support the claim as worded: the Lancet HIV secondary analysis of HPTN 083 in transgender women (incidence 0.54 vs 1.80 per 100 PY, HR 0.34) concludes CAB-LA is safe and effective for TGW, HPTN 084 showed HR 0.12 (0.05-0.31) in cisgender African women, and HPTN 083 efficacy was consistent across pre-specified subgroups per ICAP's trial summary."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 29733,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 155008,
+  "output_tokens": 5433,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

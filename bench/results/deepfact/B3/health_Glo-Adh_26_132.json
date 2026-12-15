@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#26#132",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 559.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1186/s12879-018-3463-4",
+  "quote": "In 2013, a nested sub-study of the Partners trial found that high (> 80%) PrEP adherence was associated with 100% PrEP efficacy (95% CI 83.7 to 100%)",
+  "reason": "The cited review never mentions the Partners PrEP open-label extension: its '>80%' sentence describes a 2013 sub-study of the placebo-controlled trial (100% efficacy, not transmissions), and the near-zero (0.2/100 PY) result belongs to the separate Partners Demonstration Project (Fonner 2016, Table 2b). Actual OLE data show adherence declining from 89% to 65% by month 36 and HIV incidence of 0.5–0.7 per 100 PY, so the attribution and details are wrong as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 144943,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 817280,
+  "output_tokens": 15752,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

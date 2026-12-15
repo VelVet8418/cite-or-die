@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#591#450",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 328.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://api.openalex.org/works/W4399764993",
+  "quote": "This paper explores the implementation of blockchain technology to enhance project buffer monitoring and progress sharing in Critical Chain Project Management (CCPM). By leveraging blockchain's shared and secure ledger capabilities, this study proposes a framework for effectively measuring, monitoring, and controlling CCPM projects.",
+  "reason": "A peer-reviewed 2024 paper (and a companion paper in Automation in Construction titled 'Monitoring and controlling engineering projects with blockchain-based critical chain project management') demonstrates blockchain-based project tracking/monitoring linked to project schedule timelines (critical-chain scheduling, a CPM-network derivative), which supports the claim's 'can link to project schedules (CPM timelines)' as worded."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 35372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 338880,
+  "output_tokens": 5609,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

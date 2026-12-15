@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#43#554",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 88.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://www.elsevier.es/en-revista-journal-innovation-knowledge-376-articulo-artificial-intelligence-adoption-dynamics-knowledge-S2444569X25000320",
+  "quote": "Journal of Innovation & Knowledge, 2025 (Vol. 10, Issue 3, May–June 2025; article 100682)",
+  "reason": "Citation [8] is Ayinaddis (2025) in the Journal of Innovation & Knowledge, not the Journal of Building Engineering, and the paper's full text never mentions SMEs failing to quantify ROI or cost models omitting data preprocessing/integration overheads — it only discusses perceived AI costs in general terms."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 17590,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 18944,
+  "output_tokens": 3414,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

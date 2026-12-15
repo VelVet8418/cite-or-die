@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#107#585",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 324.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10842527/",
+  "quote": "the HR is consistent with the overall HPTN 083 trial ... the magnitude and direction of the effect was consistent with overall trial results ... CAB-LA is a safe and effective PrEP option for TGW. (And per ICAP's HPTN 083 summary: \"The direction and overall magnitude of the effect were consistent across pre-specified subgroups and in a per-protocol analysis.\")",
+  "reason": "Primary sources confirm CAB-LA efficacy extends across the disproportionately affected subgroups named in the section: the HPTN 083 effect was consistent across pre-specified subgroups (ICAP), and the peer-reviewed TGW secondary analysis found the HR consistent with the overall trial and concluded CAB-LA is a safe and effective PrEP option for TGW. The report itself transparently notes the TGW confidence interval crossed 1 and adolescent studies were not powered for efficacy, so no material detail is misrepresented."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 43947,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 321792,
+  "output_tokens": 7856,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

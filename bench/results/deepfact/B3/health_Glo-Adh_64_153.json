@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#64#153",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 353.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/28747274/",
+  "quote": "Participants used a median of 18 pills of study drugs per month (IQR 11-25) ... 240 (71%) of 336 participants had tenofovir detected in plasma ... On-demand oral PrEP is highly effective at preventing HIV infection among high-risk men who have sex with men",
+  "reason": "The IPERGAY RCT and open-label extension (Molina et al., NEJM 2015 / Lancet HIV 2017) show MSM used a median of 15–18 on-demand pills per month tied to sexual activity, with 71% having tenofovir detected in plasma at 6 months and 97% relative HIV reduction; the real-world ANRS Prévenir cohort found equally low HIV incidence for on-demand vs daily users. These trial and real-world findings directly support the claim that MSM adhered very well to on-demand PrEP during periods of sexual activity."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 20265,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 124736,
+  "output_tokens": 5911,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

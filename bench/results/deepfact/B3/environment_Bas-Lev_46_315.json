@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#46#315",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 390.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/30513413",
+  "quote": "This study provided an assessment of the environmental fate of antibiotic resistance genes (ARGs) in a Scottish grassland field repeatedly treated with different organic fertilizers.",
+  "reason": "The cited source (Lin et al. 2019) is explicitly a Scottish grassland field study reporting relative abundances per 16S rRNA, not a Michigan study with sul1 ~10^5 and tetW ~10^4 copies/g. The only genuine Michigan biosolids field study (Munir & Xagoraraki 2011) reported no significant ARG increase at one of its two sites and contains no such copy-number values, so the claim's location, numbers, and significance statement are all unsupported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 65754,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 425472,
+  "output_tokens": 11458,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#58#25",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 92.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2013.00044/full",
+  "quote": "Broad-host-range IncP plasmids are known to spread genes between distinct phylogenetic groups of bacteria... this broad-host-range IncP-1 plasmid can be transferred to foodborne pathogens (Salmonella spp. and E. coli O157:H7); likewise 'Many IncHI2 plasmids are also known to be conjugative and can subsequently transmit the AMR, DBR and HMR genes'",
+  "reason": "Both plasmid groups are documented as conjugative: IncHI2 plasmids transmit AMR genes between donor and recipient bacteria (Sci Rep 2024), and broad-host-range IncP-1 plasmids spread resistance genes between phylogenetically distinct bacteria including transfer to pathogens (Salmonella, E. coli O157:H7), matching the claim's wording on mechanism and scope."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 19729,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 30592,
+  "output_tokens": 2384,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

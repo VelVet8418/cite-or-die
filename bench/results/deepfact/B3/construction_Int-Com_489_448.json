@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#489#448",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 165.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2604.06323v2",
+  "quote": "The integration of blockchain and AI for securing intelligent networks continues to evolve rapidly",
+  "reason": "The claim's factual premise is confirmed verbatim: an arXiv paper states blockchain-and-AI integration 'continues to evolve rapidly', and Google's MLOps guide states 'you need to retrain your model with the most recent data' for rapidly evolving systems, matching the advice of continuous improvement and timely incorporation of updates. No fetched source contradicts the claim's direction or wording."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 30394,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 328320,
+  "output_tokens": 6174,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

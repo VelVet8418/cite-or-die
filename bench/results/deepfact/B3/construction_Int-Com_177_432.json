@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#177#432",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 71.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "Uses a validation function C(S(t), R(t)) to ensure reported quantities align with actual progress. ... Blockchain-enabled smart contracts automate the execution of payments upon meeting contract conditions. ... the individual construction work elements, accounting units, and payments are included in the contract ... The project owner, consultant, and contractor are the SC parties",
+  "reason": "Every design element the lead-in promises (encoded milestones/work elements, authorized progress updates, quantity validation with 10% tolerance via C(S(t), R(t)), automatic payment execution, and owner/contractor/consultant roles) is verbatim confirmed in the cited Elsharkawi et al. 2025 paper."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 27993,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25728,
+  "output_tokens": 1360,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

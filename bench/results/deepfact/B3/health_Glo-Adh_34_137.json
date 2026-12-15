@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#34#137",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 169.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1186/s12879-018-3463-4",
+  "quote": "When analysis is limited to participants with detectable study-drug serum concentrations, efficacy is higher without exception [6,7,8, 10, 31] reaching 92% in the iPrEx study subgroup. ... Efficacy among MSM has been consistently high, with recent implementation studies in the UK and Canada both reporting a RRR of 86% in real-life clinical deployment [9, 10].",
+  "reason": "The cited review attributes the 92% risk-reduction figure to the iPrEx subgroup, not to PROUD or the US Demo Project, and pairs the 86% figure with PROUD and IPERGAY as overall real-world deployment results; the US Demo Project is cited only for 80% protective drug levels at 48 weeks. PROUD's own abstract reports 86% relative reduction as an overall (ITT) result, not 'in those with high adherence', so the claim's attributions and framing are materially wrong even though the general direction (high MSM adherence/effectiveness) is right."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 117117,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 141888,
+  "output_tokens": 7938,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

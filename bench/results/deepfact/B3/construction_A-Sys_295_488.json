@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#295#488",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 580.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2006.01610",
+  "quote": "Results obtained show that the framework introduced outperforms the stand-alone RL and CP solutions ... may be a promising new avenue for solving challenging combinatorial optimization problems",
+  "reason": "The cited Cappart et al. (2020) DRL+CP paper explicitly calls the hybrid integration 'a promising new avenue' and shows it outperforms standalone RL and CP; the Pellerin et al. (2020) EJOR survey documents the field-wide shift from pure to hybrid methods. The integration-over-isolation thesis holds as worded, with 'most' being an acceptable editorial superlative on a forward-looking claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 30815,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 282752,
+  "output_tokens": 5663,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#48#66",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 135.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://medinfo.gsk.com/5f95dbd7-245e-4e65-9f36-1a99e28e5bba/76598733-29a2-4b73-8264-04953a0bc300/76598733-29a2-4b73-8264-04953a0bc300_viewable_rendition__v.pdf",
+  "quote": "Overall 1447 participants were enrolled; 83% (n = 1200) chose CAB LA and 17% (n = 247) chose oral PrEP. ... Median (IQR) follow -up was 7 (4.9, 10.1) months in the CAB LA cohort ... The probability of CAB LA persistence was 88% at 6 months, and 75% at 12 months.",
+  "reason": "The Brazil cell mislabels 83% — the ImPrEP CAB Brasil rate of choosing CAB-LA over oral PrEP — as 'Persistence at 12 Months'; the study reported median follow-up of only ~7 months and no 12-month persistence (its coverage metric was 95%). The U.S. 75% is real (from Kaiser Permanente, not OPERA) and lenacapavir 'Not reported' is accurate."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 62612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 60096,
+  "output_tokens": 8624,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

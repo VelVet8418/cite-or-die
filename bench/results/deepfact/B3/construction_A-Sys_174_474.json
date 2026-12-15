@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#174#474",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 159.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/15/3/1211",
+  "quote": "Many RL approaches model their environment as a Markov Decision Process (MDP), which consists of specific states, actions that navigate those states, rewards associated with reaching each state and the transition probabilities for the action–state paths.",
+  "reason": "The claim introduces the standard MDP component list (states, actions, rewards); an authoritative RL review confirms an MDP consists of states, actions, and rewards (plus transition probabilities), so the report's list is accurate and the section's state/action/reward descriptions match standard DRL-for-RCPSP formulations."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 9,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 25270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 161280,
+  "output_tokens": 3231,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

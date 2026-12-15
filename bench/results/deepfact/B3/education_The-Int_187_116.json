@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#187#116",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 49.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://citl.news.niu.edu/2025/01/10/combining-stem-and-humanities-broaden-skills-and-enrich-learning/",
+  "quote": "meets the growing demand for STEM graduates who are not only technically skilled but also creative, empathetic, ethical, and globally aware",
+  "reason": "The cited NIU source states H-STEM/interdisciplinary education aims to combine technical expertise WITH critical and ethical insights of the humanities, directly contradicting the claim's 'but not necessarily critical, ethical thinking skills.' The phrase 'singular adaptive goals' appears in no source and is unsupported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 17858,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 15552,
+  "output_tokens": 1835,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

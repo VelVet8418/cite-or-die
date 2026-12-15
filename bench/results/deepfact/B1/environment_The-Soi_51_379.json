@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#51#379",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 796.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539525",
+  "quote": "Secondly, the exogenous ARG-containing bacteria cannot acclimatize to soil environment and can be inhibited by soil native bacteria; thus, some faecal ARG-containing bacteria can only survive temporally in the soil.",
+  "reason": "Although manure introduces both TRGs and residual antibiotics that can exert selective pressure, peer-reviewed reviews and soil experiments contradict the claim that this creates a self-amplifying cycle ensuring they thrive, outcompete native flora, and become established. Exogenous manure-borne bacteria often cannot acclimatize and are inhibited by indigenous soil microbes (surviving only temporarily), while antibiotics rapidly inactivate via adsorption and degradation so their effects on soil ARG profiles are often temporary."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 41,
+ "usage": {
+  "input_tokens": 38112,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 406720,
+  "output_tokens": 4190,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 42,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

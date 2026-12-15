@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#48#244",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 320.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2509.16888v1",
+  "quote": "Current IRSTD practices rely on level-specific metrics, including both pixel-level IoU, nIoU, and F1, and target-level Pd and Fa",
+  "reason": "F1 is indeed among the routine metrics in infrared small target detection, but sources attribute its wide adoption to IRSTD broadly (deep-learning benchmarks), not to LRSD literature: the LRSD/tensor evaluation toolbox lists SCRG, BSF, CG, and 3D-ROC series (no F1), and the report's own LRSD source (Yang et al. 2025) reports only 'detection performance and background suppression' with no F1. The 'widely adopted in LRSD literature' attribution is therefore wrong as worded — keep the point about F1 being routinely used on rare dim/small targets, but re-attribute it to IRSTD evaluation practice in general."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 20,
+ "usage": {
+  "input_tokens": 32998,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 165568,
+  "output_tokens": 16621,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 21,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

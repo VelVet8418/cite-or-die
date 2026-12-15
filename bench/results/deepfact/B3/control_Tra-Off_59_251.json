@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#59#251",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 190.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/2024136",
+  "quote": "this paper uses non-convex rank approach norm to constrain latent factors of low-rank Tucker decomposition， which avoids setting ranks in advance according to experience and improves the robustness of the algorithm in different scenes",
+  "reason": "The dynamic rank estimation half is supported: source 1's abstract confirms existing methods 'need to define ranks in advance according to experience' and proposes a norm that 'avoids setting ranks in advance,' reducing manual intervention. However, the 'hardware-optimized algorithms' half is unsupported by any fetched source — source 1 and related literature only cite 'slow detection speed' as a generic algorithmic problem, never hardware optimization — so the claim as worded cannot be fully supported and should drop or reword that detail."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 20363,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 94976,
+  "output_tokens": 7408,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

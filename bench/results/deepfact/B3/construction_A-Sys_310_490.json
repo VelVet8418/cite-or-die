@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#310#490",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 229.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://tuengr.com/V05/0253.pdf",
+  "quote": "Present the Local Search with Sub-Problem Exact Resolution (LSSPER) method based on large neighborhood search for solving the problem",
+  "reason": "The cited source [30] (Abdolshah's 2014 review) was retrieved in full: it contains no statement that CP-based LNS is 'far more powerful than simple move operators' and never links LNS to CP — its only relevant text is the neutral one-line LSSPER table entry quoted above, so the attribution is wrong. The substantive idea is real but belongs to Palpant et al. (2004), whose LSSPER abstract describes subproblems solved by 'an exact solution approach (using either constraint programming techniques or mathematical programming techniques)' as 'a hybrid scheme' that 'appears to be very efficient' — the claim should cite that literature instead."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 85424,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 173632,
+  "output_tokens": 6563,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

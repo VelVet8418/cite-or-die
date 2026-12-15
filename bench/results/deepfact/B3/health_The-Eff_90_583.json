@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#90#583",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 49.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.aidsmap.com/news/nov-2020/study-injectable-prep-reports-best-efficacy-seen-yet-any-form-prep-women",
+  "quote": "Less than two-thirds of the women (64%) had levels of tenofovir higher than 0.31 nanograms per millilitre (ng/ml) of blood, which is the level analogous to having taken any tenofovir in the last week. In contrast, 87% of participants taking TDF/FTC in HPTN 083 had at least this much in the blood. And less than half the women (48%) had levels above 40 ng/ml, which indicates daily dosing.",
+  "reason": "The cited aidsmap article states all three figures verbatim — 87% of HPTN 083 TDF/FTC recipients had detectable tenofovir, 64% of HPTN 084 women did, and 48% had levels above 40 ng/ml consistent with daily dosing — matching the claim's numbers, direction, scope, and attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 12916,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 96832,
+  "output_tokens": 2660,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#20#375",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 145.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://microbeonline.com/tetracyclines-mode-of-action-and-mechanism-of-resistance",
+  "quote": "The main way bacteria limit tetracycline's access to the ribosome is to pump the drug out of the cell ... These pumps exchange a proton for a tetracycline molecule and expel the drug against its concentration gradient. || conferring resistance primarily through three mechanisms: active efflux, ribosomal protection and enzymatic inactivation — The first two mechanisms currently predominate in clinical settings",
+  "reason": "The cited paper (Frontiers 10.3389/fmicb.2017.01406) confirms active efflux is one of three primary tetracycline resistance mechanisms and that it predominates in clinical settings, and fetched sources describe efflux pumps as membrane-bound transporters that actively expel tetracycline from the cell, keeping it from binding its ribosomal target (30S subunit). Every element of the claim as worded — common mechanism, membrane-bound transporters, export of tetracycline, ribosomal target protection — is corroborated by quotable text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 22914,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 82368,
+  "output_tokens": 3518,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

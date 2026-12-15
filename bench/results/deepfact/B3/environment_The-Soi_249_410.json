@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#249#410",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 134.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1584660/full",
+  "quote": "Arable soils exhibited a significantly higher abundance of ARGs and MGEs (p = 0.0247) ... The average abundance of these genes was lower in forest soils compared to arable soils ... Our study revealed that ARGs and MGEs are more abundant and diverse in arable soils",
+  "reason": "The cited study (Szadziul et al. 2025, the exact [36] source) reports significantly higher relative abundance of ARGs and MGEs in arable than forest soils (p = 0.0247), higher mean abundance for every gene tested, and states ARGs/MGEs are 'more abundant and diverse in arable soils'. Corroborated by global biogeography data showing higher ARG abundance in agricultural habitats, so the claim holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 22776,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 60864,
+  "output_tokens": 3172,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#54#563",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 57.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "The terms \"machine reading comprehension\" and \"MRC\" do not appear anywhere on the page... the only dataset-related sentence is a general reference: \"enabling the analysis of vast datasets to optimize decision-making processes\"",
+  "reason": "The cited PlanHub blog (verified fetched, published 2023-03-03) contains no mention of MRC models, public training datasets, or data sharing, so it cannot 'note that no public datasets exist for training MRC models in construction'. The MRC content belongs to a different cited source (Journal of Internet Technology), making this a misattribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 17533,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 17664,
+  "output_tokens": 1783,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

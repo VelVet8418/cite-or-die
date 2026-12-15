@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#30#509",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 960.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8119613/",
+  "quote": "relies on analyzing three modalities: the emotional modality extracted from facial expressions, keyboard keystroke and mouse movement modalities.",
+  "reason": "Full-text inspection of Altuwairqi et al. (2021, PMC8119613) confirms it evaluated electrical engineering and computer science students using only domain-general facial emotions, mouse clicks/speed, and keystroke counts/typing speed, with zero coverage of L2 behaviors such as vocabulary retrieval hesitations or pronunciation practice. Peer-reviewed SLA engagement literature (e.g., Wang et al., 2022; PMC11759842) likewise confirms that capturing domain-specific L2 behaviors is essential for language learning contexts."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 36,
+ "usage": {
+  "input_tokens": 49623,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 320832,
+  "output_tokens": 6513,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 37,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

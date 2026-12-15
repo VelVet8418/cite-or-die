@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#54#211",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 318.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18276v1",
+  "quote": "The model-driven algorithms require fewer computing resources and do not require training samples as they are unsupervised.",
+  "reason": "The sentence's substance is supported: reviews confirm traditional methods need no training data/less compute and are more interpretable, and that deep learning clearly outperforms them on benchmarks. However, the cited SIRST-5K paper never makes this claim — its 'experimental findings indicated that our...' fragment praises the authors' own deep method's robustness to small sample sizes, so the citation should be replaced with a survey."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 23139,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 46336,
+  "output_tokens": 5981,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

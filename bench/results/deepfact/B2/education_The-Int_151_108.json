@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#151#108",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 501.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1296346/full",
+  "quote": "students want to keep a good image for others ... avoiding to appear more incompetent than their peers ... As Romania has a low score on individualism ... performance-avoidance orientation goals may be adaptative for Romanian university students",
+  "reason": "The cited Romanian study supports avoidance goals being adaptive in a low-individualism culture via social-image concerns, but neither it nor any retrievable source contains the specific reframing to a 'pro-social desire to avoid letting the group down' — that quoted phrase appears to be the report author's own gloss, so the claim as worded lacks quotable support though its general direction is plausible."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 22,
+ "usage": {
+  "input_tokens": 29722,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 443712,
+  "output_tokens": 9807,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 23,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

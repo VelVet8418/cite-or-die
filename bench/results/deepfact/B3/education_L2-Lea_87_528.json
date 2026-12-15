@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#87#528",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 169.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/25d59616-1faf-47f7-b0ce-2a7211fcfeb2/content",
+  "quote": "Yet the role of the learner and how they influence task engagement at the individual and group level, at various momentary and continuous timescales, within various tasks, have almost been entirely neglected in task engagement research. ... Longitudinal and microgenetic studies ... could provide insights into how engagement evolves over time.",
+  "reason": "A peer-reviewed open-access research agenda by the same team behind the report's cited systematic review states that engagement at continuous timescales has been 'almost... entirely neglected' and that longitudinal studies are needed to see how engagement evolves over time, matching both parts of the claim. Corroborating literature likewise reports only a few studies of engagement dynamics."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 97085,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 62592,
+  "output_tokens": 6110,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

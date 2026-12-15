@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#56#351",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1368.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://doi.org/10.1080/17501229.2021.1956936",
+  "quote": "Participants completed the questionnaire which included L2 reading mindset, general language mindset, L2 anxiety, and L2 enjoyment items. They further took an L2 reading comprehension test.",
+  "reason": "Wrong attribution: the actual Khajavy et al. (2022) study on L2 reading comprehension (Khajavy, Pourtahmasb, & Li, online 2021/print 2022) measured language mindsets, anxiety, and enjoyment rather than perseverance or grit, and Khajavy & Aghaee (2022) measured general L2 achievement rather than reading test scores. The work that found perseverance positively predicted L2 reading achievement (mediated by engagement) is a sole-authored 2021 book chapter by Khajavy (2021), not a 2022 co-authored study."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 52,
+ "usage": {
+  "input_tokens": 34728,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 443456,
+  "output_tokens": 3929,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 53,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

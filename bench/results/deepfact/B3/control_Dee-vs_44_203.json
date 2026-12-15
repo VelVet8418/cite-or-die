@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#44#203",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 211.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/22/19/7327",
+  "quote": "Table 4 Average BSF: \"Top-hat | 1.05 | 3.43 | 8.39 | 2.05 | 0.81\"; \"Max-mean | 3.96 | 12.75 | 6.69 | 4.26 | 1.48\"; \"LCM | 0.92 | 0.93 | 0.95 | 1.54 | 0.54\"; \"NWTH | 5.65 | 13.20 | 20.07 | 11.92 | 3.29\"; \"IPI | 10.96 | 14.41 | 22.92 | 17.76 | 3.99\" — \"NWTH, IPI, and our method had much better values than max-mean, top-hat, LCM, and RLCM in all five sequences\"",
+  "reason": "Independent comparison tables show traditional methods' (including advanced ones like NWTH and IPI) BSF values are consistently in the single digits or low tens (0.54–22.92 across five sequences), confirming residual background interference remains as claimed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 35564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 113728,
+  "output_tokens": 7735,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "health_Rea-Wor#40#61",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 654.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/news/item/26-09-2024-long-acting-injectable-lenacapavir-continues-to-show-promising-results-for-hiv-prevention",
+  "quote": "Together, the results from PURPOSE 1 and PURPOSE 2 provide compelling evidence for the potential of LEN to transform HIV prevention globally, across diverse populations. ... LEN, an HIV-1 capsid inhibitor delivered by subcutaneous injection twice a year, was shown to be highly effective in preventing HIV among cisgender men, transgender men, transgender women, and gender non-binary individuals who have sex with partners assigned male at birth. ... which demonstrated LEN's efficacy in preventing HIV among cisgender women in sub-Saharan Africa, with zero infections",
+  "reason": "The cited September 2024 WHO update confirms that PURPOSE 1 and PURPOSE 2 demonstrated lenacapavir's high effectiveness across diverse populations, including cisgender women and cisgender men who have sex with partners assigned male at birth (MSM), while reporting only clinical trial results with no real-world usage data. Primary peer-reviewed NEJM publications and Phase 3 sub-analyses for PURPOSE 1 and 2 appeared across 2024-2025 (Bekker et al., 2024; Kelley et al., 2025; IAS 2025), and WHO's July 2025 announcement likewise noted that access and real-world uptake data outside trials remained limited."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 33,
+ "usage": {
+  "input_tokens": 21002,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 188928,
+  "output_tokens": 3471,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 34,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

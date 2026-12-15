@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#117#98",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 149.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9951161/",
+  "quote": "the effect size of mastery goal orientation was higher than that of performance goal orientation in online situations",
+  "reason": "The cited meta-analysis (Beik & Cho 2023, Current Psychology) reports mastery orientation's correlation with academic achievement in online learning (Fisher z = 0.34, CI 0.25-0.43) is significantly larger than performance orientation's (z = 0.21, CI 0.13-0.28), Q = 5.23, df = 1, p = 0.02, confirming the claim's direction, scope, and attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 20239,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 140992,
+  "output_tokens": 2792,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

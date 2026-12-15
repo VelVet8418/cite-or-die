@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#18#187",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 190.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9658091",
+  "quote": "Quantitative comparison of six methods for the images of Sequence 1–4.\" ... \"10th frame of Seq.1 — SCRG 1.8726 3.6916 4.1848 4.5444 4.6315 4.8301; 10th frame of Seq.3 — SCRG 1.0564 2.3859 2.4129 3.1280 2.8973 3.1363 (values differ per method and per image sequence)",
+  "reason": "Comparative tables show SCRG/BSF varying widely per method (SCRG 0.72–18.27, BSF 2.31–13.50 across algorithms in MDPI Sensors 26/8/2406 Table 4) and per image (same method's SCRG ranges 2.83–4.83 across sequences, with the top method changing by sequence, in PMC9658091 Table 3). This substantiates that values vary per method and image, making a single category-level 'average' hard to pin down."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 22228,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 33536,
+  "output_tokens": 4225,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

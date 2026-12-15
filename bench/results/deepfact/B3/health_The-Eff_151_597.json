@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#151#597",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 80.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.aidsmap.com/news/feb-2023/good-news-women-and-prep-quarterly-dosing-may-work",
+  "quote": "In women whose subsequent injections were delayed, 98% had levels above four times the IC90 if their injection was four to six weeks late... injections that were four to six weeks late (i.e. 12-14 weeks after the last injection)",
+  "reason": "The cited CROI 2023 Marzinke analysis of HPTN 084 (coverage verified via aidsmap) confirms the maintenance injections were scheduled every eight weeks and, when delayed four to six weeks (12-14 weeks after the last injection), 98% of women maintained cabotegravir concentrations above 4x the PA-IC90 protective threshold. All numbers, direction, and scope in the claim match the source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 35871,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 186880,
+  "output_tokens": 3706,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#27#577",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 44.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2023/july/viiv-healthcares-cabotegravir-for-hiv-prevention/",
+  "quote": "Cabotegravir long-acting for PrEP is an integrase strand transfer inhibitor (INSTI). ... inhibit HIV replication by preventing the viral DNA from integrating into the genetic material of human immune cells (T-cells)",
+  "reason": "The cited ViiV source states verbatim that cabotegravir is an INSTI and that INSTIs inhibit HIV replication by preventing viral DNA from integrating into host immune-cell DNA, exactly matching the claim's class attribution and mechanism."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 1050,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 47168,
+  "output_tokens": 717,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

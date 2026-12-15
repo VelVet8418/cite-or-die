@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#93#38",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 69.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7558842",
+  "quote": "manure shows unique features as a hotspot for antimicrobial gene dissemination by horizontal transfer events; broad-host-range plasmids (IncP-1, IncQ, IncN, IncW, IncF) are important vectors for the dissemination of ARGs between distantly related genera and species; ARGs are frequently located on mobilizable plasmids and in mobile genetic elements, such as class 1 integrons and transposons",
+  "reason": "The claim is directly supported by the literature: the cited Frontiers 2022 review states HGT transfers 'MGEs such as plasmids, integrons and transposons carrying ARGs' and that 'exogenous ARGs can also be introduced into the soil by applying organic manure,' while Lima et al. (2020) describe manure as a hotspot for HGT dissemination and plasmids/transposons as the key vectors. All claim components (manure introduction, MGE-mediated HGT, plasmids/transposons as primary vectors) hold."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 17395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 8960,
+  "output_tokens": 2025,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

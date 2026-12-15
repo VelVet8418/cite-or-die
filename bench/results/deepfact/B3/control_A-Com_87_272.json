@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#87#272",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 53.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2410.15909v2",
+  "quote": "Once predictions are made by our two analysis modules, they are combined using the following logical rule: ... These two analyses can be carried out either in parallel, with a final prediction that combines the results of both analysis",
+  "reason": "The cited paper explicitly describes a parallel two-stream architecture (YOLOv7 spatial, VGG19+GRU temporal) whose predictions are combined via an explicit logical rule into a final decision, matching the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 1165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 31872,
+  "output_tokens": 987,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#26#342",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 138.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1305727",
+  "quote": "Perseverance of Effort was a significant positive predictor of proficiency in the EFL context ... Consistency of Interest was a significant negative predictor (in the ESL context)",
+  "reason": "The claim swaps the contexts: Sudina et al. (2021) found Perseverance of Effort positively predicted proficiency in the EFL context and Consistency of Interest was a significant negative predictor in the ESL context — the reverse of the claim's EFL-negative/ESL-perseverance mapping. The parenthetical '(immersed in English)' also mislabels EFL, which is the non-immersed setting."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 16481,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 55296,
+  "output_tokens": 2517,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

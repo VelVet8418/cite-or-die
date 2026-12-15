@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#61#73",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 239.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735044",
+  "quote": "among 40,697 persons using PrEP as of June 2023, only 560 (1.4%) received at least one CAB-LA PrEP injection | Among 23,311 PrEP users, 180 (0.8%) received long-acting cabotegravir (CAB-LA)",
+  "reason": "Both figures check out: the OPERA roll-out study reports 1.4% of 40,697 PrEP users received CAB-LA, and the Kaiser Permanente study (Traeger et al.) reports 0.8% of 23,311 PrEP users. However, the cited source [3] (PMC11776749) is the Trio Health abstract, which contains no uptake percentage or PrEP-user denominator, so the sentence is accurate but must be re-cited."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 14433,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 45120,
+  "output_tokens": 5108,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

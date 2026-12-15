@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#264#415",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 359.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092422/",
+  "quote": "sand content and the carbon-to-nitrogen ratio were inversely correlated with ARG and MGE abundances",
+  "reason": "The table row's assertions are each backed by primary literature: the cited source [36] found sand content inversely correlated with ARG/MGE abundance (fine textures retain more), Chee-Sanford et al. 2001 (PNAS) reports sandy layers 'particularly susceptible to leachate migration' with TRGs detected 250 m downstream in groundwater, Demanèche et al. 2001 shows clay minerals bind and physically protect eDNA, and extension/soil-science sources confirm texture controls infiltration vs. runoff. Aggregates-as-HGT-hotspots is supported by aggregate-microhabitat literature (Wilpiszeski 2019; Tecon 2018) rather than the single [36] citation, a minor attribution gap in a synthesis row that does not change the substance."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 29112,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 307264,
+  "output_tokens": 9908,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

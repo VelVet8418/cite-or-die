@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#185#115",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1347.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.irrodl.org/index.php/irrodl/article/download/5546/5557?inline=1",
+  "quote": "They found that students were most satisfied when provided direct feedback from faculty compared to engaging in either discussion boards or peer review activities (see also Gaytan, 2015).",
+  "reason": "Gray and DiLoreto (2016) [69] modeled survey measures of course structure, learner interaction, instructor presence, and student engagement rather than testing automated discussion boards or frequent quizzes. Peer-reviewed online-learning research contradicts the claim, finding that active instructor communication, responsiveness, and direct feedback—not automated discussion boards or frequent quizzes—are most critical for fostering interaction, presence, and engagement."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 10,
+ "n_tool_calls": 55,
+ "usage": {
+  "input_tokens": 39915,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 757312,
+  "output_tokens": 5479,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 56,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

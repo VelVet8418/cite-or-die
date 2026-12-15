@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#183#114",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 261.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://courses.lumenlearning.com/suny-educationalpsychology/chapter/target-a-model-for-integrating-ideas-about-motivation",
+  "quote": "The acronym or abbreviated name for the program is TARGET, which stands for six elements of effective motivation: Task, Authority, Recognition, Grouping, Evaluating, Time. Each of the elements contributes to students' motivation either directly or indirectly.",
+  "reason": "The literature shows mastery-goal climates are fostered through six distinct classroom structures (TARGET: task, authority, recognition, grouping, evaluation, time), not 'solely' through effort/progress-focused pedagogical strategies; and grades are reframed around private, individual-progress evaluation ('I consider how much students have improved when I give them report card grades'), not made 'irrelevant'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 24621,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 118208,
+  "output_tokens": 4628,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

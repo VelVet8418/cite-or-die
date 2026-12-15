@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#168#397",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 591.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34710817&retmode=xml",
+  "quote": "Here, a soil microcosm experiment was established to explore the temporal succession of antibiotic resistance genes (ARGs) and bacterial communities in three black soils with distinct difference in SOM contents following application of poultry manure using high-throughput qPCR (HT-qPCR) and MiSeq sequencing.",
+  "reason": "The cited study (Li et al., 2021, Ecotoxicology and Environmental Safety 227:112946, PMID 34710817) explicitly ran a soil microcosm experiment comparing three northeast China black soils with distinct pre-existing SOM contents after poultry manure application to test the effect of SOM content on manure-derived ARGs."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 15,
+ "n_tool_calls": 26,
+ "usage": {
+  "input_tokens": 25335,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 333504,
+  "output_tokens": 2865,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 27,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

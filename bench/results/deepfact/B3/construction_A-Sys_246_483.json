@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#246#483",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 187.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://openreview.net/forum?id=0nPP5k4IyW",
+  "quote": "by training on small instances ... performs well on a wide range of problem scales",
+  "reason": "The primary source behind ref [52] (Zhao et al., IEEE SSCI 2022, GNN-based DRL for RCPSP) states verbatim in its abstract that the policy, trained on small instances, performs well across a wide range of problem scales, matching the claim's meaning of scalability-as-size-generalization. Cited GitHub repo [54] makes no such claim, but the primary literature directly supports the sentence as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 29518,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 305152,
+  "output_tokens": 5304,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

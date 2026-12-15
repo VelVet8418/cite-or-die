@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#5#336",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 46.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://orbilu.uni.lu/bitstream/10993/64148/1/Botesetal2023_L2Grit.pdf",
+  "quote": "L2 Grit outperformed domain -general Grit as a predic tor variable in all models tested.",
+  "reason": "The cited primary source (Botes et al. 2023) directly states that L2 Grit outperformed domain-general Grit as a predictor in all tested models of language outcomes, and quotes Li & Yang (2023) and Teimouri et al. (2022) to the same effect: L2-specific grit is the stronger predictor when language learning outcomes are concerned."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 61884,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 54912,
+  "output_tokens": 3239,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

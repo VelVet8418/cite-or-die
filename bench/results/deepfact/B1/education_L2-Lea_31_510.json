@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#31#510",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1119.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://doaj.org/api/search/articles/10.28914%2Fatlantis-2025-47.1.11",
+  "quote": "The main objective was to determine the underlying dimensions of the L2LE theoretical construct.",
+  "reason": "The cited source [7] (atlantisjournal.org/index.php/atlantis/article/view/1078, DOI 10.28914/atlantis-2025-47.1.11) is actually Jelena Grubor's 2025 Atlantis paper 'L2 Learning Environment in a Foreign Language Learning Setting: What Lies Beneath it?', a factor-analysis study using a test battery with 113 students aged 16-18. It is not a 2022 study on digital game-based vocabulary learning and does not use eye-tracking or assess cognitive engagement, nor do literature searches locate a matching 2022 study."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 10,
+ "n_tool_calls": 35,
+ "usage": {
+  "input_tokens": 20312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 201920,
+  "output_tokens": 3498,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 36,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

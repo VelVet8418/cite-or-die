@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#7#218",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 190.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/2024136",
+  "quote": "Extensive experiment results show that the proposed method is superior to the other advanced algorithms in detection performance and background suppression. (The full abstract contains no precision/recall/F1, percentage, or runtime figures; sources 2, 4, and 6 were each verified to contain no infrared-specific content or benchmarks.)",
+  "reason": "Source 1's verbatim abstract is entirely qualitative — it reports no precision, recall, F1, or any numeric metrics — and sources 2–6 (verified directly for 2, 4, 6; generic ML-metric tutorials for 3, 5) contain no infrared-specific benchmarks. Both premises of the claim hold, so its conclusion that these gaps limit assessing computational-efficiency trade-offs is supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 29136,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 142144,
+  "output_tokens": 8457,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

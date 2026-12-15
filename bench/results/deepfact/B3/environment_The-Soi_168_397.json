@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#168#397",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 409.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.ecoenv.2021.112946?fields=title,abstract,year,venue",
+  "quote": "Here, a soil microcosm experiment was established to explore the temporal succession of antibiotic resistance genes ... application of poultry manure ... in three black soils with distinct difference in SOM contents ... Relative abundance of ARGs negatively correlated with SOM content.",
+  "reason": "Li et al. 2021 (Ecotoxicol Environ Saf, DOI 10.1016/j.ecoenv.2021.112946) states verbatim that a soil microcosm experiment was established to track ARG succession in three black soils with distinct SOM contents after poultry manure application, exactly matching the claim's design, variable, and manure type."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 32354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 266688,
+  "output_tokens": 4707,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

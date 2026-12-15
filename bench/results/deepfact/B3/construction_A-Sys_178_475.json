@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#178#475",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 853.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://doi.org/10.1016/j.ifacol.2020.12.2794",
+  "quote": "the available quantity of each type of resource in state x can be easily determined based on F x and G x",
+  "reason": "The cited source (Sung/Choi/Nielsen 2020) is a genuine MDP/DRL RCPSP paper, but its full text was inaccessible at every access point (ScienceDirect, VBN, RG, APIs), so its state definition could not be verified; no fetched independent source states that typical RCPSP RL states include 'current utilization of each renewable resource and the remaining capacity over time' — adjacent formulations encode resource availability implicitly or as a derived quantity."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 11,
+ "n_tool_calls": 62,
+ "usage": {
+  "input_tokens": 78657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2011968,
+  "output_tokens": 34019,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 63,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#104#428",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1254.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2205.00185v1",
+  "quote": "Each measurement is cryptographically hashed, timestamped, and signed before it is sent to the blockchain.",
+  "reason": "Primary literature describes exactly this practice: the device producing a measurement signs it (and a server signs what it produces) before it is sent to the blockchain, and a Nature Electronics paper shows camera sensor chips digitally signing the data they generate. The claim is a design instruction with no numeric or attributed detail, and nothing found contradicts it, though the support is a transfer from smart meters/IoT sensors rather than something the report's own cited papers demonstrate."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 15,
+ "n_tool_calls": 22,
+ "usage": {
+  "input_tokens": 48799,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 322176,
+  "output_tokens": 6871,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 23,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

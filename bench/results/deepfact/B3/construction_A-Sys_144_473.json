@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#144#473",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 181.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2502.13483v1",
+  "quote": "specialized global constraints such as NoOverlap and Cumulative are highly effective at domain reduction and compactly formulate the scheduling constraints, while an equivalent MILP formulation would require a large number of linear constraints and big-M reformulations.",
+  "reason": "The cited PyJobShop paper states global constraints like Cumulative compactly formulate scheduling constraints (vs. large MILP formulations) and drive domain reduction via constraint propagation inside the solver, matching both halves of the claim; Laborie et al. 2018 likewise describe CP Optimizer's model-and-run paradigm that reduces the user's need to understand scheduling algorithms."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 88837,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 510400,
+  "output_tokens": 7082,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

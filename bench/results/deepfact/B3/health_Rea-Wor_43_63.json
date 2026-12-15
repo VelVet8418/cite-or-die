@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#43#63",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 69.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12178911/",
+  "quote": "The current lenacapavir cost for HIV treatment is USD 40,000 per person year.",
+  "reason": "The cited source states USD 40,000 per person-year for lenacapavir as HIV treatment and explicitly notes no PrEP price had been set; it never mentions $28,000 or Asia-Pacific. The actual US Yeztugo list price is $28,218 per year (not per dose), so the claim's figure, unit, and regional attribution are all wrong."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 67711,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 39232,
+  "output_tokens": 5375,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

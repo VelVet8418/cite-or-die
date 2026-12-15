@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#230#405",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 44.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092422/",
+  "quote": "a significant difference between arable and forest soils (p ≤ 0.05) ... soil water content, humus, sand and silt proportions, and mercury concentration ... weaker but noteworthy trends (p ≤ 0.1), including pH value ... no significant differences (p > 0.1) were found for clay content, carbon-to-nitrogen ratio, or the concentrations of phosphorus, potassium, iron, manganese, zinc, boron, lead, chromium, vanadium, and calcium",
+  "reason": "The cited study did compare arable and forest soils and found significant differences (p ≤ 0.05) in water content, humus, sand and silt proportions (and mercury), but it explicitly reported no significant difference for calcium (p > 0.1) and only a non-significant trend for pH (p ≤ 0.1), contradicting the claim's inclusion of those two properties in the suite of significantly different ones."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 945,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 38144,
+  "output_tokens": 1554,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 2
+}

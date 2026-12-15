@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#56#89",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 278.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.eduhk.hk/apfslt/v16_issue2/sungur/page5.htm",
+  "quote": "This study also demonstrated that seventh grade students' mastery approach goals significantly predicted their behavioral engagement in science, while other three goals failed to predict behavioral engagement. ... mastery goals were directly and positively linked to meaningful strategy use, while performance-approach goals were not (Greene, Miller, Crowson, Duke, and Akey, 2004)",
+  "reason": "Dimension-level studies support the claim: mastery (definition-dimension) goals uniquely predict behavioral and cognitive engagement while performance goals do not, and the valence dimension is instead the one tied to discrete emotions (anxiety/hopelessness per Pekrun et al.). The 'more directly' framing matches the literature's pattern of definition-dimension effects being the direct drivers of strategy use and effort."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 80435,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 173184,
+  "output_tokens": 14228,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

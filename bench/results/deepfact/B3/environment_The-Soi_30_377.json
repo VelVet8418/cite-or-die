@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#30#377",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 193.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3294877/",
+  "quote": "The isolates showed identity to typical genera of soil bacteria, \"including Arthrobacter, Bacillus, Chryseobacterium, Moraxella, Paenibacillus, Pseudomonas, Rhizobium\" ... \"Shewanella, Sphingomonas, Stenotrophomonas, and Streptomyces\" — the cited paper names no phyla anywhere, and Enterococcus/Escherichia are not reported among its soil isolates (E. coli served only as a PCR control); the actual source of the phyla list is the J-Stage paper: \"The isolates were classified into 28 established genera of the phyla Actinobacteria, Bacteriodetes, Firmicutes and Proteobacteria\", where Enterococcus and Escherichia were the predominant FECAL isolates and Burkholderia a soil isolate.",
+  "reason": "The cited source [3] never names the four phyla and did not isolate Enterococcus or Escherichia from soil (E. coli was only a PCR control), so the attribution fails; the sentence's content actually matches reference [6], where Enterococcus/Escherichia were fecal rather than soil isolates. Re-cite [6] and drop or qualify the 'genera typical of soil communities' framing for Enterococcus/Escherichia."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 25763,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 103936,
+  "output_tokens": 7028,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

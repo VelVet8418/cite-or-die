@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#5#572",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 71.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/news/item/09-11-2020-trial-results-reveal-that-long-acting-injectable-cabotegravir-as-prep-is-highly-effective-in-preventing-hiv-acquisition-in-women",
+  "quote": "The HPTN 084 enrolled 3,223 women aged 18-45 years old who were at risk for acquiring HIV infection in 20 sites across seven countries in sub-Saharan Africa (Botswana, Kenya, Malawi, South Africa, eSwatini, Uganda and Zimbabwe).",
+  "reason": "The 89% risk-reduction figure is correct (WHO: cabotegravir was 89% (95% CI 68-96%) more effective than FTC/TDF; 92% after post-hoc reclassification), but the claim misidentifies the HPTN 084 population as 'cisgender men who have sex with men' when WHO and the trial itself confirm it enrolled 3,223 cisgender women in sub-Saharan Africa. MSM/TGW was the HPTN 083 population."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 25216,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23360,
+  "output_tokens": 1653,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

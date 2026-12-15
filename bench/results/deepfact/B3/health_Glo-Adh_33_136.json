@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#33#136",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 398.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380582",
+  "quote": "By 6 months, 84% of the intervention group continued to have drug levels consistent with daily TDF/FTC use, while only 63% of the comparison group had similar levels (p=0.03)",
+  "reason": "The 84%-at-6-months drug-level result belongs to Mayer 2017's Life-Steps for PrEP trial, a nurse-delivered counseling intervention (levels consistent with daily use), not a text-message study. The actual US text-message trial (TAPIR, Moore 2018) reported 88.6% at 3 months and 82.5% at 12 months with no 84% figure, no 6-month percentage, and no adherence advantage over standard care."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 75497,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 352704,
+  "output_tokens": 12495,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

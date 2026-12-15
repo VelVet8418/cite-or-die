@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#67#354",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 86.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://todoele.net/bibliografia/does-engagement-feedback-matter-unveiling-impact-learner-engagement-and-grit-efl",
+  "quote": "a critical construct to enhance English as a foreign language (EFL) learners' writing achievement ... perseverance-of-effort variation in L2 grit predicted variance in learner affective, cognitive, and behavioral engagement ... affective and behavioral engagement mediated the relationship between L2 grit and EWA",
+  "reason": "A fetched abstract (Li & Yuan 2024, Language Teaching Research) states engagement with feedback is 'a critical construct to enhance EFL learners' writing achievement' and that grit's perseverance-of-effort predicted feedback engagement, which mediated grit's link to EFL writing achievement — matching the claim's premise and its hedged grit link. The general feedback-improves-writing premise is also backed by meta-analytic evidence (e.g., Kang & Han 2015)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 19065,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 73344,
+  "output_tokens": 3345,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

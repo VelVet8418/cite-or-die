@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#107#169",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 177.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0083736",
+  "quote": "Given that adherence is the \"Achilles' heel\" of PrEP ... this novel biomarker examining drug levels in hair has the potential to improve adherence measurement; \"In iPrEx, although mean adherence by self-report was 95%, drug was detected in only 8% of seroconverters\"",
+  "reason": "A peer-reviewed PrEP biomarker paper states verbatim that 'adherence is the \"Achilles' heel\" of PrEP' and shows drug-level biomarker monitoring revealed far lower true adherence than self-report (95% self-reported vs 8% detection in iPrEx seroconverters; 26-29% detectable in FEM-PrEP/VOICE), supporting the claim as worded."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 15753,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 54016,
+  "output_tokens": 2530,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

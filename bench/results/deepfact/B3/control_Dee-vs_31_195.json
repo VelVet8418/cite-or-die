@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#31#195",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 110.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmben/article/pdf/2024143",
+  "quote": "Table 2 SCRG and BSF values of the nine methods — Sequence 2 (l): Top-hat SCRG 7.00, BSF 3.718; PROPOSED SCRG 205.34, BSF 423.12 — where PROPOSED is 'double-neighborhood local contrast based on direction residual weighting method (DNLCDRW) combined with the partial sum of tensor nuclear norm (PSTNN)', tested on 'three sequence infrared images' (Sequence 2: 'Strong interference from artificial buildings'), with all nine compared algorithms being traditional, none deep-learning-based.",
+  "reason": "The numbers exist in Table 2 (SCRG 205.34, BSF 423.12 vs Top-hat's 7.00/3.718), but they belong to the paper's proposed traditional PSTNN tensor-optimization method — explicitly not a learned model — evaluated on real infrared Sequence 2, not on any IRSTD-1k scene. Both the attribution ('learned model') and the dataset ('IRSTD-1k scene') are contradicted by the source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 42392,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 135040,
+  "output_tokens": 6688,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

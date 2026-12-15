@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#15#185",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 150.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/17/14/2502",
+  "quote": "Compared to traditional algorithms, data-driven deep learning methods can autonomously capture discriminative features ... demonstrating superior detection performance. ... classical methods often excessively depend on prior knowledge, resulting in relatively poor robustness ... background edges or noise are often mistakenly decomposed as sparse components, leading to false alarms.",
+  "reason": "The cited MDPI Remote Sensing 17(14):2502 paper (MEFA-Net) states verbatim that deep learning methods demonstrate superior detection performance and robustness over classical methods, and attributes background-edge/noise-induced false alarms to traditional approaches; its IRSTD-1k qualitative results show deep methods largely detecting faint targets and avoiding most false alarms in complex backgrounds, matching the claim's hedged wording."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 11291,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 17984,
+  "output_tokens": 3187,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

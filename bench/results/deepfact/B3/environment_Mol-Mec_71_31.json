@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#71#31",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 185.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/25528295/",
+  "quote": "Bacteriophage-mediated spread of bacterial virulence genes. Penadés JR, Chen J, Quiles-Puchalt N, Carpena N, Novick RP. Curr Opin Microbiol. 2015 Feb;23:171-8. — no mention of intI1, integrons, swine, soil, E. coli, or Salmonella",
+  "reason": "Penadés et al. 2015 is 'Bacteriophage-mediated spread of bacterial virulence genes' (Curr Opin Microbiol), a review of phage-mediated transduction that never mentions intI1, integrons, swine farms, soil, E. coli, or Salmonella. The claim's attribution is wrong; the intI1–clinical-isolate assertion must be re-sourced or removed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 20295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 64832,
+  "output_tokens": 3318,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

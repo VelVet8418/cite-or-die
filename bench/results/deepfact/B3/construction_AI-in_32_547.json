@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#32#547",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 577.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "Companies will be limited in their use of AI based on the availability of electricity, computing power, and connectivity. Since some projects take place in areas that are not well connected, it can be difficult to access the software needed to perform these AI functions.",
+  "reason": "The example cell is supported verbatim by PlanHub [1], but the '30%' prevalence figure attributed to [5] could not be sourced: [5] is Abioye et al., a qualitative review published October 2021 (Crossref/OpenAlex) whose abstract contains no statistics, and the report mislabels it '2025' while tying it to an impossible 2020-2025 adoption trend, so the number is unsourced/misattributed while the underlying topic is real."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 31,
+ "usage": {
+  "input_tokens": 36542,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 463168,
+  "output_tokens": 17308,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 32,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

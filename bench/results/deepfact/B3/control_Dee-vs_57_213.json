@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#57#213",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 87.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2504.16487v1",
+  "quote": "Given cross-domain training data, the state-of-the-art models meet a performance degradation",
+  "reason": "The universal scope 'any IR dataset, regardless of its properties' is refuted by the literature: ISTD is documented as highly sensitive to sensor type, observation conditions, and target/dataset properties, and SOTA deep models show performance degradation under domain shift (arXiv 2504.16487), with deep methods widely cited for poor generalization (PMC11819943). The claim should be narrowed to the NUAA-SIRST/IRSTD-1k benchmarks where the cited comparative SCRG/BSF tables do support a deep-learning advantage."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 20208,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22464,
+  "output_tokens": 2543,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

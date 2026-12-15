@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#62#152",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 172.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/publications/i/item/what-s-the-2-1-1-event-driven-oral-pre-exposure-prophylaxis-to-prevent-hiv-for-men-who-have-sex-with-men",
+  "quote": "Based on the available evidence published so far ... updates the current WHO recommendation on oral PrEP to include an option of event-driven dosing for men who have sex with men",
+  "reason": "WHO's 2019 update explicitly adds event-driven dosing for MSM as an evidence-based option, and guideline sources (CATIE, i-base) verbatim confirm the 2-1-1 schedule: 2 pills 2-24h before sex, 1 pill 24h after, 1 pill another 24h later. The 'in some guidelines' qualifier is accurate since US CDC has not adopted 2-1-1 while WHO/EACS/national guidelines have."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 18132,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 87168,
+  "output_tokens": 3620,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

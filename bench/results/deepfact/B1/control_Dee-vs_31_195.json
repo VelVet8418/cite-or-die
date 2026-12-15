@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#31#195",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 639.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "Table 2 SCRG and BSF values of the nine methods … Sequence 2 （l） SCRG: TOPHAT 7. 00 / LIG 201. 93 / TLCM 44. 71 / MPCM 77. 95 / IPI 2. 468 / RIPT 201. 34 / NRAM 200. 54 / SRWS 98. 93 / PROPOSED 205. 34 … Sequence 2 （l） BSF: TOPHAT 3. 718 / LIG 16. 49 / TLCM 27. 71 / MPCM 24. 80 / IPI 19. 76 / RIPT 12. 56 / NRAM 25. 05 / SRWS 24. 26 / PROPOSED 423. 12 … combined with the partial sum of tensor nuclear norm（PSTNN） … an effective solver is designed for the proposed model using the alternating direction multiplier method（ADMM）algorithm and tensor singular value decomposition（t-SVD） … including SIRST dataset provided by Dai et al … and a dataset for infrared detection and tracking of dim-small aircraft targets … provided by Hui et al",
+  "reason": "The cited paper's Table 2 does contain 205.34/423.12 and 7.00/3.718 for Sequence 2, but they belong to the authors' non-learned PSTNN tensor-optimization method versus Top-hat; no learned model is evaluated and IRSTD-1k is never mentioned (table cells transcribed as extracted; spaces in numbers are extraction artifacts)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 36163,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 85248,
+  "output_tokens": 11227,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

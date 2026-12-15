@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#186#434",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 288.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "Uses a validation function C(S(t), R(t)) to ensure reported quantities align with actual progress. ... The reported quantity of item i at time t, R i t , is acceptable if it is up to 10% less than the scanned data, S i t .",
+  "reason": "The cited MDPI paper (Buildings 2025, 15(2), 213) explicitly defines the validation function C(S(t), R(t)) comparing Scan-to-BIM data S(t) with contractor-reported quantity R(t), using an adjustable 10% tolerance threshold (0.9 * S <= R <= S)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 51277,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 30016,
+  "output_tokens": 991,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

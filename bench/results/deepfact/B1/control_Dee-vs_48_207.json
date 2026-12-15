@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#48#207",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 409.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/24/12/3885",
+  "quote": "The accuracy of infrared dim small target detection has been significantly improved based on deep learning methods... Deep learning is suitable for detecting targets with unstable and inconspicuous features in known scenarios",
+  "reason": "The 2024 Sensors review confirms that traditional background-suppression methods only suppress uniform backgrounds to a limited extent and suffer low detection rates in complex scenes, whereas deep learning networks better suppress background clutter, preserve dim/small target features, and achieve higher detection probabilities (Pd up to 100% on SIRST)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 11,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 7622,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 30400,
+  "output_tokens": 440,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

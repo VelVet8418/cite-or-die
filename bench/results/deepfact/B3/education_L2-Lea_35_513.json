@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#35#513",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 185.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.868825/full",
+  "quote": "However, effect size is much more important than the value of p (Wei et al., 2019; Wei and Gao, 2022).",
+  "reason": "The study whose findings the sentence summarizes (Wang et al. 2022, source of the quoted ΔR² values of 21.7–34.2% and 1.4–10.0%) states verbatim that effect size is much more important than p, advocates ranges of effect sizes, and frames ΔR² as more useful for interpretability across studies. The report cites it as [2] (Kirkpatrick et al.), but the claim's substance is verified against reference [13] and holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 92466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 231936,
+  "output_tokens": 8998,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

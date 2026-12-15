@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#209#291",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 98.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/1912.10557v3",
+  "quote": "may not completely inherit its theoretical benefits such as convergence guarantees ... a formal theoretic understanding remains elusive and is highly desirable",
+  "reason": "The claim's core assertion — that embedding model priors constrains the deep network hypothesis space in a principled, data-efficient way — matches the unrolling literature, but 'guaranteeing robust and data-efficient learning for any application' is contradicted by the canonical survey (Monga et al., arXiv:1912.10557), which frames benefits only as tendencies ('tend to generalize better'), notes unfolded variants 'may not completely inherit its theoretical benefits such as convergence guarantees', and states formal understanding of generalization 'remains elusive'. No source supports a universal guarantee across all applications; reword to 'can promote' or 'tends to yield'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 19371,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 34688,
+  "output_tokens": 2869,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

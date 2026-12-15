@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#137#430",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 175.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eips.ethereum.org/EIPS/eip-2028",
+  "quote": "The gas per non-zero byte is reduced from 68 to 16.",
+  "reason": "EIP-2028 confirms Ethereum charges gas per byte of transaction data and ethereum.org confirms storage writes scale steeply with bytes; Hyperledger Fabric docs confirm ledger data is 'written to the ledgers of every peer on the channel' and 'the network maintains multiple copies of a ledger,' so bulky image/video payloads would bloat every peer's ledger. The MDPI scan-to-BIM paper corroborates that 'BIM produces large datasets that blockchain networks struggle to handle' due to scalability limits and high transaction costs, keeping such data off-chain."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 34075,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 266048,
+  "output_tokens": 5807,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

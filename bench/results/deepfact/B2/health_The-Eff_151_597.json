@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#151#597",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 308.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.asm.org/doi/10.1128/aac.00994-24",
+  "quote": "Plasma CAB concentrations were maintained above the 4× protein adjusted 90% inhibitory concentration (4× PA-IC90; protocol-specific threshold) for all loading dose and 98% of Q2M delays when injections were administered up to 6 weeks late. ... For Q2M delays, 98% and 87% of participants maintained CAB concentrations above the 4× and 8× PA-IC90 when injections were administered 12–14 weeks apart, respectively.",
+  "reason": "The peer-reviewed journal version of the cited CROI 2023 analysis (Marzinke et al., Antimicrob Agents Chemother 2024) states verbatim that 98% of Q2M (maintenance) delays maintained CAB concentrations above 4× PA-IC90 when injections were administered up to 6 weeks late, i.e., 12–14 weeks since the last injection, in HPTN 084's all-women cohort; every number, threshold, and scope in the claim matches."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 61387,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 395776,
+  "output_tokens": 7730,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

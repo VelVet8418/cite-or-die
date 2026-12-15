@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#83#385",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 232.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13547905",
+  "quote": "a significant negative correlation between soil pH and the total richness and relative abundance of ARGs ... significantly increased the total richness and relative abundance of ARGs ... primarily associated with changes in bacterial community traits",
+  "reason": "Primary studies confirm both pillars: pH was quoted as 'a primary determinant of bacterial community diversity and composition' (PMC5209717), and the Global Change Biology acidification study found ARG abundance rises as pH falls with the effect 'primarily associated with changes in bacterial community traits', i.e., exactly the indirect, community-mediated control over the intracellular ARG/TRG reservoir the claim describes. The vertical-transfer clause is definitional; the claim as worded holds even though the report's own citation [11] for the surrounding mechanism was mis-attributed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 54566,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 166400,
+  "output_tokens": 6070,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

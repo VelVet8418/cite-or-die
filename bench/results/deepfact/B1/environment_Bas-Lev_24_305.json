@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Bas-Lev#24#305",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1466.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9668297/fullTextXML",
+  "quote": "Soil ARGs were mostly carried by clinical pathogens and gut microbes that mediated the control of climatic and anthropogenic factors to ARGs. We generated a global map of soil ARG abundance, where the identified microbial hosts, agricultural activities, and anthropogenic factors explained ARG hot spots in India, East Asia, Western Europe, and the United States.",
+  "reason": "Global and regional soil surveys (including Zheng et al. 2022 establishing global baseline soil ARG patterns, Zhou et al. 2017 across China, Díaz et al. 2026 across Germany, and Zeng et al. 2025) consistently demonstrate clear geographic patterns in soil ARG levels linked to antibiotic usage, manure and wastewater management, and climatic and physicochemical environmental factors."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 42,
+ "usage": {
+  "input_tokens": 38559,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 271616,
+  "output_tokens": 5334,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 43,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

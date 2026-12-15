@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#37#550",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 176.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.elsevier.es/en-revista-journal-innovation-knowledge-376-articulo-artificial-intelligence-adoption-dynamics-knowledge-S2444569X25000320",
+  "quote": "Budget constraints and perceived AI cost 'are acute for SMEs, and they rarely have in-house AI solutions' ... 'large firms have the funds and human capital to invest in sophisticated AI technologies' ... 'tailored approaches for both SMEs and large enterprises to meet their unique needs'",
+  "reason": "The cited Ayinaddis 2025 review says cost barriers are 'acute for SMEs' while large firms have funds to invest — a difference in degree, not exclusivity. It never states costs 'only affect' SMEs or that large firms are 'unaffected'; it analyzes adoption dynamics for both firm sizes, noting 'significant differences exist in their implementation and outcomes due to varying organizational sizes'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 18531,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 18112,
+  "output_tokens": 4866,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

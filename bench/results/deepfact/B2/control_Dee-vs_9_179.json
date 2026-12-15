@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#9#179",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 53.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "The main reason comes down to the fixed structure element and the hypothesis of smooth background. ... they cannot handle strong target-like edges and, in fact, regard the edges as targets. ... Tophat always performed the worst since the simple structural elements could not handle the complex background.",
+  "reason": "The cited MDPI paper states verbatim that traditional methods assume a smooth/uniform background and fail with high false-alarm ratios on complex backgrounds, with target-like edges explicitly causing false detections, which supports the claim as worded."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 2611,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 15808,
+  "output_tokens": 1370,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

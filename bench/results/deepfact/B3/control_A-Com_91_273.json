@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#91#273",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 58.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2410.15909v3",
+  "quote": "the parallel architecture proved to be significantly faster than the sequential one",
+  "reason": "The cited paper does describe the serial background-removal design focusing attention on relevant elements, but it contradicts the efficiency claim by reporting the parallel architecture is significantly faster than the sequential one, and its simple background-masking results were less accurate overall than the parallel architecture (72.22-75.58% vs 78.42%), with accuracy gains only for specific anomaly types."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 1639,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 31872,
+  "output_tokens": 1566,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

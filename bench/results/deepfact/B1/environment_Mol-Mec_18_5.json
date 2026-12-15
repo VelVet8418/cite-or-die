@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#18#5",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 368.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.02928/full",
+  "quote": "Efflux of these antibiotics in S. peucetius occurs by an ABC (ATP Binding Cassette) family transporter DrrAB ... OtrC found in oxytetracycline producer Streptomyces rimosus is another example of a self-resistance efflux system",
+  "reason": "The claim misattributes the DrrAB efflux system and OtrC to Bacillus species (and cites Forsberg et al., 2012), whereas both are chromosomally encoded self-resistance ABC efflux systems from Streptomyces species (Streptomyces peucetius for DrrAB and Streptomyces rimosus for OtrC)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 10765,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 57472,
+  "output_tokens": 1450,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

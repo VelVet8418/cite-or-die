@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#48#378",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 154.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.01283/full",
+  "quote": "only 10 to 20% of antibiotics administered are absorbed into animal tissue: the majority is excreted in manure ... manure from livestock facilities is a source of antibiotic drugs, ARB, and antibiotic resistance genes (ARGs)",
+  "reason": "The cited paper [3] only partially fits (its manure was erythromycin-derived), but the claim's substance — manure simultaneously delivering resistance genes, their bacterial hosts, and residual antibiotics — is directly supported by primary literature, including the report's reference [4], which states manure is a source of antibiotic drugs, ARB, and ARGs, with most administered antibiotics excreted unmetabolized in manure."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 6889,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 200448,
+  "output_tokens": 3829,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

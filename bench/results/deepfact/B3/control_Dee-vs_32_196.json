@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#32#196",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 124.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "The algorithms in this paper are matrix optimization algorithms and still run slower compared to the traditional filtering-based methods; Table 2, Sequence 2 (l): TOPHAT SCRG 7.00 / BSF 3.71 vs PROPOSED SCRG 205.34 / BSF 423.12",
+  "reason": "The cited paper's SCRG 205.34/BSF 423.12 result (vs Top-hat's 7.00/3.71) was achieved by its proposed PSTNN+DNLCDRW method, which is explicitly a traditional low-rank tensor-optimization algorithm, not a deep or learned model — traditional NRAM/RIPT reached SCRG ~200 on the same sequence too, and the scene is a custom Sequence 2, not IRSTD-1k. The suppression magnitudes are real, but attributing this to 'the deep model's ability' is a material wrong attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 40654,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 31168,
+  "output_tokens": 4885,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

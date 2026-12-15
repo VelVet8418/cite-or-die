@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#33#464",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 149.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/11/2276",
+  "quote": "sum_{i=1}^{N} sum_{tau=t-d_i+1}^{t} r_{ik} x_{i,tau} <= R_k, k = 1,...,K, t = 0,...,T_0 ... \"x i , t = 1 if activity i starts at time t , otherwise x i , t = 0\" ... \"The constraints given by Equation (13) correspond to the resource availability at different time instants\"",
+  "reason": "The claim's formula is the standard time-indexed resource constraint of the RCPSP; a fetched peer-reviewed paper quotes the identical inequality (double sum over activities and start times tau=t-p_j+1..t of r_jk*x_jtau <= R_k for all k and t) with x_jt = 1 iff activity j starts at t, matching the claim under index renaming. The truncated '∀ t ∈' is completed by the report's own text as 'T is the project horizon', consistent with the source's t = 0..T_0."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 6961,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 92672,
+  "output_tokens": 4776,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

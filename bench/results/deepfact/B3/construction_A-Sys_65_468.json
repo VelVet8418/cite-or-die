@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#65#468",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 243.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/11/2/650",
+  "quote": "these deviations may result from several risk factors, including \"underestimation of work content, error in the activity duration estimated, bad weather, delay supply of material\"; corroborated by MDPI Sustainability 11(21):5973 quoting \"unforeseen ground conditions and inclement weather as environmental causes of delay\" and listing \"Late delivery of material and equipment\" and \"Unexpected geological condition\"",
+  "reason": "Peer-reviewed sources directly confirm all three named risks — weather, material/supply delays, and unforeseen ground/site conditions — as causes of uncertainty and delay in construction activity durations. Note the report's citation [11] does not support this sentence (it concerns product development, not construction), so the citation should be swapped, but the claim as worded stands."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 33148,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 349248,
+  "output_tokens": 5269,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#178#433",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 50.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "the individual construction work elements, accounting units, and payments are included in the contract ... programmed to release payments upon meeting pre-defined conditions validated through the BIM model",
+  "reason": "The cited study explicitly states its smart contract includes the individual construction work elements and payments, with conditions validated through the BIM model, matching the claim that progress-payment contracts contain lists of deliverables/milestones linked to BIM elements. Corroborated by BIM-integrated smart-contract literature."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 28104,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25728,
+  "output_tokens": 1457,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

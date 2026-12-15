@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#48#465",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 59.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.econstor.eu/bitstream/10419/45542/1/657527556.pdf",
+  "quote": "An activity j must be performed in one of its modes which are labelled 1;:::; Mj with Mj being the number of modes. ... The processing time of activity j being executed in mode m is given by pjm. The request of activity j being executed in mode m for resource k is rjmk. ... The multi-mode RCPSP is often referred to as MRCPSP.",
+  "reason": "The cited source (Hartmann & Briskorn, Section 2.4) directly and verbatim defines the MRCPSP exactly as the claim words it: each activity is performed in one of several modes, each mode carrying its own duration and resource requests. An independent source (Artelys MRCPSP docs) corroborates the same definition."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 72672,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 66624,
+  "output_tokens": 1969,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

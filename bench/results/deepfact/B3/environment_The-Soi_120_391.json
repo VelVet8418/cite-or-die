@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#120#391",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 40.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.01283/full",
+  "quote": "Positive correlations were noted between ARG presence and soil electrical conductivity ... EC and Ca had significantly higher mean values in samples where tet(B) and tetA(P) were detected. [Conversely, MDPI 2076-2607/13/3/610: \"EC had a negative correlation with most of the ARGs except macB\", including tetA (58)]",
+  "reason": "Both underlying studies verify: the Nebraska organic-farm study reports a positive EC–ARG correlation, while the livestock-wastewater soil study reports EC negatively correlated with most ARGs including tetA, confirming the claimed conflicting, non-unidirectional findings. The mechanistic framing is consistent with the cited salinity-stress and co-selection literature."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 20556,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 19072,
+  "output_tokens": 1720,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

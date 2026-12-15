@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#40#142",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 409.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://academic.oup.com/cid/article/66/11/1712/4840078",
+  "quote": "TFV-DP concentrations in dried blood spots suggested use of ≥2 tablets on visits when sex was reported ... among 48.5% in the daily arm, 30.9% in the time-driven arm (P = .11 vs daily), and 16.7% in the event-driven arm",
+  "reason": "The New York DBS drug-level cohort (HPTN 067/ADAPT, Grant et al., CID 2018) found only 48.5% of daily-arm visits with TFV-DP consistent with even ≥2 tablets/week — far below the claimed 70–80% protective concentrations; San Francisco data (Liu 2016, JAMA Intern Med) show 80–86% protective, also outside the stated range, and the attached citation is a Thai cohort study with no SF/NY data."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 29062,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 365312,
+  "output_tokens": 13422,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

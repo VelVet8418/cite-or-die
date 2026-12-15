@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#69#523",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 403.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.868825/full",
+  "quote": "research on engagement and similar psychological IDs will stand to gain from a combination of different data sources (after noting most engagement studies have employed self-reports); cf. IJLTR 2023: journals 'showed a growing interest in MMR'; JPSE 2021: 'The article positions mixed-method research (MMR) as a principled complementary research method to the traditional quantitative and qualitative research approaches.'",
+  "reason": "Multiple fetched sources support the claim: Papi et al. (2022, Frontiers) advocate combining data sources precisely because most L2 engagement studies have relied on self-reports alone; Soodmand Afshar (2023, IJLTR) documents growing interest in MMR; Dawadi et al. (2021, JPSE) explicitly position MMR as a principled complement to single quantitative or qualitative approaches."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 21,
+ "usage": {
+  "input_tokens": 34257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 175552,
+  "output_tokens": 10382,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 22,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

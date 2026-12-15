@@ -1,0 +1,50 @@
+{
+ "uid": "health_Rea-Wor#24#55",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 123.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.patientcareonline.com/view/daily-dose-real-world-use-of-cabotegravir-for-hiv-prep",
+  "quote": "Of 293 people prescribed cabotegravir (median age 36), 155 (52.9%) received at least one injection. ... 29 (18.7%) discontinued ... insurance coverage gaps or cost of copay (7 cases), side effects (6), conflicts with work schedules (2), undocumented (1)",
+  "reason": "The CAN Community Health study (Dec 2021–Apr 2023) does report 52.9% of 293 prescribed individuals receiving ≥1 injection and 18.7% (29/155) discontinuing, but the documented discontinuation reasons were insurance/cost (7), side effects (6), and work-schedule conflicts (2) — not injection-site reactions or provider availability, which appear nowhere in the source, making the claim's reason attribution wrong."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 10223,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 61056,
+  "output_tokens": 2950,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

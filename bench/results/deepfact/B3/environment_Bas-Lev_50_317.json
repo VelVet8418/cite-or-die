@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#50#317",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 546.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0337311",
+  "quote": "aadA, ermB, sul1, tetQ, tetW, dfrA1, blaMOX, blaOXA and qnrB were quantified via absolute and relative qPCR ... with aadA, ermB and sul1 being the most prevalent, especially in soils from Kiambu and Machakos.",
+  "reason": "Kenyan (sul1, tetQ, tetW in Machakos/Kiambu soils) and Brazilian (sul genes and tetracycline-resistance genotypes in agricultural soils) detection surveys are confirmed, but no source was found for the named South Africa attribution, and Zheng et al. 2022 puts South America's mean ARG abundance (101.03 ppm) essentially equal to Asia's (100.98 ppm), undercutting 'lower than Asia/Europe'. Detection in Africa/Latin America is real; the specific countries and the comparison need correction."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 38769,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 451136,
+  "output_tokens": 8381,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

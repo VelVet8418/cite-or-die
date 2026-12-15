@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#53#23",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 295.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://biblio.ugent.be/publication/8558164",
+  "quote": "ARGs in these remote and uncontaminated soils most likely represent functional efficient historical genes",
+  "reason": "Pristine-soil studies show undisturbed soils naturally harbor intrinsic 'historical' ARGs inherited without MGEs (Van Goethem 2018), chromosome-located indigenous ARGs spread via VGT while acquired ARGs use MGE-driven HGT (Frontiers 2022 review), and alpha diversity was found to increase with soil disturbance (Seitz 2022), consistent with the lower-diversity clause. No fetched source contradicted the sentence as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 17750,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 92992,
+  "output_tokens": 7870,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

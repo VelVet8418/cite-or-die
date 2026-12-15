@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#85#270",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 51.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2410.15909v2",
+  "quote": "Regarding spatial analysis, it is performed using YOLOv7 to analyze individual images. This approach uses two distinct models: for temporal analysis, a recurrent convolutional network (CNN + RNN)",
+  "reason": "The cited paper uses YOLOv7 only for spatial analysis of individual images; temporal analysis is performed by a separate stream (VGG19+GRU processing 15-frame sequences). The claim that the single-frame YOLOv7 stream 'enables both spatial and temporal analysis on individual frames' misattributes temporal capability the source assigns to the other stream."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 18114,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 15744,
+  "output_tokens": 1529,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

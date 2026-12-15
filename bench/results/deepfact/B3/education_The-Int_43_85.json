@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#43#85",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 92.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4186489/",
+  "quote": "\"My goal is to avoid performing poorly compared to others\" (AGQ-R Performance-Avoidance item); \"I am often concerned that I may not learn all that there is to learn in this class\" (AGQ Mastery-Avoidance item, Elliot & McGregor 2001)",
+  "reason": "Both example items are verbatim questionnaire items listed in the cited source (ref 23): the PAV quote matches the AGQ-R Performance-Avoidance item exactly, and the MAV quote matches the AGQ Mastery-Avoidance item (truncated before 'in this class'). The construct definitions (avoid misunderstanding/failing to master; avoid performing worse than others/looking incompetent) match the canonical 2x2 framework."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 6250,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 68608,
+  "output_tokens": 3281,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#16#186",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 204.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/17/14/2502",
+  "quote": "For the NUAA-SIRST dataset, image (a) features a complex background that includes sky, trees, and ground. Despite this complexity, most methods accurately detect the small bright targets, except for UNet and ALCNet, which produce false alarms.",
+  "reason": "The claim's absolute statement that deep methods handle varied conditions 'perfectly' is contradicted by the cited evaluation, which reports deep learning detectors (such as UNet and ALCNet) producing false alarms on complex sky, tree, and ground backgrounds and missing targets on complex IRSTD-1k scenes."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 9554,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 8000,
+  "output_tokens": 614,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

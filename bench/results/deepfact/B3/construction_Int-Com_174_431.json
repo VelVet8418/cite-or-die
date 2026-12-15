@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#174#431",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 45.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "A SC is a digital contract that functions automatically when specific criteria are satisfied. ... Information in SCs is defined through coding, based on the principle that the code serves as the governing law. ... ensuring every transaction is recorded, transparent, and irreversible",
+  "reason": "The primary cited paper confirms smart contracts encode rules as code, self-execute when conditions are met, and do so transparently, and it demonstrates this role in project tracking/payments while the safety-inspection literature cited extends the same pattern. The claim's wording is fully consistent with the primary evidence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 27204,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25984,
+  "output_tokens": 1445,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

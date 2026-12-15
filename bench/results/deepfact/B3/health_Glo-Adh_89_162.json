@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#89#162",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 91.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4704663",
+  "quote": "Strikingly, <40% of women had a detectable level of TFV in plasma … stark contrast to the self-reported adherence of >90% to pill or gel use.",
+  "reason": "The cited Frontiers review states verbatim that 'overestimation of adherence... is common' and that 'self-report adherence measures generally have the lowest concordance with drug concentrations', and primary data (Dai et al. 2015, VOICE) quantify exactly this pattern: self-report >90% versus <40% detectable tenofovir. The claim's numbers are a fair characterization of the literature even though the cited review does not itself contain the 80–90% figure."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 29314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 40832,
+  "output_tokens": 2954,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

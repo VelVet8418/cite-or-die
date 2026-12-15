@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#46#143",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 182.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10442968/fullTextXML",
+  "quote": "In a subsample of DBS from participants with self-reported adherent use, 53 of 66 (80.3%) had sufficient TFV-DP levels (>700 fmol/3 mm punch).",
+  "reason": "The self-report half is supported (94.2% of quarterly and 96.2% of weekly SMS self-reports indicated good adherence, defined as ≥4 doses in the last 7 days), but the paper's DBS subsample showed 80.3% (53/66) with protective tenofovir-diphosphate levels, not 94%. The 94% figure was misattributed to drug levels when it belongs to self-reports."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 22437,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 145344,
+  "output_tokens": 6089,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

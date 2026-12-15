@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#151#597",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 704.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.croiconference.org/abstract/cabotegravir-pharmacology-in-the-background-of-delayed-injections-in-hptn-084/",
+  "quote": "For type 2 delays, when the time between injections was 12-14 weeks (8 weeks + 4-6; n=109 occurrences), 98% and 87% of CAB concentrations were ≥ 4x PA-IC90 and ≥ 8x PA-IC90, respectively;",
+  "reason": "Marzinke et al. (CROI 2023 Abstract #159; published in Antimicrob Agents Chemother 2024, PMC11539227) showed that in HPTN 084 cisgender women with maintenance (type 2/Q2M, normally 8-week) injections delayed up to 6 weeks (12–14 weeks total), 98% of CAB concentrations/Q2M delays stayed ≥4× PA-IC90."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 27,
+ "usage": {
+  "input_tokens": 34839,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 311744,
+  "output_tokens": 3160,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 28,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

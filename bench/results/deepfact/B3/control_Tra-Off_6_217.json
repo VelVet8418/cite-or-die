@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#6#217",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 53.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/2024136",
+  "quote": "Although existing low-rank Tuck decomposition methods have achieved satisfactory detection performance in complex scenes， they need to define ranks in advance according to experience， and estimating the ranks too large or too small will lead to missed detection or false alarms. ... this paper uses non-convex rank approach norm to constrain latent factors of low-rank Tucker decomposition， which avoids setting ranks in advance according to experience and improves the robustness of the algorithm in different scenes. Meanwhile， a symmetric GaussSeidel （sGS） based alternating direction method of multipliers algorithm （sGSADMM） is designed to solve the proposed method.",
+  "reason": "The paper's abstract confirms each element of the claim: existing methods need experience-based pre-set ranks (manual rank estimation challenge), the proposed fix uses a non-convex rank approach norm on Tucker latent factors, and an sGSADMM solver is designed, improving robustness across scenes (adaptability) and accuracy."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 19409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23296,
+  "output_tokens": 2206,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

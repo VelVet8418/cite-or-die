@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#11#256",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 243.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/1406.2199v2",
+  "quote": "Spatial stream ConvNet operates on individual video frames, effectively performing action recognition from still images.",
+  "reason": "All three clauses verify: deep learning demonstrably advances state-of-the-art in detection/segmentation benchmarks (arXiv 2403.17561: 'significantly advancing the state-of-the-art in object detection performance'); the black-box criticism is standard (PMC10702969: 'deep learning models are typically black-box models where the reason for predictions is unknown'); and per-frame methods lack temporal reasoning (Simonyan & Zisserman assign motion 'across the frames' to a separate temporal stream, confirming single frames carry appearance only)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 24596,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 140992,
+  "output_tokens": 4954,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

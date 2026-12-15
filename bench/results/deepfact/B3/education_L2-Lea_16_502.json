@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#16#502",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 1208.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researchgate.net/publication/350159322_Engagement_in_language_learning_A_systematic_review_of_20_years_of_research_methods_and_definitions",
+  "quote": "The techniques most frequently adopted were surveys or questionnaires (42 studies; 37.5%) and interviews or focus groups (34 studies; 30.3%), both forms of self-report.",
+  "reason": "The primary source (Hiver et al., Language Teaching Research, online 2021, k=112) reports verbatim that surveys or questionnaires were the most frequently adopted data collection technique, used in 42 studies (37.5%), and identifies them as self-report, matching the claim's number, direction, and attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 13,
+ "n_tool_calls": 30,
+ "usage": {
+  "input_tokens": 104666,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 915968,
+  "output_tokens": 15511,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 31,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

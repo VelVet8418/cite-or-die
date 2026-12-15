@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#11#82",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 224.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=80",
+  "quote": "the percentage of undergraduate students enrolled in at least one distance education course was 36 percent in 2019; 75 percent in 2020; and 61 percent in 2021",
+  "reason": "Both empirical predicates hold against official NCES data: distance-education participation among undergraduates jumped from 36% (2019) to 75% (2020) and remained at 61% (2021), confirming rapid digital-learning integration, and NCES reports Hispanic undergraduate enrollment more than doubled (134% increase), confirming growing student diversity. The remaining evaluative clause ('more crucial than ever') is standard framing in the engagement literature, not a falsifiable detail."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 22146,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 116096,
+  "output_tokens": 3672,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

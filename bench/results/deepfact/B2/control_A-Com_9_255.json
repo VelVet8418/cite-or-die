@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#9#255",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 152.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.nature.com/articles/nature14539",
+  "quote": "Deep learning allows computational models that are composed of multiple processing layers to learn representations of data with multiple levels of abstraction. ... Deep learning discovers intricate structure in large data sets by using the backpropagation algorithm",
+  "reason": "The LeCun/Bengio/Hinton Nature review verbatim supports the hierarchical-feature-representation-from-large-data characterization, and Monga et al. (IEEE SPM 2021, arXiv:1912.10557) verbatim calls deep learning 'purely data-driven' in contrast to handcrafted model-based methods, covering the 'eschew strong explicit models' framing."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 19563,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 52096,
+  "output_tokens": 3446,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

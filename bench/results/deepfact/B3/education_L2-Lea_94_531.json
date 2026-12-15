@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#94#531",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 134.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.engageli.com/blog/active-learning-statistics-2025",
+  "quote": "Engageli is a multimodal virtual classroom designed to make online learning interactive and collaborative.",
+  "reason": "The mixed-methods attributions hold ([2]'s title says 'A mixed-methods multinational study'; [4] states 'This study utilized mixed methods with a quasi-experimental design'), but the 'multimodal data integration' element is attributed to [10], a vendor marketing blog whose only 'multimodal' mention is a product description, with no content on multimodal measurement, L2 contexts, or validation — a wrong attribution. The sentence's underlying trend claim is real in the MMLA literature, so fix by citing an actual multimodal-analytics source instead of [10]."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 20138,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 9792,
+  "output_tokens": 4915,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

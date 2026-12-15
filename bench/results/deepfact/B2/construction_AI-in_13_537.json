@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#13#537",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 259.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "60 articles were selected to analyze the state of the art of AI applications in construction management, especially for schedule management, cost management, quality management, and health and safety management. ... using relevant AI and construction management keywords across databases like Web of Science, Scopus, and Google Scholar, without a time limit.",
+  "reason": "The application areas (scheduling, safety, cost) match Lai et al. 2025, but no cited source analyzes evolution from 2013 to 2025: the report's references all date 2021–2025 (Abioye 2021; PlanHub Mar 2023; Lai Jan 2025; SMACNA Aug 2025), Lai's search was 'without a time limit' with 2013 mentioned only as Industry 4.0's emergence, and the report itself concedes most studies focus on 2021–2025, so the 2013–2025 evolution claim is an overstated, unsupported detail."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 35011,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 99520,
+  "output_tokens": 13856,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

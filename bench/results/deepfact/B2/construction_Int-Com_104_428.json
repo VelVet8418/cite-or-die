@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#104#428",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 226.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://csrc.nist.gov/pubs/fips/186-5/final",
+  "quote": "Digital signatures are used to detect unauthorized modifications to data and to authenticate the identity of the signatory.",
+  "reason": "The recommendation to have the data-producing device/server sign its output is standard cryptographic practice: NIST FIPS 186-5 confirms signing authenticates the signatory and detects data modification, and peer-reviewed IoT-blockchain literature (e.g., MDPI Sensors 25/14/4344) implements exactly this pattern with device-held ECDSA keys signing data submitted to a blockchain. No source contradicts it."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 57693,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 87936,
+  "output_tokens": 3929,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

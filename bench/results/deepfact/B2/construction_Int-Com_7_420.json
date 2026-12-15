@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#7#420",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 110.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "A chain-link is then used to securely relay these data to the blockchain system. ... The project owner, consultant, and contractor are the SC parties. ... Regular scans of the construction site were conducted using a 3D scanning tool (Matterport Pro 2 camera). ... Therefore, Ethereum was chosen as the BC platform.",
+  "reason": "Every material element of the Figure 1 description — 3D camera scan-to-BIM capture, Ethereum smart contracts encoding payment conditions, a Chainlink ('chain-link') relay of CV-derived data, and owner/contractor/consultant interacting via smart contracts to create immutable records — is supported verbatim by the cited Elsharkawi et al. (Buildings 2025, 15(2), 213) paper; the three-layer framing is flagged in the claim itself as an adaptation."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 25354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 56768,
+  "output_tokens": 3154,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

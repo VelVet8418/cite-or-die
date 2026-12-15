@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#90#362",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 246.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/is-there-much-ado-about-grit-in-l2-learning-a-critical-examination-of-l2-grit-and-its-facets/0C577BB76F0445D49866827FDC890C56",
+  "quote": "L2 grit was positively and significantly related to both IELTS reading scores (r = .14, p ≤ .05) and XUEPT performance (r = .20, p ≤ .01).",
+  "reason": "The claim is an explicitly hedged speculation about grit's correlation with listening being weaker than with productive skills, but no study found directly compares grit-listening correlations with grit-speaking/writing correlations; listening is only measured within composite proficiency tests or in single-skill designs. The sentence asserts an empirical relative pattern ('If anything...') that no quotable source supports, so it should be removed or clearly reframed as conjecture."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 103329,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 210624,
+  "output_tokens": 8354,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

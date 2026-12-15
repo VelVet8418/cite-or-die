@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#23#227",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 518.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "http://journal.sitp.ac.cn/hwyhmb/hwyhmben/ch/reader/view_abstract.aspx?file_no=2024136",
+  "quote": "estimating the ranks too large or too small will lead to missed detection or false alarms",
+  "reason": "The cited paper supports only the unordered statement that rank estimates 'too large or too small will lead to missed detection or false alarms' (若秩估计过大或过小，会导致漏检或虚警), and its natural parallel pairing is the reverse of the claim's mapping (too large → missed detection, too small → false alarms). The direction-specific assertion (overestimate → false alarms, underestimate → missed detections) appears in no source found and is a material swapped detail, though the core point that manual rank selection risks both failure modes is correctly sourced."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 186470,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 862400,
+  "output_tokens": 15778,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

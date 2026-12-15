@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#24#130",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 463.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://cdr.lib.unc.edu/downloads/q811kw21k",
+  "quote": "Female sex workersSummary details 3 742 50·7% (25·7–75·4) 98·0% 1·0 ... People who inject drugsSummary details 1 798 62·0% (58·6–65·3) 0·0% 0·0 ... 24 Martin M, Vanichseni S, Suntharasamai P, et al. Factors associated with the uptake of and adherence to HIV pre-exposure prophylaxis in people who have injected drugs: an observational, open-label extension of the Bangkok Tenofovir Study. Lancet HIV 2017; 4: e59–66.",
+  "reason": "The cited pooled analysis (Zhang et al., Lancet HIV 2022) estimates FSW discontinuation at 50.7% (25.7–75.4), not ~66% and not specifically by 6 months, and its only PWID study was the Bangkok Tenofovir Study extension in Thailand — not African IDU cohorts (the paper notes PWID data are few). The claim's general direction holds, but the number, timepoint, and 'African IDU' attribution are wrong, and the cited IAPAC PDF is dead (404)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 96143,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 466112,
+  "output_tokens": 16457,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

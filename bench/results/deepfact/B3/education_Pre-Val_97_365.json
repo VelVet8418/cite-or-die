@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#97#365",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 48.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://orbilu.uni.lu/bitstream/10993/64148/1/Botesetal2023_L2Grit.pdf",
+  "quote": "L2 Grit was found to be the dominant predictor of L2 academic achievement, L2 engagement, and L2 motivation. L2 Grit outperformed domain-general Grit as a predictor variable in all models tested.",
+  "reason": "The cited Botes et al. 2023 dominance-analysis study empirically shows L2 Grit outperforming domain-general grit in all tested models, and documents the same direction in Teimouri et al. 2022 ('above and beyond domain-general Grit') and Li & Yang 2023, satisfying 'several works' and the context-specificity takeaway."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 42802,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 37632,
+  "output_tokens": 2943,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

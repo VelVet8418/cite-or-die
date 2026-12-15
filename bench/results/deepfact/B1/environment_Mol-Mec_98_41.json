@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#98#41",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 930.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.976657/full",
+  "quote": "Understanding the dynamic changes of ARGs with influencing factors promotes us to develop strategies for mitigating the occurrence and dissemination of ARGs to reduce health risks.",
+  "reason": "Peer-reviewed soil-resistome reviews confirm that antibiotic resistance in agricultural soils poses a global health threat and that addressing remaining knowledge gaps on ARG dynamics and interacting factors is necessary to develop effective mitigation strategies."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 14,
+ "n_tool_calls": 31,
+ "usage": {
+  "input_tokens": 26161,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 221952,
+  "output_tokens": 3727,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 32,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

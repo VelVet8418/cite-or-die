@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#85#270",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 76.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2410.15909v2",
+  "quote": "Regarding spatial analysis, it is performed using YOLOv7 to analyze individual images. ... The temporal analysis, on the other hand, relies on a neural network combining VGG19 (Visual Geometry Group) and GRU (Gated Recurrent Unit), also including an Multi-Layer Perceptron (MLP)",
+  "reason": "The cited paper assigns YOLOv7 only the spatial analysis of individual images; temporal analysis is done by a separate VGG19+GRU stream, so the claim that YOLOv7 'enables both spatial and temporal analysis' misattributes temporal modelling to a single-frame detector."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 30633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 36096,
+  "output_tokens": 1295,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "construction_A-Sys#345#498",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 947.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://growingscience.com/beta/jpm/7350-resource-constrained-project-scheduling-problem-review-of-recent-developments.html",
+  "quote": "future directions emphasizing AI integration, decentralized scheduling, and real-time adaptive solutions",
+  "reason": "This is a subjective, forward-looking superlative ('the most compelling future') that cannot be settled as fact. While combinatorial optimization literature supports pairwise hybrids involving RL, CP, and metaheuristics, RCPSP and construction scheduling reviews identify diverse future priorities—including AI integration, decentralized scheduling, spatiotemporal planning, and collaborative methods—without establishing this three-way intersection as the foremost future direction for research and practice."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 32736,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 294656,
+  "output_tokens": 1782,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

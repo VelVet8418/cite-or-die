@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#105#168",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 38.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-018-3463-4",
+  "quote": "Two trials which failed in young African women are associated with poor adherence. Only 24% of non-seroconverters had detectable TDF in FEM-PrEP [13], and 29% in VOICE [14]. ... adherence was consistently high when measured via self-report, pill count and electronic methods, but generally lower when assessed via plasma drug concentrations of TDF and/or FTC.",
+  "reason": "The cited review explicitly reports tenofovir detected in only 24–30% of samples from young African women (FEM-PrEP 24%, VOICE 29–30%) while noting wide disparity between self-reported and drug-level adherence measures, matching the claim's wording and 25–30% range within rounding."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 48659,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23744,
+  "output_tokens": 3125,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

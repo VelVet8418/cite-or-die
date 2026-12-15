@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#2#214",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 157.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmben/article/abstract/2024136?st=article_issue",
+  "quote": "Low-rank and sparse decomposition method （LRSD） has been widely concerned in the field of infrared small target detection because of its good detection performance. However， existing LRSD-based methods still face the problems of low detection performance and slow detection speed in complex scenes.",
+  "reason": "The claim's checkable premises hold verbatim against the cited primary source: LRSD is a widely used method for infrared small target detection and existing LRSD methods face both detection-performance and speed (computational cost) problems. The 10,000×10,000-pixel example is the report's own illustrative framing of large-scale sequences, which no source contradicts."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 37912,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22528,
+  "output_tokens": 7260,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

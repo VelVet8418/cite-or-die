@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#85#161",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 39.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2019.00721/full",
+  "quote": "Subjective adherence reporting is the most commonly used method to quantify adherence behavior in real time... self-report is a non-invasive, ecologically valid, low-burden method",
+  "reason": "The cited Frontiers in Pharmacology (2019) paper directly states that subjective self-report is the most commonly used, low-burden method for measuring PrEP adherence, typically implemented by asking users about doses taken or missed."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 8791,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 14528,
+  "output_tokens": 245,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

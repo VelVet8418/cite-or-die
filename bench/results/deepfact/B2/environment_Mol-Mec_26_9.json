@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#26#9",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 167.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.976657/full",
+  "quote": "IntI1 (class I integron-integrase gene) was significantly positively correlated with sulI, sulII and tetG gene in manure-amended soil (Guo et al., 2019).",
+  "reason": "The report's own cited review states verbatim that intI1 is significantly positively correlated with sulI and tetG in manure-amended soil, citing Guo et al. 2019 — matching the claim's association, genes, and attribution; integron gene-cassette integration biology is independently confirmed by Byrne-Bailey et al. 2011."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 10006,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 34560,
+  "output_tokens": 4506,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

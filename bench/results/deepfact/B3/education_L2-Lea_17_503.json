@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#17#503",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 334.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6192645/",
+  "quote": "The student self-report instrument showed good face and predictive validity and strong reliability",
+  "reason": "A validated six-item self-report addressing behavioural, emotional and cognitive engagement components showed good face and predictive validity and strong reliability in university students, and Pekrun (2020) argues 'self-report can render a more differentiated assessment of human thinking than any other method' — supporting that surveys are particularly effective for capturing learners' own perceptions of engagement. Literature critiques target capturing actual/observed engagement, not perceptions, so the claim's scope holds."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 90103,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 210944,
+  "output_tokens": 11282,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

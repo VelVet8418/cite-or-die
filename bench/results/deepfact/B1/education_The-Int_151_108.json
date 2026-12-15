@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#151#108",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1493.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1296346/full",
+  "quote": "to keep a good image for others and demonstrate that they can achieve good performance, avoiding to appear more incompetent",
+  "reason": "In the cited Romanian study (Frumos et al., 2023/2024), the authors do not reframe performance-avoidance goals away from fear of incompetence into a pro-social desire to 'avoid letting the group down'; instead, they explicitly attribute them to image maintenance and 'avoiding to appear more incompetent' than peers. Nor do other cross-cultural achievement goal studies (e.g., Lin et al., 2025; Świątkowski & Dompnier, 2021) support reframing 'avoid doing worse than others' as a pro-social desire to avoid letting the group down."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 13,
+ "n_tool_calls": 46,
+ "usage": {
+  "input_tokens": 34746,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 494656,
+  "output_tokens": 4298,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 47,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

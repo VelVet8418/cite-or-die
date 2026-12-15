@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#2#334",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 261.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://orbilu.uni.lu/bitstream/10993/64148/1/Botesetal2023_L2Grit.pdf",
+  "quote": "Grit, defined as the 'perseverance and passion for long-term goals' (Duckworth et al., 2007, p. 1087)... L2 Grit can be defined as a perseverance and long-term interest to learn the target language (Teimouri et al., 2022)",
+  "reason": "The canonical definitions (Duckworth 2007; Teimouri et al. 2022) define L2 grit as perseverance of effort and long-term passion/interest toward language-learning goals, with no 'social barriers' or 'resilience' element; a search for L2 grit with 'overcoming social barriers' found no source. The sentence should drop 'social barriers' (and 'resilience') and describe grit as sustained effort and passion/interest toward language-learning goals."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 36628,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 172544,
+  "output_tokens": 4725,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#31#510",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 108.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10263298",
+  "quote": "L2 learning environment in a foreign language learning setting: what lies beneath it? — Jelena Grubor (State University of Novi Pazar), 2025, Atlantis: Revista de la Asociación Española de Estudios Anglo-Norteamericanos, Vol. 47, No. 1, pp. 185–206; abstract: \"L2 learning environment (L2LE) is a complex construct\"; method: survey of 113 students aged 16–18 with factor analysis.",
+  "reason": "The cited article [7] is Grubor (2025), a survey-and-factor-analysis study of 113 secondary-school students on the L2 learning environment construct — not a 2022 digital game-based vocabulary learning study, and it involves no eye-tracking or cognitive-engagement measurement at all."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 7364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 48448,
+  "output_tokens": 3600,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

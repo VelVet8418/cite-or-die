@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#264#484",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 62.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.ibm.com/docs/en/icos/22.1.1?topic=applications-using-conflict-refiner",
+  "quote": "The conflict refiner is used to find an explanation for the infeasibility of a model. ... you can use the conflict refiner functionality to identify a minimal infeasible subset of constraints. ... This explanation is minimal in the sense that if one removes any of these three constraints, the two remaining ones are feasible.",
+  "reason": "IBM's official CP Optimizer/CPLEX documentation confirms the conflict refiner finds an 'explanation for the infeasibility of a model' as a 'minimal infeasible subset of constraints', exactly matching the claim's wording and its hedged 'can often'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 2926,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 65728,
+  "output_tokens": 1967,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#49#208",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 391.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18276v2",
+  "quote": "the IPI model falls in a dilemma where either over-shrinks the dim targets or preserves the strong edges",
+  "reason": "Multiple fetched peer-reviewed sources confirm traditional background-suppression methods can lose dim targets: the survey states the IPI model 'over-shrinks the dim targets' when modeling the background, and MDPI RS 15(22):5424 states traditional methods 'may miss dark and weak targets.' The claim is hedged and matches the literature as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 33,
+ "usage": {
+  "input_tokens": 41643,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 423424,
+  "output_tokens": 8871,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 34,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

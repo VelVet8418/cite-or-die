@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#64#353",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 653.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1510583",
+  "quote": "the perseverance of effort component of L2 grit was positively associated with reading efficacy and enjoyment ... its effect on reading performance gains was indirect and mediated by reading efficacy",
+  "reason": "The hedged inference is grounded in primary evidence: Satori (Reading in a Foreign Language) found perseverance of effort positively associated with reading efficacy and indirectly contributing to standardized (TOEIC) reading score gains, and Feng & Papi identified perseverance of effort as a predictor of L2 persistence and motivation. No fetched source contradicts the inference, though no study directly measures 'pushing through lengthy readings' as a mechanism, so the support rests on the claim's explicitly inferential framing."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 17,
+ "n_tool_calls": 22,
+ "usage": {
+  "input_tokens": 32249,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 448576,
+  "output_tokens": 13824,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 23,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

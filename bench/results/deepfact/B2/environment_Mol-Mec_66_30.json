@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#66#30",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 371.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0304389420319518",
+  "quote": "Microplastics (MPs) and antibiotic resistance genes (ARGs) have become the increasing attention and global research hotpots ... aquaculture environments play an important role in their enrichment and transformation",
+  "reason": "The only Dong et al. (2021) paper on microplastics and ARGs is a review of aquaculture environments (J. Hazard. Mater. 403), not a study of swine-farm soils; it contains no tet(M)/tet(O)-in-biofilm persistence or HGT-efficiency observations. The claim misattributes findings to a source that does not contain them, and no alternative Dong 2021 source supporting the claim exists."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 20500,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 242048,
+  "output_tokens": 8727,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

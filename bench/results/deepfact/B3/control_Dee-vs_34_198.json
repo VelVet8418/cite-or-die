@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#34#198",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 246.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18291v2",
+  "quote": "Deep neural networks needs to be trained on datasets requiring large amounts of costly and impractical annotated data. ... the performance of deep neural networks methods decrease in presence of unseen scenes requiring generalization investigation",
+  "reason": "Both components of the hedged claim are verbatim-supported by primary literature: ICCV 2023 MCLC states deep IRSTD methods succeed 'at the cost of a large amount of training data with expensive pixel-level annotations', and the IRSTD survey states deep networks' performance decreases on unseen scenes with a train/test same-distribution assumption that often fails. The field's dedicated cross-domain generalization papers corroborate that CNNs degrade on datasets with different backgrounds."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 31933,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 67584,
+  "output_tokens": 6063,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

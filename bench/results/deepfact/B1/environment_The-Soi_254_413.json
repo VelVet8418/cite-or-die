@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#254#413",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 850.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.01283/full",
+  "quote": "It is unclear if the relationships we observed are due to management, underlying macroecological (i.e., weather), or geophysical (i.e., soil type) factors.",
+  "reason": "The cited study (Cadena et al., 2018) explicitly cautions that it is unclear whether the observed organic-vs-prairie relationships are due to management, weather, or soil type and notes that its design prevents conclusions beyond the specific sites studied. Moreover, it never ranks resistance mechanisms as 'more complex'—reporting higher overall ARG diversity in prairie soils and the reverse of the report's preceding sentence (efflux genes higher in prairie soils, ribosomal protection and enzymatic genes higher in organic farm soils)—and suggests only a possible ecological role for specific mechanisms."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 23,
+ "usage": {
+  "input_tokens": 32002,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 368512,
+  "output_tokens": 2631,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 24,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

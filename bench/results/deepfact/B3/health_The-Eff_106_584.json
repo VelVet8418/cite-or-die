@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#106#584",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 94.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.natap.org/2024/HIV/011023_08.htm",
+  "quote": "An enrolment minimum of 10% transgender women was set for the trial. ... Women are disproportionately affected by HIV. In 2021, women and girls in sub-Saharan Africa accounted for three of five new HIV infections",
+  "reason": "Primary sources confirm the program's deliberate inclusion design: the HPTN 083 protocol mandated a 10% TGW enrollment minimum ('An enrolment minimum of 10% transgender women was set for the trial'), and HPTN 084's rationale states 'Women are disproportionately affected by HIV,' with 3 of 5 new infections in sub-Saharan African women and girls. The 'historically underrepresented' clause is not quoted verbatim anywhere but is consistent with the sources' call to 'continue to be prioritised' for these groups."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 28715,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 104000,
+  "output_tokens": 3355,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

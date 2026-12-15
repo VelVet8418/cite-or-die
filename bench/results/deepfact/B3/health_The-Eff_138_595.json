@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#138#595",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 220.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://clinicaltrials.gov/study/NCT04692077",
+  "quote": "A total of 9 participants were eligible and enrolled. ... \"enrollmentInfo\":{\"count\":9,\"type\":\"ACTUAL\"}",
+  "reason": "HPTN 083-01's registry record (NCT04692077) lists ACTUAL enrollment of 9 participants ('A total of 9 participants were eligible and enrolled'), corroborated by the FDA review; 'approximately 50' was only the planned target, while the population (MSM, TGW, gender non-conforming, assigned male at birth) and U.S. sites are correct."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 34571,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 224896,
+  "output_tokens": 5033,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

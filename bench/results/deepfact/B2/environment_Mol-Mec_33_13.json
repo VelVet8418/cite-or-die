@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#33#13",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 319.4,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.611912/full",
+  "quote": "However, two swine manure associated resistance genes [tet(M) and tet(O)] persisted.",
+  "reason": "No source states that acquired ARGs have greater adaptability to environmental stressors than intrinsic ones; the cited winter study only shows manure-borne tet(M)/tet(O) persisting with no intrinsic-vs-acquired comparison, and the report's own example includes an intrinsic gene persisting equally, so the comparative gloss is unsupported editorializing."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 15260,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 90048,
+  "output_tokens": 6866,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

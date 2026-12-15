@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#8#219",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 19.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "Future research should focus on: 1. Publishing quantitative metrics (e.g., F1 scores, processing time) for LRSD-based infrared detection in large-scale sequences. ... 3. Validating the sGSADMM algorithm's computational cost in real-world infrared datasets",
+  "reason": "The claim is a self-description of the report's conclusion, and the report text confirms it: the abstract contains this sentence verbatim, and the conclusion explicitly calls for publishing quantitative metrics (F1 scores, processing time) for large-scale sequences and validating computational cost on real-world infrared datasets."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 323,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 6208,
+  "output_tokens": 1555,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

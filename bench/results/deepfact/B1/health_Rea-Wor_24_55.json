@@ -1,0 +1,50 @@
+{
+ "uid": "health_Rea-Wor#24#55",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 379.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10677704/",
+  "quote": "Those who did initiate CAB for PrEP showed a significant PrEP persistence percentage (81.3%) with an 18.7% rate of discontinuation attributed to insurance coverage gaps or side effects and less commonly conflicts with work schedule.",
+  "reason": "While the CAN Community Health study (Altamirano et al., 2023; Dec 2021–Apr 2023) did report 52.9% (155/293) receiving at least one injection and an 18.7% (29/155) discontinuation rate, it attributed discontinuation primarily to insurance coverage gaps/cost of copay (7) and unspecified side effects (6), plus work schedule conflicts (2)—not injection-site reactions or provider availability. Citation [4] in the report also points to an unrelated WHO press release on lenacapavir."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 17360,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 109184,
+  "output_tokens": 1917,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

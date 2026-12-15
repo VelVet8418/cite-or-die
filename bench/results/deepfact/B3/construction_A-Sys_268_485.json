@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#268#485",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 686.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2206.14135",
+  "quote": "The process by which a GA arrives at a solution remains largely unexplained to the end-user.",
+  "reason": "Singh, Brownlee & Cairns (2022, arXiv:2206.14135) state verbatim that the process by which a GA arrives at a solution 'remains largely unexplained to the end-user' and that poor understanding dents user confidence, directly supporting the claim that GA solutions stem from a hard-to-explain evolutionary search process."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 13,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 30575,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 299200,
+  "output_tokens": 5462,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

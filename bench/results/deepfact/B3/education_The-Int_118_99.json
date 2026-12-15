@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#118#99",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 90.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-328X/15/1/39",
+  "quote": "PAP (β = 0.060, p = 0.317), MAV (β = −0.077, p = 0.141), and PAV (β = −0.049, p = 0.278) do not significantly affect OLE, thus not supporting H1b, H1c, and H1d.",
+  "reason": "The cited MDPI distance-learning study found performance-approach, mastery-avoidance, and performance-avoidance goals were all non-significant predictors of online learning engagement (only mastery-approach significant), matching the claim. A meta-analysis of online learning corroborates the 'muted' framing, showing performance goal orientation had a smaller average effect size (0.21) than mastery orientation (0.34)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 18031,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 32320,
+  "output_tokens": 1637,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

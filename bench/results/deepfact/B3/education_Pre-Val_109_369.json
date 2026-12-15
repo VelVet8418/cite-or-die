@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#109#369",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 122.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/closer-look-at-grit-and-language-mindset-as-predictors-of-foreign-language-achievement/220C7A3BF3279C910FB3804E8EF6FA6A",
+  "quote": "only growth language mindset was a weak, positive predictor of L2 achievement",
+  "reason": "Khajavy et al. (2021)'s models did include grit (PE/CI) and language mindset — and grit was indeed null while 'only growth language mindset was a weak, positive predictor of L2 achievement' — so the predictor-overlap explanation is grounded (a follow-up found PE predicted achievement when grit was the only predictor). But the detail 'perhaps anxiety' is wrong: anxiety was not a predictor in those models, so the parenthetical should drop it."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 16317,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 26176,
+  "output_tokens": 7211,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

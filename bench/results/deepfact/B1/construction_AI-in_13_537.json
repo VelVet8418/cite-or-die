@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#13#537",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 717.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "By analyzing the selected 60 articles, this paper provided a scoping review to meticulously examine the current landscape, identify key areas when AI is applied in construction management, and develop a research framework to highlight the current development of AI in construction management including their challenges and opportunities. […] using relevant AI and construction management keywords across databases like Web of Science, Scopus, and Google Scholar, without a time limit.",
+  "reason": "The sentence is the report describing its own uncited method, which no external source can confirm; the only cited peer-reviewed review of scheduling/cost/safety (Lai et al., JIT 2025) searched 'without a time limit' to examine 'the current landscape', and the other cited sources are 2021–2025 snapshots, so nothing in the cited literature evaluates challenge evolution from 2013 to 2025."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 92739,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 32192,
+  "output_tokens": 20995,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

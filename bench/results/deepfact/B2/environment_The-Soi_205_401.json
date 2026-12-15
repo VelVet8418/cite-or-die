@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#205#401",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 164.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12649642/",
+  "quote": "Clayey soils... generally exhibit stronger adsorption of ARGs (and analogous compounds such as pesticides), potentially increasing their persistence in the soil but concurrently reducing their immediate mobility... In contrast, sandy soils, with their lower adsorption capacity and higher permeability, generally permit greater mobility of ARGs, facilitating their leaching into groundwater and thus posing a more significant environmental risk.",
+  "reason": "A peer-reviewed review states verbatim that clayey soils adsorb ARGs (retention/persistence in soil) while sandy soils permit ARG mobility and leaching to groundwater, with runoff transporting ARGs to surface waters — supporting the claimed texture-driven retention-vs-transport trade-off as worded."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 54315,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 137728,
+  "output_tokens": 3708,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

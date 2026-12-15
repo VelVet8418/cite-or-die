@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#64#353",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 394.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9302586/",
+  "quote": "Kramer et al. (2018) found none of the two sub-constructs of grit were linked to students' performance in the reading test",
+  "reason": "The claim is an uncited, speculative behavioral inference about pushing through lengthy readings and exam preparation that is not empirically tested in the L2 grit literature. Moreover, evidence linking perseverance to L2 reading test performance is mixed and weak, including null reading-test findings (Kramer et al., 2018, cited in Hu et al., 2022) and non-significant perseverance associations with IELTS reading scores."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 19092,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 128960,
+  "output_tokens": 2090,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

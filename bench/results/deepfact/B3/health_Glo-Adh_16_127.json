@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#16#127",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 229.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s10461-014-0859-z",
+  "quote": "adherence to the pills or microbicide was 93 %, according to product counts and self-reports ... only 28–29 % of participants assigned to TDF or FTC/TDF ... had detectable drug levels in blood",
+  "reason": "The cited source (Agot et al., discussing VOICE) confirms the 93% vs 28–29% figures, but attributes the drug-level finding to VOICE participants assigned to TDF or FTC/TDF trial arms; the article never mentions DREAMS, a PEPFAR program launched in 2014/2015 after VOICE (2009–2012) ended. The 'participants in the DREAMS program' attribution is wrong, though the numbers themselves are accurate for VOICE."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 20165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 45632,
+  "output_tokens": 6636,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

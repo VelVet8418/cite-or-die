@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#9#255",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 337.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.nature.com/articles/nature14539",
+  "quote": "Deep learning allows computational models that are composed of multiple processing layers to learn representations of data with multiple levels of abstraction. ... Deep learning discovers intricate structure in large data sets",
+  "reason": "The claim's characterization of data-driven deep learning — hierarchical feature representations learned directly from large data instead of strong explicit models — matches verbatim the canonical LeCun, Bengio & Hinton Nature review, and the algorithm-unrolling paper confirms deep nets depend on very large training sets rather than model-based priors."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 19247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 51904,
+  "output_tokens": 2269,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

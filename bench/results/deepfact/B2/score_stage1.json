@@ -1,0 +1,45 @@
+{
+ "n": 150,
+ "n_ok": 149,
+ "n_timeout": 1,
+ "n_failed": 0,
+ "n_missing": 0,
+ "n_contaminated": 0,
+ "n_fallback": 0,
+ "acc_binary": 0.8066666666666666,
+ "acc_binary_ci": [
+  0.74,
+  0.8666666666666667
+ ],
+ "sup_precision": 0.8247422680412371,
+ "sup_recall": 0.8791208791208791,
+ "sup_f1": 0.851063829787234,
+ "macro_f1_3way": 0.6084999733375993,
+ "acc_adversarial": 0.7419354838709677,
+ "n_adversarial": 31,
+ "acc_completed_only": 0.8120805369127517,
+ "acc_excl_fallback": 0.8066666666666666,
+ "confusion_3way": {
+  "supported": {
+   "supported": 80,
+   "contradictory": 5,
+   "inconclusive": 6,
+   "NONE": 0
+  },
+  "contradictory": {
+   "supported": 11,
+   "contradictory": 24,
+   "inconclusive": 3,
+   "NONE": 1
+  },
+  "inconclusive": {
+   "supported": 6,
+   "contradictory": 8,
+   "inconclusive": 6,
+   "NONE": 0
+  }
+ },
+ "mean_tokens_in": 170851.28666666665,
+ "mean_tokens_out": 5112.6466666666665,
+ "mean_wall_s": 208.55733333333333
+}

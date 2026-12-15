@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#58#25",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1260.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1863866/full",
+  "quote": "Similarly, the mcr gene family shows strong associations with IncI2, IncHI2, and IncX4 plasmid backbones, all capable of conjugation ... Broad-host-range plasmids, including those of the IncP, IncN and IncA/C groups, can therefore establish in phylogenetically distant hosts, enabling cross-species dissemination of resistance determinants",
+  "reason": "Peer-reviewed literature confirms that both IncHI2 and IncP are conjugative plasmid groups carrying ARGs that enable cross-species dissemination of resistance determinants across environmental/commensal (nonpathogenic) bacteria and clinical pathogens."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 31,
+ "usage": {
+  "input_tokens": 23018,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 176128,
+  "output_tokens": 3110,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 32,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "control_Tra-Off#52#246",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 403.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7070423/",
+  "quote": "We demonstrate the feasibility of our approach by means of an anomaly detection use case.",
+  "reason": "All five sources (2–6) were fetched and are general machine learning material (MNIST/news accuracy-interpretability, generic F1 tutorials, anomaly-detection resource trade-offs in smart environments); none mentions infrared, small target, low-rank or LRSD, so the 'general' scope holds. The 'cannot substitute' clause is the author's own scope caveat, consistent with that absence and not contradicted by any source."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 27253,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 43904,
+  "output_tokens": 6059,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 2
+}

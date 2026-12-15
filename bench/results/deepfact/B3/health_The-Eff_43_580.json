@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#43#580",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 145.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077443/",
+  "quote": "participants received an initial single 3 mL intramuscular gluteal injection, a second injection 4 weeks later, and injections every 8 weeks thereafter for up to 185 weeks.",
+  "reason": "The 148-week figure is correct only for HPTN 083 ('a 5-week oral lead-in phase, 148 weeks of injections' per PMC8599849), but HPTN 084's injection phase ran 'up to 185 weeks' per the primary Lancet publication and the HPTN 084 protocol, so the '148-153 weeks' range is wrong for HPTN 084."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 29947,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 74816,
+  "output_tokens": 4055,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

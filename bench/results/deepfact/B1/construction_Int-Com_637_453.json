@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#637#453",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 934.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://patents.google.com/patent/US11216772B2/en",
+  "quote": "The machine vision system 2004 may capture an image of the delivered items and process the image to determine the nature of the items that were delivered as well as the quantity of items. [...] Moreover, the machine vision system may capture an archival image that may be indicative of the state of the items when they were delivered. [...] where the delivery satisfies the smart contract, electronic payment is provided for the delivery to the supply company",
+  "reason": "US patent 11216772B2 describes a construction-site delivery smart contract in which an on-site machine vision system images delivered items (nature, quantity, state at delivery) and payment goes to the supply company only where the delivery satisfies the contract, while CSIRO's escrow pattern states that 'a smart contract can play the role of an escrow that holds the fund until the payment conditions are fulfilled'. No source shows the exact prefab-component escrow build end to end (the patent applies escrow only to insurance and uses 'may' for machine vision), so that part rests on the claim's own 'e.g.' framing."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 30,
+ "usage": {
+  "input_tokens": 118472,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 762816,
+  "output_tokens": 19604,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 31,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

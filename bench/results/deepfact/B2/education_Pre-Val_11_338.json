@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#11#338",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 62.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.sagepub.com/doi/abs/10.1177/1362168820921895",
+  "quote": "L2 grit was found to be positively related to students' language learning motivation and achievement above and beyond domain-general grit.",
+  "reason": "The publisher's abstract for Teimouri, Plonsky & Tabandeh (2022) confirms every element: the study developed and validated the language-specific L2-Grit scale, found L2 grit positively related to EFL learners' (n=191) achievement, and did so 'above and beyond domain-general grit'."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 28881,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 57920,
+  "output_tokens": 2561,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

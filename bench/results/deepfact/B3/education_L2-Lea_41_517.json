@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#41#517",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 152.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researchgate.net/publication/388364149_Do_achievement_emotions_underlie_L2_engagement_A_mixed-methods_multinational_study_on_the_role_of_achievement_emotions_in_multilingual_English_learners'_behavioral_cognitive_and_emotional_engagement",
+  "quote": "The strongest association was observed between achievement emotions and emotional engagement (r = .798, p = .000) ... positive achievement emotions like pride, hope, and enjoyment brought positive variations in multilingual learners' L2 engagement, whereas negative achievement emotions, such as hopelessness, anger, shame, anxiety, and boredom, brought negative changes in the participants' levels of engagement.",
+  "reason": "The study reports r = .798 as its strongest emotion–engagement correlation and explicitly found positive emotions (hope, enjoyment) increased engagement while negative emotions like anxiety reduced participation. Minor nuance: .798 is the overall emotion-construct ↔ emotional-engagement correlation rather than a hope/enjoyment-specific one, a simplification but not a contradiction."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 125759,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 26176,
+  "output_tokens": 7636,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

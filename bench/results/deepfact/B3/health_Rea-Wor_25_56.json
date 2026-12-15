@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#25#56",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 89.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13372358",
+  "quote": "the authors \"did not examine uptake by individual KP site,\" so they \"could not assess whether utilization differed in more urban or demographically diverse clinics\"",
+  "reason": "No fetched source states that CAB-LA usage is concentrated in urban centers; the Kaiser Permanente study explicitly says it could not assess urban vs. other-clinic utilization differences, and the cited Trio Health paper contains no geographic or uptake-rate content. The urban-clinic location of implementation studies reflects study-site selection, not usage concentration."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 16774,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 31552,
+  "output_tokens": 3181,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

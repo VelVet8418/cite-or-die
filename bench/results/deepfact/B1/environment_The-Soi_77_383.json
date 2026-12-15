@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#77#383",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 350.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1455891/full",
+  "quote": "Soil bacterial communities are altered more by soil resource enhancement (e.g., nutrient availability and DOC) than pH following long-term N and P addition.",
+  "reason": "The claim overstates soil pH as universally the single most important determinant in every soil environment: cited study [20] only concluded that pH was the primary determinant in the specific PAH-polluted arable soils it sampled, whereas other peer-reviewed studies show that nutrient availability (in temperate steppe soils, where diversity did not correlate with pH) or salinity (in coastal saline soils) can outweigh pH."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 23682,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 95296,
+  "output_tokens": 1202,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

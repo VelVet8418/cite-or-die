@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#20#189",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 222.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/15/19/4716",
+  "quote": "the detection results of the traditional IRSTD methods represented by TopHat and IPI methods are not satisfactory ... they can barely detect the targets on the NUAA-SIRST dataset",
+  "reason": "A peer-reviewed comparative study on NUAA-SIRST states that traditional methods (Top-Hat, IPI) give unsatisfactory results and can barely detect targets there, which supports the claim that classical filters/contrast algorithms achieve only modest gains on this dataset. No contradicting evidence of large classical gains on NUAA-SIRST was found."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 32823,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 168576,
+  "output_tokens": 7515,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

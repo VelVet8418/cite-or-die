@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#40#240",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 199.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/20/4/1176",
+  "quote": "The wall clock time to train this Tensorflow 2.0 model is 2705 s (CPU time is 5867 s) ... the peak memory usage of the Python process during training is 4,046,200 kilobytes, or about 3951 megabytes. ... Pareto-optimal model 2: F1 score = 0.9527573, Wall clock time: 215.0607 ms.",
+  "reason": "The source's Section 4.2 reports exactly 3951 MB peak training memory and 2705 s wall-clock training time for the autoencoder, and Section 4.3 reports One-Class SVM F1 = 0.9531404/0.9527573 at 216.93/215.06 ms wall clock, matching the claim's figures. Only nuances: 2705 s is wall-clock (CPU time was 5867 s) and the 0.953 F1 is from the transfer experiment."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 27318,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 33984,
+  "output_tokens": 2754,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#162#282",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 93.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.weizmann.ac.il/math/yonina/sites/math.yonina/files/Interpretable_Neural_Networks_for_Video_Separation_Deep_Unfolding_RPCA_With_Foreground_Masking.pdf",
+  "quote": "requiring substantially fewer training parameters and smaller training sets ... Still, ROMAN-R achieves the overall best generalization to unseen video, with an average degradation of 18% for testing video belonging to the chosen training set variation, compared to 37% and 46% for ROMAN-S and 3D U-Net, respectively.",
+  "reason": "The cited ROMAN paper (PMID 38039164) explicitly reports that its deep unfolding networks require 'substantially fewer training parameters and smaller training sets' than the 3D U-Net baseline and quantifies superior cross-scene generalization (18% vs 46% degradation on unseen videos), matching the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 60525,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 85440,
+  "output_tokens": 4248,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

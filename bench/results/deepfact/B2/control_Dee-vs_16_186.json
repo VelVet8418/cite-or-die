@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#16#186",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 119.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/24/12/3885",
+  "quote": "there are still some problems that obstruct the development and application of infrared dim small target detection ... features of dim and small targets are prone to being lost or overwhelmed by the background features ... leads to higher rates of missed detections and false alarms ... perform poorly in the face of complex and dynamic real-world scenarios",
+  "reason": "The review literature says deep methods perform BETTER than traditional ones in cluttered scenes but explicitly not perfectly — they still suffer missed detections and false alarms when targets are overwhelmed by background — and it says traditional methods 'perform poorly' in complex scenarios, not that all of them fail, even recommending fusing the two. The claim's absolutes ('perfectly', 'all ... fail') contradict the sources, though the underlying comparative trend is real."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 11585,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 27904,
+  "output_tokens": 2623,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

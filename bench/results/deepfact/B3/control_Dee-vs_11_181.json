@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#11#181",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 132.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/15/4/1021",
+  "quote": "The SCRG index reflects the enhancement degree of the detected target in its neighborhood within a certain region ... A larger BSF value indicates a better ability of the algorithm for object extraction.",
+  "reason": "The claim's gloss matches the standard metric definitions: SCRG quantifies enhancement of the target relative to background clutter and BSF quantifies background suppression (higher BSF = stronger clutter removal), per the cited review and an independent peer-reviewed source. The inference that a clean output (bright isolated target, dark background) indicates high SCRG/BSF is exactly the correspondence these metrics are defined to quantify."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 19615,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 11008,
+  "output_tokens": 3624,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

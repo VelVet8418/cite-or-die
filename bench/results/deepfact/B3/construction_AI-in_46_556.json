@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#46#556",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 74.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1758283/full",
+  "quote": "entrenched resistance to change rooted in traditional construction practices ... explainable AI is essential for enhancing trust and accountability in construction processes, because opaque algorithms can lead to serious consequences in safety and cost estimation",
+  "reason": "Peer-reviewed literature confirms both roots of organizational resistance named in the claim: entrenched resistance to change from traditional/risk-averse construction culture, and lack of trust in opaque (unexplained) AI decisions that XAI is said to address. A second peer-reviewed study independently confirms long-standing resistance to change as a barrier."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 18003,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 19584,
+  "output_tokens": 1730,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

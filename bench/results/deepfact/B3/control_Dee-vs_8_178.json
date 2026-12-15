@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#8#178",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 235.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/2106.00487",
+  "quote": "Different from traditional methods, CNN-based methods can learn features of infrared small targets in a data-driven manner.",
+  "reason": "The claim's core (deep models adapt to complex backgrounds better than traditional methods) is supported, but its stated cause is wrong: the literature attributes this to data-driven feature learning, whereas 'explicitly programmed' describes the hand-crafted traditional paradigm the literature contrasts against."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 15223,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 44928,
+  "output_tokens": 4990,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

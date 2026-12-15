@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#8#124",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 151.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://europepmc.org/article/MED/35364026",
+  "quote": "The discontinuation rate in sub-Saharan Africa (47·5%, 95% CI: 29·4-66·4%) was higher than in other regions (p<0·001).",
+  "reason": "The Zhang et al. Lancet HIV 2022 global meta-analysis explicitly reports a statistically significant regional difference (sub-Saharan Africa discontinuation 47.5% vs other regions, p<0.001) and population-level subgroup differences (e.g., 21.6% vs 31.5% discontinuation among GBMSM/TGW offered dosing choice), directly supporting the claim that adherence varies widely by region and population."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 14958,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 51456,
+  "output_tokens": 2493,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

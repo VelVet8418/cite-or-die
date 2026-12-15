@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#71#524",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 238.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Giving-choices-or-making-tasks-relevant/991013150813502368",
+  "quote": "structural equation modelling was employed as the main data analysis technique ... Analysis of self-report data from 413 EFL students in Vietnam",
+  "reason": "Vo (2023, System) used SEM on self-report questionnaire data from 413 EFL students; the abstract describes no interviews, qualitative component, or mixed-methods design, so the claim's 'integrated interviews with SEM' misattributes the study's method."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 25032,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 87872,
+  "output_tokens": 3892,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

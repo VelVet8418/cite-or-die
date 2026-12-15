@@ -1,0 +1,50 @@
+{
+ "uid": "construction_A-Sys#50#466",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 96.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.projectmanagement.ugent.be/research/project_scheduling/mmrcpsp",
+  "quote": "The resource-constrained project scheduling problem with multiple modes (MRCPSP) is an extension of the well-known single-mode RCPSP and involves the selection of a time/resource combination for each activity such that the total project makespan is minimized.",
+  "reason": "The Ghent OR&S definition confirms that MRCPSP extends single-mode RCPSP by requiring selection of a time/resource (execution mode) combination for each activity in addition to scheduling, exactly matching the claim that the scheduler decides not only when each activity starts but also how it is executed; Hexaly's documentation corroborates mode selection per task."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 46746,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 46528,
+  "output_tokens": 2833,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

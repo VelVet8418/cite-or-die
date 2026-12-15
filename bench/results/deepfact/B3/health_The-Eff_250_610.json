@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#250#610",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 62.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2024/october/real-world-studies-for-apretude/",
+  "quote": "There were two cases of HIV (0.3%) observed among the CAB LA for PrEP initiators. ... CAB LA for PrEP was effective in 99.7% of individuals (762 of 764 were not diagnosed with HIV during the follow-up period). These cases could not be directly linked to the regimen",
+  "reason": "The cited ViiV press release states exactly two HIV cases were observed in the OPERA cohort and that these could not be directly linked to the regimen, citing discontinuation (stopped regimen) in one case and inconsistent HIV testing in the other, matching the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 24918,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23424,
+  "output_tokens": 1052,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

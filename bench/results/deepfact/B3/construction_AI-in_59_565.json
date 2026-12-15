@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#59#565",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 243.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/9/1753",
+  "quote": "encompassing mandatory data standardization protocols, interoperability requirements, and cybersecurity mandates ... financial mechanisms including tax incentives, direct subsidies, and innovation grants should reduce the cost barriers ... curricular reform integrating AI competencies into engineering and construction management programmes",
+  "reason": "A peer-reviewed ISM study of AI adoption barriers in construction recommends exactly this multi-pronged package — mandatory data standardization/interoperability protocols, financial mechanisms (tax incentives, subsidies, grants, co-funded centers) to reduce cost barriers, and workforce upskilling/curricular reform — and explicitly warns single-prong fixes yield only transient remediation. Construction-specific (Singh et al. 2023) and SME literature (Soomro et al. 2025) independently corroborate the training and financial-support prongs."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 16663,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 67136,
+  "output_tokens": 4157,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

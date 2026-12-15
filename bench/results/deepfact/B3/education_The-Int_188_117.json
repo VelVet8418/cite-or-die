@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#188#117",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 64.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://firescholars.seu.edu/cgi/viewcontent.cgi?article=1073&context=coe",
+  "quote": "Cultural blindness is the fourth consequence. Culturally blind educators view students' cultural differences as indications of disobedience, noncompliance, or other deficiencies. Culturally blind educators are unaware of how their behavior affects their students (Lindsey et al., 2019).",
+  "reason": "The cited dissertation (Luther 2021) argues institutions and faculty must provide culturally sensitive/responsive engagement and explicitly names cultural blindness — the practical equivalent of 'culturally neutral' support — as a dysfunction to avoid; it never recommends culturally neutral support for international students, and its reviewed literature describes international students coping with different, not similar, cultural contexts."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 136364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 31424,
+  "output_tokens": 4015,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#35#549",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 229.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://bura.brunel.ac.uk/bitstream/2438/23473/3/FullText.pdf",
+  "quote": "However, the initial costs required to invest in such AI solutions e.g. robotics are usually very high. ... Journal of Building Engineering 44 (2021) 103299",
+  "reason": "The cited paper (Abioye et al.) does identify high initial costs as a challenge with robotics as an example (Section 5.4 'High initial costs'), but it was published in 2021, not 2025, and contains no dollar figures — the 'costing millions of dollars' detail is fabricated relative to this source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 47797,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 202880,
+  "output_tokens": 8543,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

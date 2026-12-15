@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#10#180",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 97.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2403.19366v1",
+  "quote": "all the evaluated deep-learning-based models are retrained with their official codes ... to their convergence on NUDT-SIRST [14] and IRSTD-1k [30] datasets",
+  "reason": "The dataset details check out verbatim (NUAA-SIRST: 'a publicly available single-frame dataset containing 427 infrared images'; IRSTD-1k: '1,001 infrared images'), but the claim's key attribution is false: IRSTD deep detectors are supervised networks trained on the infrared benchmark datasets themselves, not on 'generic visible-spectrum imagery.' This misstates how the detectors are trained, a material scope error in an otherwise supported qualitative-trend claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 21812,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 34880,
+  "output_tokens": 4420,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

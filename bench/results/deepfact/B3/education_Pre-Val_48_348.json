@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#48#348",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 167.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.emerald.com/lthe/article/18/1/32/275371/The-nexus-between-grit-and-pronunciation",
+  "quote": "both the dimensions of grit (i.e. perseverance of effort and consistency of interest) showed a significant and positive association with the learners' pronunciation self-efficacy beliefs; PSEB was positively and significantly associated with pronunciation performance (β = 0.811; p = 0.000); PSEB mediated the association between G-PE and PP (β = 0.751; p = 0.000)",
+  "reason": "The primary source (Shehzad et al. 2022, 350 Saudi EFL learners) confirms both grit dimensions were significantly positively associated with pronunciation self-efficacy, which was significantly associated with pronunciation performance, with bootstrapped mediation confirmed. Pronunciation scores came from a recorded test scored by six instructors with a rubric, so 'objectively better pronunciation scores' is accurate, and the paper itself uses the same causal framing ('which consequently improves their performance')."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 17046,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 41664,
+  "output_tokens": 2919,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

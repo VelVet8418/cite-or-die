@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#52#246",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 77.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7070423/",
+  "quote": "Resource Usage and Performance Trade-offs for Machine Learning Models in Smart Environments ... We demonstrate the feasibility of our approach by means of an anomaly detection use case.",
+  "reason": "Source 6's full text is confined to smart-environments/edge anomaly detection (CICIDS 2017, Yahoo S5, enterprise metrics) with no infrared or LRSD content, and sources 2–5 are general ML-model and F1-metric material, so none offers LRSD/infrared-specific benchmarks. The claim that these sources' insights are general and cannot substitute for domain-specific benchmarks is therefore supported by the sources themselves."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 53980,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 2237,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

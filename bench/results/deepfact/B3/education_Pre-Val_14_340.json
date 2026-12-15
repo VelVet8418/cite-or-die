@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#14#340",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 32.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?q=source%3A%22Language+Teaching%22&ff1=souLanguage+Teaching&id=EJ1435889",
+  "quote": "L2 grit was a consistent predictor of L2-specific Grade Point Average and standardized test score.",
+  "reason": "The ERIC abstract for Mikami's 2024 conceptual replication of Teimouri et al. (2022), conducted with 106 English majors at a Japanese university, states verbatim that L2 grit was a consistent predictor of both L2-specific GPA and a standardized test score, matching the claim's attribution, sample, and finding."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 13116,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 12224,
+  "output_tokens": 888,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

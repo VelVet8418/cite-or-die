@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#47#65",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 110.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.reachrx.ai/hub/papers/10.1016%2Fs2352-3018(26)00201-8",
+  "quote": "with 92% on-time injection adherence",
+  "reason": "Two of three cells fail: the ImPrEP CAB Brasil paper reports 92% on-time injection adherence, not 94% (and the cited prepwatch page contains no Brazil data), while the WHO source defines 96% as 'a 96% reduction in the risk of acquiring HIV' (PURPOSE 2 efficacy), not an on-time-injection rate. Only the U.S. OPERA 69% figure is supported by the ViiV press release."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 20017,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 46848,
+  "output_tokens": 5273,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

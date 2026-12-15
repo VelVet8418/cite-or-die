@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#81#160",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 605.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/35364026/",
+  "quote": "Gay or bisexual men who have sex with men and transgender women offered daily or non-daily dosing options ... had lower discontinuation rates than those offered daily dosing alone (21·6% vs 31·5%; p<0·001)",
+  "reason": "Zhang et al.'s Lancet HIV 2022 meta-analysis directly supports the regimen-choice half of the claim: offering daily or non-daily dosing was associated with lower discontinuation (21·6% vs 31·5%, p<0·001). Molina et al.'s Prévenir cohort supports the effectiveness half: HIV-1 incidence was low and did not differ between daily and on-demand users (IRR 1·00, p=0·99), with on-demand PrEP called 'a valid alternative to daily PrEP for MSM'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 29474,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 362944,
+  "output_tokens": 12043,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#14#574",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 290.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.prepwatch.org/wp-content/uploads/2023/04/BioPIC-IS-Meeting-Bridging-from-OLE-to-Implementation-Notes-Public.pdf",
+  "quote": "The overwhelming majority of OLE participants chose CAB for PrEP over oral PrEP... 96% of participants in the HPTN 083 OLE in the USA chose CAB for PrEP... 70% who chose CAB cited a preference for injections to pills generally... 78% of participants in the HPTN 084 OLE chose CAB for PrEP; ...those who chose CAB noted preference for a more discreet, convenient method",
+  "reason": "OLE data from both pivotal trials and subsequent studies consistently show majority preference for CAB-LA (96% in HPTN 083 US OLE, 78% in HPTN 084 OLE, 83% in ImPrEP CAB Brasil), with documented drivers matching the claim: preference for injections over daily pills, and discreet, convenient, easier-to-adhere methods."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 44919,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 329024,
+  "output_tokens": 9367,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

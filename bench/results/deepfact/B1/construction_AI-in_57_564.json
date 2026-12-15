@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#57#564",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1048.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "Cybersecurity risks and data integrity concerns are top of mind for contractors exploring AI tools … Cost, connectivity, and skilled labor shortages are the biggest barriers slowing AI adoption on job sites … AI systems and data are particularly vulnerable to cyber-attacks.",
+  "reason": "The report's own cited sources treat cybersecurity as a top-of-mind risk, not a marginal one, and name cost, connectivity and skilled labor shortages (not data fragmentation and rising labor costs) as the biggest barriers; the JIT 2025 scoping review contains no such ranking either."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 27,
+ "usage": {
+  "input_tokens": 69937,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 457088,
+  "output_tokens": 13120,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 28,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

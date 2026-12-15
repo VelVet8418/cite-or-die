@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#28#578",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 189.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599849/",
+  "quote": "The first 2 injections were given 4 weeks apart starting at week 5, followed by injections 8 weeks apart starting at week 9. | a sterile aqueous nanosuspension containing 200 mg/ml cabotegravir free acid as crystalline nano-sized particles",
+  "reason": "The HPTN 083 methods confirm the loading injections (600 mg, 4 weeks apart) followed by injections every 8 weeks (every two months), and the pharmacology literature confirms the nanosuspension formulation given by intramuscular gluteal injection. All elements of the claim hold as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 4530,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 151296,
+  "output_tokens": 2714,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

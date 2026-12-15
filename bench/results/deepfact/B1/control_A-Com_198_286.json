@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#198#286",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1005.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/1811.05255",
+  "quote": "there is no need to update the background model in DNN methods if the training is sufficiently large to learn all the appearances of the model in terms of illumination changes and dynamics (waving trees, water rippling, waves, etc.), otherwise it is required. ... Practically, these methods appear to be usable and reliable in a very large spectrum of environments, but there are most of the time scene-specific with a supervised mode.",
+  "reason": "Peer-reviewed surveys of deep learning for video analysis and background subtraction (Bouwmans et al., 2019; corroborated by Monga et al., 2021) establish that conventional supervised DNNs are reliable and effective when abundant, high-quality, accurately labeled, scene-specific training data covering the deployment environment's variations are available."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 29,
+ "usage": {
+  "input_tokens": 48766,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 233792,
+  "output_tokens": 6053,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 30,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}
