@@ -119,6 +119,15 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
    - **What this does not change.** No record, score or reported number is affected, and no result is withheld: the transcripts are published, just not inside the repository.
 
 
+6. **2026-12-15 11:30 (UTC+8), while B6 was running: the contamination scanner no longer flags Claude Code's own page cache.**
+   - **The defect.** The blocklist includes the bare string `deepfact`. Claude Code caches a fetched page on disk and the model may re-read it with a `file://` URL. That cache path contains this benchmark's own output directory name — `bench/results/deepfact/<cfg>` — so the scanner flagged the run for touching itself. One B6 item, `construction_A-Sys#289#487`, was hit: of the 33 sources it touched, the other 32 are ordinary academic pages (arXiv, Semantic Scholar, ScienceDirect, ACM) and none is blocked.
+   - **The fix.** A `file:` URL under a `/tool-results/` directory is not treated as a source the checker reached for. Everything else is unchanged; `file:///C:/data/deepfact/test.json` is still blocked.
+   - **Why this opens no blind spot.** Such a cache file can only be produced by a WebFetch call, and that call is itself logged and scanned. If the checker had fetched the dataset or the paper, the originating URL would be flagged — and the PreToolUse hook would have denied it first. The cache read is never the only trace.
+   - **Scope.** B1–B5 made no `file://` calls at all: re-scanning all 1221 published records with the corrected scanner changes nothing (`python -m bench.deepfact.rescan <cfg> --check`). No published number moves.
+   - **Applied uniformly.** The running B6 process holds the old scanner in memory, so records written before and after this change carry verdicts from different instruments. Before B6 is scored, every one of its 621 records is re-scanned with the corrected scanner by `bench/deepfact/rescan.py`, which rewrites only the `contaminated` field.
+   - **Decided before any B6 accuracy was computed.** No score file exists for B6 at the time of this change.
+
+
 ## Bench A — end-to-end, three arms (frozen 2026-12-13, about 20:15 UTC+8, before any Bench A run)
 
 Spec §5.2/§5.3/§6.1 and plan 2 Global Constraints, with the pre-run amendments marked **[A-n]**. Nothing below has been run yet when this section is committed.

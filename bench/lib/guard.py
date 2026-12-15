@@ -11,12 +11,21 @@ from pathlib import Path
 
 BLOCKLIST = [r"huggingface\.co/datasets/kkkevinkkk", r"github\.com/kkkevinkkkkk", r"arxiv\.org/(abs|pdf|html)/2603\.05912",
              r"aclanthology\.org/2026\.acl-long\.1586", r"deepfact"]
+# A re-read of Claude Code's own tool-results cache, not a web source (amendment 6).
+LOCAL_CACHE_RE = re.compile(r"^file:.*/tool-results/")
 HOOK = Path(__file__).resolve().parent / "block_hook.py"
 URL_RE = re.compile(r"https?://[^\s\"'`)\]]+")
 
 
 def is_blocked(text: str) -> bool:
     t = (text or "").lower()
+    if LOCAL_CACHE_RE.search(t):
+        # Claude Code's own copy of a page it already fetched. Not a source the
+        # checker reached for: whatever produced this file was itself a WebFetch
+        # call, logged and scanned on its own. Excluding it opens no blind spot,
+        # and the path carries this benchmark's output directory name
+        # (results/deepfact/<cfg>), which the "deepfact" rule would otherwise hit.
+        return False
     return any(re.search(p, t) for p in BLOCKLIST)
 
 
