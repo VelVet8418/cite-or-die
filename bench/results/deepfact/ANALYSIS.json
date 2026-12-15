@@ -1,0 +1,192 @@
+{
+ "runs": [
+  {
+   "n": 150,
+   "gold": {
+    "supported": 91,
+    "contradictory": 39,
+    "inconclusive": 20
+   },
+   "pred": {
+    "supported": 66,
+    "contradictory": 48,
+    "inconclusive": 10,
+    "NONE": 26
+   },
+   "recall_3way": {
+    "supported": 0.6593406593406593,
+    "contradictory": 0.7435897435897436,
+    "inconclusive": 0.1
+   },
+   "abstain_used_rate": 0.06666666666666667,
+   "abstain_true_rate": 0.13333333333333333,
+   "abstain_underuse_x": 2.0,
+   "danger_n": 6,
+   "danger_rate": 0.04,
+   "binary_blindspot_n": 12,
+   "binary_blindspot_rate": 0.08,
+   "cfg": "B1",
+   "stage": "stage1",
+   "label": "GLM-5.4 · 联网",
+   "acc_binary": 0.6866666666666666,
+   "macro_f1_3way": 0.5214437367303609
+  },
+  {
+   "n": 150,
+   "gold": {
+    "supported": 91,
+    "contradictory": 39,
+    "inconclusive": 20
+   },
+   "pred": {
+    "supported": 97,
+    "contradictory": 37,
+    "inconclusive": 15,
+    "NONE": 1
+   },
+   "recall_3way": {
+    "supported": 0.8791208791208791,
+    "contradictory": 0.6153846153846154,
+    "inconclusive": 0.3
+   },
+   "abstain_used_rate": 0.1,
+   "abstain_true_rate": 0.13333333333333333,
+   "abstain_underuse_x": 1.3333333333333333,
+   "danger_n": 17,
+   "danger_rate": 0.11333333333333333,
+   "binary_blindspot_n": 11,
+   "binary_blindspot_rate": 0.07333333333333333,
+   "cfg": "B2",
+   "stage": "stage1",
+   "label": "GLM-5.3 · 联网",
+   "acc_binary": 0.8066666666666666,
+   "macro_f1_3way": 0.6084999733375993
+  },
+  {
+   "n": 150,
+   "gold": {
+    "supported": 91,
+    "contradictory": 39,
+    "inconclusive": 20
+   },
+   "pred": {
+    "supported": 92,
+    "contradictory": 51,
+    "inconclusive": 6,
+    "NONE": 1
+   },
+   "recall_3way": {
+    "supported": 0.8791208791208791,
+    "contradictory": 0.7948717948717948,
+    "inconclusive": 0.15
+   },
+   "abstain_used_rate": 0.04,
+   "abstain_true_rate": 0.13333333333333333,
+   "abstain_underuse_x": 3.333333333333333,
+   "danger_n": 12,
+   "danger_rate": 0.08,
+   "binary_blindspot_n": 12,
+   "binary_blindspot_rate": 0.08,
+   "cfg": "B3",
+   "stage": "stage1",
+   "label": "GLM-5.3-Flash · 联网",
+   "acc_binary": 0.84,
+   "macro_f1_3way": 0.5979916865162768
+  },
+  {
+   "n": 150,
+   "gold": {
+    "supported": 91,
+    "contradictory": 39,
+    "inconclusive": 20
+   },
+   "pred": {
+    "supported": 68,
+    "contradictory": 43,
+    "inconclusive": 39,
+    "NONE": 0
+   },
+   "recall_3way": {
+    "supported": 0.6373626373626373,
+    "contradictory": 0.5641025641025641,
+    "inconclusive": 0.35
+   },
+   "abstain_used_rate": 0.26,
+   "abstain_true_rate": 0.13333333333333333,
+   "abstain_underuse_x": 0.5128205128205128,
+   "danger_n": 10,
+   "danger_rate": 0.06666666666666667,
+   "binary_blindspot_n": 20,
+   "binary_blindspot_rate": 0.13333333333333333,
+   "cfg": "B4",
+   "stage": "stage1",
+   "label": "海外旗舰模型 · 联网",
+   "acc_binary": 0.7133333333333334,
+   "macro_f1_3way": 0.5011444166248505
+  },
+  {
+   "n": 150,
+   "gold": {
+    "supported": 91,
+    "contradictory": 39,
+    "inconclusive": 20
+   },
+   "pred": {
+    "supported": 48,
+    "contradictory": 22,
+    "inconclusive": 80,
+    "NONE": 0
+   },
+   "recall_3way": {
+    "supported": 0.4725274725274725,
+    "contradictory": 0.358974358974359,
+    "inconclusive": 0.75
+   },
+   "abstain_used_rate": 0.5333333333333333,
+   "abstain_true_rate": 0.13333333333333333,
+   "abstain_underuse_x": 0.25,
+   "danger_n": 5,
+   "danger_rate": 0.03333333333333333,
+   "binary_blindspot_n": 25,
+   "binary_blindspot_rate": 0.16666666666666666,
+   "cfg": "B5",
+   "stage": "stage1",
+   "label": "GLM-5.4 · 闭卷",
+   "acc_binary": 0.6466666666666666,
+   "macro_f1_3way": 0.459240476471282
+  },
+  {
+   "n": 621,
+   "gold": {
+    "supported": 381,
+    "contradictory": 157,
+    "inconclusive": 83
+   },
+   "pred": {
+    "supported": 393,
+    "contradictory": 193,
+    "inconclusive": 34,
+    "NONE": 1
+   },
+   "recall_3way": {
+    "supported": 0.8766404199475065,
+    "contradictory": 0.7961783439490446,
+    "inconclusive": 0.1566265060240964
+   },
+   "abstain_used_rate": 0.05475040257648953,
+   "abstain_true_rate": 0.13365539452495975,
+   "abstain_underuse_x": 2.4411764705882355,
+   "danger_n": 59,
+   "danger_rate": 0.09500805152979067,
+   "binary_blindspot_n": 42,
+   "binary_blindspot_rate": 0.06763285024154589,
+   "cfg": "B3",
+   "stage": "all",
+   "label": "GLM-5.3-Flash · 联网 · 全量",
+   "acc_binary": 0.8276972624798712,
+   "macro_f1_3way": 0.5998523440383906
+  }
+ ],
+ "corr_abstain_vs_acc_binary": -0.7204504235259586,
+ "corr_abstain_vs_danger": -0.5417236965329768
+}
