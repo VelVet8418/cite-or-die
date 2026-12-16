@@ -75,7 +75,7 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
   - the 3-way confusion matrix;
   - mean tokens in and out, and mean wall time per claim.
 
-**Publication.** All records and scores are committed under `bench/results/`, including configurations that lose, and every published number can be recomputed from them alone (`score.py` reads the records, never the transcripts). The raw session transcripts (`*.stream.jsonl`, about 1.1 GB) ship as a release asset rather than in the tree — see amendment 5. The scores are not tuned, re-run or selected after the fact. Before publishing, local paths and presigned query strings are stripped by `python -m bench.lib.scrub`, and the records contain no secrets.
+**Publication.** All records and scores are committed under `bench/results/`, including configurations that lose, and every published number can be recomputed from them alone (`score.py` reads the records, never the transcripts). The raw session transcripts (`*.stream.jsonl`, about 1.1 GB) ship as a release asset rather than in the tree — [bench-logs-2026-12-16](https://github.com/VelVet8418/cite-or-die/releases/tag/bench-logs-2026-12-16); see amendment 5. The scores are not tuned, re-run or selected after the fact. Before publishing, local paths and presigned query strings are stripped by `python -m bench.lib.scrub`, and the records contain no secrets.
 
 ## Amendments
 
@@ -117,6 +117,7 @@ It must end its reply with a JSON line containing `label` (SUPPORTED, CONTRADICT
    - **Why.** The transcripts are 1.07 GB, 99.4% of the results directory, against 6.1 MB for the records and scores that the numbers actually come from. `bench/deepfact/score.py` reads only the records, so dropping the transcripts from the tree removes nothing that is needed to recompute a published number.
    - **Consistency.** B4 and B5 transcripts had already been committed while B1–B3 and Bench A had not. One rule now covers all of them: none are in the tree, all are in the release asset.
    - **What this does not change.** No record, score or reported number is affected, and no result is withheld: the transcripts are published, just not inside the repository.
+   - **Published 2026-12-16** as [bench-logs-2026-12-16](https://github.com/VelVet8418/cite-or-die/releases/tag/bench-logs-2026-12-16): seven tarballs, one per configuration, 1958 logs, 249 MB gzipped, with `SHA256SUMS`. Packed by `bench/lib/release_logs.py`, which refuses to write a file the scrubber would still change — checked byte-for-byte at pack time, not just per directory.
 
 
 6. **2026-12-15 11:30 (UTC+8), while B6 was running: the contamination scanner no longer flags Claude Code's own page cache.**

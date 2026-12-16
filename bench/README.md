@@ -81,4 +81,4 @@ python -m bench.lib.scrub results --check                  # local paths / presi
 
 `data.py` downloads DeepFact-Bench into `bench/.data/` and checks it against `DATA_SHA256.txt`; the dataset is not re-hosted here.
 
-Per-claim records, scores and reports live in `results/`. The raw session transcripts (`*.stream.jsonl`, about 1.1 GB) ship as a release asset instead of in the tree — see amendment 5. Scoring reads only the records, so every number above can be recomputed from what is committed here.
+Per-claim records, scores and reports live in `results/`. The raw session transcripts (`*.stream.jsonl`, about 1.1 GB) ship as a release asset instead of in the tree — [**bench-logs-2026-12-16**](https://github.com/VelVet8418/cite-or-die/releases/tag/bench-logs-2026-12-16), one gzipped tarball per configuration, 1958 logs, 249 MB; see amendment 5. Scoring reads only the records, so every number above can be recomputed from what is committed here.
