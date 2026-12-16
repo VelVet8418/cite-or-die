@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#664#455",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1151.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2624-831X/6/3/37",
+  "quote": "Blockchain storage is typically expensive (in terms of throughput and, on public chains, fees). In permissioned chains, we do not have fees, but performance could still be an issue if we log very high-frequency events (like sensor readings every second). ... If needed, we can aggregate multiple decisions into one transaction (logging an array of DecisionRecords in one call) to reduce overhead. ... In our methodology, we are flexible: high-value events (like a critical decision or a violation) can be fully logged on-chain, whereas routine data can be logged as hashed references.",
+  "reason": "Peer-reviewed literature on integrating AI/IoT data streams with blockchain confirms that filtering high-frequency data (logging only relevant or high-value events) and batching multiple records into single transactions reduce throughput overload and high transaction/gas costs (Kulothungan, 2025; corroborated by Marletta et al., 2026)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 10,
+ "n_tool_calls": 30,
+ "usage": {
+  "input_tokens": 40649,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 510528,
+  "output_tokens": 2821,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 31,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 2
+}

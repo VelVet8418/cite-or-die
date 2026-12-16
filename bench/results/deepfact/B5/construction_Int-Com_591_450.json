@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#591#450",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 39.0,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement: the sentence carries no citation, and I cannot recall a verbatim primary-source passage tying blockchain-based project tracking to CPM schedules. The claim is plausible and nothing contradicts it, but it is an uncited generic capability statement that would need a source (e.g. schedule/milestone-linked blockchain progress payment literature) to keep."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25088,
+  "output_tokens": 2622,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

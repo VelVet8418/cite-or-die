@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#50#317",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 602.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0337311",
+  "quote": "Nine ARGs (aadA, ermB, sul1, tetQ, tetW, dfrA1, blaMOX, blaOXA and qnrB) were quantified ... in livestock manure and agricultural soils from Machakos, Kiambu, and Kajiado counties in Kenya ... with aadA, ermB and sul1 being the most prevalent",
+  "reason": "Primary surveys verify the detection element: sul1 and tet genes (tetQ, tetW) are quantified in Kenyan agricultural soils; South Africa has plasmid-borne Tet(M)/Tet(L) spreading from chicken litter to agricultural soil (Fatoba et al. 2022, J Environ Manage) plus sul1 in South African environmental isolates (Ramatla et al. 2023); and Brazilian studies report sul1/sul2/sul3 and genotypic sulfonamide/tetracycline resistance in agricultural soils. The hedged comparison is supported by Zheng et al. 2022's continental averages (Africa 90.55 ppm lowest, South America 101.03 vs Asia 100.98 and Europe 116.73 ppm)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 32,
+ "usage": {
+  "input_tokens": 35846,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 577216,
+  "output_tokens": 14229,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 33,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

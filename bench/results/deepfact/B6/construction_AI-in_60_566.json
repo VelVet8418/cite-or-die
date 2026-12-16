@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#60#566",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 26.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "The report highlights several knowledge gaps. First, longitudinal data on AI adoption trends in construction remains sparse... Second, several studies provide robust quantitative analysis of AI adoption in developing regions... Third, the role of policy in mitigating cost barriers for SMEs is not well-documented",
+  "reason": "The claim is self-referential and verified directly by the report's own Conclusion, which explicitly enumerates three knowledge gaps ('First... Second... Third...'), satisfying 'several'. No external source is needed since the claim concerns only what the report itself highlights."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 6830,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1110,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

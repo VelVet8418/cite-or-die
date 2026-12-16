@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#14#340",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 227.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/language-teaching/article/revalidation-of-the-l2grit-scale-a-conceptual-replication-of-teimouri-y-plonsky-l-tabandeh-f-2022-l2-grit-passion-and-perseverance-for-secondlanguage-learning/68F4F119EA82A7E0CC2964614DF331E2",
+  "quote": "The main findings include: (a) the factor structure of L2 grit was supported in the replication sample (106 English majors at a Japanese university), (b) the results support the discriminant validity of L2 grit, but in a different way from the initial study, and (c) L2 grit was a consistent predictor of L2-specific Grade Point Average and standardized test score. [...] The results of the hierarchical regression analyses identified L2 Grit as the most important predictor across all evaluated models, and hence provided further evidence for the criterion-related and incremental validity of the L2-Grit scale.",
+  "reason": "Mikami (2024) is a conceptual replication study of 106 Japanese university English majors showing that L2 grit consistently predicted both L2-specific (ESL) GPA and standardized English test (TOEIC) scores, and explicitly concludes that L2 grit showed incremental validity over traditional personality traits (general grit, Big Five Conscientiousness, and self-control)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 16637,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 81728,
+  "output_tokens": 1737,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

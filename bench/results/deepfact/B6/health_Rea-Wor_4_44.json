@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#4#44",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 124.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.natap.org/2026/HIV/062726_01.htm",
+  "quote": "This study represents one of the first evaluations of real-world clinical outcomes of LEN PrEP in the United States ... across 17 US clinical programs.",
+  "reason": "The 2025 approval element holds (FDA approved Yeztugo in June 2025), but every early real-world uptake report found is from the United States alone; no quotable source supports initial uptake in 'several high-income countries' (the UK rollout stalled at NICE, and other documented uptake is in LMICs via the Global Fund). The claim should be narrowed to US-only early real-world uptake."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 32540,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 46784,
+  "output_tokens": 4501,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

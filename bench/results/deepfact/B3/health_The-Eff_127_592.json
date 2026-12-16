@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#127#592",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 127.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.croiconference.org/abstracts/cabotegravir-for-hiv-prep-in-us-black-men-and-transgender-women/",
+  "quote": "Among Black MSM and TGW, HIV incidence was 2.11% [95% Confidence Interval (CI): 1.18-3.48%] in the TDF/FTC arm and 0.58% (95% CI: 0.16-1.49%) in the CAB-LA arm [Hazard Ratio (HR): 0.28 (95% CI: 0.096-0.83)]",
+  "reason": "The CROI 2023 abstract (Scott et al.) confirms HR 0.28 (95% CI 0.096-0.83) with incidence 0.58 vs 2.11 per 100 person-years in US Black HPTN 083 participants; the report's 0.834 upper bound is a rounding variant and HR 0.28 equates to a 72% risk reduction. All numbers, population attribution, and the superiority conclusion hold."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 30626,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 135104,
+  "output_tokens": 2676,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

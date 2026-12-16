@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#188#117",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 49.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://firescholars.seu.edu/cgi/viewcontent.cgi?article=1073&context=coe",
+  "quote": "Institutions of higher education (IHEs) must utilize cultural sensitivity training to enhance the faculty's professional development",
+  "reason": "The cited dissertation prescribes culturally sensitive, not culturally neutral, institutional practice (faculty PD in cultural sensitivity to engage culturally diverse students), and it never recommends support services for international students or mentions 'similar cultural expectations', so the claim misattributes and inverts the source's message."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 145875,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3633,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

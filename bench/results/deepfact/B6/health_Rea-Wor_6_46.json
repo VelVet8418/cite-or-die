@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#6#46",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 163.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13372358",
+  "quote": "However, extremely low uptake of CAB-LA will substantially limit its effect on both HIV incidence and disparities in PrEP use. ... Strategies such as proactive scheduling, reminder systems, and patient navigation may optimize adherence to recommended CAB-LA injection timing.",
+  "reason": "Primary literature confirms the substance of this framing sentence: real-world data show access disparities (CAB-LA uptake of only 0.8-2.5% of US PrEP users, inequities by race/ethnicity/region) and setting-to-setting variation in adherence, while WHO implementation guidance for Member States and setting-specific strategy recommendations support the need for region-tailored approaches."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 50393,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 39040,
+  "output_tokens": 6699,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#46#556",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 411.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s44290-026-00422-0",
+  "quote": "Cultural inertia, risk aversion, and emotional attachment to established workflows perpetuate skepticism toward disruptive technologies such as AI, thereby hindering organizational transformation",
+  "reason": "This peer-reviewed Springer article supports the risk-averse-culture root of organizational resistance as worded, and a second peer-reviewed source (https://link.springer.com/article/10.1007/s10791-025-09769-x) supports the trust root: black-box models 'lack transparency, making their use in critical decision-making more complex' and 'transparency is necessary for stakeholder trust', with uninterpretable models able to 'hinder adoption in decision environments that require transparency'."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 64742,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 360000,
+  "output_tokens": 7033,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#241#481",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 526.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.emerald.com/ecam/article/32/13/285/1272177/Deep-reinforcement-learning-based-schedule",
+  "quote": "From a CPU time perspective, the DQN outperforms both classic DPs and GA in schedule generation time. (Table 10/11 CPU time (s): DQN 0.24, 0.32, 0.23; DQN 5.21, 5.77, 5.71 vs GA 168.73-716.5)",
+  "reason": "Independent peer-reviewed DRL-scheduling sources confirm trained policies generate schedules in sub-second to ~6 seconds (0.23-5.77 s) versus GA's 168-716 s, and a PSPLIB GNN-DRL paper reports 20 s inference for its largest instances — consistent with 'seconds or less'. The cited Sung et al. 2020 full text was inaccessible, but the general claim holds in the primary literature."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 36,
+ "usage": {
+  "input_tokens": 49854,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 790848,
+  "output_tokens": 15634,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 37,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

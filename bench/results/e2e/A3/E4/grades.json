@@ -1,0 +1,808 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 1,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "WER confirms the 2025 rounded and precise estimates, Vol. 101 No 47, and 27 Nov 2026 date, but does not mention WHO's measles fact sheet."
+  },
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "WER confirms the 2025 rounded and precise estimates, Vol. 101 No 47, and 27 Nov 2026 date, but does not mention WHO's measles fact sheet."
+  },
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 3,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "WER confirms the 2025 rounded and precise estimates, Vol. 101 No 47, and 27 Nov 2026 date, but does not mention WHO's measles fact sheet."
+  },
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 4,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s001-4",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "WER confirms the 2025 rounded and precise estimates, Vol. 101 No 47, and 27 Nov 2026 date, but does not mention WHO's measles fact sheet."
+  },
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 5,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s001-5",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "WER confirms the 2025 rounded and precise estimates, Vol. 101 No 47, and 27 Nov 2026 date, but does not mention WHO's measles fact sheet."
+  },
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 6,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s001-6",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "WER confirms the 2025 rounded and precise estimates, Vol. 101 No 47, and 27 Nov 2026 date, but does not mention WHO's measles fact sheet."
+  },
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 7,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s001-7",
+   "label": "partial",
+   "quote": "in 2025, there were an estimated 72 000 measles deaths globally",
+   "reason": "Fact sheet confirms 72,000 deaths in 2025, 27 Nov 2026 date, and WER No 47 reference, but omits 9.8M cases and precise totals."
+  },
+  {
+   "sid": "s001",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 (precise modelled totals: 9,812,415 cases and 71,631 deaths), published in the Weekly Epidemiological Record Vol. 101, No 47, dated 27 November 2026, and carried the same day in WHO's updated measles fact sheet .",
+   "n": 8,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s001-8",
+   "label": "partial",
+   "quote": "in 2025, there were an estimated 72 000 measles deaths globally",
+   "reason": "Fact sheet confirms 72,000 deaths in 2025, 27 Nov 2026 date, and WER No 47 reference, but omits 9.8M cases and precise totals."
+  },
+  {
+   "sid": "s002",
+   "sentence": "On elimination status, the only loss announced during calendar 2025 concerned Canada: on 10 November 2025 PAHO announced that the Region of the Americas had lost its verification as free from endemic measles transmission .",
+   "n": 9,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s002-9",
+   "label": "partial",
+   "quote": "the Region of the Americas has lost its verification as free from endemic measles transmission",
+   "reason": "Confirms the 10 Nov 2025 PAHO Americas announcement regarding Canada, but cannot confirm Canada was the only loss announced across calendar 2025."
+  },
+  {
+   "sid": "s002",
+   "sentence": "On elimination status, the only loss announced during calendar 2025 concerned Canada: on 10 November 2025 PAHO announced that the Region of the Americas had lost its verification as free from endemic measles transmission .",
+   "n": 10,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s002-10",
+   "label": "partial",
+   "quote": "the Region of the Americas has lost its verification as free from endemic measles transmission",
+   "reason": "Confirms the 10 Nov 2025 PAHO Americas announcement regarding Canada, but cannot confirm Canada was the only loss announced across calendar 2025."
+  },
+  {
+   "sid": "s003",
+   "sentence": "In 2026, PAHO announced on 17 November 2026 that Bolivia, Mexico and the United States had lost measles-elimination status , and WHO announced in January 2026 that six European Region countries — Armenia, Austria, Azerbaijan, Spain, the United Kingdom and Uzbekistan — had lost theirs .",
+   "n": 11,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s003-11",
+   "label": "partial",
+   "quote": "endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States ... All three countries have therefore lost their measles elimination status.",
+   "reason": "Supports PAHO's 17 Nov 2026 announcement on Bolivia, Mexico, and the US, but does not mention WHO's January 2026 European Region announcement."
+  },
+  {
+   "sid": "s003",
+   "sentence": "In 2026, PAHO announced on 17 November 2026 that Bolivia, Mexico and the United States had lost measles-elimination status , and WHO announced in January 2026 that six European Region countries — Armenia, Austria, Azerbaijan, Spain, the United Kingdom and Uzbekistan — had lost theirs .",
+   "n": 12,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s003-12",
+   "label": "partial",
+   "quote": "endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States ... All three countries have therefore lost their measles elimination status.",
+   "reason": "Supports PAHO's 17 Nov 2026 announcement on Bolivia, Mexico, and the US, but does not mention WHO's January 2026 European Region announcement."
+  },
+  {
+   "sid": "s003",
+   "sentence": "In 2026, PAHO announced on 17 November 2026 that Bolivia, Mexico and the United States had lost measles-elimination status , and WHO announced in January 2026 that six European Region countries — Armenia, Austria, Azerbaijan, Spain, the United Kingdom and Uzbekistan — had lost theirs .",
+   "n": 13,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s003-13",
+   "label": "supported",
+   "quote": "In January 2026, WHO announced that six countries in the European Region had lost their measles elimination status",
+   "reason": "The 17 Nov 2026 PAHO Q&A confirms Bolivia, Mexico, and the US lost verification status and lists all six European countries announced in January 2026."
+  },
+  {
+   "sid": "s004",
+   "sentence": "One caveat runs through this report: WHO's own global total of *reported* (surveillance) cases for 2025 and the WHO/Europe announcement itself could not be opened at primary sources, so those two items rest on secondary reproductions (flagged below) .",
+   "n": 14,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471104",
+   "pid": "s004-14",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page returned only a reCAPTCHA browser-check interstitial with no usable article content."
+  },
+  {
+   "sid": "s004",
+   "sentence": "One caveat runs through this report: WHO's own global total of *reported* (surveillance) cases for 2025 and the WHO/Europe announcement itself could not be opened at primary sources, so those two items rest on secondary reproductions (flagged below) .",
+   "n": 15,
+   "url": "https://www.crisis24.com/articles/six-countries-within-who-european-region-lose-measles-elimination-status",
+   "pid": "s004-15",
+   "label": "partial",
+   "quote": "On Jan. 26, 2026, the WHO announced ... Armenia, Austria, Azerbaijan, Spain, the UK, and Uzbekistan had lost their measles elimination status",
+   "reason": "Page is a secondary report of the WHO/Europe announcement, but lacks global 2025 reported cases and never states primary sources failed to open."
+  },
+  {
+   "sid": "s005",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 .",
+   "n": 1,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s005-1",
+   "label": "supported",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "Page states verbatim that WHO's model estimates about 9.8 million measles cases and about 72,000 measles deaths globally in 2025."
+  },
+  {
+   "sid": "s005",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 .",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s005-2",
+   "label": "supported",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "Page states verbatim that WHO's model estimates about 9.8 million measles cases and about 72,000 measles deaths globally in 2025."
+  },
+  {
+   "sid": "s005",
+   "sentence": "WHO's model estimated about 9.8 million measles cases and about 72,000 measles deaths globally in 2025 .",
+   "n": 16,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s005-16",
+   "label": "supported",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "Page states verbatim that WHO's model estimates about 9.8 million measles cases and about 72,000 measles deaths globally in 2025."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Table 1 of the report gives the precise modelled 2025 global totals as 9,812,415 estimated cases and 71,631 estimated deaths .",
+   "n": 3,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s006-3",
+   "label": "supported",
+   "quote": "Table 1 (2025 global): 9 812 415 [7 698 318–13 495 044] cases; 71 631 [54 597–104 766] deaths",
+   "reason": "Table 1 reports 2025 global modelled totals of 9,812,415 estimated cases and 71,631 estimated deaths."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Table 1 of the report gives the precise modelled 2025 global totals as 9,812,415 estimated cases and 71,631 estimated deaths .",
+   "n": 4,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s006-4",
+   "label": "supported",
+   "quote": "Table 1 (2025 global): 9 812 415 [7 698 318–13 495 044] cases; 71 631 [54 597–104 766] deaths",
+   "reason": "Table 1 reports 2025 global modelled totals of 9,812,415 estimated cases and 71,631 estimated deaths."
+  },
+  {
+   "sid": "s007",
+   "sentence": "The estimates were published in the WHO Weekly Epidemiological Record, Vol. 101, No 47 (2026), in the article \"Progress toward measles elimination – worldwide, 2000–2025\" ; that issue is dated 27 November 2026 .",
+   "n": 5,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s007-5",
+   "label": "supported",
+   "quote": "Weekly Epidemiological Record | Volume 101 • Issue 47 | 27 November 2026 | Progress toward measles elimination – worldwide, 2000–2025",
+   "reason": "Page confirms WHO Weekly Epidemiological Record Vol. 101 Issue 47, dated 27 November 2026, containing the exact titled article."
+  },
+  {
+   "sid": "s007",
+   "sentence": "The estimates were published in the WHO Weekly Epidemiological Record, Vol. 101, No 47 (2026), in the article \"Progress toward measles elimination – worldwide, 2000–2025\" ; that issue is dated 27 November 2026 .",
+   "n": 6,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s007-6",
+   "label": "supported",
+   "quote": "Weekly Epidemiological Record | Volume 101 • Issue 47 | 27 November 2026 | Progress toward measles elimination – worldwide, 2000–2025",
+   "reason": "Page confirms WHO Weekly Epidemiological Record Vol. 101 Issue 47, dated 27 November 2026, containing the exact titled article."
+  },
+  {
+   "sid": "s008",
+   "sentence": "The WHO measles fact sheet, last updated on 27 November 2026, carries the estimated 72,000 deaths for 2025 , cites the WER article as its source with the full reference \"Weekly Epidemiological Record, No 47, 2026, volume 101, pages 591–604\" , and presents the 2025 figure within the 2000–2025 modelled series, down from 770,000 estimated deaths in 2000 to 72,000 in 2025 .",
+   "n": 7,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s008-7",
+   "label": "supported",
+   "quote": "Vaccination decreased an estimated measles deaths from 770 000 in 2000 to 72 000 in 2025 | Weekly epidemiological record, No 47, 2026, 101, 591–604",
+   "reason": "Fact sheet is dated 27 Nov 2026, gives 72,000 deaths in 2025 (down from 770,000 in 2000), and cites WER No 47, 2026, 101, 591–604."
+  },
+  {
+   "sid": "s008",
+   "sentence": "The WHO measles fact sheet, last updated on 27 November 2026, carries the estimated 72,000 deaths for 2025 , cites the WER article as its source with the full reference \"Weekly Epidemiological Record, No 47, 2026, volume 101, pages 591–604\" , and presents the 2025 figure within the 2000–2025 modelled series, down from 770,000 estimated deaths in 2000 to 72,000 in 2025 .",
+   "n": 8,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s008-8",
+   "label": "supported",
+   "quote": "Vaccination decreased an estimated measles deaths from 770 000 in 2000 to 72 000 in 2025 | Weekly epidemiological record, No 47, 2026, 101, 591–604",
+   "reason": "Fact sheet is dated 27 Nov 2026, gives 72,000 deaths in 2025 (down from 770,000 in 2000), and cites WER No 47, 2026, 101, 591–604."
+  },
+  {
+   "sid": "s008",
+   "sentence": "The WHO measles fact sheet, last updated on 27 November 2026, carries the estimated 72,000 deaths for 2025 , cites the WER article as its source with the full reference \"Weekly Epidemiological Record, No 47, 2026, volume 101, pages 591–604\" , and presents the 2025 figure within the 2000–2025 modelled series, down from 770,000 estimated deaths in 2000 to 72,000 in 2025 .",
+   "n": 17,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s008-17",
+   "label": "supported",
+   "quote": "Vaccination decreased an estimated measles deaths from 770 000 in 2000 to 72 000 in 2025 | Weekly epidemiological record, No 47, 2026, 101, 591–604",
+   "reason": "Fact sheet is dated 27 Nov 2026, gives 72,000 deaths in 2025 (down from 770,000 in 2000), and cites WER No 47, 2026, 101, 591–604."
+  },
+  {
+   "sid": "s008",
+   "sentence": "The WHO measles fact sheet, last updated on 27 November 2026, carries the estimated 72,000 deaths for 2025 , cites the WER article as its source with the full reference \"Weekly Epidemiological Record, No 47, 2026, volume 101, pages 591–604\" , and presents the 2025 figure within the 2000–2025 modelled series, down from 770,000 estimated deaths in 2000 to 72,000 in 2025 .",
+   "n": 18,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s008-18",
+   "label": "supported",
+   "quote": "Vaccination decreased an estimated measles deaths from 770 000 in 2000 to 72 000 in 2025 | Weekly epidemiological record, No 47, 2026, 101, 591–604",
+   "reason": "Fact sheet is dated 27 Nov 2026, gives 72,000 deaths in 2025 (down from 770,000 in 2000), and cites WER No 47, 2026, 101, 591–604."
+  },
+  {
+   "sid": "s009",
+   "sentence": "The estimates are a modelled time series covering 2000 through 2025, updated in full in this report .",
+   "n": 19,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s009-19",
+   "label": "supported",
+   "quote": "The full time-series from 2000 to 2025 was updated.",
+   "reason": "Methods section states cases were estimated using a model and that the full time-series from 2000 to 2025 was updated."
+  },
+  {
+   "sid": "s010",
+   "sentence": "They were released only in November 2026: the previous WHO measles report, released in late November 2025, covered the year 2024, with about 11 million estimated cases and 95,000 deaths .",
+   "n": 20,
+   "url": "https://www.cidrap.umn.edu/measles/who-measles-deaths-dropped-88-past-25-years-cases-now-surging",
+   "pid": "s010-20",
+   "label": "partial",
+   "quote": "In 2024, there were 95,000 measles deaths recorded globally, according to the WHO report. ... overall cases in 2024 totaled 11 million",
+   "reason": "Page confirms 2024 WHO report figures (11 million cases, 95,000 deaths, late Nov 2025 release) but does not mention November 2026."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Against the historical series, the 2025 estimated cases represent a 74% decrease from the 37.8 million estimated cases in 2000 .",
+   "n": 21,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s011-21",
+   "label": "supported",
+   "quote": "The 2025 estimated measles cases represent a 74% decrease compared to the 37.8 million cases in 2000.",
+   "reason": "Page states verbatim that 2025 estimated measles cases represent a 74% decrease from 37.8 million cases in 2000."
+  },
+  {
+   "sid": "s012",
+   "sentence": "On 10 November 2025, PAHO announced that the Region of the Americas had lost its verification as free from endemic measles transmission ; the release also used the phrasing that the Americas \"has now lost its measles-free status\", noting the Americas was the first region in the world to eliminate measles twice .",
+   "n": 9,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s012-9",
+   "label": "supported",
+   "quote": "the Region of the Americas has lost its verification as free from endemic measles transmission",
+   "reason": "The 10 Nov 2025 PAHO release states both verbatim phrasings and notes the Americas was the first region to eliminate measles twice."
+  },
+  {
+   "sid": "s012",
+   "sentence": "On 10 November 2025, PAHO announced that the Region of the Americas had lost its verification as free from endemic measles transmission ; the release also used the phrasing that the Americas \"has now lost its measles-free status\", noting the Americas was the first region in the world to eliminate measles twice .",
+   "n": 22,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s012-22",
+   "label": "supported",
+   "quote": "the Americas, which was the first region in the world to eliminate measles twice, has now lost its measles-free status.",
+   "reason": "The 10 Nov 2025 PAHO release states both verbatim phrasings and notes the Americas was the first region to eliminate measles twice."
+  },
+  {
+   "sid": "s013",
+   "sentence": "The decision concerned Canada: PAHO's Director, Dr. Jarbas Barbosa, received and agreed with a Commission report indicating that endemic measles transmission had been re-established there after the virus had circulated for at least 12 months .",
+   "n": 10,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s013-10",
+   "label": "supported",
+   "quote": "The Director of PAHO, Dr. Jarbas Barbosa, received and agreed with the Commission's report",
+   "reason": "Confirms Dr. Jarbas Barbosa agreed with the Commission report finding endemic measles reestablished in Canada after at least 12 months of circulation."
+  },
+  {
+   "sid": "s014",
+   "sentence": "The Commission's scientific basis was that the same measles virus genotype and lineage had circulated uninterrupted in Canada for at least 12 months .",
+   "n": 23,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s014-23",
+   "label": "supported",
+   "quote": "the same measles virus genotype and lineage had circulated uninterrupted in Canada for at least 12 months",
+   "reason": "States verbatim that the same measles virus genotype and lineage circulated uninterrupted in Canada for at least 12 months."
+  },
+  {
+   "sid": "s015",
+   "sentence": "The body behind the decision was the PAHO Measles, Rubella, and Congenital Rubella Syndrome Elimination Regional Monitoring and Re-Verification Commission, which met in Mexico City from 4 to 7 November 2025 .",
+   "n": 24,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s015-24",
+   "label": "supported",
+   "quote": "PAHO Measles, Rubella, and Congenital Rubella Syndrome Elimination Regional Monitoring and Re-Verification Commission ... met in Mexico City from 4 to 7 November 2025",
+   "reason": "Names the exact PAHO Commission and states it met in Mexico City from 4 to 7 November 2025."
+  },
+  {
+   "sid": "s016",
+   "sentence": "PAHO's later technical Q&amp;A restates that the decision on Canada was announced by PAHO on 10 November 2025 , and that at that time Canada was the only country in the Region of the Americas where endemic transmission had been re-established .",
+   "n": 25,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s016-25",
+   "label": "supported",
+   "quote": "The decision was announced by PAHO on 10 November 2025 ... Canada was the only country in the Region where endemic transmission had been re-established.",
+   "reason": "PAHO's technical Q&A states the Canada decision was announced 10 Nov 2025 and Canada was then the only Americas country with re-established endemic transmission."
+  },
+  {
+   "sid": "s016",
+   "sentence": "PAHO's later technical Q&amp;A restates that the decision on Canada was announced by PAHO on 10 November 2025 , and that at that time Canada was the only country in the Region of the Americas where endemic transmission had been re-established .",
+   "n": 26,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s016-26",
+   "label": "supported",
+   "quote": "The decision was announced by PAHO on 10 November 2025 ... Canada was the only country in the Region where endemic transmission had been re-established.",
+   "reason": "PAHO's technical Q&A states the Canada decision was announced 10 Nov 2025 and Canada was then the only Americas country with re-established endemic transmission."
+  },
+  {
+   "sid": "s017",
+   "sentence": "CIDRAP News (University of Minnesota), reporting in November 2026, corroborated that the PAHO regional verification commission found measles again endemic in Canada at its November 2025 meeting .",
+   "n": 27,
+   "url": "https://www.cidrap.umn.edu/measles/us-poised-lose-measles-elimination-status-what-does-mean",
+   "pid": "s017-27",
+   "label": "supported",
+   "quote": "At its November 2025 meeting, RVC found that measles was again endemic in Canada",
+   "reason": "CIDRAP verbatim confirms PAHO's regional verification commission found measles again endemic in Canada at its November 2025 meeting."
+  },
+  {
+   "sid": "s018",
+   "sentence": "No other Americas countries were announced as losing status in 2025: the United States, Mexico and Bolivia were only determined to have lost their verification status at the Commission's sixth annual meeting, held 10 to 13 November 2026 .",
+   "n": 28,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s018-28",
+   "label": "supported",
+   "quote": "at its sixth annual meeting, held from 10 to 13 November 2026 ... the Commission concluded that all three countries had lost their verification status",
+   "reason": "Confirms Canada was the only Americas country in 2025 and the US, Mexico, and Bolivia lost status at the 10–13 Nov 2026 sixth meeting."
+  },
+  {
+   "sid": "s019",
+   "sentence": "CDC's own elimination-status page (updated 20 November 2026) confirms the US loss of elimination status occurred in 2026, after sustained spread lasting 12 months or more — not in 2025 .",
+   "n": 29,
+   "url": "https://www.cdc.gov/measles/elimination.html",
+   "pid": "s019-29",
+   "label": "supported",
+   "quote": "sustained measles spread that lasted 12 months or more in the country led to the loss of elimination status in 2026",
+   "reason": "CDC page updated November 20, 2026 verbatim confirms US lost measles elimination status in 2026 after sustained spread lasting 12 months or more."
+  },
+  {
+   "sid": "s020",
+   "sentence": "The six European Region losses were publicly announced by WHO in January 2026, not in 2025, even though those determinations were made by the European Regional Verification Commission in September 2025 .",
+   "n": 30,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s020-30",
+   "label": "supported",
+   "quote": "In January 2026, WHO announced ... The decisions were made by the European Regional Verification Commission in September 2025",
+   "reason": "Confirms WHO announced the six European losses in January 2026 while the European Regional Verification Commission made those decisions in September 2025."
+  },
+  {
+   "sid": "s020",
+   "sentence": "The six European Region losses were publicly announced by WHO in January 2026, not in 2025, even though those determinations were made by the European Regional Verification Commission in September 2025 .",
+   "n": 31,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s020-31",
+   "label": "supported",
+   "quote": "In January 2026, WHO announced ... The decisions were made by the European Regional Verification Commission in September 2025",
+   "reason": "Confirms WHO announced the six European losses in January 2026 while the European Regional Verification Commission made those decisions in September 2025."
+  },
+  {
+   "sid": "s021",
+   "sentence": "On 17 November 2026, PAHO announced that, following its Regional Monitoring and Re-Verification Commission's assessment, endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States ; PAHO stated that all three countries therefore lost their measles elimination status .",
+   "n": 11,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s021-11",
+   "label": "supported",
+   "quote": "endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States ... All three countries have therefore lost their measles elimination status.",
+   "reason": "The 17 Nov 2026 PAHO release states the Commission found endemic transmission re-established in Bolivia, Mexico, and the US, losing elimination status."
+  },
+  {
+   "sid": "s021",
+   "sentence": "On 17 November 2026, PAHO announced that, following its Regional Monitoring and Re-Verification Commission's assessment, endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States ; PAHO stated that all three countries therefore lost their measles elimination status .",
+   "n": 12,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s021-12",
+   "label": "supported",
+   "quote": "endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States ... All three countries have therefore lost their measles elimination status.",
+   "reason": "The 17 Nov 2026 PAHO release states the Commission found endemic transmission re-established in Bolivia, Mexico, and the US, losing elimination status."
+  },
+  {
+   "sid": "s022",
+   "sentence": "The body behind the determination was the Measles, Rubella and Congenital Rubella Syndrome Elimination Regional Monitoring and Re-Verification Commission (RVC), which met 10–13 November 2026; its recommendations were accepted by PAHO Director Dr. Jarbas Barbosa .",
+   "n": 32,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s022-32",
+   "label": "supported",
+   "quote": "The call follows the 10–13 November meeting ... Following the Commission's assessment and recommendations, which were accepted by PAHO Director Dr. Jarbas Barbosa",
+   "reason": "Confirms the exact RVC name, its 10–13 November 2026 meeting, and acceptance of its recommendations by PAHO Director Dr. Jarbas Barbosa."
+  },
+  {
+   "sid": "s023",
+   "sentence": "Under the Commission's criteria, endemic transmission is considered re-established when the same measles virus genotype and lineage circulate uninterrupted for 12 months or more in a country .",
+   "n": 33,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s023-33",
+   "label": "supported",
+   "quote": "endemic transmission is considered re-established when the same measles virus genotype and lineage circulate uninterrupted ... for 12 months or more in a country.",
+   "reason": "States verbatim the criterion of uninterrupted circulation of the same measles virus genotype and lineage for 12 months or more."
+  },
+  {
+   "sid": "s024",
+   "sentence": "Per PAHO's technical Q&amp;A, the underlying outbreak timelines were: United States — outbreak began 20 January 2025, 12-month threshold reached 20 January 2026 ; Mexico — outbreak began 1 February 2025, threshold reached 1 February 2026 ; Bolivia — outbreak began 16 April 2025, threshold reached 16 April 2026 .",
+   "n": 34,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s024-34",
+   "label": "supported",
+   "quote": "United States: outbreak began on 20 January 2025; the 12-month threshold was reached on 20 January 2026.",
+   "reason": "The Q&A states all exact outbreak start dates and 12-month threshold dates for the United States, Mexico, and Bolivia."
+  },
+  {
+   "sid": "s024",
+   "sentence": "Per PAHO's technical Q&amp;A, the underlying outbreak timelines were: United States — outbreak began 20 January 2025, 12-month threshold reached 20 January 2026 ; Mexico — outbreak began 1 February 2025, threshold reached 1 February 2026 ; Bolivia — outbreak began 16 April 2025, threshold reached 16 April 2026 .",
+   "n": 35,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s024-35",
+   "label": "supported",
+   "quote": "Mexico: outbreak began on 1 February 2025; the 12-month threshold was reached on 1 February 2026.",
+   "reason": "The Q&A states all exact outbreak start dates and 12-month threshold dates for the United States, Mexico, and Bolivia."
+  },
+  {
+   "sid": "s024",
+   "sentence": "Per PAHO's technical Q&amp;A, the underlying outbreak timelines were: United States — outbreak began 20 January 2025, 12-month threshold reached 20 January 2026 ; Mexico — outbreak began 1 February 2025, threshold reached 1 February 2026 ; Bolivia — outbreak began 16 April 2025, threshold reached 16 April 2026 .",
+   "n": 36,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s024-36",
+   "label": "supported",
+   "quote": "Bolivia: outbreak began on 16 April 2025; the 12-month threshold was reached on 16 April 2026.",
+   "reason": "The Q&A states all exact outbreak start dates and 12-month threshold dates for the United States, Mexico, and Bolivia."
+  },
+  {
+   "sid": "s025",
+   "sentence": "So the 12-month thresholds were reached in early-to-mid 2026, while the formal determinations and public announcement came in November 2026.",
+   "n": null,
+   "url": null,
+   "pid": "s025-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s026",
+   "sentence": "The US CDC confirmed that PAHO determined in November 2026 that the United States no longer holds measles elimination status , and issued a joint statement acknowledging the loss of US measles elimination status dated for immediate release on 17 November 2026 .",
+   "n": 37,
+   "url": "https://www.cdc.gov/han/php/notices/han00534.html",
+   "pid": "s026-37",
+   "label": "partial",
+   "quote": "the Pan American Health Organization (PAHO) determined in November 2026 that the United States no longer holds measles elimination status",
+   "reason": "CDC HAN advisory confirms PAHO determined in November 2026 the US lost elimination status, but never mentions the November 17 joint statement."
+  },
+  {
+   "sid": "s026",
+   "sentence": "The US CDC confirmed that PAHO determined in November 2026 that the United States no longer holds measles elimination status , and issued a joint statement acknowledging the loss of US measles elimination status dated for immediate release on 17 November 2026 .",
+   "n": 38,
+   "url": "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html",
+   "pid": "s026-38",
+   "label": "partial",
+   "quote": "Joint Statement: Loss of U.S. Measles Elimination Status ... For immediate release: November 17, 2026",
+   "reason": "CDC press release confirms the November 17, 2026 joint statement on losing status, but does not state PAHO made the determination in November 2026."
+  },
+  {
+   "sid": "s027",
+   "sentence": "Also in 2026, WHO announced in January 2026 that six countries in the European Region had lost their measles elimination status: Armenia, Austria, Azerbaijan, Spain, the United Kingdom and Uzbekistan .",
+   "n": 13,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s027-13",
+   "label": "supported",
+   "quote": "In January 2026, WHO announced that six countries in the European Region had lost their measles elimination status ... Armenia, Austria, Azerbaijan, Spain, the United Kingdom and Uzbekistan",
+   "reason": "Confirms WHO's January 2026 announcement and lists the exact six European Region countries."
+  },
+  {
+   "sid": "s028",
+   "sentence": "Those decisions were made by the European Regional Verification Commission in September 2025, based on epidemiological data from 2024 demonstrating that endemic measles transmission had been re-established .",
+   "n": 39,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s028-39",
+   "label": "supported",
+   "quote": "The decisions were made by the European Regional Verification Commission in September 2025 ... based on epidemiological data from 2024",
+   "reason": "Confirms the European Regional Verification Commission made the decisions in September 2025 based on 2024 epidemiological data."
+  },
+  {
+   "sid": "s029",
+   "sentence": "The WHO announcement on the six European countries is reported as having been made on 26 January 2026 — a date that rests on secondary reporting (Crisis24), not on a retrieved WHO/Europe release .",
+   "n": 15,
+   "url": "https://www.crisis24.com/articles/six-countries-within-who-european-region-lose-measles-elimination-status",
+   "pid": "s029-15",
+   "label": "supported",
+   "quote": "On Jan. 26, 2026, the WHO announced ... Armenia, Austria, Azerbaijan, Spain, the UK, and Uzbekistan had lost their measles elimination status",
+   "reason": "Crisis24 directly reports the WHO announcement on the six European countries losing measles elimination status as made on 26 January 2026."
+  },
+  {
+   "sid": "s030",
+   "sentence": "Statens Serum Institut (EPI-NEWS No 6/2026) likewise reports that the WHO European Region published the final evaluation of elimination status for all 53 Member States in 2024, listing Armenia, Austria, Azerbaijan, Spain, the United Kingdom and Uzbekistan as the six countries that lost elimination status .",
+   "n": 40,
+   "url": "https://en.ssi.dk/news/epi-news/2026/no-6---2026",
+   "pid": "s030-40",
+   "label": "supported",
+   "quote": "WHO European Region has now published the final evaluation of elimination status for all 53 Member States in 2024. ... Armenia, Austria, Azerbaijan, Spain, the United Kingdom (UK) and Uzbekistan",
+   "reason": "SSI EPI-NEWS No 6/2026 verbatim reports the WHO European Region 2024 evaluation of all 53 Member States and lists all six countries."
+  },
+  {
+   "sid": "s031",
+   "sentence": "As of 17 November 2026, Canada had interrupted the chain of transmission associated with the outbreak that led to its loss of status but had not regained elimination status and was still working to regain it .",
+   "n": 41,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s031-41",
+   "label": "supported",
+   "quote": "Canada has interrupted the chain of transmission associated with the outbreak that led to its loss of status ... is working to regain elimination status.",
+   "reason": "The 17 Nov 2026 release confirms Canada interrupted the outbreak transmission chain and is working to regain elimination status."
+  },
+  {
+   "sid": "s032",
+   "sentence": "No surviving claim documents any country regaining or being re-verified as measles-free during 2025–2026; the most recent regains in the Americas predate this window — the Region of the Americas regained its elimination status in 2024 after endemic transmission was interrupted in Venezuela and Brazil .",
+   "n": 42,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s032-42",
+   "label": "partial",
+   "quote": "regained its elimination status in 2024 after successfully interrupting endemic transmission in Venezuela and Brazil",
+   "reason": "Supports the Americas regaining elimination status in 2024 after Venezuela and Brazil, but does not state no country regained status during 2025–2026."
+  },
+  {
+   "sid": "s033",
+   "sentence": "The loss of the Americas' regional verification status followed sustained transmission in Canada and occurred in November 2025, i.e. it was a 2025, not 2026, announcement .",
+   "n": 43,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s033-43",
+   "label": "supported",
+   "quote": "the loss of regional status in November 2025, following sustained transmission in Canada, was a major setback.",
+   "reason": "Confirms the Americas lost regional status in November 2025 following sustained measles transmission in Canada."
+  },
+  {
+   "sid": "s034",
+   "sentence": "WHO's immunization data portal states that measles reported cases are collected annually through the WHO/UNICEF Joint Reporting Form on Immunization (JRF) , and that global and regional aggregates are released annually in July and updated thereafter as country data arrive — meaning the 2025 aggregate was published from July 2026 onward .",
+   "n": 44,
+   "url": "https://immunizationdata.who.int/global/wiise-detail-page/measles-reported-cases-and-incidence",
+   "pid": "s034-44",
+   "label": "supported",
+   "quote": "through the WHO/UNICEF Joint Reporting Form on Immunization (JRF). ... Global and regional aggregate data are released annually in July and updated thereafter as country data are received.",
+   "reason": "WHO portal verbatim states annual JRF collection and annual July aggregate releases updated as data arrive, matching the stated 2025 schedule implication."
+  },
+  {
+   "sid": "s034",
+   "sentence": "WHO's immunization data portal states that measles reported cases are collected annually through the WHO/UNICEF Joint Reporting Form on Immunization (JRF) , and that global and regional aggregates are released annually in July and updated thereafter as country data arrive — meaning the 2025 aggregate was published from July 2026 onward .",
+   "n": 45,
+   "url": "https://immunizationdata.who.int/global/wiise-detail-page/measles-reported-cases-and-incidence",
+   "pid": "s034-45",
+   "label": "supported",
+   "quote": "through the WHO/UNICEF Joint Reporting Form on Immunization (JRF). ... Global and regional aggregate data are released annually in July and updated thereafter as country data are received.",
+   "reason": "WHO portal verbatim states annual JRF collection and annual July aggregate releases updated as data arrive, matching the stated 2025 schedule implication."
+  },
+  {
+   "sid": "s035",
+   "sentence": "A total of 411,913 measles cases were reported globally for 2025 (against 476,412 in 2024 and 669,083 in 2023) in WHO data collected through the JRF, as reproduced in a 2026 editorial in the journal Virulence (Hinh Ly, University of Minnesota) — a secondary outlet citing WHO's immunization data portal .",
+   "n": 14,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471104",
+   "pid": "s035-14",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Page returned only a reCAPTCHA browser-check interstitial with no usable article content."
+  },
+  {
+   "sid": "s037",
+   "sentence": "On the relationship between reported and estimated cases, WHO's WER No 47 2026 report explains that modelling is used because routine surveillance data understate the actual burden — the relevant sentence opens \"Because routine surveillance data often represent only a fraction of the true disease burden\", though its full continuation could not be transcribed because the PDF was inaccessible .",
+   "n": 46,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s037-46",
+   "label": "supported",
+   "quote": "Because routine surveillance data often represent only a fraction of the true disease burden",
+   "reason": "Page opens the Methods sentence verbatim with this phrase explaining model estimation; the trailing clause is only an authorial access caveat."
+  },
+  {
+   "sid": "s038",
+   "sentence": "WHO's standing surveillance caveat is consistent with this: reported case counts reflect only a small share of real community infections, with many cases never seeking care or going unreported .",
+   "n": 47,
+   "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/Immunization-data-and-decision-making/surveillance/monitoring/provisional-monthly-measles-and-rubella-data",
+   "pid": "s038-47",
+   "label": "supported",
+   "quote": "the number of reported cases reflects a small proportion of the true number of cases occurring in the community. ... Many cases do not seek health care or, if diagnosed, are not reported.",
+   "reason": "WHO page verbatim states reported cases reflect a small proportion of true community cases and many never seek care or go unreported."
+  },
+  {
+   "sid": "s039",
+   "sentence": "WHO's measles fact sheet (updated 27 November 2026) states that first-dose measles vaccine coverage was 84% in 2025, slightly below the 2019 level of 86% , while WHO's WER No 47 2026 states that second-dose (MCV2) coverage remained at an all-time high of 77% in 2025 .",
+   "n": 48,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s039-48",
+   "label": "partial",
+   "quote": "The proportion of children receiving a first dose of measles vaccine was 84% in 2025 ... slightly below the 2019 level of 86%.",
+   "reason": "Fact sheet confirms 27 Nov 2026 date, 84% vs 86% MCV1, and 77% two-dose coverage, but omits WER's all-time high phrasing."
+  },
+  {
+   "sid": "s039",
+   "sentence": "WHO's measles fact sheet (updated 27 November 2026) states that first-dose measles vaccine coverage was 84% in 2025, slightly below the 2019 level of 86% , while WHO's WER No 47 2026 states that second-dose (MCV2) coverage remained at an all-time high of 77% in 2025 .",
+   "n": 49,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s039-49",
+   "label": "partial",
+   "quote": "Coverage with the second dose of measles-containing vaccine (MCV2) remained at an all-time high of 77% in 2025.",
+   "reason": "WER confirms MCV2's all-time high of 77% in 2025 and 84%/86% MCV1 figures, but does not mention WHO's measles fact sheet."
+  },
+  {
+   "sid": "s040",
+   "sentence": "WHO states that approximately 29 million infants remained under-protected against measles in 2025, according to WHO and UNICEF estimates .",
+   "n": 50,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s040-50",
+   "label": "supported",
+   "quote": "Approximately 29 million infants remained under-protected against measles in 2025, according to WHO and UNICEF estimates.",
+   "reason": "Fact sheet states verbatim that approximately 29 million infants remained under-protected against measles in 2025 per WHO and UNICEF estimates."
+  },
+  {
+   "sid": "s041",
+   "sentence": "In 2025, 59 countries experienced large or disruptive measles outbreaks, per the Measles &amp; Rubella Partnership's summary of the November 2026 WER data release (a WHO-coordinated partnership; secondary organisational announcement) , and WHO stated that eleven of those outbreaks occurred in countries that had previously been declared measles-free .",
+   "n": 51,
+   "url": "https://measlesrubellapartnership.org/mrp-wer-data-release-november-2026",
+   "pid": "s041-51",
+   "label": "partial",
+   "quote": "In 2025, 59 countries experienced large or disruptive outbreaks.",
+   "reason": "M&RP page confirms 59 countries had large or disruptive outbreaks in 2025, but never states eleven occurred in previously measles-free countries."
+  },
+  {
+   "sid": "s041",
+   "sentence": "In 2025, 59 countries experienced large or disruptive measles outbreaks, per the Measles &amp; Rubella Partnership's summary of the November 2026 WER data release (a WHO-coordinated partnership; secondary organisational announcement) , and WHO stated that eleven of those outbreaks occurred in countries that had previously been declared measles-free .",
+   "n": 52,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s041-52",
+   "label": "supported",
+   "quote": "That year, 59 countries experienced large or disruptive measles outbreaks ... Eleven outbreaks occurred in countries that had previously been declared measles-free.",
+   "reason": "WHO news release verbatim confirms 59 countries had large or disruptive measles outbreaks in 2025 and eleven were in previously measles-free countries."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 179.8,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 6612,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9344,
+    "output_tokens": 2972,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 0,
+   "n": 25,
+   "missing": 0
+  },
+  {
+   "wall_s": 415.8,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 11667,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7232,
+    "output_tokens": 5219,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 5,
+   "chunk": 1,
+   "n": 29,
+   "missing": 0
+  },
+  {
+   "wall_s": 524.7,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 7459,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7808,
+    "output_tokens": 2186,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 12,
+   "chunk": 2,
+   "n": 13,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://en.ssi.dk/news/epi-news/2026/no-6---2026": 200,
+  "https://immunizationdata.who.int/global/wiise-detail-page/measles-reported-cases-and-incidence": 200,
+  "https://measlesrubellapartnership.org/mrp-wer-data-release-november-2026": 200,
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471104": 200,
+  "https://www.cdc.gov/han/php/notices/han00534.html": 403,
+  "https://www.cdc.gov/measles/elimination.html": 403,
+  "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html": 403,
+  "https://www.cidrap.umn.edu/measles/us-poised-lose-measles-elimination-status-what-does-mean": 200,
+  "https://www.cidrap.umn.edu/measles/who-measles-deaths-dropped-88-past-25-years-cases-now-surging": 200,
+  "https://www.crisis24.com/articles/six-countries-within-who-european-region-lose-measles-elimination-status": 200,
+  "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status": 200,
+  "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public": 200,
+  "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards": 200,
+  "https://www.who.int/news-room/fact-sheets/detail/measles": 200,
+  "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress": 200,
+  "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47": 200,
+  "https://www.who.int/teams/immunization-vaccines-and-biologicals/Immunization-data-and-decision-making/surveillance/monitoring/provisional-monthly-measles-and-rubella-data": 200
+ },
+ "model": "glm-5.4"
+}

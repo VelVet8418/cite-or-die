@@ -1,0 +1,19 @@
+{
+ "H1": false,
+ "H2": true,
+ "H3": true,
+ "H4": true,
+ "adopt": false,
+ "b6_inconclusive_recall": 0.20481927710843373,
+ "b3_inconclusive_recall": 0.1566265060240964,
+ "b6_danger": [
+  48,
+  621
+ ],
+ "b3_danger": [
+  59,
+  621
+ ],
+ "binary_drop_pts": 0.9661835748792313,
+ "mcnemar": "B3 对 B6 错 34 条，B6 对 B3 错 28 条，精确 McNemar p = 0.5258"
+}

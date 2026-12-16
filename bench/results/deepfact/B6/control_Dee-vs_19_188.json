@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#19#188",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 263.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11207645",
+  "quote": "The experimental data for 20 recent infrared dim small target detection networks previously mentioned are summarized in Table 3, with all networks evaluated on either a portion or the entirety of the SIRST public dataset. [Table 3 columns: Network | Test | IoU | nIoU | Pd | Fa (10−6) — no SCRG/BSF, no traditional methods]",
+  "reason": "The representative studies cited for SCRG/BSF margins are traditional/model-driven papers (the researching.cn study is a tensor-nuclear-norm method; the nine-methods table is from a 2018 low-rank paper), and the flagship deep-network review quantifies performance with IoU/nIoU/Pd/Fa — not SCRG/BSF — with no traditional baselines. Deep learning's documented clear margin is on IoU/Pd/Fa (e.g., DNANet IoU 82.17 vs Top-hat 22.34), so this sentence misattributes the evidence in its SCRG/BSF context."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 79893,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 130112,
+  "output_tokens": 15232,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

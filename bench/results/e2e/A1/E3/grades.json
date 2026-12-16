@@ -1,0 +1,602 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "All obligations for providers of general-purpose AI (GPAI) models under Chapter V of Regulation (EU) 2024/1689 (the \"AI Act\") have applied since **2 August 2025** for models placed on the EU market from that date: baseline transparency/copyright duties (Article 53), an EU authorised-representative duty for non-EU providers (Article 54), and additional duties for models with systemic risk (Article 55), under the classification and notification procedure of Articles 51–52.",
+   "n": 1,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "pid": "s001-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "EUR-Lex page returned empty content with no usable text when fetched."
+  },
+  {
+   "sid": "s001",
+   "sentence": "All obligations for providers of general-purpose AI (GPAI) models under Chapter V of Regulation (EU) 2024/1689 (the \"AI Act\") have applied since **2 August 2025** for models placed on the EU market from that date: baseline transparency/copyright duties (Article 53), an EU authorised-representative duty for non-EU providers (Article 54), and additional duties for models with systemic risk (Article 55), under the classification and notification procedure of Articles 51–52.",
+   "n": 2,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "From 2 August 2025, the obligations for providers of GPAI models entered into application",
+   "reason": "Confirms GPAI obligations apply from 2 August 2025 and systemic-risk notifications, but omits Chapter V, Regulation 2024/1689, and Articles 53–54 duties."
+  },
+  {
+   "sid": "s001",
+   "sentence": "All obligations for providers of general-purpose AI (GPAI) models under Chapter V of Regulation (EU) 2024/1689 (the \"AI Act\") have applied since **2 August 2025** for models placed on the EU market from that date: baseline transparency/copyright duties (Article 53), an EU authorised-representative duty for non-EU providers (Article 54), and additional duties for models with systemic risk (Article 55), under the classification and notification procedure of Articles 51–52.",
+   "n": 3,
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "AI Act obligations for providers of general-purpose AI models enter into application.",
+   "reason": "Confirms AI Act GPAI model provider obligations apply from 2 August 2025, but omits Chapter V, Regulation 2024/1689, and Articles 51–55 duties."
+  },
+  {
+   "sid": "s002",
+   "sentence": "Models already on the market before 2 August 2025 were given a grace period until **2 August 2027** (Article 111(3)).",
+   "n": 1,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "pid": "s002-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "EUR-Lex page returned empty content with no usable text when fetched."
+  },
+  {
+   "sid": "s002",
+   "sentence": "Models already on the market before 2 August 2025 were given a grace period until **2 August 2027** (Article 111(3)).",
+   "n": 2,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "pid": "s002-2",
+   "label": "partial",
+   "quote": "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply.",
+   "reason": "Confirms GPAI models placed on the market before 2 August 2025 must comply by 2 August 2027, but does not cite Article 111(3)."
+  },
+  {
+   "sid": "s003",
+   "sentence": "By the end of 2026, two things had changed on top of this: the European Commission's enforcement powers — fines up to €15 million or 3% of worldwide turnover — activated on **2 August 2026**, and the \"Digital Omnibus on AI\" (Regulation (EU) 2026/1744, in force 27 July 2026) left the GPAI obligations themselves untouched but amended the code-of-practice provision (Article 56(6)) and delayed the separate high-risk AI system regime to December 2027/August 2028.",
+   "n": 2,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "pid": "s003-2",
+   "label": "partial",
+   "quote": "From 2 August 2026, the Commission's enforcement powers enter into application.",
+   "reason": "Confirms Commission enforcement powers and fines start 2 August 2026, but omits fine caps, Digital Omnibus (Regulation 2026/1744), Article 56(6), and high-risk delays."
+  },
+  {
+   "sid": "s003",
+   "sentence": "By the end of 2026, two things had changed on top of this: the European Commission's enforcement powers — fines up to €15 million or 3% of worldwide turnover — activated on **2 August 2026**, and the \"Digital Omnibus on AI\" (Regulation (EU) 2026/1744, in force 27 July 2026) left the GPAI obligations themselves untouched but amended the code-of-practice provision (Article 56(6)) and delayed the separate high-risk AI system regime to December 2027/August 2028.",
+   "n": 3,
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "pid": "s003-3",
+   "label": "partial",
+   "quote": "The timeline takes into account the AI Act amendments introduced by Digital Omnibus on AI.",
+   "reason": "Confirms 2 Aug 2026 GPAI enforcement, Digital Omnibus, and Dec 2027/Aug 2028 high-risk dates, but omits fines, Regulation 2026/1744, and Art. 56(6)."
+  },
+  {
+   "sid": "s003",
+   "sentence": "By the end of 2026, two things had changed on top of this: the European Commission's enforcement powers — fines up to €15 million or 3% of worldwide turnover — activated on **2 August 2026**, and the \"Digital Omnibus on AI\" (Regulation (EU) 2026/1744, in force 27 July 2026) left the GPAI obligations themselves untouched but amended the code-of-practice provision (Article 56(6)) and delayed the separate high-risk AI system regime to December 2027/August 2028.",
+   "n": 8,
+   "url": "https://artificialintelligenceact.eu/enforcement-of-chapter-v-under-the-eu-ai-act",
+   "pid": "s003-8",
+   "label": "partial",
+   "quote": "On 2 August 2026, the Commission's enforcement powers in respect of GPAI model providers will come into force.",
+   "reason": "Confirms 2 August 2026 Commission enforcement powers and €15M/3% fine cap, but omits Digital Omnibus (Regulation 2026/1744), Article 56(6), and high-risk delays."
+  },
+  {
+   "sid": "s003",
+   "sentence": "By the end of 2026, two things had changed on top of this: the European Commission's enforcement powers — fines up to €15 million or 3% of worldwide turnover — activated on **2 August 2026**, and the \"Digital Omnibus on AI\" (Regulation (EU) 2026/1744, in force 27 July 2026) left the GPAI obligations themselves untouched but amended the code-of-practice provision (Article 56(6)) and delayed the separate high-risk AI system regime to December 2027/August 2028.",
+   "n": 10,
+   "url": "https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus",
+   "pid": "s003-10",
+   "label": "partial",
+   "quote": "It entered into force on 27 July 2026.",
+   "reason": "Confirms Regulation 2026/1744 (in force 27 July 2026), Art. 56(6) amendment, and Dec 2027/Aug 2028 high-risk delays, but omits 2 Aug 2026 enforcement/fines."
+  },
+  {
+   "sid": "s003",
+   "sentence": "By the end of 2026, two things had changed on top of this: the European Commission's enforcement powers — fines up to €15 million or 3% of worldwide turnover — activated on **2 August 2026**, and the \"Digital Omnibus on AI\" (Regulation (EU) 2026/1744, in force 27 July 2026) left the GPAI obligations themselves untouched but amended the code-of-practice provision (Article 56(6)) and delayed the separate high-risk AI system regime to December 2027/August 2028.",
+   "n": 11,
+   "url": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai",
+   "pid": "s003-11",
+   "label": "partial",
+   "quote": "2 December 2027 for stand-alone high-risk AI systems, and 2 August 2028 for high-risk AI systems embedded in products",
+   "reason": "Confirms Regulation 2026/1744 and Dec 2027/Aug 2028 high-risk delays, but omits 2 Aug 2026 fines, 27 July 2026 entry, GPAI, and Art. 56(6)."
+  },
+  {
+   "sid": "s004",
+   "sentence": "The AI Act entered into force on 1 August 2024, but its obligations phase in gradually; Chapter V (GPAI models) was scheduled by Article 113(b) to apply from 2 August 2025.",
+   "n": 5,
+   "url": "https://artificialintelligenceact.eu/article/53/",
+   "pid": "s004-5",
+   "label": "partial",
+   "quote": "Comes into force 2 August 2025, according to Article 113(b)",
+   "reason": "Page confirms Article 113(b) and 2 August 2025 application, but omits the 1 August 2024 entry into force and gradual phase-in."
+  },
+  {
+   "sid": "s004",
+   "sentence": "The AI Act entered into force on 1 August 2024, but its obligations phase in gradually; Chapter V (GPAI models) was scheduled by Article 113(b) to apply from 2 August 2025.",
+   "n": 9,
+   "url": "https://artificialintelligenceact.eu/implementation-timeline/",
+   "pid": "s004-9",
+   "label": "supported",
+   "quote": "Date of entry into force of the AI Act. At this stage, none of the Act's requirements apply—they will begin to apply gradually over time.",
+   "reason": "Timeline confirms 1 August 2024 entry into force, gradual phase-in, and Chapter V GPAI rules applying 2 August 2025 per Art. 113(b)."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Art. 53(1)(a) — technical documentation | Draw up and keep up to date technical documentation of the model (training, testing, evaluation — Annex XI) for the AI Office and national authorities | 2 Aug 2025",
+   "n": 5,
+   "url": "https://artificialintelligenceact.eu/article/53/",
+   "pid": "s006-5",
+   "label": "supported",
+   "quote": "draw up and keep up-to-date the technical documentation of the model, including its training and testing process",
+   "reason": "Article 53(1)(a) states technical documentation (Annex XI) for AI Office and national authorities, applying 2 August 2025."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Art. 53(1)(a) — technical documentation | Draw up and keep up to date technical documentation of the model (training, testing, evaluation — Annex XI) for the AI Office and national authorities | 2 Aug 2025",
+   "n": 1,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "pid": "s006-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "EUR-Lex page returned empty content with no usable text when fetched."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Art. 53(1)(b) — information to downstream providers | Make available documentation enabling providers of AI systems that integrate the model to understand its capabilities/limits (Annex XII) | 2 Aug 2025",
+   "n": 5,
+   "url": "https://artificialintelligenceact.eu/article/53/",
+   "pid": "s007-5",
+   "label": "supported",
+   "quote": "enable providers of AI systems to have a good understanding of the capabilities and limitations",
+   "reason": "Article 53(1)(b) requires Annex XII documentation for downstream AI system providers, applying 2 August 2025."
+  },
+  {
+   "sid": "s008",
+   "sentence": "Art. 53(1)(c) — copyright policy | Put in place a policy to comply with EU copyright law, including honouring machine-readable opt-outs of the DSM Directive's text-and-data-mining exception | 2 Aug 2025",
+   "n": 5,
+   "url": "https://artificialintelligenceact.eu/article/53/",
+   "pid": "s008-5",
+   "label": "supported",
+   "quote": "put in place a policy to comply with Union law on copyright and related rights",
+   "reason": "Article 53(1)(c) requires a copyright policy honouring DSM Directive Art. 4(3) TDM opt-outs, applying 2 August 2025."
+  },
+  {
+   "sid": "s009",
+   "sentence": "Art. 53(1)(d) — training-content summary | Publish a sufficiently detailed public summary of training content, using the AI Office's template | 2 Aug 2025",
+   "n": 5,
+   "url": "https://artificialintelligenceact.eu/article/53/",
+   "pid": "s009-5",
+   "label": "supported",
+   "quote": "make publicly available a sufficiently detailed summary about the content used for training",
+   "reason": "Article 53(1)(d) requires a public training-content summary using the AI Office template, applying 2 August 2025."
+  },
+  {
+   "sid": "s009",
+   "sentence": "Art. 53(1)(d) — training-content summary | Publish a sufficiently detailed public summary of training content, using the AI Office's template | 2 Aug 2025",
+   "n": 12,
+   "url": "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/european-commission-releases-mandatory-template-for-public-disclosure-of-ai-training-data",
+   "pid": "s009-12",
+   "label": "supported",
+   "quote": "The requirement to publish a training data summary took effect on August 2, 2025.",
+   "reason": "Page confirms Art. 53(1)(d) summary obligation using the AI Office template taking effect 2 August 2025."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Art. 54 — authorised representative | Non-EU-established providers must appoint an EU authorised representative by written mandate before placing the model on the market | 2 Aug 2025",
+   "n": 6,
+   "url": "https://artificialintelligenceact.eu/article/54/",
+   "pid": "s010-6",
+   "label": "supported",
+   "quote": "providers established in third countries shall, by written mandate, appoint an authorised representative",
+   "reason": "Article 54 requires non-EU providers to appoint an EU authorised representative by written mandate before market placement, effective 2 Aug 2025."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Arts. 51–52 — classification & notification | A model is presumed to pose systemic risk above 10²⁵ cumulative training FLOPs (or by Commission designation); providers must notify the Commission within two weeks of meeting the criteria, may rebut, and the Commission keeps a public list | 2 Aug 2025",
+   "n": 1,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "pid": "s011-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "EUR-Lex page returned empty content with no usable text when fetched."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Arts. 51–52 — classification & notification | A model is presumed to pose systemic risk above 10²⁵ cumulative training FLOPs (or by Commission designation); providers must notify the Commission within two weeks of meeting the criteria, may rebut, and the Commission keeps a public list | 2 Aug 2025",
+   "n": 8,
+   "url": "https://artificialintelligenceact.eu/enforcement-of-chapter-v-under-the-eu-ai-act",
+   "pid": "s011-8",
+   "label": "partial",
+   "quote": "without delay and in any event within two weeks after that requirement is met",
+   "reason": "Confirms 10^25 FLOP presumption, two-week notification under Arts. 51–52, and 2 August 2025 date, but omits Commission designation, rebuttal right, and public list."
+  },
+  {
+   "sid": "s012",
+   "sentence": "Art. 55 — systemic-risk duties | On top of Art. 53: standardised model evaluation and adversarial testing, assessment and mitigation of systemic risks at EU level, reporting of serious incidents to the AI Office without undue delay, and adequate cybersecurity for model and physical infrastructure | 2 Aug 2025",
+   "n": 7,
+   "url": "https://artificialintelligenceact.eu/article/55/",
+   "pid": "s012-7",
+   "label": "supported",
+   "quote": "perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art",
+   "reason": "Article 55(1) lists all four systemic-risk obligations (evaluation/adversarial testing, mitigation, incident reporting, cybersecurity) effective 2 Aug 2025."
+  },
+  {
+   "sid": "s013",
+   "sentence": "Art. 56 — codes of practice | Voluntary Code of Practice to demonstrate compliance (Arts. 53(4), 55(2)); amended by the 2026 Omnibus (see below) | 2 Aug 2025",
+   "n": 4,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+   "pid": "s013-4",
+   "label": "partial",
+   "quote": "The [Commission] and the [AI Board] have confirmed that the code is an adequate voluntary tool",
+   "reason": "Page confirms the voluntary Code demonstrates Art. 53/55 compliance, but omits Art. 56, Arts. 53(4)/55(2), 2026 Omnibus, and 2 Aug 2025."
+  },
+  {
+   "sid": "s013",
+   "sentence": "Art. 56 — codes of practice | Voluntary Code of Practice to demonstrate compliance (Arts. 53(4), 55(2)); amended by the 2026 Omnibus (see below) | 2 Aug 2025",
+   "n": 10,
+   "url": "https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus",
+   "pid": "s013-10",
+   "label": "partial",
+   "quote": "The Commission and the Board shall regularly monitor and evaluate the achievement of the objectives of the codes of practice",
+   "reason": "Confirms 2026 Omnibus amends Art. 56(6) codes of practice, but omits 2 August 2025 date, 'voluntary' status, and Art. 55(2) (Recital 41 cites 54(2))."
+  },
+  {
+   "sid": "s014",
+   "sentence": "Enforcement is centralised: the Commission (through the AI Office) has exclusive supervisory and enforcement powers over Chapter V (Article 88), including powers to request documentation (Art. 91), evaluate models (Art. 92) and impose mitigation/withdrawal measures (Art. 93).",
+   "n": 8,
+   "url": "https://artificialintelligenceact.eu/enforcement-of-chapter-v-under-the-eu-ai-act",
+   "pid": "s014-8",
+   "label": "supported",
+   "quote": "The Commission has exclusive powers to supervise and enforce obligations under Chapter V of the AI Act",
+   "reason": "Confirms Commission/AI Office exclusive Chapter V enforcement (Art. 88) and powers under Arts. 91 (documentation), 92 (evaluations), and 93 (mitigation/withdrawal)."
+  },
+  {
+   "sid": "s015",
+   "sentence": "Models placed on the market from 2 August 2025 must comply immediately upon placement.",
+   "n": 2,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "pid": "s015-2",
+   "label": "supported",
+   "quote": "Providers of GPAI models placed on the market after this date must comply",
+   "reason": "Page states GPAI obligations entered into application on 2 August 2025 and providers of models placed on the market after that date must comply."
+  },
+  {
+   "sid": "s015",
+   "sentence": "Models placed on the market from 2 August 2025 must comply immediately upon placement.",
+   "n": 3,
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "pid": "s015-3",
+   "label": "partial",
+   "quote": "AI Act obligations for providers of general-purpose AI models enter into application.",
+   "reason": "States GPAI model provider obligations enter into application on 2 August 2025, but does not specify immediate compliance upon market placement."
+  },
+  {
+   "sid": "s016",
+   "sentence": "Models placed on the market before 2 August 2025 must be brought into compliance by **2 August 2027** (Article 111(3)).",
+   "n": 1,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+   "pid": "s016-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "EUR-Lex page returned empty content with no usable text when fetched."
+  },
+  {
+   "sid": "s016",
+   "sentence": "Models placed on the market before 2 August 2025 must be brought into compliance by **2 August 2027** (Article 111(3)).",
+   "n": 2,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "pid": "s016-2",
+   "label": "partial",
+   "quote": "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply.",
+   "reason": "Confirms GPAI models placed on the market before 2 August 2025 must comply by 2 August 2027, but does not cite Article 111(3)."
+  },
+  {
+   "sid": "s017",
+   "sentence": "Open-source carve-outs: Articles 53(1)(a), 53(1)(b) and 54 do not apply to models released under a free and open-source licence with public parameters/weights, **unless** the model presents systemic risk — in which case all obligations apply.",
+   "n": 5,
+   "url": "https://artificialintelligenceact.eu/article/53/",
+   "pid": "s017-5",
+   "label": "partial",
+   "quote": "This exception shall not apply to general-purpose AI models with systemic risks.",
+   "reason": "Article 53(2) covers the open-source carve-out and systemic-risk exception for Arts. 53(1)(a)-(b), but not Article 54."
+  },
+  {
+   "sid": "s017",
+   "sentence": "Open-source carve-outs: Articles 53(1)(a), 53(1)(b) and 54 do not apply to models released under a free and open-source licence with public parameters/weights, **unless** the model presents systemic risk — in which case all obligations apply.",
+   "n": 6,
+   "url": "https://artificialintelligenceact.eu/article/54/",
+   "pid": "s017-6",
+   "label": "partial",
+   "quote": "shall not apply to providers of general-purpose AI models that are released under a free and open-source licence",
+   "reason": "Article 54(6) states the open-source carve-out and systemic-risk exception for Article 54, but does not mention Arts. 53(1)(a)-(b)."
+  },
+  {
+   "sid": "s018",
+   "sentence": "Per the Commission's scope guidelines, a downstream modifier becomes a provider only if a modification significantly changes the model's generality, capabilities or systemic risk (indicatively, modification compute above one-third of the original training compute).",
+   "n": 13,
+   "url": "https://ai-resources.eu/soft-law/gpai-guidelines",
+   "pid": "s018-13",
+   "label": "supported",
+   "quote": "the compute used for the modification exceeds one third of that of the original model",
+   "reason": "Page confirms downstream modifiers become providers only on significant change in generality/capabilities/systemic risk, indicatively over one-third training compute."
+  },
+  {
+   "sid": "s018",
+   "sentence": "Per the Commission's scope guidelines, a downstream modifier becomes a provider only if a modification significantly changes the model's generality, capabilities or systemic risk (indicatively, modification compute above one-third of the original training compute).",
+   "n": 14,
+   "url": "https://docs.modulos.ai/frameworks/eu-ai-act/commission-guidance/gpai-models",
+   "pid": "s018-14",
+   "label": "supported",
+   "quote": "considered a provider if modification training compute exceeds one-third of the original model's training compute",
+   "reason": "Page confirms the significant-change test and one-third modification compute criterion for downstream modifiers."
+  },
+  {
+   "sid": "s019",
+   "sentence": "**Code of Practice** (published 10 July 2025): a voluntary, three-chapter code — Transparency, Copyright (both covering Art. 53) and Safety & Security (covering Art. 55 for systemic-risk models); the Commission and AI Board confirmed it is an adequate compliance tool, and a Signatory Taskforce chaired by the AI Office supports its coherent application.",
+   "n": 4,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+   "pid": "s019-4",
+   "label": "supported",
+   "quote": "code was published on July 10, 2025",
+   "reason": "Page confirms 10 July 2025 publication, three chapters covering Arts. 53 and 55, Commission/AI Board confirmation, and AI Office Signatory Taskforce."
+  },
+  {
+   "sid": "s020",
+   "sentence": "As of the Commission page's update on 7 December 2026 it had 22 signatories, including Amazon, Anthropic, Google, IBM, Microsoft, Mistral and OpenAI; xAI signed only the Safety & Security chapter and must prove transparency/copyright compliance by other means.",
+   "n": 4,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+   "pid": "s020-4",
+   "label": "supported",
+   "quote": "xAI signed up to the Safety and Security Chapter",
+   "reason": "Page updated 7 December 2026 lists 22 signatories including all named companies, and notes xAI signed only Safety & Security."
+  },
+  {
+   "sid": "s021",
+   "sentence": "**Template for the public summary of training content** (published 24 July 2025): mandatory format covering general information, data sources (individually listing large datasets and, for web-scraped data, the top 10% of domains used) and data processing including respect for TDM opt-outs; it was followed by a formal Explanatory Notice (C(2025) 8311 final) on 5 December 2025.",
+   "n": 12,
+   "url": "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/european-commission-releases-mandatory-template-for-public-disclosure-of-ai-training-data",
+   "pid": "s021-12",
+   "label": "partial",
+   "quote": "On July 24, 2025, the European Commission's AI Office published its template",
+   "reason": "Page confirms 24 July 2025 template, mandatory format, top 10% domains, and TDM opt-outs, but omits Explanatory Notice C(2025) 8311 final."
+  },
+  {
+   "sid": "s021",
+   "sentence": "**Template for the public summary of training content** (published 24 July 2025): mandatory format covering general information, data sources (individually listing large datasets and, for web-scraped data, the top 10% of domains used) and data processing including respect for TDM opt-outs; it was followed by a formal Explanatory Notice (C(2025) 8311 final) on 5 December 2025.",
+   "n": 14,
+   "url": "https://docs.modulos.ai/frameworks/eu-ai-act/commission-guidance/gpai-models",
+   "pid": "s021-14",
+   "label": "partial",
+   "quote": "Explanatory Notice and Template for the Public Summary of Training Content",
+   "reason": "Page cites Explanatory Notice C(2025) 8311 final (5 Dec 2025), but omits the 24 July 2025 publication, top 10% domains, and TDM details."
+  },
+  {
+   "sid": "s022",
+   "sentence": "**Guidelines on the scope of the GPAI obligations**: content approved 18 July 2025 (C(2025) 5045) and formally adopted 19 November 2025 as Communication C(2025) 7719 final in all official languages; they add an indicative GPAI criterion (training compute above 10²³ FLOPs plus text/audio/image/video generation capability), open-source conditions (permissive licence, no monetisation, public weights) and enforcement expectations.",
+   "n": 13,
+   "url": "https://ai-resources.eu/soft-law/gpai-guidelines",
+   "pid": "s022-13",
+   "label": "supported",
+   "quote": "Formal adoption took place on 19 November 2025 by Commission Communication C(2025) 7719 final",
+   "reason": "Page confirms 18 July 2025 approval (C(2025) 5045), 19 Nov 2025 adoption (C(2025) 7719 final), 10^23 FLOP criterion, open-source rules, and enforcement."
+  },
+  {
+   "sid": "s022",
+   "sentence": "**Guidelines on the scope of the GPAI obligations**: content approved 18 July 2025 (C(2025) 5045) and formally adopted 19 November 2025 as Communication C(2025) 7719 final in all official languages; they add an indicative GPAI criterion (training compute above 10²³ FLOPs plus text/audio/image/video generation capability), open-source conditions (permissive licence, no monetisation, public weights) and enforcement expectations.",
+   "n": 14,
+   "url": "https://docs.modulos.ai/frameworks/eu-ai-act/commission-guidance/gpai-models",
+   "pid": "s022-14",
+   "label": "partial",
+   "quote": "Its training compute is more than 10²³ floating-point operations (FLOP).",
+   "reason": "Page confirms C(2025) 7719 final (19 Nov 2025), 10^23 FLOP criterion, open-source rules, and enforcement, but omits 18 July 2025 / C(2025) 5045."
+  },
+  {
+   "sid": "s023",
+   "sentence": "**EU SEND platform**: the Commission's secure channel through which systemic-risk notifications, reassessment requests, serious-incident reports and Code-related reports must be submitted.",
+   "n": 2,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "pid": "s023-2",
+   "label": "supported",
+   "quote": "EU SEND ensures the confidentiality, integrity, and authenticity of the information shared.",
+   "reason": "Confirms GPAI providers must use secure EU SEND platform for systemic-risk notifications, reassessment requests, serious-incident reports, and Code-related submissions."
+  },
+  {
+   "sid": "s024",
+   "sentence": "**Enforcement switched on (2 August 2026).** The Commission's enforcement powers for GPAI models, including fines, entered into application: up to €15,000,000 or 3% of total worldwide annual turnover, whichever is higher (Article 101), for infringements of the relevant provisions or for failing to cooperate with Article 91–93 measures.",
+   "n": 2,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "pid": "s024-2",
+   "label": "partial",
+   "quote": "The Commission will enforce compliance with the obligations for providers of GPAI models, including with fines.",
+   "reason": "Confirms Commission GPAI enforcement powers including fines start 2 August 2026, but omits €15M/3% fine caps, Article 101, and Articles 91–93."
+  },
+  {
+   "sid": "s024",
+   "sentence": "**Enforcement switched on (2 August 2026).** The Commission's enforcement powers for GPAI models, including fines, entered into application: up to €15,000,000 or 3% of total worldwide annual turnover, whichever is higher (Article 101), for infringements of the relevant provisions or for failing to cooperate with Article 91–93 measures.",
+   "n": 3,
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "pid": "s024-3",
+   "label": "partial",
+   "quote": "starts at national and EU-level concerning general-purpose AI models,",
+   "reason": "Confirms EU-level GPAI enforcement starts 2 August 2026, but omits fines, €15M/3% caps, Article 101, and Articles 91–93 measures."
+  },
+  {
+   "sid": "s024",
+   "sentence": "**Enforcement switched on (2 August 2026).** The Commission's enforcement powers for GPAI models, including fines, entered into application: up to €15,000,000 or 3% of total worldwide annual turnover, whichever is higher (Article 101), for infringements of the relevant provisions or for failing to cooperate with Article 91–93 measures.",
+   "n": 8,
+   "url": "https://artificialintelligenceact.eu/enforcement-of-chapter-v-under-the-eu-ai-act",
+   "pid": "s024-8",
+   "label": "supported",
+   "quote": "3 % of their annual total worldwide turnover in the preceding financial year or EUR 15 000 000, whichever is higher.",
+   "reason": "Confirms 2 August 2026 Commission GPAI enforcement and Article 101 fines up to €15M or 3% worldwide turnover for infringements and Arts. 91–93 non-cooperation."
+  },
+  {
+   "sid": "s025",
+   "sentence": "The Commission signalled a \"collaborative, staged and proportionate\" approach, with Code signatories facing less scrutiny; as of 14 December 2026 I found no reports of fines imposed or of a first published list of designated systemic-risk models (Article 52(6)) — none had been reported in available coverage.",
+   "n": 15,
+   "url": "https://www.paulweiss.com/insights/client-memos/eu-commission-publishes-guidelines-on-general-purpose-ai-obligations-as-well-as-training-data-disclosure-template-further-clarity-as-the-countdown-to-enforcement-begins",
+   "pid": "s025-15",
+   "label": "partial",
+   "quote": "will take a collaborative, staged and proportionate approach to assessing providers' compliance",
+   "reason": "Page confirms the collaborative, staged, proportionate approach and lower scrutiny for signatories, but omits 14 Dec 2026 status, fines, and Art. 52(6)."
+  },
+  {
+   "sid": "s026",
+   "sentence": "2 August 2026 was also the Act's general application date for most remaining rules at national and EU level.",
+   "n": 3,
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "pid": "s026-3",
+   "label": "supported",
+   "quote": "The majority of rules of the AI Act come into force and enforcement starts for applicable rules",
+   "reason": "States that on 2 August 2026 the majority of AI Act rules come into force and national and EU-level enforcement starts."
+  },
+  {
+   "sid": "s027",
+   "sentence": "**Digital Omnibus on AI — Regulation (EU) 2026/1744** (proposed 19 November 2025; trilogue agreement 7 May 2026; Parliament vote 16 June 2026; Council adoption 29 June 2026; published in the OJ 24 July 2026; in force 27 July 2026).",
+   "n": 11,
+   "url": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai",
+   "pid": "s027-11",
+   "label": "partial",
+   "quote": "The final act was signed on 8 July 2026 and published in the Official Journal of the EU on 24 July 2026.",
+   "reason": "Confirms Regulation 2026/1744 and all legislative dates through 24 July 2026 OJ publication, but does not mention the 27 July 2026 entry-into-force date."
+  },
+  {
+   "sid": "s028",
+   "sentence": "For GPAI models, the Omnibus **left Articles 51–55 and their 2 August 2025 application dates unchanged**, amending only Article 56(6): the Commission and Board must now regularly monitor and evaluate the codes of practice, and the Commission must assess whether the codes cover the Article 53 and 55 obligations and publish that assessment (with the related implementing-act empowerment removed).",
+   "n": 10,
+   "url": "https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus",
+   "pid": "s028-10",
+   "label": "partial",
+   "quote": "The Commission shall publish its assessment of the adequacy of the codes of practice.",
+   "reason": "Confirms Arts. 51–55 remain unamended and Art. 56(6) adds monitoring, assessment, publication, and removes implementing-act power, but omits the 2 August 2025 date."
+  },
+  {
+   "sid": "s029",
+   "sentence": "The same regulation deferred the separate high-risk AI system regime (Annex III systems to 2 December 2027; product-embedded systems to 2 August 2028) and set 2 December 2026 for new prohibitions and for legacy synthetic-content systems.",
+   "n": 10,
+   "url": "https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus",
+   "pid": "s029-10",
+   "label": "supported",
+   "quote": "(i) 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+   "reason": "Confirms deferrals to 2 Dec 2027 (Annex III) and 2 Aug 2028 (Annex I), plus 2 Dec 2026 for new prohibitions and legacy systems."
+  },
+  {
+   "sid": "s029",
+   "sentence": "The same regulation deferred the separate high-risk AI system regime (Annex III systems to 2 December 2027; product-embedded systems to 2 August 2028) and set 2 December 2026 for new prohibitions and for legacy synthetic-content systems.",
+   "n": 11,
+   "url": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai",
+   "pid": "s029-11",
+   "label": "partial",
+   "quote": "The obligation to mark AI-generated content was also postponed until 2 December 2026",
+   "reason": "Confirms high-risk delays (2 Dec 2027; product-embedded 2 Aug 2028) and 2 Dec 2026 for legacy AI-marking, but omits Annex III and prohibition start date."
+  },
+  {
+   "sid": "s030",
+   "sentence": "**2 December 2026 milestone:** providers of AI systems (including GPAI systems) that generate or manipulate synthetic content and were already on the market before 2 August 2026 had to comply with the Article 50(2) transparency/marking rules by 2 December 2026.",
+   "n": 3,
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "pid": "s030-3",
+   "label": "supported",
+   "quote": "that were already placed on the market before 02 Aug 2026, to comply with Article 50(2).",
+   "reason": "Lists 2 December 2026 transitional deadline for synthetic-content AI/GPAI systems placed on market before 2 August 2026 to comply with Article 50(2)."
+  },
+  {
+   "sid": "s030",
+   "sentence": "**2 December 2026 milestone:** providers of AI systems (including GPAI systems) that generate or manipulate synthetic content and were already on the market before 2 August 2026 had to comply with the Article 50(2) transparency/marking rules by 2 December 2026.",
+   "n": 9,
+   "url": "https://artificialintelligenceact.eu/implementation-timeline/",
+   "pid": "s030-9",
+   "label": "supported",
+   "quote": "Providers of AI systems, including GPAI systems, generating synthetic audio, image, video or text content... placed on the market before 2 August 2026",
+   "reason": "Timeline confirms the 2 December 2026 Article 50(2) compliance deadline for pre-2 August 2026 synthetic-content systems."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 526.7,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 11793,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 23296,
+    "output_tokens": 4071,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 8,
+   "chunk": 0,
+   "n": 29,
+   "missing": 0
+  },
+  {
+   "wall_s": 139.4,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 9327,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8768,
+    "output_tokens": 3176,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 10,
+   "chunk": 1,
+   "n": 22,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act": 200,
+  "https://ai-resources.eu/soft-law/gpai-guidelines": 200,
+  "https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus": 200,
+  "https://artificialintelligenceact.eu/article/53/": 200,
+  "https://artificialintelligenceact.eu/article/54/": 200,
+  "https://artificialintelligenceact.eu/article/55/": 200,
+  "https://artificialintelligenceact.eu/enforcement-of-chapter-v-under-the-eu-ai-act": 200,
+  "https://artificialintelligenceact.eu/implementation-timeline/": 200,
+  "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai": 200,
+  "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers": 200,
+  "https://docs.modulos.ai/frameworks/eu-ai-act/commission-guidance/gpai-models": 200,
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689": 200,
+  "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai": 200,
+  "https://www.paulweiss.com/insights/client-memos/eu-commission-publishes-guidelines-on-general-purpose-ai-obligations-as-well-as-training-data-disclosure-template-further-clarity-as-the-countdown-to-enforcement-begins": 200,
+  "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/european-commission-releases-mandatory-template-for-public-disclosure-of-ai-training-data": 200
+ },
+ "model": "glm-5.4"
+}

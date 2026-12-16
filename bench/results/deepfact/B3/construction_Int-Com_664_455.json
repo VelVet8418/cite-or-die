@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#664#455",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 389.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/12/2319",
+  "quote": "directly storing large-scale UAV images and training logs on blockchain networks is impractical ... their high storage cost and block size limitations ... This would compromise the system's scalability and responsiveness by causing increased latency and network congestion.",
+  "reason": "Peer-reviewed construction CV-blockchain work (Buildings 16(12):2319) shows only hashes/essential data should go on-chain to avoid high storage cost, block-size limits and congestion, while iBatch (FSE 2021) shows batching invocations saves 14.6%-59.1% gas per invocation. Both halves of the generic recommendation (filter and batch to avoid overload and high costs) are supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 36586,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 380096,
+  "output_tokens": 5674,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

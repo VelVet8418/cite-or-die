@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#242#482",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 391.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/15/3/1211",
+  "quote": "a deployed agent is fast when compared to traditional exact or search-based methods … For example, linear programming models and metaheuristic methods can take significantly longer to reach good solutions.",
+  "reason": "A peer-reviewed systematic review (report ref [47]) states deployed RL agents are fast versus exact and metaheuristic methods and better suited to dynamic environments, and an event-driven DRL scheduling paper states RL 'can balance scheduling quality with real-time decision making' while re-optimization is 'computationally expensive for real-time scheduling scenarios'. This matches the claim's substance that fast post-training inference makes RL suited to real-time/reactive rescheduling."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 36552,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 425024,
+  "output_tokens": 9841,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

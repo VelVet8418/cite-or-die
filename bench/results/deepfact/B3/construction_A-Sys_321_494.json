@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#321#494",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 373.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/15/3/1211",
+  "quote": "While RL training can be slow, a deployed agent is fast when compared to traditional exact or search-based methods ... RL offers an alternative approach better suited for dynamic environments and changing problems",
+  "reason": "A peer-reviewed systematic review states verbatim that deployed RL agents are fast and that RL is better suited for dynamic environments and changing problems, and the cited Sung-Choi-Nielsen 2020 paper indeed seeks the best policy via deep RL considering the stochastic nature of project execution. The word 'instantaneous' is slightly stronger than the evidence's 'fast', but the claim's substance, direction, and attribution hold."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 34235,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 456448,
+  "output_tokens": 10112,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

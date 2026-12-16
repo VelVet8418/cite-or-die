@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#12#299",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 189.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033193",
+  "quote": "The tetM gene occurred at 15% or less of samples in both the organic farm and prairie soils.",
+  "reason": "The claim that tetM is 'detected in a majority of organic agricultural soil samples' is contradicted by the primary organic-farm survey (Cadena et al. 2018, Nebraska, 12 certified organic farms), which found tetM in ≤15% of samples (~11% of organic farm soils) — among the least frequently detected tet genes — and its 93% figure refers to any ARG, not tetM. The gene is indeed ribosomal-protection type, but 'abundant' is unsupported and the 10^4–10^6 copies/g range has no quotable backing in either cited source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 19739,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 77504,
+  "output_tokens": 3875,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

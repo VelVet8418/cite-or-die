@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#147#104",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 204.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s10902-024-00828-6",
+  "quote": "Performance goals have an interpersonal frame of reference and are motivated by fear of failure, among which performance-approach goals focus on showing one's competences relative to others, whereas performance-avoidance goals focus on preventing showing incompetence relative to others. ... Contrary to individualistic cultures, avoidance goals appear to be less maladaptive in collectivistic countries (Elliot et al., 2001; King, 2016) ... In contrast, most research done in Western cultures found a negative relationship between performance-avoidance goals and (indicators of) well-being.",
+  "reason": "A fetched peer-reviewed cross-cultural study states that performance-avoidance goals are motivated by fear of failure and aim at preventing the display of incompetence relative to others (an ego/self-image-protective function), and that this negative characterization comes from Western (individualistic) research contexts, while avoidance goals are less maladaptive in collectivistic ones — matching the claim's scope and characterization. The fetched Romanian study likewise describes PAV as the 'prevention of negative judgments by avoiding tasks that could reveal the lack of skills'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 186392,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 826560,
+  "output_tokens": 9360,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

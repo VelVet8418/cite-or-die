@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#245#437",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 150.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://fravoll.github.io/solidity-patterns/oracle.html",
+  "quote": "It makes sense to include a check in the callback function to make sure that only the oracle is able to call it. — require(msg.sender == oraclize_cbAddress());",
+  "reason": "The claim accurately describes standard smart contract security practice: the documented oracle pattern guards the data-recording callback with require(msg.sender == oraclize_cbAddress()) precisely so only the oracle can write data, and MakerDAO's oracle guide confirms whitelisting of authorized addresses for calling oracle methods. Both material elements — authorized-oracle-only access and the msg.sender whitelist check — are settled by verbatim quoted text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 32188,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 171200,
+  "output_tokens": 3375,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

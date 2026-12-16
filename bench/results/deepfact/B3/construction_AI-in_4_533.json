@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#4#533",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 166.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2199-8531/8/1/45",
+  "quote": "fragmented nature of the construction industry may result in data acquisition problems ... Despite the improvement in AI security, it can still be targeted by cyber criminals. ... AI technologies require high initial costs to obtain accurate data. ... There are insufficient skills, inadequate business models, and knowledge of AI for the construction industry.",
+  "reason": "A peer-reviewed PRISMA review (Regona et al. 2022) verbatim supports data fragmentation, cybersecurity risk, high initial costs, and skills/labor shortage as key AI adoption barriers in construction, and the cited PlanHub source supports infrastructure limitations ('availability of electricity, computing power, and connectivity'). The claim's non-exclusive 'include' wording and technical/operational framing match the evidence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 11103,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 15808,
+  "output_tokens": 2787,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

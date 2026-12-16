@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#39#515",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 1095.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2772766124000685",
+  "quote": "Yet, much of the existing research on language learning engagement has relied on cross-sectional surveys, without explicitly accounting for the temporal dimension of engagement in the research design.",
+  "reason": "The 2021 Hiver et al. review and citing literature uniformly describe engagement research as dominated by cross-sectional, single-time-point designs, with the review calling FOR more longitudinal work ('called for longitudinal approaches... rather than static snapshots'); no source gives 31.4% longitudinal, and indexed fragments of the review's design table (microgenetic 4.5%, unclear 8.0%) leave longitudinal a small minority."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 52,
+ "usage": {
+  "input_tokens": 105040,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2022336,
+  "output_tokens": 21675,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 54,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

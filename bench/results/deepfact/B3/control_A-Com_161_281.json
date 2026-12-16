@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#161#281",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 245.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TIP.2023.3336176?fields=title,abstract",
+  "quote": "ROMAN-R, in particular, is competitive with the U-Net baseline for foreground detection, with the additional advantage of providing video backgrounds and requiring substantially fewer training parameters and smaller training sets.",
+  "reason": "The cited ROMAN paper (IEEE TIP 2024) reports the flagship unfolded network is 'competitive with the U-Net baseline' — matching, not consistently beating, a supervised deep model — and no source supports the absolute 'always requires fewer training examples... all supervised deep models'. The data-efficiency direction is real ('can be trained on limited data', 'smaller training sets') but the universal quantifiers must be softened."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 31016,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 269440,
+  "output_tokens": 8690,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

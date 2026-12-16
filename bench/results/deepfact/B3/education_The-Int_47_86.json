@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#47#86",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 42.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2022.851019/full",
+  "quote": "Behavioral engagement refers to active responses to learning activities ... and is indicated by participation, persistence, and/or positive conduct.",
+  "reason": "The cited Frontiers article defines behavioral engagement as active responses indicated by participation, persistence, and positive conduct, and Fredricks et al. (2004) similarly define it as drawing on participation and involvement in academic/social activities — both directly support the claim's wording that it includes observable actions and participation."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 1831,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 31360,
+  "output_tokens": 1284,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

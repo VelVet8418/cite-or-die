@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#37#550",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 221.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.elsevier.es/en-revista-journal-innovation-knowledge-376-articulo-artificial-intelligence-adoption-dynamics-knowledge-S2444569X25000320",
+  "quote": "Budget constraints […] and the perceived cost of AI […] are acute for SMEs ... such investments are beyond the scope of SMEs because of their limited resources and restricted access to financing ... large firms have the funds and human capital to invest in sophisticated AI technologies ... [large firms] also face unique challenges such as organizational inertia and complex decision-making processes",
+  "reason": "The cited Ayinaddis (2025) paper frames AI cost barriers comparatively ('acute for SMEs'), never stating costs affect only SMEs, and explicitly reports large firms face their own AI-adoption challenges (organizational inertia, complex decision-making), so 'only affect' and 'unaffected' overstate the source. The supportable wording is that costs fall disproportionately on SMEs while large firms have greater financial capacity."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 131504,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 134848,
+  "output_tokens": 7866,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

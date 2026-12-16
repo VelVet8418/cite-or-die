@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#9#125",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 85.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35364026&resultType=core&format=json",
+  "quote": "41·0% (95% CI 18·8-63·5) of participants discontinued PrEP within 6 months ... The pooled suboptimal adherence within 6 months was 37·7% (95% CI 8·4-66·9).",
+  "reason": "The first clause (high adherence in some controlled trials/demonstration projects) is supported, but the inference that 'most future cohorts will achieve high adherence' is contradicted by the global meta-analysis (Zhang et al., Lancet HIV 2022): ~41% discontinued within 6 months and a further 37.7% had suboptimal adherence, i.e., most users do not achieve high adherence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 17052,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 55424,
+  "output_tokens": 5351,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

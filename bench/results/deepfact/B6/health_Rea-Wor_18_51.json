@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#18#51",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 266.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11777143/",
+  "quote": "770 individuals receiving 3568 CAB LA injections ... 18603 new oral PrEP users ... Most complete initiators received all injections on-time (68%)",
+  "reason": "The primary source compares 770 CAB-LA users with 18,603 new oral PrEP users as separate cohorts — there is no '13% of 18,507 PrEP users' denominator anywhere (and 764/18,507 ≈ 4%, not 13%) — and neither the abstract nor the ViiV press release reports 75% remaining at 12 months (only Trio's 83% 'at the time of analysis'). The 764 users and 69% on-time (±7 days) figures are genuine, so the sentence needs its denominator and persistence claims corrected, not killed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 12863,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 118976,
+  "output_tokens": 8707,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

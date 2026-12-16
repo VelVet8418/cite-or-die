@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#241#481",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 385.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://vbn.aau.dk/ws/portalfiles/portal/431341555/1_s2.0_S2405896320335588_main.pdf",
+  "quote": "record the runtime when the policy outperforms the heuristics. This measurement is not the total runtime of the reinforcement learning algorithm, which is the time to train the Q-network using the given number of episodes.",
+  "reason": "The cited paper (Sung, Choi & Nielsen 2020) contains no statement about inference time or schedule-generation speed; its only timing metric is training-related runtime to beat heuristics, reaching 17,341 seconds (~4.8 h) for a 90-activity project. No other authoritative source quantifying RL inference in 'seconds or less' was found, so the attribution is unsupported as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 28,
+ "usage": {
+  "input_tokens": 46379,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 859712,
+  "output_tokens": 14064,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 29,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

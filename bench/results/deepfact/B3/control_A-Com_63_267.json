@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#63#267",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 81.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42455.pdf",
+  "quote": "Convolutional Neural Networks (CNNs) have been established as a powerful class of models for image recognition problems. ... giving state-of-the-art results on image recognition, segmentation, detection and retrieval",
+  "reason": "The report's own cited source (Karpathy et al., CVPR 2014) verbatim states CNNs are a powerful class of models for image recognition with state-of-the-art results on recognition, segmentation, and detection, which directly supports the claim that single-frame methods' primary strength is outstanding spatial recognition performance."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 8247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 67136,
+  "output_tokens": 2463,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

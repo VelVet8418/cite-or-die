@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#2#42",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 262.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cdc.gov/mmwr/volumes/74/wr/mm7435a1.htm",
+  "quote": "On June 18, 2025, the Food and Drug Administration (FDA) approved injectable lenacapavir (LEN) for PrEP ... cabotegravir extended-release suspension ... \"was approved by the U.S. Food and Drug Administration (FDA) on 20 December 2021.\"",
+  "reason": "Lenacapavir was not approved for PrEP anywhere until 18 June 2025 and CAB-LA only on 20 December 2021, so real-world adoption evidence for lenacapavir across geographically diverse regions during 2020–2025 cannot exist, and neither drug's adoption record can begin in 2020. The claim should be restricted to real-world CAB-LA evidence (2021–2025) with lenacapavir described as trial/policy evidence only."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 28818,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 37248,
+  "output_tokens": 10568,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

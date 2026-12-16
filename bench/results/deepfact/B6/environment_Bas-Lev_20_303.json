@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#20#303",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 313.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://academic.oup.com/femsec/article/95/6/fiz071/5497921",
+  "quote": "ARGs were detected at similar levels in non-agricultural soils of this study (i.e. forestland, recreational) ... the median number of gene copies/g soil (dry wt.) were: erm(B), 1.1 × 10^5; sul1, 1.6 × 10^5; tet(B), 5.2 × 10^4; tet(M), 1.4 × 10^5; tet(X), 7.5 × 10^4",
+  "reason": "Dungan et al. 2019 (FEMS Microbiol Ecol) quantified multiple tet and sul genes at median ~5×10^4–1.6×10^5 copies/g across soils, detected in non-agricultural and non-manured cropland soils, and Nõlvak et al. 2016 states 'the non-fertilized grassland soil contained a stable background of tetA, blaCTX-M and sul1 genes', matching the claim's scope, quantity and background interpretation. The copies/g medians are pooled across land uses, but the same paper states background soils carry ARGs at similar levels, so the claim holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 75805,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 278656,
+  "output_tokens": 15720,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

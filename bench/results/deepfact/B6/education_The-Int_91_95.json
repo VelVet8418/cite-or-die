@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#91#95",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 132.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844555/",
+  "quote": "because the direct relationship between the mastery-avoidance goal orientation and academic achievement was moderated by six of the eight achievement emotions, our results suggest that this link is the most sensitive one to the influence of different achievement emotions. ... Unlike most previous findings, our results point toward a positive relationship between both approach and avoidance goals and achievement. Higher levels of collectivistic values might explain these results.",
+  "reason": "The Romanian study (report ref 19) itself confirms MAV's effect reverses from negative to positive in a collectivistic context and that the MAV link is 'the most sensitive one' to moderators, while the Baranik meta-analysis and the MDPI/Sungur studies confirm MAV's mixed effects across settings — supporting the claim that MAV effects are nuanced and moderated by context, as revisited in the report's cross-cultural section."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 81221,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 133056,
+  "output_tokens": 6012,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#76#80",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 50.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.managedhealthcareexecutive.com/view/access-to-lenacapavir-prep-concerns-hiv-advocates",
+  "quote": "only 1.4% of the total patients on PrEP were on cabotegravir ... \"the cabotegravir orders earlier this year got canceled from PEPFAR\" ... the drug's \"$28,000 list price\" causing \"advocacy experts to worry about access\"",
+  "reason": "The claim that current funding mechanisms are 'effective in achieving equitable access' is contradicted by the report's own cited sources: CAB-LA uptake was only ~1.4% of US PrEP users due to cost, PEPFAR cabotegravir orders were canceled, and advocates warn the $28,000 lenacapavir price blocks equitable access. The report's own body likewise describes significant rollout obstacles and unquantified LMIC usage, so this concluding sentence overstates the evidence; it should be corrected to say funding mechanisms face substantial remaining barriers."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 1681,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 18368,
+  "output_tokens": 1898,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

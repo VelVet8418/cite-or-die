@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#36#514",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 135.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Giving-choices-or-making-tasks-relevant/991013150813502368",
+  "quote": "structural equation modelling was employed as the main data analysis technique ... task relevance was a more salient predictor of L2 engagement than provision of choice both directly and indirectly",
+  "reason": "The Vo (2023, System) study used SEM, not hierarchical regression, and found the opposite direction: task relevance, not provision of choice, was the more salient predictor of L2 engagement. The claim reverses the study's finding (and its β values are internally inconsistent, since −0.10 cannot outperform 0.587)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 41823,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 30272,
+  "output_tokens": 3584,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

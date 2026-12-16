@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#196#602",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 150.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077443",
+  "quote": "Two of four participants in the cabotegravir group with incident HIV infection... had no evidence of recent cabotegravir exposure on history and did not receive any cabotegravir injections... The fourth infection occurred during the injection phase of the study in a participant with delayed injection visits (participant DX). This participant had cabotegravir concentrations of less than four times the protein-adjusted concentration required for 90% viral inhibition at the first HIV-positive visit; her last injection occurred 16·1 weeks before this visit.",
+  "reason": "The HPTN 084 primary paper confirms that after one infection was reclassified as baseline, the three incident cabotegravir-arm infections comprised two women who received no injections and one (participant DX) whose injections were delayed with concentrations below the 4×PA-IC90 protective threshold — exactly as the claim worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 35730,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 74432,
+  "output_tokens": 3996,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

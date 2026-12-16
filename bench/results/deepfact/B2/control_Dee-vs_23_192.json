@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#23#192",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 133.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "Table 2 SCRG and BSF values of the nine methods … Sequence 1 (k) SCRG2.383919.4414.2910.412.244.7829.3423.82180.09BSF4.1046.6018.8725.5222.4515.5926.0134.07199.46 (columns: TOPHAT…PROPOSED; i.e., Top-hat SCRG 2.3839 / BSF 4.10 vs. proposed SCRG 180.09 / BSF 199.46 on the same sequence)",
+  "reason": "Table 2 of the cited paper shows on Sequence 1 the Top-hat filter at SCRG 2.3839/BSF 4.10 and the proposed model-driven tensor-optimization method at SCRG 180.09/BSF 199.46 on the same scene, exactly matching the claim's ≈2.4/≈4 and ≈180/≈199."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 21602,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 43776,
+  "output_tokens": 4477,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

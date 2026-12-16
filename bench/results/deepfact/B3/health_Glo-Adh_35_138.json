@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#35#138",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 106.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://academic.oup.com/cid/article/66/2/213/4093107",
+  "quote": "For all measures except self-report, adherence declined over time, with half of participants taking <2 doses/week by week 48 ... by week 48, only one third of participants had drug concentrations in hair or DBS consistent with taking ≥4 doses/week",
+  "reason": "In a US (North American) PrEP cohort, objective drug monitoring showed only ~one-third of participants at protective levels (≥4 doses/week) by 48 weeks, contradicting 'drug monitoring confirming high usage for nearly everyone'; 'always in the 80–90%' is also an overgeneralization given documented lower self-report in some US cohorts and ~50% refill retention in US clinic data. The direction (NA/Europe higher adherence than Africa) is real, so soften 'always'/'nearly everyone' rather than delete."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 17560,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 27136,
+  "output_tokens": 4467,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

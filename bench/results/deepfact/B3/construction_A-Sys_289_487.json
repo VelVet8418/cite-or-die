@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#289#487",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 1339.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://gpbib.cs.ucl.ac.uk/gp-html/Zhao_2022_SSCI.html",
+  "quote": "Experiments show that by training on small instances, our method can learn scheduling policy that performs well on a wide range of problem scales",
+  "reason": "All three ratings hold against primary sources: the GNN-DRL policy trained on small instances performs well across problem scales (Zhao et al. 2022), CP/exact methods stall as size grows with open instances concentrated in J60/J90/J120 (arXiv:2508.20056), and metaheuristics supply the best-known solutions on those large sets. The 'beyond 60 activities' threshold is corroborated by benchmark open-instance counts rather than the cited review's abstract, but no source contradicts the row's direction or scope."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 17,
+ "n_tool_calls": 42,
+ "usage": {
+  "input_tokens": 54831,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1207232,
+  "output_tokens": 22805,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 43,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

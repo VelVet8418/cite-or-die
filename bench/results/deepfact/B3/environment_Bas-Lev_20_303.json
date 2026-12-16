@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#20#303",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 1224.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0325-75412024000400009",
+  "quote": "the control soil (ereA: 2.573, ermF: 1.878, mefA: 1.795, sull: 3.68, sul2: 4.157, tetG: 4.574 and tetO: 2.547)",
+  "reason": "Primary data from a no-slurry control soil (Liu et al. 2020, as quoted in Allegrini & Zabaloy 2024) show sul2 ≈1.4×10^4 and tetG ≈3.8×10^4 copies/g — within the claimed 10^4–10^5 range — and sul1 ≈4.8×10^3 nearby. Widespread background detection is further supported by McKinney et al. 2018 (sul1 42/56, tetW 19/56 in control plots) and Cadena et al. 2018 prairie soils, though exact control levels vary by gene and study."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 34,
+ "usage": {
+  "input_tokens": 56308,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 696128,
+  "output_tokens": 28776,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 35,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

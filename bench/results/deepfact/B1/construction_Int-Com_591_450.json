@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#591#450",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1143.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/12/2319",
+  "quote": "In the Plan phase, baseline schedules are recorded on-chain via the ScheduleRecord contract … the PerformanceEvaluate contract integrates this information with the baseline schedule to calculate key EDM indicators",
+  "reason": "A peer-reviewed CV+blockchain progress-monitoring study records baseline schedules on-chain and evaluates CV-derived progress against them for deviation alerts, so blockchain tracking linked to project schedules holds; the '(CPM timelines)' gloss is not literally quoted in that source (it says baseline/CCPM schedule), but a delay-analysis review confirms CPM-based schedules and blockchain's applicability to schedule management."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 28,
+ "usage": {
+  "input_tokens": 96314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 473920,
+  "output_tokens": 7801,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 29,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

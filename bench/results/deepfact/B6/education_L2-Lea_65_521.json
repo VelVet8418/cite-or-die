@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#65#521",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 74.4,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://www.smu.edu/simmons",
+  "quote": "Simmons School of Education and Human Development | SMU — Changing Minds",
+  "reason": "The cited reference [6] is a dead link that 301-redirects to SMU's Simmons School homepage, which contains no content on digital annotations, ESM, or heritage/L2 learners, and searches found no 2023 study matching the described methods or findings. The attribution appears fabricated; no quotable source settles any material element of the claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 17875,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 17856,
+  "output_tokens": 2652,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

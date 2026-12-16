@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#78#357",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 233.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://api.openalex.org/works/doi:10.1016/j.learninstruc.2023.101808",
+  "quote": "effects of perseverance of effort and working memory on L2 writing performance were significant in the argumentative task",
+  "reason": "Zhang & Zhang (2023, Learning and Instruction; 353 Chinese EFL university students) found perseverance of effort significantly predicted L2 writing in both argumentative and narrative tasks, so the claim holds. The cited PMC article (Song 2024) is a secondary source that never mentions perseverance, so the citation should be replaced with the primary study."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 429,
+  "cache_creation_input_tokens": 25273,
+  "cache_read_input_tokens": 269713,
+  "output_tokens": 4325,
+  "output_tokens_details": {
+   "thinking_tokens": 865
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 25273,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

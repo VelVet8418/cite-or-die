@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#30#509",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 127.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8119613/fullTextXML",
+  "quote": "The volunteers were students in electrical engineering or computer science fields at KAU.",
+  "reason": "The cited Altuwairqi et al. (2021) study measured general engagement from facial expressions, keystrokes and mouse data, with engineering/CS students doing a writing task. It never addresses language learning, L2, vocabulary or pronunciation, so the claim that it did not address L2-specific behaviors holds."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 423,
+  "cache_creation_input_tokens": 13473,
+  "cache_read_input_tokens": 121387,
+  "output_tokens": 2676,
+  "output_tokens_details": {
+   "thinking_tokens": 270
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13473,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

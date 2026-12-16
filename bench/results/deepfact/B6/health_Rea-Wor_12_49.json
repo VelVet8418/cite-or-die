@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#12#49",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 91.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.natap.org/2024/HIVR4P/HIVR4P_27.htm",
+  "quote": "Long-acting injectable Cabotegravir (CAB-LA) pilot implementation at primary healthcare level in resource-limited settings ... early real-world evidence from the USAID DISCOVER-Health Project in Zambia",
+  "reason": "The claim is a self-referential scope statement, and the report verifiably does what it says: dedicated sections examine real-world CAB-LA usage rates in the U.S. (OPERA 13%, Kaiser 0.8%), Brazil (ImPrEP CAB Brasil, 83%), and Zambia (DISCOVER-Health), plus a global-policy section for lenacapavir. External sources confirm the named regional programs are real, including the fetched HIVR4P abstract confirming the USAID DISCOVER-Health project in Zambia studied CAB-LA."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 15109,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22208,
+  "output_tokens": 5502,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

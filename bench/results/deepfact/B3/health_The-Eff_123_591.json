@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#123#591",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 256.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.hptn.org/sites/default/files/inline-files/nejmoa2101016.pdf",
+  "quote": "Among 1698 participants from the United States, 845 (49.8%) identified as Black. ... The effect was consistent across prespecified subgroups. ... Panel B shows hazard ratios for incident HIV infection in the prespecified subgroups. Race was reported by the participant. (Fig. 2 includes subgroup 'Race, United States Black': 0.28 (0.10–0.84))",
+  "reason": "The NEJM primary publication confirms HPTN 083 reported prespecified subgroup analyses explicitly including US Black participants (Fig. 2, HR 0.28, 95% CI 0.10–0.84), and that Black participants comprised nearly half of US enrollment (845/1698, 49.8%; the claim's 49.7% appears verbatim in the HPTN 083 AIDS 2020 primary results presentation, '844 (49.7)'). The 0.1 pp difference reflects a one-participant revision between conference presentation and final publication and does not alter the claim's substance."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 117028,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 327552,
+  "output_tokens": 9059,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

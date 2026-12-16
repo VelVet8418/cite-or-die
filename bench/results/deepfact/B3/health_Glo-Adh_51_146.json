@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#51#146",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 74.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7325508",
+  "quote": "We used data from Princess PrEP, Thailand's largest KP-led PrEP programme... those who retained in PrEP service at month 1 (822, 44.3%) and month 3 (457, 24.6%) [MSM] ... those who retained in PrEP service at month 1 (80, 34.5%) and month 3 (43, 18.5%) [TGW]",
+  "reason": "The Princess PrEP evaluation (Ramautarsing et al.) reports 3-month retention of 24.6% for MSM (~25%) and 18.5% for TGW (~19%), matching the claim's rounded figures and attribution; the cited PMC10442968 article states the same numbers for this program."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 14129,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 24704,
+  "output_tokens": 1738,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

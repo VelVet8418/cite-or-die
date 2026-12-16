@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#17#374",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 47.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5522880/",
+  "quote": "After over 60 years of extensive use of tetracyclines, the prevalence of tetracycline resistance has alarmingly increased... one of the most widely used classes of broad spectrum antibiotics in clinic and agriculture... due to their excellent therapeutic index, low cost, oral administration, and few side effects",
+  "reason": "The cited source explicitly states tetracyclines have had over 60 years of extensive use, are a widely used broad-spectrum class in clinic and agriculture, and owe their popularity to low cost and excellent therapeutic index. Independent reviews (Chopra & Roberts 2001) corroborate extensive low-cost human and animal use."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 20739,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 19136,
+  "output_tokens": 1292,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

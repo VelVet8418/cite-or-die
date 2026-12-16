@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#478#445",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 997.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://specs.blockchainssc.org/scs",
+  "quote": "Monitoring MUST alert those responsible for the security of the Smart Contract System if the foregoing risks occur. Monitoring alerts MUST trigger an Incident Response. … The response to secure contact methods SHOULD be timely \"24/7\".",
+  "reason": "A formal smart-contract security standard requires monitoring alerts to reach those responsible and trigger an incident response, with 24/7 coverage called best practice; a post-deployment monitoring guide likewise calls for on-call runbooks covering 'contract bugs, oracle failures, and economic attacks'. No source uses the claim's exact wording and none contradicts it, though on-chain fixes actually mean pause/upgrade rather than in-place patching."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 29,
+ "usage": {
+  "input_tokens": 74557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 331008,
+  "output_tokens": 4802,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 30,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

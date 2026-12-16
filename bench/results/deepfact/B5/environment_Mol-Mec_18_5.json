@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#18#5",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 56.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement (no fetch): DrrAB is the anthracycline self-resistance ABC transporter of Streptomyces peucetius and OtrC the oxytetracycline transporter of Streptomyces rimosus, not Bacillus, and Forsberg et al. (2012) is a functional-metagenomic survey of the soil resistome shared with pathogens, not a source I know of for these mechanisms."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 6798,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3753,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

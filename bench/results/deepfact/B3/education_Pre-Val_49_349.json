@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#49#349",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 200.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0346251X24002720",
+  "quote": "PE and WTC are direct predictors of speaking performance, whereas CI is not a direct predictor; ... both PE and CI can positively predict speaking performance through the serial mediation of motivational intensity and WTC.",
+  "reason": "The cited Sun, Zhang & Zhao (2024) abstract verbatim confirms perseverance of effort both directly predicted speaking performance and predicted it indirectly via serial mediation of motivational intensity and WTC, and Shehzad et al. (2022) supports the indirect confidence route (pronunciation self-efficacy mediation). Minor caveat: the direct-path evidence is from a Chinese heritage-language sample, not English EFL, but the claim as worded (both direct and indirect routes exist) holds."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 22047,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 134720,
+  "output_tokens": 6485,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

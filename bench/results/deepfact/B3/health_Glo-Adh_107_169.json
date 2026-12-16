@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#107#169",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 143.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4586059",
+  "quote": "study product adherence may represent the \"Achilles heel\" for PrEP as an HIV prevention strategy; in VOICE, self-report and pill count measures \"indicated high adherence while plasma drug levels suggest that product non-use was common\"",
+  "reason": "The cited adherence-measurement literature states directly that adherence is the Achilles heel of PrEP and that drug-level biomarkers revealed common non-use despite high self-report, with trials (FEM-PrEP, VOICE) failing due to adherence. The claim's wording matches this evidence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 14629,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25024,
+  "output_tokens": 2423,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

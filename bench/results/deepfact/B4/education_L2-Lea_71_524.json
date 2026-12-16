@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#71#524",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 238.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://api.openalex.org/works/doi:10.1016/j.system.2023.103098",
+  "quote": "structural equation modelling was employed as the main data analysis technique. Analysis of self-report data from 413 EFL students in Vietnam suggested that task relevance was a more salient predictor of L2 engagement than provision of choice",
+  "reason": "The cited Vo (2023) System study is described as an SEM analysis of self-report questionnaire data from 413 students; no interview or mixed-methods component is reported, so the claim that it integrated interviews with SEM misattributes its design."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 377,
+  "cache_creation_input_tokens": 31602,
+  "cache_read_input_tokens": 104677,
+  "output_tokens": 3513,
+  "output_tokens_details": {
+   "thinking_tokens": 534
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 31602,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

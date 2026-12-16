@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#56#351",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 106.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1098916/full",
+  "quote": "The finding confirmed the role of L2 engagement as a mediator between perseverance and L2 reading achievement,",
+  "reason": "Khajavy's study of Iranian EFL learners (2021, not 'et al. 2022') found perseverance positively linked to L2 reading achievement, though only indirectly via engagement; the year/author error sits in the preceding sentence, not this one."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 419,
+  "cache_creation_input_tokens": 48533,
+  "cache_read_input_tokens": 92615,
+  "output_tokens": 2753,
+  "output_tokens_details": {
+   "thinking_tokens": 974
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 48533,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

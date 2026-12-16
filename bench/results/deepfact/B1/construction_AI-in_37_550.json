@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#37#550",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 955.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.elsevier.es/en-revista-journal-innovation-knowledge-376-articulo-artificial-intelligence-adoption-dynamics-knowledge-S2444569X25000320",
+  "quote": "are acute for SMEs, and they rarely have in-house AI solutions, leading them to find more affordable, basic AI solutions ... large firms have the funds and human capital to invest in sophisticated AI technologies",
+  "reason": "The cited paper frames cost as a matter of degree (acute for SMEs; large firms have the funds) and never says costs 'only' affect SMEs or that large firms are 'unaffected'; it is also a cross-sector review, not a construction-cost source. Direction is right but the exclusivity is an overstatement, so the sentence needs rewording rather than removal."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 29605,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 86336,
+  "output_tokens": 4837,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

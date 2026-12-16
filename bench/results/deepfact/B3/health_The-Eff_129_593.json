@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#129#593",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 232.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.medpagetoday.com/meetingcoverage/croi/103218",
+  "quote": "adherence with cabotegravir was 89.7% overall -- 83.1% among Black participants and 90.2% among non-Black participants",
+  "reason": "The cited CROI 2023 Scott poster attributes 83.1% (Black) and 90.2% (non-Black) to cabotegravir adherence, not to TDF/FTC DBS adherence; the source says ~27% of TDF/FTC patients had low adherence, and the GSK HPTN 083 document gives TDF/FTC adherence as 65% vs 81%. The report swapped the CAB-LA arm's adherence numbers onto the oral TDF/FTC comparator."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 46603,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 439168,
+  "output_tokens": 10461,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

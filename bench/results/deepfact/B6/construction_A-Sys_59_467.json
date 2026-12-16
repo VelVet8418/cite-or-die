@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#59#467",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 136.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://dokumanapi.bys.subu.edu.tr/File/2022/11/19/0d666db9-5913-44b0-a00f-7155c94e1f22.pdf",
+  "quote": "a resource calendar identifies the working days, shifts, start, and end of normal business hours, weekends, and public holidays when each specific resource is available ... Kreter et al. (2016) defined the RCPSP/max-cal problem to solve project scheduling problems with resource calendar constraints with the objective of minimizing the duration ... The aim of RCPSP/MTC is to find a schedule the minimizes the project makespan",
+  "reason": "The cited paper (Kong & Dou 2021, JCEM 147(2)) defines resource calendars as modeling working/break periods of resource availability (shifts, weekends, holidays) and states that calendar-constrained RCPSP models (RCPSP/max-cal, RCPSP/MTC) have the objective of minimizing project duration/makespan, with activities scheduled around calendar breaks. The claim's substance and attribution hold as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 50584,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 145600,
+  "output_tokens": 5028,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

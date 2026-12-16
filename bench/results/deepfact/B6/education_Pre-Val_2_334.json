@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#2#334",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 124.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1347678",
+  "quote": "As a personality trait, 'grit' has been defined as a combination of perseverance and passion for long-term goals. Since successful mastery of a second language (L2) is highly dependent on learners' sustained effort, the notion of grit and its relationship to language achievement gains immediate relevance in second language acquisition (SLA).",
+  "reason": "The primary definitional source (Teimouri et al. 2022) defines grit as perseverance plus passion for long-term goals, and Sudina & Plonsky (2021) likewise call it 'sustained perseverance and passion for reaching long-term goals' — neither mentions 'resilience' or 'overcoming social barriers,' which appear nowhere in the L2 grit definitional literature. The claim's core is right, but that added element misstates the construct's definition and should be cut."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 30657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 104384,
+  "output_tokens": 5870,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

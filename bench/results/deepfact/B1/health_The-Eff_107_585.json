@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#107#585",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1324.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4338428e-43d4-4e02-ac9d-bd98e738a7da",
+  "quote": "Results from all subgroup analyses were consistent with the overall protective effect.",
+  "reason": "The FDA prescribing information for cabotegravir (Apretude) and the primary HPTN 083 (NEJM 2021) and HPTN 084 (Lancet 2022) trial publications confirm that CAB-LA's protective efficacy was consistent in direction and magnitude across prespecified key subgroups, including U.S. Black MSM, transgender women, young adults, and cisgender women in sub-Saharan Africa. Effectiveness in adolescents (12 to <18 years, >=35 kg) is likewise supported by FDA extrapolation from the adult trials plus safety and pharmacokinetic bridging in HPTN 083-01 and HPTN 084-01."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 13,
+ "n_tool_calls": 45,
+ "usage": {
+  "input_tokens": 39783,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 773440,
+  "output_tokens": 4065,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 46,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 2
+}

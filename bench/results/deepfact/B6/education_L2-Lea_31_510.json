@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#31#510",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 65.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.atlantisjournal.org/index.php/atlantis/article/download/1078/628/8292",
+  "quote": "ATLANTIS Journal of the Spanish Association of Anglo-American Studies 47.1 (June 2025): 185-206 — L2 Learning Environment in a Foreign Language Learning Setting: What Lies Beneath it? Jelena Grubor ... To collect the data, we administered a test battery to measure the hypothesised components of the construct. The main finding, obtained via factor analysis, is that the L2 learning context ... and exposure to L2 ... constitute one factor (L2LE)",
+  "reason": "The cited article [7] is a 2025 questionnaire/factor-analysis study of the L2 learning environment construct among 113 Serbian secondary-school students — not a 2022 digital game-based vocabulary learning study. It contains no eye-tracking and no cognitive-engagement measurement, so every material element of the claim is contradicted by its cited source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 47416,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22976,
+  "output_tokens": 3249,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

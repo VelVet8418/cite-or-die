@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#55#350",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 225.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://api.openalex.org/works/doi:10.1080/01434632.2022.2047192",
+  "quote": "However, when other predictors were included in the analyses, neither of grit components could predict L2 achievement.",
+  "reason": "Khajavy & Aghaee (2022) measured general L2 achievement, not reading comprehension, and grit lost its predictive power once other variables were added. Khajavy's only grit-and-reading work is a single-author 2021 chapter whose findings could not be checked, so the reading-comprehension attribution is unsupported and misattributed."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 481,
+  "cache_creation_input_tokens": 67924,
+  "cache_read_input_tokens": 345933,
+  "output_tokens": 4719,
+  "output_tokens_details": {
+   "thinking_tokens": 1359
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 67924,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

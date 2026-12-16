@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#85#161",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 80.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2019.00721/full",
+  "quote": "Subjective adherence reporting is the most commonly used method to quantify adherence behavior in real time ... self-report is a non-invasive, ecologically valid, low-burden method that has already been implemented in clinical settings",
+  "reason": "The cited Frontiers in Pharmacology 2019 paper directly states self-report is the most commonly used adherence method and characterizes it as low-burden/non-invasive, supporting 'easiest and most common'; independent reviews (NACHC guide, PMC7873020) corroborate, and self-report items do ask users how many doses they took."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 1935,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22528,
+  "output_tokens": 1530,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

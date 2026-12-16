@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#71#524",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 368.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0346251X23001203",
+  "quote": "The development-in-sociocultural context model was used as the guiding theoretical framework while structural equation modelling was employed as the main data analysis technique. Analysis of self-report data from 413 EFL students in Vietnam suggested that task relevance was a more salient predictor of L2 engagement than provision of choice both directly and indirectly.",
+  "reason": "The cited study (Vo 2023, System) did use SEM, but its abstract describes a purely quantitative design — self-report questionnaire data from 413 EFL students with SEM as the main analysis technique — with no interview or mixed-methods component mentioned in the publisher abstract, the AARE version, or citing literature. The 'integrated interviews with SEM' detail is fabricated; the sentence should be fixed to say the study applied SEM to self-report survey data."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 23457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 133312,
+  "output_tokens": 8366,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

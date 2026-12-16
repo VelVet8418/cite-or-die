@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#108#429",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 160.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/12/2319",
+  "quote": "each authorized data provider is issued a unique private–public key pair by a trusted Certificate Authority (CA) ... results are \"signed with the sender's private key and verified by the ProgressReport smart contract using the corresponding public key\" ... the system \"validates the digital signature using the registered public key to confirm provenance and data integrity\"",
+  "reason": "A peer-reviewed construction progress-monitoring paper implements precisely this pattern: authorized data providers sign progress reports with private keys, and the on-chain ProgressReport smart contract verifies the signature (rejecting mismatches), confirming the claim's illustrative design is real, recognized practice. On-chain signature verification via ecrecover is also standard Ethereum functionality per the Solidity docs."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 31664,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 114048,
+  "output_tokens": 2805,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#205#479",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 159.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://gpbib.pmacs.upenn.edu/gp-html/Zhao_2022_SSCI.html",
+  "quote": "Experiments show that by training on small instances, our method can learn scheduling policy that performs well on a wide range of problem scales, which outperforms traditional manual priority rules and state-of-the-art genetic programming based hyper-heuristics.",
+  "reason": "The cited paper (Zhao et al., SSCI 2022, report ref [52]) uses a Graph Neural Network in its DRL method and its abstract states verbatim that a policy trained on small instances performs well on a wide range of problem scales, directly supporting the claim of GNN-based generalization from smaller to larger unseen instances."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 25652,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 68736,
+  "output_tokens": 3509,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

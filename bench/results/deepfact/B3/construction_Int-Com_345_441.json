@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#345#441",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 159.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/1902.03868",
+  "quote": "To avoid a novel form of lock in effect towards a host blockchain\", the paper proposes \"a concept for smart contract portability that permits any user to migrate contract logic and state between blockchains\" \"in a flexible and verifiable manner\"; Hyperledger Fabric docs likewise state a developer can \"express it as a smart contract in a programming language such as JavaScript, Go, or Java.",
+  "reason": "The claim's core — platform-agnostic contract design enabling re-implementation across blockchain platforms — matches peer-reviewed portability research (Westerkamp, IEEE ICBC 2019) and Fabric's own documentation that the same contract logic is expressible in Solidity (Ethereum) or Go/Java/JavaScript chaincode (Fabric)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 42749,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 246848,
+  "output_tokens": 6342,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

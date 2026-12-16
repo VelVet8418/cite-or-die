@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#60#90",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 64.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.uwlax.edu/catl/guides/teaching-improvement-guide/how-can-i-improve/goals/",
+  "quote": "Students who are primarily focused on \"being the best\" at all costs are more likely to give-up or quit in the face of difficulties and/or after failure, more likely to cheat or use other short-cuts to accomplish their goals, and less likely to use deep learning strategies.",
+  "reason": "The cited UW-La Crosse guide directly supports both elements for performance-oriented students: giving up/quitting 'in the face of difficulties' (withdrawing effort) and being 'less likely to use deep learning strategies,' and an educational psychology text confirms the memorization example verbatim ('shallow memorization of information... guide performance-oriented students away from processing the information thoughtfully or deeply'). The claim's hedged 'may lead to' matches the source's 'can create vulnerabilities... more likely to' wording."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 13108,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 60224,
+  "output_tokens": 2899,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

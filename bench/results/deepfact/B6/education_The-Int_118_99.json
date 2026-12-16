@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#118#99",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 101.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11761647/",
+  "quote": "However, performance-approach goals (PAP) (β = 0.060, p = 0.317), mastery-avoidance goals (MAV) (β = −0.077, p = 0.141), and performance-avoidance goals (PAV) (β = −0.049, p = 0.278) do not significantly affect OLE, thus not supporting H1b, H1c, and H1d.",
+  "reason": "The cited study (Han et al. 2025, the report's reference [16]) found in SEM path analysis that performance-approach, mastery-avoidance, and performance-avoidance goals did not significantly predict online learning engagement, while only mastery-approach was a significant positive predictor — exactly matching the claim. A meta-analysis in the report's references further corroborates the 'muted' framing, showing performance orientation has a smaller effect than mastery orientation on online learning outcomes."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 81337,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 265152,
+  "output_tokens": 6289,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

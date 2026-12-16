@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#23#129",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 143.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/34143779/",
+  "quote": "",
+  "reason": "Closed-book judgement from memory: in HPTN 082 (Celum et al., PLoS Med 2021), dried-blood-spot tenofovir-diphosphate consistent with 4+ doses/week was about 22% at month 6 and about 22% at month 12 (about 39% at month 3), with no significant difference between the counselling, text-message-support and drug-level-feedback arms, which is under one-third as claimed. Figures and URL are recalled, not re-fetched; the claim depends on reading 'protective' as the 4+ doses/week threshold rather than any drug detected."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 10858,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 7580,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

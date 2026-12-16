@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#87#528",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 93.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.sagepub.com/doi/10.1177/13621688211001289",
+  "quote": "Nearly two thirds of reports in the pool (55 studies) were observational cross-sectional studies. More than 15% of studies (17 studies) adopted longitudinal observational designs ... Examples include increasing the use of longitudinal and individual-based investigations uncovering the dynamic nature of engagement as well as interventions targeting disengaged and disaffected learners.",
+  "reason": "The cited 20-year systematic review (Hiver et al.) reports longitudinal designs in only 15.2% of 112 studies vs. 63.4% cross-sectional, states it found 'very little work' on the dynamics of engagement development, and explicitly calls for increasing longitudinal investigations to uncover engagement's dynamic nature — supporting both the underrepresentation and the essential-for-temporal-understanding elements as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 52940,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 19072,
+  "output_tokens": 3907,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

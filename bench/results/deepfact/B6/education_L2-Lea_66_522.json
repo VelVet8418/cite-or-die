@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#66#522",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 206.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://drpress.org/ojs/index.php/EHSS/article/download/4074/3930",
+  "quote": "Journal of Education, Humanities and Social Sciences MEHSS 2022 Volume 7 (2023) ... This study analyzed the impact of online learning tools on students' learning interactivity and engagement by understanding their evaluation of the online learning experience and effectiveness after campus reopening.",
+  "reason": "Reference [8] is Hu's 2023 qualitative study of Moodle/Zoom use at Adelphi University after campus reopening, not a 2025 study on sociophonetic perception; it uses interview coding, not discourse analysis, and never mentions phonetic cues or proficiency levels. The claim's study, method, and finding are entirely absent from the cited source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 69655,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 254656,
+  "output_tokens": 7578,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

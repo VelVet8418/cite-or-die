@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#182#476",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 563.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2511.13214",
+  "quote": "An action consists in selecting a single task to be inserted in the schedule. The set of available actions $A_i$ at state $s_i$ comprises tasks whose predecessors have all been scheduled.",
+  "reason": "A peer-reviewed DRL-RCPSP formulation (Wheatley, ICTAI 2025) defines the action set verbatim as the tasks whose predecessors are all scheduled — exactly the currently eligible activities — and a systematic review of RL for industrial scheduling confirms restricting actions to feasible/eligible items is the standard (masked) practice. The cited Sung et al. (2020) paper formulates RCPSP scheduling as an MDP and its accessible record is consistent with this convention, though its full text is paywalled."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 46,
+ "usage": {
+  "input_tokens": 52061,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1149312,
+  "output_tokens": 19945,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 47,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

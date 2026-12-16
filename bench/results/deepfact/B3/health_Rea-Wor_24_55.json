@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#24#55",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 85.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.patientcareonline.com/view/idweek-2023-new-data-provides-closer-look-at-real-world-utilization-of-cabotegravir-for-hiv-prep",
+  "quote": "Among the cohort, 155 (52.9%) participants received ≥1 cabotegravir injections. ... the discontinuation rate was 29 (18.7%) in this group ... insurance coverage gaps or cost of copay (7 cases), side effects (6 cases), conflicts with work schedules (2 cases)",
+  "reason": "The CAN Community Health study (Dec 2021–Apr 2023, 293 prescribed) does report 52.9% receiving ≥1 injection and 18.7% discontinuation, but the primary documented reasons were insurance/cost gaps and generic side effects; 'provider availability' is not cited as a reason and injection-site reactions are not named. The 18.7% also applies to initiators (155), not all prescribed (293)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 10972,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 49216,
+  "output_tokens": 3192,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

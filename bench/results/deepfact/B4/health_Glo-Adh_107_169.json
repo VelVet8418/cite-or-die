@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#107#169",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 69.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0083736",
+  "quote": "Given that adherence is the \"Achilles' heel\" of PrEP",
+  "reason": "Liu et al. (PLOS ONE 2014) call adherence the Achilles' heel of PrEP, and drug levels in the same paper show low real use (tenofovir detectable in only 26% and 29% of women in FEM-PrEP and VOICE, and 8% of iPrEx seroconverters), which supports the claim as worded."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 15657,
+  "cache_read_input_tokens": 39664,
+  "output_tokens": 1268,
+  "output_tokens_details": {
+   "thinking_tokens": 139
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15657,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

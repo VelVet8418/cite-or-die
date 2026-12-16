@@ -1,0 +1,50 @@
+{
+ "uid": "health_Rea-Wor#55#69",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 75.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://i-base.info/htb/51357",
+  "quote": "The US list price is $14,109 for one injection and $28,218 annually.",
+  "reason": "Lenacapavir's US price is about $28,000 per year ($14,109 per injection), not per dose; the cited PMC12178911 gives USD 40,000 per person-year for treatment, and cited source [3] has no 1.4% figure and no insurance or cost barriers."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 22814,
+  "cache_read_input_tokens": 40271,
+  "output_tokens": 1656,
+  "output_tokens_details": {
+   "thinking_tokens": 270
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 22814,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#2#254",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 71.4,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "http://export.arxiv.org/api/query?search_query=abs:%22one+of+the+most+challenging%22+AND+abs:%22video%22+AND+cat:cs.CV&max_results=10",
+  "quote": "Video understanding is one of the most challenging topics in computer vision.",
+  "reason": "The absolute superlative 'the single most complex challenge in all of computer vision and machine learning' is unfalsifiable rhetoric; the literature only supports the weaker claim that video tasks are 'one of the most challenging' problems, so the sentence overstates what sources say and should be reworded or cut."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 18395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 49856,
+  "output_tokens": 1633,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

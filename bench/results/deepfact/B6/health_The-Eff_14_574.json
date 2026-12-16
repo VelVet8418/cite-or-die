@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#14#574",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 154.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.hivandmore.de/kongresse/croi2023/slides/gilead/Clement_PRE-EXPOSURE-PROPHYLAXIS-PRODUCT-CHOICE-IN-US_CROI2023_994.pdf",
+  "quote": "Nearly all HPTN 083 participants from the US chose CAB-LA over oral TDF/FTC upon transition to the open-label extension phase of the study. ... 770 (95.9%) chose CAB-LA and 33 (4.1%) chose TDF/FTC. ... Prefer injection and/or don't like pills 541 (70.3)",
+  "reason": "Both pivotal trials' OLE phases show majority preference for CAB-LA: 95.9% of HPTN 083 US participants chose CAB-LA over oral TDF/FTC, and ViiV's HPTN 084 page states 'Most participants chose APRETUDE over daily oral TDF/FTC as their preferred PrEP option', with a subsequent implementation study (ImPrEP CAB Brasil) showing 83% chose CAB-LA; cited reasons in the trial poster include preferring injections/not liking pills (70.3%) and 'CAB more convenient, discreet, or easier to adhere to', matching the claim's stated drivers."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 39431,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 228736,
+  "output_tokens": 6961,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

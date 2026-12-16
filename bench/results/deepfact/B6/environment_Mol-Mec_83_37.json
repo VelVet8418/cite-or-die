@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#83#37",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 70.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7772212",
+  "quote": "do not challenge consensus that the abundances of manure resistant genes may temporarily increase in the soil but decrease with time at seasonal scales",
+  "reason": "The 120-day winter incubation study explicitly disclaims predictive power beyond its window: its results 'do not challenge consensus' that ARG abundances may only 'temporarily increase' before decreasing 'with time at seasonal scales' (a year-long field study it cites found erm(B)/erm(F) dropping 5–6 log over a year), and the authors leave longer-incubation outcomes as open questions. The claim that 120-day trends 'allow reliable prediction of long-term dissemination patterns' is therefore contradicted by the primary source and by the report's own stated limitation of needing longitudinal studies."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 16861,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 8896,
+  "output_tokens": 2100,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

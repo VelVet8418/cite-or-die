@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#207#289",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 146.8,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement: this is an uncited, forward-looking generalisation; the deep-unfolding / model-based deep learning literature (e.g. Monga et al., 'Algorithm Unrolling', IEEE SPM 2021; Shlezinger et al., 'Model-Based Deep Learning', Proc. IEEE 2023) presents unrolled networks as an interpretable, promising direction, but I cannot recall a verbatim source establishing a field-wide shift away from black-box video models, and mainstream video analysis is still dominated by end-to-end black-box networks. Reword it as an attributed outlook scoped to the deep-unfolding literature and cite that literature, rather than stating it as the field's actual trajectory."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 14761,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 704,
+  "output_tokens": 9554,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

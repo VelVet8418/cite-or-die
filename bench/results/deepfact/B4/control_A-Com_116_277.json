@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#116#277",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 38.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2010.00929",
+  "quote": "we perform the unfolding of an iterative algorithm for solving reweighted $\\ell_1$-$\\ell_1$ minimization",
+  "reason": "The refRPCA paper's abstract says it unfolds an iterative algorithm for reweighted l1-l1 minimization, to model temporal correlation between frames, which matches the claim."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 43769,
+  "cache_read_input_tokens": 33219,
+  "output_tokens": 814,
+  "output_tokens_details": {
+   "thinking_tokens": 25
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 43769,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

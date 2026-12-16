@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#56#70",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 86.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.gilead.com/news/news-details/2025/european-commission-authorizes-twice-yearly-yeytuo-lenacapavir-for-hiv-prevention",
+  "quote": "the European Commission (EC) has granted marketing authorization for Yeytuo® (lenacapavir) ... approved for use in the European Union's 27 member states, as well as Norway, Iceland and Liechtenstein",
+  "reason": "Europe is not pending: the EC granted marketing authorization for lenacapavir (Yeytuo) as PrEP in August 2025, and Australia's TGA registered it for PrEP in December 2025. Also, PrEP regulatory submissions began in Q4 2024–Q1 2025, not as early as 2023 (2022–2023 filings were for lenacapavir as treatment, Sunlenca); the CAB-LA approved-in-Brazil part is correct (ANVISA 2023)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 9907,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 53248,
+  "output_tokens": 3425,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#160#110",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 96.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4186489/",
+  "quote": "the importance of confirming the validation of measures of achievement goal motivation in different educational settings ... Additional construct validity studies for both questionnaires, using pharmacy students from other cultures, is required",
+  "reason": "The methodological consensus, including the report's cited AGQ/AGQ-R international validation study, holds that instrument validity/invariance must be established across cultures before substantive cross-cultural comparisons, matching the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 20004,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 71616,
+  "output_tokens": 2784,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

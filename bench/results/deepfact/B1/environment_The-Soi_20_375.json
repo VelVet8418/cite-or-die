@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#20#375",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 255.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC99026/",
+  "quote": "All the tet efflux genes code for membrane-associated proteins which export tetracycline from the cell. ... Export of tetracycline reduces the intracellular drug concentration and thus protects the ribosomes within the cell. ... The efflux proteins exchange a proton for a tetracycline-cation complex against a concentration gradient",
+  "reason": "Chopra and Roberts (2001) and the cited metagenomics study (PMC5522880) confirm that energy-dependent active efflux is a primary, common mechanism of tetracycline resistance in which membrane-bound transporter proteins actively export tetracycline out of the cell, lowering intracellular levels to protect the ribosomal target."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 25498,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 194816,
+  "output_tokens": 1333,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

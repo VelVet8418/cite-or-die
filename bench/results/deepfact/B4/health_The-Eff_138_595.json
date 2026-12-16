@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#138#595",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 191.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.hptn.org/research/studies/hptn-083-01",
+  "quote": "This study enrolled about 50 adolescent males (assigned male at birth – including MSM, TGW, and gender nonconforming people) under the age of 18 at sites in Boston, Chicago, Denver (Aurora), and Memphis.",
+  "reason": "The official HPTN study page confirms that HPTN 083-01 enrolled about 50 adolescents at US sites, including MSM, TGW and gender nonconforming people."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 35372,
+  "cache_read_input_tokens": 117058,
+  "output_tokens": 1072,
+  "output_tokens_details": {
+   "thinking_tokens": 82
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 35372,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

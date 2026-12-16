@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#37#139",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 743.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.kirby.unsw.edu.au/sites/default/files/documents/PrEP-in-NSW-Transition-Study-Report_Kirby-Institute_2020.pdf",
+  "quote": "Most participants continued to use PrEP for at least 12 months after the end of the EPIC-NSW trial.",
+  "reason": "Australian evidence contradicts the example: the NSW Transition Study found most MSM continued PrEP at 12 months (80.3% current use), Medland's national dispensing analysis found only 37.7% had discontinued by 2 years, and PrEPX had 21% 12-month discontinuation — not ~50%. Stopping reasons reported in Australia are monogamy/less sex/no longer at risk, long-term-use concerns and affordability, not 'inconvenience'; the ~50% one-year retention figure matches US clinic data instead."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 32,
+ "usage": {
+  "input_tokens": 177137,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 689344,
+  "output_tokens": 16512,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 33,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

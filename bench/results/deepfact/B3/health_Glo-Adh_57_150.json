@@ -1,0 +1,19 @@
+{
+ "uid": "health_Glo-Adh#57#150",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": "timeout",
+ "wall_s": 1500.1,
+ "verdict": null,
+ "models": [],
+ "fallback": false,
+ "model_ok": false,
+ "api_retries": 0,
+ "n_tool_calls": 21,
+ "usage": {},
+ "num_turns": null,
+ "contaminated": [],
+ "status": "timeout",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#313#491",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 298.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/1905.03389v1",
+  "quote": "We propose using deep reinforcement learning to dynamically control the parameters of evolutionary algorithms.",
+  "reason": "The claim describes the well-established 'adaptive operator selection' paradigm: Da Costa/Fialho et al. (GECCO 2008) select operators via an adaptation rule driven by rewards computed from offspring fitness improvement, framed as a step toward self-tuning evolutionary algorithms, and Schuchardt et al. (arXiv 1905.03389) use DRL to dynamically control EA parameters/operators based on the evolving search state. Every material element of the sentence — RL-learned selection of operators or parameter settings based on search-state feedback, yielding a self-adapting metaheuristic — is corroborated by fetched primary sources."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 11,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 29383,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 175616,
+  "output_tokens": 4933,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#150#107",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 76.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1296346/full",
+  "quote": "A possible explanation of this results could be that students want to keep a good image for others and demonstrate that they can achieve good performance, avoiding to appear more incompetent than their peers. ... These unexpected results could be explained by Hofstede' theory on individualistic and collectivistic cultures. As Romania has a low score on individualism, this could explain why performance-avoidance orientation goals may be adaptative for Romanian university students.",
+  "reason": "The cited study (Frumos et al., 2024, 274 Romanian university students) explicitly argues in its discussion that the unexpected positive links between mastery-avoidance/performance-avoidance goals and achievement may be explained by Romania's low individualism (collectivism) and students' desire to keep a good image and avoid appearing incompetent to peers, i.e., that avoidance goals may be adaptive in that cultural context. Every element of the claim — attribution, the collectivistic-culture framing, the social-image/peer-judgment motivation, and the 'can become adaptive' conclusion — is settled by verbatim text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 66033,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 105408,
+  "output_tokens": 4296,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

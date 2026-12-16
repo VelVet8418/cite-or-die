@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#65#253",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 387.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2105.14974v2",
+  "quote": "Top-hat method is the fastest among all comparison methods, but its detection performance is relatively rough.",
+  "reason": "The sentence is an evaluative conditional about the report's own evidence gap (no quantitative accuracy/cost metrics for LRSD-based IR detection at large scales), which no source quote can directly settle; the field does quantify such trade-offs at conventional scales (NTLA reports Pd/SCRG/BSF plus running-time comparisons), but data for the very large frames the antecedent scopes to is indeed scarce, leaving the claim unverifiable as worded and harmless as a conclusion."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 19123,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 84480,
+  "output_tokens": 10370,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,520 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "2025 年（统计年度）我国居民人均预期寿命为 79.25 岁，孕产妇死亡率为 13.4/10 万（每 10 万活产），婴儿死亡率为 3.8‰；三项指标均载于国家卫生健康委发布的《2025年我国卫生健康事业发展统计公报》（2026 年 8 月 28 日前\"近日\"发布）。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s001-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s001",
+   "sentence": "2025 年（统计年度）我国居民人均预期寿命为 79.25 岁，孕产妇死亡率为 13.4/10 万（每 10 万活产），婴儿死亡率为 3.8‰；三项指标均载于国家卫生健康委发布的《2025年我国卫生健康事业发展统计公报》（2026 年 8 月 28 日前\"近日\"发布）。",
+   "n": 2,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s001-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s001",
+   "sentence": "2025 年（统计年度）我国居民人均预期寿命为 79.25 岁，孕产妇死亡率为 13.4/10 万（每 10 万活产），婴儿死亡率为 3.8‰；三项指标均载于国家卫生健康委发布的《2025年我国卫生健康事业发展统计公报》（2026 年 8 月 28 日前\"近日\"发布）。",
+   "n": 3,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s001-3",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s002",
+   "sentence": "国家统计局后续发布的多份报告载有相同数值，未发现两部门间数值差异 。",
+   "n": 4,
+   "url": "https://www.cls.cn/detail/2520714",
+   "pid": "s002-4",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page covers only one NBS report and mentions neither multiple reports, matching values, another department, nor absence of discrepancies."
+  },
+  {
+   "sid": "s002",
+   "sentence": "国家统计局后续发布的多份报告载有相同数值，未发现两部门间数值差异 。",
+   "n": 5,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s002-5",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s003",
+   "sentence": "但有两点保留：2026 年 6 月 1 日央视新闻曾报道 2025 年婴儿死亡率为 3.5‰，与公报的 3.8‰ 不一致 ；且婴儿死亡率、5 岁以下儿童死亡率的 2024 年基线数值未能通过核验，本报告对这两项只有\"较上年下降\"的方向性结论 。",
+   "n": 6,
+   "url": "https://m.bjnews.com.cn/detail/1780300062129509.html",
+   "pid": "s003-6",
+   "label": "partial",
+   "quote": "2025年，我国婴儿死亡率降至3.5‰",
+   "reason": "Page confirms CCTV News reported 3.5‰ infant mortality on 2026-06-01, but omits the bulletin's 3.8‰, discrepancy, and 2024 baseline claims."
+  },
+  {
+   "sid": "s003",
+   "sentence": "但有两点保留：2026 年 6 月 1 日央视新闻曾报道 2025 年婴儿死亡率为 3.5‰，与公报的 3.8‰ 不一致 ；且婴儿死亡率、5 岁以下儿童死亡率的 2024 年基线数值未能通过核验，本报告对这两项只有\"较上年下降\"的方向性结论 。",
+   "n": 7,
+   "url": "https://www.news.cn/politics/20261115/a06c0f91bac546ba934bc0733ddeb957/c.html",
+   "pid": "s003-7",
+   "label": "partial",
+   "quote": "《2025年我国卫生健康事业发展统计公报》显示，据全国妇幼健康监测，2025年，5岁以下儿童死亡率5.4‰，婴儿死亡率3.8‰，与上年比较均有不同程度下降。",
+   "reason": "Page confirms the bulletin's 3.8‰ rate and year-on-year decline without 2024 figures, but omits the CCTV News 3.5‰ report and discrepancy."
+  },
+  {
+   "sid": "s004",
+   "sentence": "**居民人均预期寿命：79.25 岁**（2025 年末口径），载于国家卫生健康委《2025年我国卫生健康事业发展统计公报》；国家统计局《2025年社会民生统计报告》亦载明 2025 年我国平均预期寿命 79.25 岁 。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s004-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s004",
+   "sentence": "**居民人均预期寿命：79.25 岁**（2025 年末口径），载于国家卫生健康委《2025年我国卫生健康事业发展统计公报》；国家统计局《2025年社会民生统计报告》亦载明 2025 年我国平均预期寿命 79.25 岁 。",
+   "n": 8,
+   "url": "https://www.cls.cn/detail/2520714",
+   "pid": "s004-8",
+   "label": "partial",
+   "quote": "①2025年末全国人口总量140489万人，平均预期寿命达到79.25岁；",
+   "reason": "Page confirms NBS's 2025 report gives 79.25-year average life expectancy, but omits NHC and its statistical bulletin."
+  },
+  {
+   "sid": "s005",
+   "sentence": "**孕产妇死亡率：13.4/10 万**，出自上述统计公报 ，新华社解读稿载有相同表述，可交叉印证 。",
+   "n": 9,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s005-9",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s005",
+   "sentence": "**孕产妇死亡率：13.4/10 万**，出自上述统计公报 ，新华社解读稿载有相同表述，可交叉印证 。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s005-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s005",
+   "sentence": "**孕产妇死亡率：13.4/10 万**，出自上述统计公报 ，新华社解读稿载有相同表述，可交叉印证 。",
+   "n": 10,
+   "url": "https://www.news.cn/politics/20260828/5cbfdfa2b89e494c90648f9e799d9f7a/c.html",
+   "pid": "s005-10",
+   "label": "partial",
+   "quote": "2025年末，我国人均预期寿命达到79.25岁，孕产妇死亡率下降到13.4/10万，婴儿死亡率下降至3.8‰",
+   "reason": "Page confirms 13.4/10万 from the 2025 bulletin, but credits NHC's website (reposted on Xinhuanet), not a Xinhua News Agency explainer."
+  },
+  {
+   "sid": "s006",
+   "sentence": "单位口径为每 10 万例活产中的孕产妇死亡数，即\"每 10 万活产\"（全国妇幼卫生监测办公室官方定义）。",
+   "n": 11,
+   "url": "https://oss.motherchildren.com/20220801/092317901.pdf",
+   "pid": "s006-11",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF returned raw compressed/image binary with no readable or extractable text content after WebFetch attempt."
+  },
+  {
+   "sid": "s007",
+   "sentence": "**婴儿死亡率：3.8‰**（千分率），出自统计公报 ；据全国妇幼健康监测（公报口径），2025 年婴儿死亡率为 3.8‰、5 岁以下儿童死亡率为 5.4‰ 。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s007-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s007",
+   "sentence": "**婴儿死亡率：3.8‰**（千分率），出自统计公报 ；据全国妇幼健康监测（公报口径），2025 年婴儿死亡率为 3.8‰、5 岁以下儿童死亡率为 5.4‰ 。",
+   "n": 12,
+   "url": "https://www.news.cn/politics/20261115/a06c0f91bac546ba934bc0733ddeb957/c.html",
+   "pid": "s007-12",
+   "label": "supported",
+   "quote": "《2025年我国卫生健康事业发展统计公报》显示，据全国妇幼健康监测，2025年，5岁以下儿童死亡率5.4‰，婴儿死亡率3.8‰，与上年比较均有不同程度下降。",
+   "reason": "Page cites the 2025 statistical bulletin and national maternal-child monitoring for 2025 infant mortality of 3.8‰ and under-5 mortality of 5.4‰."
+  },
+  {
+   "sid": "s008",
+   "sentence": "2026 年 9 月 14 日国新办\"开局起步'十五五'\"主题新闻发布会上，国家卫生健康委副主任郭燕红介绍 2025 年婴儿死亡率下降至 3.8‰，与统计公报一致 。",
+   "n": 13,
+   "url": "https://politics.gmw.cn/2026-09/14/content_38999550.htm",
+   "pid": "s008-13",
+   "label": "partial",
+   "quote": "我国孕产妇死亡率、婴儿死亡率两项指标分别下降至13.4/10万和3.8‰",
+   "reason": "Page confirms Guo Yanhong's 2026-09-14 SCIO briefing citing 2025 infant mortality of 3.8‰, but does not mention the statistical bulletin."
+  },
+  {
+   "sid": "s009",
+   "sentence": "官方另设定\"十五五\"时期目标：到 2030 年婴儿死亡率降至 3.5‰ 以下 。",
+   "n": 14,
+   "url": "https://politics.gmw.cn/2026-09/14/content_38999550.htm",
+   "pid": "s009-14",
+   "label": "supported",
+   "quote": "到2030年孕产妇死亡率降至12/10万以下，婴儿死亡率降至3.5‰以下。",
+   "reason": "Page reports the 15th Five-Year Plan official target of reducing infant mortality below 3.5‰ by 2030."
+  },
+  {
+   "sid": "s010",
+   "sentence": "**人均预期寿命**：国家统计局《2025年社会民生统计报告》载明 2025 年平均预期寿命 79.25 岁、比上年提高 0.25 岁 。",
+   "n": 8,
+   "url": "https://www.cls.cn/detail/2520714",
+   "pid": "s010-8",
+   "label": "supported",
+   "quote": "我国人口健康状况不断改善，平均预期寿命达到79.25岁，比上年提高0.25岁。",
+   "reason": "Page confirms NBS's 2025 Social and Livelihood Statistical Report states 79.25-year average life expectancy, up 0.25 years year-on-year."
+  },
+  {
+   "sid": "s011",
+   "sentence": "**孕产妇死亡率**：2024 年为 14.3/10 万（国家卫生健康委《2024年我国卫生健康事业发展统计公报》，2025 年 12 月发布）；科学网（转《医学科学报》）的报道同样载明该数值 。",
+   "n": 15,
+   "url": "https://www.qf.gov.cn/qfqrmzf/c116483/pc/content/content_1996025561695694848.html",
+   "pid": "s011-15",
+   "label": "partial",
+   "quote": "2024年，全国医疗卫生机构总诊疗人次101.5亿，比上年增加6.0亿人次，居民人均预期寿命达到79.0岁，孕产妇死亡率下降至14.3/10万，婴儿死亡率下降至4.0‰。",
+   "reason": "Page confirms 2024 maternal mortality was 14.3/100,000 from NHC's Dec 2025 bulletin, but does not mention ScienceNet or Medical Science News."
+  },
+  {
+   "sid": "s011",
+   "sentence": "**孕产妇死亡率**：2024 年为 14.3/10 万（国家卫生健康委《2024年我国卫生健康事业发展统计公报》，2025 年 12 月发布）；科学网（转《医学科学报》）的报道同样载明该数值 。",
+   "n": 16,
+   "url": "https://medical.sciencenet.cn/sbhtmlnews/2025/12/371261.shtm?id=371261",
+   "pid": "s011-16",
+   "label": "supported",
+   "quote": "根据《公报》，我国人均预期寿命达到79岁，孕产妇死亡率下降到14.3/10万，婴儿死亡率下降至4.0‰。",
+   "reason": "ScienceNet article from Medical Science News (Dec 2025) confirms 2024 maternal mortality was 14.3/100,000 from the 2024 Health Statistical Bulletin."
+  },
+  {
+   "sid": "s012",
+   "sentence": "2025 年公报口径的表述为\"下降到 13.4/10 万\" 。",
+   "n": 9,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s012-9",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s013",
+   "sentence": "**婴儿死亡率与 5 岁以下儿童死亡率**：公报口径下，2025 年两项指标与上年（2024 年）比较均有不同程度下降 ；但 2024 年基线数值的原始声明未通过核验（见 What we killed），具体降幅无法给出。",
+   "n": 7,
+   "url": "https://www.news.cn/politics/20261115/a06c0f91bac546ba934bc0733ddeb957/c.html",
+   "pid": "s013-7",
+   "label": "supported",
+   "quote": "《2025年我国卫生健康事业发展统计公报》显示，据全国妇幼健康监测，2025年，5岁以下儿童死亡率5.4‰，婴儿死亡率3.8‰，与上年比较均有不同程度下降。",
+   "reason": "Page verbatim states both 2025 rates declined versus the prior year under the bulletin without giving 2024 figures; remainder is an author caveat."
+  },
+  {
+   "sid": "s014",
+   "sentence": "**国家卫生健康委《2025年我国卫生健康事业发展统计公报》**：三项指标的发布文件，人均预期寿命、孕产妇死亡率、婴儿死亡率均出自此公报 。",
+   "n": 2,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s014-2",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s014",
+   "sentence": "**国家卫生健康委《2025年我国卫生健康事业发展统计公报》**：三项指标的发布文件，人均预期寿命、孕产妇死亡率、婴儿死亡率均出自此公报 。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s014-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s015",
+   "sentence": "官网刊发该公报新闻解读稿的页面（规划发展与信息化司）发布时间为 2026-08-28，公报即于该日期前\"近日\"发布 。",
+   "n": 3,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s015-3",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s015",
+   "sentence": "官网刊发该公报新闻解读稿的页面（规划发展与信息化司）发布时间为 2026-08-28，公报即于该日期前\"近日\"发布 。",
+   "n": 17,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s015-17",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s016",
+   "sentence": "**国家统计局《中华人民共和国2025年国民经济和社会发展统计公报》**（2026 年 2 月 28 日发布）：全文未出现\"人均预期寿命\"\"孕产妇死亡率\"\"婴儿死亡率\"三项指标；其人口部分公布年末人口总量 140489 万人、出生率 5.63‰、死亡率 8.04‰、自然增长率 -2.41‰，以及城乡、性别、年龄构成等，未含任何预期寿命或死亡率类健康指标 。",
+   "n": 18,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s016-18",
+   "label": "supported",
+   "quote": "年末全国人口[5]140489万人，比上年末减少339万人，其中城镇常住人口95380万人。全年出生人口792万人，出生率为5.63‰；死亡人口1131万人，死亡率为8.04‰；自然增长率为-2.41‰。",
+   "reason": "NBS 2025 communiqué (2026-02-28) lists the exact population figures and demographics and omits all three mortality and life-expectancy indicators."
+  },
+  {
+   "sid": "s016",
+   "sentence": "**国家统计局《中华人民共和国2025年国民经济和社会发展统计公报》**（2026 年 2 月 28 日发布）：全文未出现\"人均预期寿命\"\"孕产妇死亡率\"\"婴儿死亡率\"三项指标；其人口部分公布年末人口总量 140489 万人、出生率 5.63‰、死亡率 8.04‰、自然增长率 -2.41‰，以及城乡、性别、年龄构成等，未含任何预期寿命或死亡率类健康指标 。",
+   "n": 19,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+   "pid": "s016-19",
+   "label": "supported",
+   "quote": "年末全国人口[5]140489万人，比上年末减少339万人，其中城镇常住人口95380万人。全年出生人口792万人，出生率为5.63‰；死亡人口1131万人，死亡率为8.04‰；自然增长率为-2.41‰。",
+   "reason": "NBS 2025 communiqué (2026-02-28) lists the exact population figures and demographics and omits all three mortality and life-expectancy indicators."
+  },
+  {
+   "sid": "s017",
+   "sentence": "**国家统计局《中国妇女发展纲要（2021—2030年）》中期统计监测报告**（落款\"国家统计局 2026年11月\"，监测 2021—2025 年实施情况）：孕产妇死亡率为 13.4/10 万、比 2020 年下降 20.7% ；另公布 2025 年妇女人均预期寿命 82.18 岁——此为女性口径，与全体居民的 79.25 岁口径不同，不构成冲突 。",
+   "n": 20,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html",
+   "pid": "s017-20",
+   "label": "partial",
+   "quote": "孕产妇死亡率为13.4/10万，比2020年下降20.7%……2025年，妇女人均预期寿命82.18岁，比2020年提高1.30岁",
+   "reason": "Report confirms NBS Nov 2026 signature, 2021–2025 scope, 13.4/100,000 (-20.7%), and 82.18 female life expectancy, but omits the 79.25 overall figure."
+  },
+  {
+   "sid": "s017",
+   "sentence": "**国家统计局《中国妇女发展纲要（2021—2030年）》中期统计监测报告**（落款\"国家统计局 2026年11月\"，监测 2021—2025 年实施情况）：孕产妇死亡率为 13.4/10 万、比 2020 年下降 20.7% ；另公布 2025 年妇女人均预期寿命 82.18 岁——此为女性口径，与全体居民的 79.25 岁口径不同，不构成冲突 。",
+   "n": 21,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html",
+   "pid": "s017-21",
+   "label": "partial",
+   "quote": "孕产妇死亡率为13.4/10万，比2020年下降20.7%……2025年，妇女人均预期寿命82.18岁，比2020年提高1.30岁",
+   "reason": "Report confirms NBS Nov 2026 signature, 2021–2025 scope, 13.4/100,000 (-20.7%), and 82.18 female life expectancy, but omits the 79.25 overall figure."
+  },
+  {
+   "sid": "s018",
+   "sentence": "**国家统计局《中国儿童发展纲要（2021—2030年）》中期统计监测报告**（页面日期 2026-11-30）：2025 年全国婴儿死亡率 3.8‰ 。",
+   "n": 22,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965971.html",
+   "pid": "s018-22",
+   "label": "supported",
+   "quote": "2025年，全国新生儿死亡率、婴儿死亡率和5岁以下儿童死亡率分别为2.3‰、3.8‰和5.4‰，分别比2020年下降1.1个、1.6个和2.1个千分点。",
+   "reason": "NBS report dated 2026-11-30 states 2025 national infant mortality rate was 3.8‰."
+  },
+  {
+   "sid": "s019",
+   "sentence": "**国家统计局《2025年社会民生统计报告》**（2026 年 10 月 30 日发布）：平均预期寿命 79.25 岁 。",
+   "n": 23,
+   "url": "https://www.cls.cn/detail/2520714",
+   "pid": "s019-23",
+   "label": "supported",
+   "quote": "①2025年末全国人口总量140489万人，平均预期寿命达到79.25岁；",
+   "reason": "Page dated 2026-10-30 confirms NBS released the 2025 Social and Livelihood Statistical Report on Oct 30 citing 79.25-year average life expectancy."
+  },
+  {
+   "sid": "s019",
+   "sentence": "**国家统计局《2025年社会民生统计报告》**（2026 年 10 月 30 日发布）：平均预期寿命 79.25 岁 。",
+   "n": 8,
+   "url": "https://www.cls.cn/detail/2520714",
+   "pid": "s019-8",
+   "label": "supported",
+   "quote": "①2025年末全国人口总量140489万人，平均预期寿命达到79.25岁；",
+   "reason": "Page dated 2026-10-30 confirms NBS released the 2025 Social and Livelihood Statistical Report on Oct 30 citing 79.25-year average life expectancy."
+  },
+  {
+   "sid": "s021",
+   "sentence": "**国新办发布会**（2026-09-14，\"开局起步'十五五'\"主题）：国家卫生健康委副主任郭燕红在会上介绍 2025 年婴儿死亡率下降至 3.8‰ 。",
+   "n": 13,
+   "url": "https://politics.gmw.cn/2026-09/14/content_38999550.htm",
+   "pid": "s021-13",
+   "label": "supported",
+   "quote": "我国孕产妇死亡率、婴儿死亡率两项指标分别下降至13.4/10万和3.8‰",
+   "reason": "Page confirms the 2026-09-14 SCIO 15th Five-Year Plan briefing where NHC Vice Minister Guo Yanhong reported 2025 infant mortality fell to 3.8‰."
+  },
+  {
+   "sid": "s022",
+   "sentence": "平均预期寿命：国家统计局《2025年社会民生统计报告》的 79.25 岁与国家卫生健康委《2025年我国卫生健康事业发展统计公报》数值一致 。",
+   "n": 4,
+   "url": "https://www.cls.cn/detail/2520714",
+   "pid": "s022-4",
+   "label": "partial",
+   "quote": "①2025年末全国人口总量140489万人，平均预期寿命达到79.25岁；",
+   "reason": "Page confirms NBS's 2025 report gives 79.25 years, but does not mention NHC's bulletin or compare the two values."
+  },
+  {
+   "sid": "s023",
+   "sentence": "孕产妇死亡率与婴儿死亡率：国家统计局《中国妇女发展纲要（2021—2030年）》中期统计监测报告的 13.4/10 万与《中国儿童发展纲要（2021—2030年）》中期统计监测报告的 3.8‰，均与国家卫生健康委统计公报数值一致，未发现两部门间数值差异 。",
+   "n": 5,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml",
+   "pid": "s023-5",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "Server returned HTTP 412 Precondition Failed; page could not be loaded."
+  },
+  {
+   "sid": "s024",
+   "sentence": "**一处不一致（如实记录）**：2026 年 6 月 1 日央视新闻报道国家卫生健康委当日新闻发布会（主题为介绍我国儿童健康水平有关情况）称，2025 年我国婴儿死亡率降至 3.5‰、5 岁以下儿童死亡率降至 5.4‰；其中 3.5‰ 早于统计公报发布，与公报的 3.8‰ 不一致 ，而公报口径与统计局监测报告均为 3.8‰ 。",
+   "n": 6,
+   "url": "https://m.bjnews.com.cn/detail/1780300062129509.html",
+   "pid": "s024-6",
+   "label": "partial",
+   "quote": "国家卫生健康委今天举行新闻发布会，介绍我国儿童健康水平有关情况",
+   "reason": "Page confirms the 2026-06-01 CCTV News report on NHC's briefing (3.5‰ and 5.4‰), but omits the bulletin, 3.8‰, and NBS report."
+  },
+  {
+   "sid": "s024",
+   "sentence": "**一处不一致（如实记录）**：2026 年 6 月 1 日央视新闻报道国家卫生健康委当日新闻发布会（主题为介绍我国儿童健康水平有关情况）称，2025 年我国婴儿死亡率降至 3.5‰、5 岁以下儿童死亡率降至 5.4‰；其中 3.5‰ 早于统计公报发布，与公报的 3.8‰ 不一致 ，而公报口径与统计局监测报告均为 3.8‰ 。",
+   "n": 12,
+   "url": "https://www.news.cn/politics/20261115/a06c0f91bac546ba934bc0733ddeb957/c.html",
+   "pid": "s024-12",
+   "label": "partial",
+   "quote": "《2025年我国卫生健康事业发展统计公报》显示，据全国妇幼健康监测，2025年，5岁以下儿童死亡率5.4‰，婴儿死亡率3.8‰，与上年比较均有不同程度下降。",
+   "reason": "Page confirms the bulletin's 3.8‰ infant and 5.4‰ under-5 mortality, but omits the 2026-06-01 CCTV 3.5‰ report, discrepancy, and NBS report."
+  },
+  {
+   "sid": "s024",
+   "sentence": "**一处不一致（如实记录）**：2026 年 6 月 1 日央视新闻报道国家卫生健康委当日新闻发布会（主题为介绍我国儿童健康水平有关情况）称，2025 年我国婴儿死亡率降至 3.5‰、5 岁以下儿童死亡率降至 5.4‰；其中 3.5‰ 早于统计公报发布，与公报的 3.8‰ 不一致 ，而公报口径与统计局监测报告均为 3.8‰ 。",
+   "n": 22,
+   "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965971.html",
+   "pid": "s024-22",
+   "label": "partial",
+   "quote": "2025年，全国新生儿死亡率、婴儿死亡率和5岁以下儿童死亡率分别为2.3‰、3.8‰和5.4‰，分别比2020年下降1.1个、1.6个和2.1个千分点。",
+   "reason": "Page confirms NBS monitoring report's 3.8‰ infant and 5.4‰ under-5 mortality rates, but omits CCTV, the June 1 briefing, 3.5‰, and the bulletin."
+  },
+  {
+   "sid": "s026",
+   "sentence": "该指标统计依据《全国妇幼健康统计调查制度》（经国家统计局公布的部门统计调查制度），以了解孕产妇等重点人群健康状况为目的 ；其调查内容明确包含孕产妇死亡监测（与 5 岁以下儿童死亡及出生缺陷监测并列）。",
+   "n": 24,
+   "url": "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202506/t20250605_1960056.html",
+   "pid": "s026-24",
+   "label": "supported",
+   "quote": "了解孕产妇、儿童、妇女等重点人群健康状况……孕产妇死亡、5岁以下儿童死亡及出生缺陷监测情况等。",
+   "reason": "NBS-published survey system states its purpose of tracking key groups including pregnant women and explicitly includes maternal, under-5, and birth-defect mortality monitoring."
+  },
+  {
+   "sid": "s026",
+   "sentence": "该指标统计依据《全国妇幼健康统计调查制度》（经国家统计局公布的部门统计调查制度），以了解孕产妇等重点人群健康状况为目的 ；其调查内容明确包含孕产妇死亡监测（与 5 岁以下儿童死亡及出生缺陷监测并列）。",
+   "n": 25,
+   "url": "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202506/t20250605_1960056.html",
+   "pid": "s026-25",
+   "label": "supported",
+   "quote": "了解孕产妇、儿童、妇女等重点人群健康状况……孕产妇死亡、5岁以下儿童死亡及出生缺陷监测情况等。",
+   "reason": "NBS-published survey system states its purpose of tracking key groups including pregnant women and explicitly includes maternal, under-5, and birth-defect mortality monitoring."
+  },
+  {
+   "sid": "s027",
+   "sentence": "依据该制度，此类统计资料由国家卫生健康委对外发布，且每年在国家卫生健康委官网发布卫生健康事业发展统计公报 。",
+   "n": 26,
+   "url": "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202506/t20250605_1960056.html",
+   "pid": "s027-26",
+   "label": "supported",
+   "quote": "每年在国家卫生健康委官网发布卫生健康事业发展统计公报，出版《中国卫生健康统计提要》和《中国卫生健康统计年鉴》，由国家卫生健康委对外发布。",
+   "reason": "Page states NHC releases these statistics externally and publishes the annual Health Statistical Bulletin on the NHC official website."
+  },
+  {
+   "sid": "s028",
+   "sentence": "孕产妇死亡监测的业务承担机构为全国妇幼卫生监测办公室（其通讯由国家卫生健康委妇幼健康司指导）。",
+   "n": 27,
+   "url": "https://oss.motherchildren.com/20220801/092317901.pdf",
+   "pid": "s028-27",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "PDF returned raw compressed/image binary with no readable or extractable text content after WebFetch attempt."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 389.2,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 7748,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 19328,
+    "output_tokens": 2916,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 8,
+   "chunk": 0,
+   "n": 29,
+   "missing": 0
+  },
+  {
+   "wall_s": 354.0,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 9053,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5504,
+    "output_tokens": 2819,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 8,
+   "chunk": 1,
+   "n": 14,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://m.bjnews.com.cn/detail/1780300062129509.html": 200,
+  "https://medical.sciencenet.cn/sbhtmlnews/2025/12/371261.shtm?id=371261": 200,
+  "https://oss.motherchildren.com/20220801/092317901.pdf": 200,
+  "https://politics.gmw.cn/2026-09/14/content_38999550.htm": 200,
+  "https://www.cls.cn/detail/2520714": 200,
+  "https://www.news.cn/politics/20260828/5cbfdfa2b89e494c90648f9e799d9f7a/c.html": 200,
+  "https://www.news.cn/politics/20261115/a06c0f91bac546ba934bc0733ddeb957/c.html": 200,
+  "https://www.nhc.gov.cn/guihuaxxs/c100132/202608/3fadb2a3da314bb688e848598f6ac6df.shtml": 412,
+  "https://www.qf.gov.cn/qfqrmzf/c116483/pc/content/content_1996025561695694848.html": 200,
+  "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202506/t20250605_1960056.html": 200,
+  "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html": 200,
+  "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965971.html": 200,
+  "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html": 200
+ },
+ "model": "glm-5.4"
+}

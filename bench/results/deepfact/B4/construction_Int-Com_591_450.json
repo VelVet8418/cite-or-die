@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#591#450",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 248.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://patents.google.com/patent/US11216772B2/en",
+  "quote": "Smart contracts may be provided that use the blockchain-based distributed ledger for each step or task",
+  "reason": "A construction-blockchain patent ties smart contracts on the ledger to each task of a construction schedule made of sequenced tasks with specified dependencies (a CPM-type schedule), which supports the claim that blockchain project tracking can link to project schedules."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 423,
+  "cache_creation_input_tokens": 116792,
+  "cache_read_input_tokens": 269875,
+  "output_tokens": 2377,
+  "output_tokens_details": {
+   "thinking_tokens": 410
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 116792,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

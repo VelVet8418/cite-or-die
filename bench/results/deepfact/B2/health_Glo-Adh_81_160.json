@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#81#160",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 164.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9124596/",
+  "quote": "GBMSM/TGW offered daily or non-daily dosing options had lower discontinuation rates than daily alone (21.6% vs. 31.5%, P<0.001). ... Studies that offered daily and non-daily regimen options reported a significantly lower discontinuation rate than studies that only offered daily PrEP.",
+  "reason": "Zhang et al. Lancet HIV 2022 meta-analysis shows offering daily/non-daily PrEP options significantly lowers discontinuation (21.6% vs 31.5%, P<0.001), supporting the 'options improve adherence' clause; ANRS Prévenir (Molina 2022) shows equally low HIV incidence on daily and on-demand PrEP in MSM ('On-demand PrEP therefore represents a valid alternative to daily PrEP for MSM'), supporting the 'both regimens effective in their target populations' clause."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 53225,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 94848,
+  "output_tokens": 5433,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

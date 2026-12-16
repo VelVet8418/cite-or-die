@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#96#364",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 502.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/grit-and-l2-grit-research-in-sla-20132025/C2BD1C1733FE3AB1B1630E3B4690E80D",
+  "quote": "positively and consistently associated with beneficial language learning outcomes ... 13 studies provide evidence of a higher predictive power of the PE/L2PE subconstruct",
+  "reason": "A 2025 SSLA scoping review (citing Cheng & Cui's 2024 meta-analysis of 57 studies) states L2 grit dimensions are positively and consistently associated with beneficial language outcomes, and primary studies I verified (Teimouri 2022; Mikami 2024 Japan: 'a consistent predictor of L2-specific Grade Point Average and standardized test score'; Sudina 2021 EFL) confirm many independent studies converge on positive grit-achievement links. Null results (Khajavy 2021 Iran; Alamer 2021 Saudi direct effect) temper magnitude but don't contradict the claim's 'many studies converged' wording."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 29197,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 354752,
+  "output_tokens": 11552,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

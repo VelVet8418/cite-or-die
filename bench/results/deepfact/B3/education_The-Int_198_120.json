@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#198#120",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 163.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://moderncampus.com/blog/benefits-of-student-engagement-in-higher-education.html",
+  "quote": "The words \"meta-analysis,\" \"causal,\" \"experimental,\" and \"achievement goals\" never appear on the cited page; its only \"intervention\" mentions are early-warning retention systems (e.g., \"they increased student retention by providing early interventions based on real-time engagement data\").",
+  "reason": "The cited source [1] is a vendor blog containing no mention of meta-analyses, causal links, achievement goals, or experimental studies, so it cannot support the claim; real intervention meta-analyses exist (e.g., Noordzij et al. 2021) but no source found establishes 'strong causal links' across interventions, goal adoption, and engagement or concludes further experiments are unnecessary — a conclusion that even contradicts the report's own statement that the field is dominated by correlational studies."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 5380,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 69312,
+  "output_tokens": 4724,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

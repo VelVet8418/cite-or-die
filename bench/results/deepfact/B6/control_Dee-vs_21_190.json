@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#21#190",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 96.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "Table 2　SCRG and BSF values of the nine methods … Algorithm TOPHAT … Sequence 1 （k）SCRG2.38 … BSF4.10 … Sequence 2 （l）SCRG7.00 … BSF3.71 … Sequence 3 （m）SCRG3.60 … BSF1.04 … Background Description: Vegetation cover and bright background / Strong interference from artificial buildings / Strong ground clutter",
+  "reason": "The cited paper's Table 2 reports for the TOPHAT method SCRG of 2.38, 7.00, 3.60 and BSF of 4.10, 3.71, 1.04 on three challenging IR sequences, matching the claim's 'SCRG on the order of 2–7 and BSF around 1–5' exactly."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 63022,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 7296,
+  "output_tokens": 7996,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

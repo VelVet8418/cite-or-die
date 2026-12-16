@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Mol-Mec#39#15",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 102.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.611912/full",
+  "quote": "the increased water content enhanced ice crystal formation during freezing ... manure bacteria were ruptured during multiple freeze/thaw events ... lower resistance gene abundances (P = 0.002) noted at the 30% WHC level compared to the 10% WHC level",
+  "reason": "Miller et al. (2020) confirm that ARGs from raw swine manure were retained at significantly higher abundance and frequency in 10% WHC (dry) soil than 30% WHC soil, and explicitly propose enhanced ice crystal formation at higher water content rupturing manure bacteria as the mechanism, i.e., reduced ice-crystal disruption at low moisture."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 9909,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 15808,
+  "output_tokens": 2492,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

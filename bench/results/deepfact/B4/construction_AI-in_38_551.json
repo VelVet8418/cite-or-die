@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#38#551",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 30.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "Cost, connectivity, and skilled labor shortages are the biggest barriers slowing AI adoption on job sites.",
+  "reason": "The cited PlanHub article names skilled labor shortages as one of the biggest barriers to AI adoption in construction, alongside cost. That matches the claim that labor shortages add to the operational challenges."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 365,
+  "cache_creation_input_tokens": 10472,
+  "cache_read_input_tokens": 9562,
+  "output_tokens": 715,
+  "output_tokens_details": {
+   "thinking_tokens": 176
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10472,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

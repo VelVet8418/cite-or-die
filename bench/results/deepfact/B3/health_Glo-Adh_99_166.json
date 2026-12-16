@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#99#166",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 185.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0221281",
+  "quote": "The area under the ROC curve was 0.70 for MPR, 0.68 for pill count and 0.65 for self-report. ... all indirect adherence measures could discriminate participants with and without protective drug levels ... Our results highlight the utility of low-burden measurements such as MPR and self-report in predicting adherence.",
+  "reason": "A PrEP-specific validation study (Marins et al. 2019) found pharmacy-dispensation-based MPR moderately discriminated protective tenofovir-DP levels (AUC 0.70, PPV>0.8), and adherence-measure reviews confirm refills assume all dispensed drug was ingested and stockpiling 'can lead to overestimation of adherence.' This matches the claim's hedged wording that refill adherence is a reasonable proxy that may overestimate true use."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 23789,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 131712,
+  "output_tokens": 5489,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

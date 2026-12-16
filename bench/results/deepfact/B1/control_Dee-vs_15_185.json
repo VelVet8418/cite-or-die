@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#15#185",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 860.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/17/14/2502",
+  "quote": "The backgrounds of images (b) are more complex, involving water surfaces, trees, buildings, grounds and other interference. Besides our proposed method, UIUNet and DMFNet, other methods tend to generate varying degrees of false alarms while detecting small targets. Similarly, the backgrounds of images (c) and (d) are quite complex. Except for ISTDU-Net, which can recognize the small targets in image (c), only our proposed method and DMFNet can effectively detect the targets on images (c) and (d).",
+  "reason": "The passage the citation points to compares eight deep networks with each other (no classical algorithm in it) and reports five of them false-alarming on the complex-background image and only MEFA-Net and DMFNet detecting targets on the most complex images, so 'deep networks maintain detection of faint targets while avoiding most false alarms' is overstated. The deep-over-traditional edge appears only in aggregate Table 2 (IRSTD-1k Pd 89-91% vs 68.78%/81.34% for FKRW/PSTNN), which the authors credit to MEFA-Net, not to deep networks in general."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 21,
+ "usage": {
+  "input_tokens": 105291,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 454144,
+  "output_tokens": 45940,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 22,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#205#401",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 223.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://orbit.dtu.dk/en/publications/occurrence-and-diversity-of-tetracycline-resistance-genes-in-lago",
+  "quote": "These determinants were found to be seeping into the underlying groundwater and could be detected as far as 250 m downstream from the lagoons",
+  "reason": "The texture-driven retention-transport trade-off is corroborated by primary sources: Chee-Sanford et al. 2001 shows TRGs seeping into groundwater 250 m downstream, Macedo et al. 2020 shows manure-borne ARGs spreading to adjacent surface water with dynamics dependent on soil texture, and Zhang et al. 2024 (Water Research) states soil texture controls both adsorption/retention and hydraulic transport of ARGs to groundwater."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 53057,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 367552,
+  "output_tokens": 7114,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#57#150",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 387.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/36565708/",
+  "quote": "795 (8·4%) of 9509 participants had early loss to follow-up, 6477 (68·1%) of 9509 were adherent to PrEP, and 5783 (70·3%) of 8225 had long-term PrEP engagement",
+  "reason": "The primary ImPrEP paper (Veloso et al., Lancet HIV 2023) confirms the study design, populations, and attrition (~8.4% early LTFU plus only 70.3% long-term engagement within 52 weeks ≈ 30–40% fallen off by ~12 months), and the ImPrEP TFV-DP analysis (Torres et al., JIAS, PMID 42502240: 'Overall, 62.3% DBS samples showed protective TFV-DP levels') supports good adherence with drug-level evidence among active users."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 42530,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 516096,
+  "output_tokens": 8941,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#87#360",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 244.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://experts.azregents.edu/en/publications/l2-grit-and-age-as-predictors-of-attrition-in-mobile-assisted-lan",
+  "quote": "This study evaluated the reading and listening proficiency levels of 245 English language learners who completed the Basic content (through Common European Framework of Reference for Languages [CEFR] level A2) of one of the following three Duolingo English courses (Jiang, Peters, Plonsky & Pajak 2024 — no grit measured). The actual grit/Duolingo study: A total of 601 beginners learning Spanish or French participated... The best-fitting and most parsimonious model included two meaningful predictors of attrition: L2 grit PE and a natural log of 'age.' (Sudina, Teimouri & Plonsky 2025)",
+  "reason": "No 'Botes et al. 2025' Duolingo study exists: the 245-learner listening/reading study is Jiang et al. (2024) and measured no grit, motivation, or age, while the actual L2-grit Duolingo study (Sudina et al. 2025) used 601 learners, predicted attrition rather than listening scores, and found age was a meaningful predictor. The claim is a fabricated conflation of two different studies."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 68907,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 278720,
+  "output_tokens": 8701,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

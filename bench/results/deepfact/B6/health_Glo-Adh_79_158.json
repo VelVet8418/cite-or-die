@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#79#158",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 435.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://iris.who.int/server/api/core/bitstreams/89516b7e-831b-4b42-b646-bb5dfc562ebc/content",
+  "quote": "Event-Driven PrEP is recommended ONLY for men who have sex with men, based on this technical update. ... The pharmacology of tenofovir, particularly in the female genital tract, suggests that the original ED-PrEP dosing strategy may not confer sufficient protection for women",
+  "reason": "WHO's technical update states event-driven PrEP is recommended only for MSM and explicitly lists cisgender and transgender women among those for whom it is not appropriate, citing female genital tract pharmacology. CDC guidance and tissue PK data (protection for receptive vaginal sex requires ~21 days of daily use vs ~7 for anal; drug levels after 2-1-1 persist 4 days in vaginal tissue vs 12 in rectal) corroborate the pharmacology rationale."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 41013,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 99328,
+  "output_tokens": 8167,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

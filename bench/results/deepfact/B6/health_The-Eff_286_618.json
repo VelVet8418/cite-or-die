@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#286#618",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 92.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.natap.org/2023/IAS/IAS_22.htm",
+  "quote": "It found that of nearly 2,500 participants, 78% chose long-acting PrEP while 22% chose daily oral PrEP.",
+  "reason": "The claim inverts the actual HPTN 084 OLE product-choice result: 78% of the cisgender women chose CAB-LA (injectable), while only 22% chose oral PrEP — the opposite direction of the claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 29141,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 128064,
+  "output_tokens": 3263,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

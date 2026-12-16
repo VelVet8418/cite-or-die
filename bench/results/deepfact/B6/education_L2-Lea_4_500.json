@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#4#500",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 317.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0346251X23001203",
+  "quote": "structural equation modelling was employed as the main data analysis technique",
+  "reason": "Citation [3] verbatim confirms SEM is used to examine L2 engagement ('different components of L2 engagement', 413 EFL students), and the Hiver et al. review confirms behavioral/cognitive/emotional are the standard engagement dimensions — but SEM-family analyses appeared in only 14/112 studies ('a handful', 12.5%) in the 20-year review, cutting against 'frequently employed', and no verifiable source confirms hierarchical regression in [3]. Evidence is mixed and incomplete, so neither SUPPORTED nor CONTRADICTORY can be responsibly assigned."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 71349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 132352,
+  "output_tokens": 11424,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

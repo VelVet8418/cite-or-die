@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#76#356",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 79.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/exploring-the-roles-of-ideal-l2-writing-self-growth-l2-writing-mindset-and-l2-writing-grit-in-l2-writing-achievement-among-efl-learners/5BE30BB3CD275EEAFA5C9209FE2A0AB2",
+  "quote": "Structural equation modeling (SEM) results revealed that ideal L2 writing self and L2 writing grit directly predicted L2 WA. Additionally, growth L2 writing mindset and ideal L2 writing self predicted L2 WA through the mediation of L2 writing grit.",
+  "reason": "Primary sources support the hedged claim: Fathi, Pawlak & Hejazi (2024, SSLA) found L2 writing grit directly predicted L2 writing achievement (measured by IELTS writing tasks) in 532 EFL English majors, and Cui & Jing (2025) similarly report L2 grit significantly predicting writing achievement, with a greater effect than writing anxiety. The claim's mechanism gloss is interpretive and hedged, consistent with grit's perseverance construct and adjacent feedback-seeking findings."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 26703,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 38784,
+  "output_tokens": 3155,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

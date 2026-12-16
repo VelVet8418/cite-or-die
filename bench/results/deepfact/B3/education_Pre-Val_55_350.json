@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#55#350",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 340.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1354180",
+  "quote": "These findings include the association of high levels of L2 Grit and L2 proficiency and achievement (Sudina et al. 2021), reading comprehension (Khajavy et al., 2022), ideal L2 self (Feng & Papi, 2020), and willingness to communicate (Lan et al, 2021).",
+  "reason": "The cited Botes et al. (2023) source does echo 'reading comprehension (Khajavy et al., 2022)', but the actual Khajavy et al. (2022) study (Khajavy, Pourtahmasb & Li, ERIC EJ1354180) examined language mindsets — grit is not among its variables — so the attribution is wrong. The real grit-and-reading study is the single-authored Khajavy (2021) chapter in 'Student Engagement in the Language Classroom' (© 2021), so the claim should be re-cited to Khajavy (2021), not 'Khajavy et al. (2022)'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 76193,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 530624,
+  "output_tokens": 17890,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

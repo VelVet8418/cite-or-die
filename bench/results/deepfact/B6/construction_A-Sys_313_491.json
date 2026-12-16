@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#313#491",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 100.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2308.13420",
+  "quote": "various works have employed RL to adaptively select operators. Specifically, RL primarily performs operator selection for three types of evolutionary operations: crossover, mutation, and local search in EA. ... also defined the agent's state based on individual improvement. ... a general-purpose framework for performing parameter adaptation in continuous-domain metaheuristics ... based on state-of-the-art reinforcement learning algorithms.",
+  "reason": "Both a peer-reviewed survey (Song et al., RL-assisted EA) and a primary framework paper (Tessari & Iacca, GECCO 2022) document RL agents learning policies to select operators or parameter settings of metaheuristics, conditioned on the state of the search such as individual improvement — matching the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 131235,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 20928,
+  "output_tokens": 3968,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

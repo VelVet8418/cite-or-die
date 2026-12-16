@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#2#42",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 221.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11776749/",
+  "quote": "Real-World Use of Cabotegravir Long-Acting for Pre-Exposure Prophylaxis: Data from Trio Health Cohort ... identified from electronic health records in the Trio Health cohort between Dec 2021- Jan2024",
+  "reason": "This scope sentence's checkable facts all hold: CAB-LA (FDA-approved Dec 2021) has documented real-world adoption studies within 2020-2025 (Trio Health cohort, Dec 2021-Jan 2024), lenacapavir was approved for PrEP in June 2025 with early real-world US uptake data ('Early real-world adoption patterns of long-acting lenacapavir for HIV PrEP in the United States'), and the regions covered (US, Brazil, Zambia, global policy) are geographically diverse as worded. Lenacapavir real-world evidence is thin (only from mid-2025), but the claim asserts existence of real-world evidence, not depth, so nothing is materially wrong."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 18133,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 40704,
+  "output_tokens": 6990,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

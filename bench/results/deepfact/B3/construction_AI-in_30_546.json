@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#30#546",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 364.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1871&context=cmsp",
+  "quote": "Over 60% of all AI research done in the construction industry has been done in the last ten years (Abioye, 2021).",
+  "reason": "The row misattributes its details: Abioye et al.'s [5] '60%' refers to the share of AI construction research produced in the last ten years, not to any measured prevalence of data fragmentation, and the full text of ref [6] (Lai et al. 2025) never mentions incompatibility between BIM and legacy systems (its only '60%' concerns construction mortality causes). Data fragmentation as a challenge is a real topic, but both the 60% figure and the example citation must be replaced."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 63622,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 602688,
+  "output_tokens": 12194,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

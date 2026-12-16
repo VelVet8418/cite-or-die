@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#37#550",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 131.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.elsevier.es/en-revista-journal-innovation-knowledge-376-articulo-artificial-intelligence-adoption-dynamics-knowledge-S2444569X25000320",
+  "quote": "large firms have the funds and human capital to invest in sophisticated AI technologies",
+  "reason": "The cited cross-sector review says cost barriers are more acute for SMEs and that large firms have more funds. It never says costs affect only SMEs or that large firms are unaffected, so the absolute wording overstates the source."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 371,
+  "cache_creation_input_tokens": 22379,
+  "cache_read_input_tokens": 37062,
+  "output_tokens": 2515,
+  "output_tokens_details": {
+   "thinking_tokens": 626
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 22379,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

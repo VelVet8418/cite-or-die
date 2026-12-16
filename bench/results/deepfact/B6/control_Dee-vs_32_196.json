@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#32#196",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 137.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "The algorithms in this paper are matrix optimization algorithms and still run slower compared to the traditional filtering-based methods",
+  "reason": "The cited Table 2 results (PROPOSED SCRG 205.34 / BSF 423.12 vs TOPHAT 7.00 / 3.71) were achieved by the paper's own PSTNN+DNLCDRW low-rank tensor-optimization method, which the paper explicitly describes as a matrix optimization (model-driven) algorithm and treats as distinct from deep learning — so these results cannot 'highlight the deep model's ability'. The magnitude of background suppression is real but attributable to a non-deep method, and it occurred on the authors' own sequences, not IRSTD-1k."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 67298,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 5670,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

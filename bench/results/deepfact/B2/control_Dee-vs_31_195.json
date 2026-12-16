@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#31#195",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 64.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "Table 2 Sequence 2 (l): TOPHAT SCRG 7.00 / BSF 3.718; PROPOSED SCRG 205.34 / BSF 423.12 — where PROPOSED is 'an infrared small target detection method based on the tensor nuclear norm and direction residual weighting' evaluated on the authors' own three sequences ('SIRST dataset provided by Dai et al' and a dataset by 'Hui et al'; IRSTD-1k is never mentioned), and 'the deep learning method is too dependent on a large amount of sample data learning... not suitable for application in daily production.'",
+  "reason": "The numbers (SCRG 205.34/BSF 423.12 vs Top-hat 7.00/3.718 on one sequence) do appear in the cited table, but they belong to a model-driven tensor-decomposition method (not a learned model) tested on the authors' own IR sequences, not an IRSTD-1k scene, which the paper never mentions."
+ },
+ "models": [
+  "glm-5.3-flash",
+  "glm-5.3"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 37122,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 16256,
+  "output_tokens": 3953,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

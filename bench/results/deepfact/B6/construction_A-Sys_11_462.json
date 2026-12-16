@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#11#462",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 87.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.econstor.eu/bitstream/10419/147576/1/manuskript_469.pdf",
+  "quote": "A single project consists of a set J = {0,1,..., n, n +1} of activities which have to be processed. Fictitious activities 0 and n + 1 correspond to the \"project start\" and to the \"project end\", respectively. ... for the project start and end activities we have pj = 0 and rj,k = 0 for all k.",
+  "reason": "The cited Kolisch & Hartmann paper states verbatim that the project consists of activities J={0,1,...,n,n+1}, that fictitious activities 0 and n+1 correspond to the project start and end, and that these start/end activities have zero duration (pj = 0) and zero resource requirements (rj,k = 0 for all k). Every material element of the claim is confirmed by the quoted text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 44547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 92160,
+  "output_tokens": 3908,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

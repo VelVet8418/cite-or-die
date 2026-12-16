@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#4#335",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 43.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/language-teaching/article/revalidation-of-the-l2grit-scale-a-conceptual-replication-of-teimouri-y-plonsky-l-tabandeh-f-2022-l2-grit-passion-and-perseverance-for-secondlanguage-learning/68F4F119EA82A7E0CC2964614DF331E2",
+  "quote": "The results confirmed the presence of two main components in the scale: perseverance of effort and consistency of interest. … the L2-Grit scale was downloaded from the IRIS digital repository (k = 9, the five-point scale)",
+  "reason": "Teimouri et al.'s L2-Grit Scale's two facets are Perseverance of Effort (POE) and Consistency of Interest (COI), not 'Sustained Motivation (SM)', and the published scale has 8/9 items — the 12 items were only the initial item pool subjected to PCA. The claim's subject is real but both the second facet name and the item count are wrong."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 34889,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 36480,
+  "output_tokens": 2499,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

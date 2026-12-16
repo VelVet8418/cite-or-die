@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#60#520",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 39.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1598513/full",
+  "quote": "Findings indicate that PBL significantly enhances emotional, behavioral, and cognitive engagement. However, the results also reveal that PBL had no significant effect on agentic engagement.",
+  "reason": "The cited study found PBL significantly enhanced only emotional, behavioral, and cognitive engagement (agentic: F(1,94)=0.051, p=0.823) and explicitly reported 'no significant effect on agentic engagement,' the direct opposite of the claim's 'all dimensions, including agentic engagement.' The claim should be corrected to reflect the null result for agentic engagement."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 15798,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1592,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

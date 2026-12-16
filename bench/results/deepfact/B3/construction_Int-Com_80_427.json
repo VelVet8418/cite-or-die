@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#80#427",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 176.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.evercam.com/logistics",
+  "quote": "The Gate Report provides an accurate and timestamped visual record of trucks unloading materials, such as steel. ... Recorded arrivals and departures allow teams to confirm when deliveries enter and leave the site.",
+  "reason": "The claim is a hypothetical design illustration ('might output'), and its core pattern — CV visually verifying a delivery at a construction site gate and emitting a structured confirmation with timestamp and evidence reference — is corroborated by deployed construction camera-logistics systems (Evercam gate reports) and CV logistics literature (comparing detected goods against order/shipment records). The invented example details are explicitly illustrative and misattribute nothing."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 6900,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 172288,
+  "output_tokens": 4214,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

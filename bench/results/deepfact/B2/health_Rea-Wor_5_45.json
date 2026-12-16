@@ -1,0 +1,50 @@
+{
+ "uid": "health_Rea-Wor#5#45",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 306.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2024/october/real-world-studies-for-apretude/",
+  "quote": "CAB LA for PrEP was effective in 99.7% of individuals (762 of 764 were not diagnosed with HIV during the follow-up period)... Eighty-three percent persisted on CAB LA for PrEP injections at the time of analysis.",
+  "reason": "Real-world CAB-LA data show high persistence and efficacy in all settings studied: US OPERA 99.7% effective and Trio 83% persisted with zero HIV diagnoses (ViiV), Brazil ImPrEP zero HIV acquisitions over 798.4 person-years with highest PrEP coverage (96.2%), and Zambia DISCOVER-Health with >90% on-time second injections and only ~4% discontinuation (Health Policy Watch). Lenacapavir rollout obstacles are documented globally: US list price over $28,000/person/year, 'no health system can afford to implement lenacapavir widely at current prices,' and licensing deals excluding some high-burden countries (EATG)."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 13258,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 124032,
+  "output_tokens": 7630,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

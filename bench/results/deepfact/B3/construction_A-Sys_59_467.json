@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#59#467",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 466.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s10601-016-9266-6",
+  "quote": "Calendar constraints make some resources unavailable on certain days ... unavailabilities of staff during public holidays and weekends ... with the objective of minimizing project duration",
+  "reason": "Primary literature (Kreter et al., Constraints 2017) verbatim defines calendar constraints as making resources unavailable on certain days (weekends, public holidays) with the objective of minimizing project duration, matching the claim's description of non-availability periods and makespan aim. The cited source [2] (Kong & Dou 2021, JCEM) indeed includes a resource calendar constraint in its construction RCPSP model."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 28,
+ "usage": {
+  "input_tokens": 40536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 551488,
+  "output_tokens": 11745,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 29,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

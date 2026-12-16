@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#7#123",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 145.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10442968/",
+  "quote": "real-world effectiveness is often limited by inadequate PrEP uptake, low rates of persistence, and inadequate adherence",
+  "reason": "The Zhang et al. 2022 global meta-analysis (PMID 35364026) pooled across many studies/programs found 41.0% discontinued PrEP within 6 months and 37.7% had suboptimal adherence within 6 months, with the highest discontinuation in observational (real-world) studies — confirming the early drop-off is a consistent finding. Weir et al. 2023 (PMC10442968) states verbatim that real-world effectiveness is often limited by low persistence and inadequate adherence, matching the claim's wording about difficulty of sustained pill-taking in real-world settings."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 10924,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 109888,
+  "output_tokens": 4025,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

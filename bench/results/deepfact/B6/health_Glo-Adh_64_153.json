@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#64#153",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 316.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/26624850/",
+  "quote": "Participants took a median of 15 pills of TDF-FTC or placebo per month (P=0.57). | reporting consistently correct PrEP use in 851 (81.4%) of the 1046 three-month periods",
+  "reason": "The IPERGAY randomized trial (MSM taking TDF-FTC 'before and after sexual activity', median 15 pills/month, 86% HIV risk reduction) and real-world studies (Prévenir cohort, 98.7% MSM, low incidence on on-demand PrEP; AMPrEP, 81.4% consistently correct use during condomless anal sex) directly support the claim that trials and real-world studies show MSM can adhere very well to on-demand PrEP during sexual activity."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 8855,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 85184,
+  "output_tokens": 6490,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

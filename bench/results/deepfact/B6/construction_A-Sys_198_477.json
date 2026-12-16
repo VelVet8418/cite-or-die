@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#198#477",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 276.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/1701.07274",
+  "quote": "We obtain deep reinforcement learning (deep RL) methods when we use deep neural networks to approximate any of the following components of reinforcement learning: value function, v̂(s;θ) or q̂(s,a;θ), policy π(a|s;θ), and model (state transition function and reward function).",
+  "reason": "Li's DRL overview explicitly defines deep RL as using deep neural networks to approximate the value function and/or policy, and states that deep networks learn representations automatically and that function approximation provides generalization. The claim is a standard, accurately worded definition corroborated by François-Lavet et al. (2018), so it stands as written."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 146928,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 210432,
+  "output_tokens": 6535,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

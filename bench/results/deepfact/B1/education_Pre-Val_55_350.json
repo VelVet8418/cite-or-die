@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#55#350",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 702.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1080/17501229.2021.1956936?fields=title,authors,year,venue,abstract,publicationDate",
+  "quote": "The present study investigated the domain-specificity of language mindset with a focus on foreign language (L2) reading mindset. ... Participants completed the questionnaire which included L2 reading mindset, general language mindset, L2 anxiety, and L2 enjoyment items ... They further took an L2 reading comprehension test.",
+  "reason": "Wrong attribution propagating a miscitation in Botes et al. (2023/2024): Khajavy, Pourtahmasb, & Li (2022) studied L2 reading mindset, not grit, whereas Khajavy & Aghaee (2022) studied general L2 achievement rather than reading comprehension; the Khajavy study linking perseverance of effort to L2 reading achievement is the sole-authored chapter Khajavy (2021)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 44,
+ "usage": {
+  "input_tokens": 28828,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 389760,
+  "output_tokens": 3551,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 45,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

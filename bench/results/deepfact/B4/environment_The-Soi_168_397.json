@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#168#397",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 423.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://api.openalex.org/works/doi:10.1016/j.ecoenv.2021.112946",
+  "quote": "Here, a soil microcosm experiment was established to explore the temporal succession of antibiotic resistance genes (ARGs) and bacterial communities in three black soils with distinct difference in SOM contents following application of poultry manure using high-throughput qPCR (HT-qPCR) and MiSeq sequencing.",
+  "reason": "The cited Li et al. (2021) abstract describes a microcosm experiment testing poultry manure-introduced ARGs in three black soils differing in SOM content, matching the claim; 'pivotal' is only editorial framing."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 479,
+  "cache_creation_input_tokens": 104747,
+  "cache_read_input_tokens": 459563,
+  "output_tokens": 4193,
+  "output_tokens_details": {
+   "thinking_tokens": 388
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 104747,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

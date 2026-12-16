@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#14#574",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 270.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.natap.org/2023/IAS/IAS_22.htm",
+  "quote": "Nearly eight out of 10 cisgender women prefer long-acting injectable cabotegravir to daily oral PrEP. ... 78% chose long-acting PrEP while 22% chose daily oral PrEP.",
+  "reason": "Both pivotal-trial OLEs and subsequent studies confirm strong majority preference for injectable CAB-LA: 95.9% of US HPTN 083 OLE participants, 78% of HPTN 084 OLE women, and 83% of ImPrEP CAB Brasil participants chose CAB-LA over oral pills, with discretion/convenience/removal of daily dosing cited as reasons. Note the report's body section contradicts this (claiming 78% chose oral PrEP), but the target executive-summary sentence matches the primary evidence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 39943,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 285888,
+  "output_tokens": 8065,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

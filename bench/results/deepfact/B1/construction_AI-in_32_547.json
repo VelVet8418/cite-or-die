@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#32#547",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 572.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://bura.brunel.ac.uk/bitstream/2438/23473/3/FullText.pdf",
+  "quote": "Six main challenge areas affecting the adoption of AI in construction are presented below. … Construction sites are mostly remote and lacking power, telecommunications and internet connectivity [139]. … This study adopted a qualitative approach through the review of the publication trends for AI and its subfields.",
+  "reason": "Source [5] (Abioye et al. 2021, J. Build. Eng. 44:103299) was read in full and contains no 30% figure for infrastructure limitations: its only percentages are 'Over 60%' of AI research done in the last decade and '38–45%' automation risk, and it treats connectivity qualitatively as one of six challenge areas, so the 30% prevalence is unsupported. The example 'Remote site connectivity issues [1]' holds (PlanHub: 'Since some projects take place in areas that are not well connected'), so the topic is real but the number must be dropped."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 39,
+ "usage": {
+  "input_tokens": 85442,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 343360,
+  "output_tokens": 15325,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 40,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

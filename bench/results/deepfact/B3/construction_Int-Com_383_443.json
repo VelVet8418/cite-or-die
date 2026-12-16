@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#383#443",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 221.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/blockchain-and-distributed-ledger-technologies-0",
+  "quote": "support innovation within a safe and future-proof technological and regulatory environment",
+  "reason": "The claim is a generic design principle, and official EU standardisation policy for blockchain/DLT explicitly ties standardisation to a 'future-proof technological and regulatory environment'; peer-reviewed literature likewise states blockchains 'must be standardised to be future-proof' (Kayikci & Subramanian 2022, corroborated via search results) and no source contradicts it."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 42232,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 496704,
+  "output_tokens": 8287,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

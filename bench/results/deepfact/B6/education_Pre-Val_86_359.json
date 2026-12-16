@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#86#359",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 312.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://experts.nau.edu/en/publications/the-effectiveness-of-duolingo-english-courses-in-developing-readi",
+  "quote": "This study evaluated the reading and listening proficiency levels of 245 English language learners who completed the Basic content (through Common European Framework of Reference for Languages [CEFR] level A2) of one of the following three Duolingo English courses: English for Japanese, Spanish, or Portuguese speakers. Participants self-reported having little to no prior proficiency in English and used Duolingo as their only learning tool.",
+  "reason": "A specific study in a mobile-assisted (Duolingo/MALL) context did evaluate beginners' listening outcomes: Jiang, Peters, Plonsky & Pajak (2024, CALICO Journal) tested the listening and reading proficiency of 245 learners with 'little to no prior proficiency,' and Jiang et al. (2021, FLA) similarly assessed beginning-level Duolingo learners' listening (n=225). Caveat: the following sentence's attribution to 'Botes et al., 2025' and its grit-as-primary-factor finding match no real study (the 245-learner study measured no grit), but that misattribution is outside this sentence, which is true as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 108257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 395456,
+  "output_tokens": 12742,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

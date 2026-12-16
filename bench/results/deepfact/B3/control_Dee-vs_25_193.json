@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#25#193",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 451.8,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "the proposed method almost always achieved the highest values, showing great superiority in background suppression",
+  "reason": "The cited nine-method SCRG/BSF table (Zhang et al., Remote Sensing 2018) contains only traditional methods (top-hat, LCM, MPCM, IPI, NIPPS, ReWIPI, SMSL, RIPT, NRAM) and no deep learning anywhere, so it cannot support a deep-vs-traditional comparison. No primary source found (DNANet, PFLRR, MEFA-Net, 2024 review, hybrid papers) tabulates SCRG/BSF for deep networks against sophisticated traditional methods; deep IRSTD papers report IoU/Pd/Fa instead."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 36005,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 231872,
+  "output_tokens": 13480,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

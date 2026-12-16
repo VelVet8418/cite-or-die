@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#14#574",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 70.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.healio.com/news/infectious-disease/20230721/women-in-study-preferred-longacting-injectable-hiv-prep-over-daily-pill",
+  "quote": "among participants who chose CAB, 77% cited preferring injections as the reason ... 11% desired a convenient or discrete PrEP method ... 8% valued CAB effectiveness",
+  "reason": "The OLE data support a strong preference for CAB-LA (78% in HPTN 084), but the stated reasons are wrong: most choosers cited simply preferring injections, and only 11% cited convenience or discretion."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 71025,
+  "cache_read_input_tokens": 80128,
+  "output_tokens": 1890,
+  "output_tokens_details": {
+   "thinking_tokens": 293
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 71025,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

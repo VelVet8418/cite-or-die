@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#48#558",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 40.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "since every construction project and site is unique, the value of data collected from one project is limited, unless the AI solution can adapt to a changing environment",
+  "reason": "The PlanHub article (published 2023-03-03) does say every project/site is unique and AI solutions must adapt to a changing environment, but it never states that rigorous testing and validation are required for each application; the closest text describes contractors informally testing tools. The attributed validation requirement is a fabricated detail, so the claim needs fixing, not keeping as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 20614,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 6912,
+  "output_tokens": 2681,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

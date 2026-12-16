@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#141#279",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 245.8,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1999-4893/12/7/128",
+  "quote": "usually contain a large amount of redundant information that results in deterioration of background modeling performance",
+  "reason": "The cited source [44] describes waving trees/water as 'disturbance' and 'redundant information' degrading (mostly multi-frame) background modeling — it never states that a single-frame model has 'no basis' for distinguishing background motion from foreground motion, and the trailing claim that such models 'lack the global scene understanding that a low-rank model provides' is unsourced. The mitigation element is supported (BSUV-Net 2.0: 'the median of previous 100 frames' as an input), so the topic is real but the absolutist wording overreaches the citation."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 21459,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 52736,
+  "output_tokens": 6338,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

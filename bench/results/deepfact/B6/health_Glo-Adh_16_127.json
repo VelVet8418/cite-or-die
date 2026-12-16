@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#16#127",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 266.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.eurekalert.org/news-releases/788371",
+  "quote": "The study enrolled 5,029 women from 15 clinical research sites in Uganda, South Africa and Zimbabwe. ... drug was detected in 29 percent of blood samples from women in the Truvada group ... 30 percent of samples in the oral tenofovir group ... 25 percent among those in the tenofovir gel group",
+  "reason": "The VOICE numbers are real (sites correct; reported adherence ~90%; drug detected in 25–30% of samples), but the claim misattributes VOICE participants to 'the DREAMS program' — DREAMS is a PEPFAR initiative launched in late 2014 for AGYW 15–24, after VOICE ended in 2012, and the cited Agot et al. paper never mentions DREAMS. Fix: replace 'participants in the DREAMS program' with 'VOICE participants'; ~93% should be softened to ~90% reported adherence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 21310,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 134592,
+  "output_tokens": 7229,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

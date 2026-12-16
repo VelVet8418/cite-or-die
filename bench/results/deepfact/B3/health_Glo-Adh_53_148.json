@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#53#148",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 174.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://en.wikipedia.org/wiki/Oceania",
+  "quote": "The largest and most populous country in Oceania is Australia",
+  "reason": "The adherence substance is supported: PrELUDE (Zablotska et al., AIDS Behav 2019) reports high PrEP adherence in Australia ('reported taking seven pills/week on 1,591 (88.5%) occasions') with 'No HIV infections were observed', comparable to US/Europe. However, the claim misattributes Australia as an 'Asian country' — authoritative sources classify Australia in Oceania, not Asia — so the wording needs correction to 'Asia-Pacific/Oceania'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 20858,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 159488,
+  "output_tokens": 6228,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

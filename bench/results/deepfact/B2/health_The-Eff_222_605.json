@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#222#605",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 179.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370791/",
+  "quote": "INSTI resistance may impact antiretroviral therapy (ART) options and success ... merit investigation due to significant potential consequences in terms of cross-resistance to INSTI-based ART regimens",
+  "reason": "Two peer-reviewed primary sources document major clinical consequences of these INSTI RAMs (high-level cabotegravir resistance, threatened first-line DTG/BIC options, INSTI-based ART avoided in the first real-world case, surveillance and RNA screening warranted), which supports the claim's substance; 'profound' is editorial wording but the direction and scope hold and nothing fetched contradicts it."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 25214,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 53888,
+  "output_tokens": 5920,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

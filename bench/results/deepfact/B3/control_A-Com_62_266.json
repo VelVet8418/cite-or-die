@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#62#266",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 183.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/1512.02325",
+  "quote": "SSD has comparable accuracy to methods that utilize an additional object proposal step and is much faster; for $500\\times 500$ input, SSD achieves 75.1% mAP, outperforming a comparable state of the art Faster R-CNN model.",
+  "reason": "The single-pass and real-time parts are supported by the cited MDPI review and the SSD paper, but 'significantly less accurate' is contradicted by the original SSD paper, which reports accuracy comparable to proposal-based methods and even outperforming a comparable Faster R-CNN at 500×500 input on VOC2007."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 4095,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 49664,
+  "output_tokens": 3800,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#81#160",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 131.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://doi.org/10.1056/NEJMoa1506273",
+  "quote": "The rate of HIV infection was 6.6 per 1000 person-years in the TDF-FTC group and 36.9 per 1000 person-years in the placebo group",
+  "reason": "Closed-book judgement: no pages fetched, and the quote is recalled from memory, not verified verbatim. Both regimens have shown high effectiveness with adequate adherence in their target populations (on-demand 86% reduction in IPERGAY among MSM; daily 86% in PROUD and roughly 67-90% in Partners PrEP), and both appear in guidelines. The hedged 'may improve' clause on offering a choice is consistent with observational dosing-choice cohorts, but I could not settle it from a quotable source."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 10857,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 9665,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

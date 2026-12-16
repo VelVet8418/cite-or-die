@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#5#336",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 95.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://orbilu.uni.lu/bitstream/10993/64148/1/Botesetal2023_L2Grit.pdf",
+  "quote": "L2 Grit was found to be the dominant predictor of L2 academic achievement, L2 engagement, and L2 motivation. L2 Grit outperformed domain-general Grit as a predictor variable in all models tested.",
+  "reason": "The cited Botes et al. (2023) paper directly demonstrates that the domain-specific L2 grit scale outperformed the domain-general grit scale as a predictor of language outcomes in every model (general grit was non-significant throughout), and it cites Teimouri et al. (2022) and Li & Yang (2023) for the same conclusion, so the claim holds as worded."
+ },
+ "models": [
+  "glm-5.3"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 47363,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 38016,
+  "output_tokens": 2318,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

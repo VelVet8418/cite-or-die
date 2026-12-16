@@ -1,0 +1,50 @@
+{
+ "uid": "control_Tra-Off#30#232",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1346.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/297.pdf",
+  "quote": "本文提出的 NFTD-sGSADMM 方法不仅可以获得高的检测性能，还能有较快的检测速度。",
+  "reason": "In the cited paper (Yang et al., 2025, Journal of Infrared and Millimeter Waves 44(2)), the authors never report a 27% improvement in efficiency or a 12% gain in detection accuracy—no percentage figures appear anywhere in the abstract, full text, or tables. Instead, the authors evaluate their method using ROC AUC metrics across six sequences (Tables 2–3) and per-frame runtimes in seconds (0.1778–0.4583 s in Table 4, faster than all competing LRSD baselines), contradicting the claim's fabricated numbers."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 11,
+ "n_tool_calls": 34,
+ "usage": {
+  "input_tokens": 42809,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 186304,
+  "output_tokens": 3975,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 35,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

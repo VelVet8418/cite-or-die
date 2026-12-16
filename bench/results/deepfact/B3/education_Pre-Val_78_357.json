@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#78#357",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 262.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://doi.org/10.1016/j.learninstruc.2023.101808",
+  "quote": "Perseverance of effort and working memory significantly predicted L2 writing performance in the argumentative task, while perseverance of effort and consistency of interest were significant predictors in the narrative task.",
+  "reason": "Primary literature supports the claim: Zhang & Zhang (2023, Learning and Instruction) found perseverance of effort significantly predicted writing performance on both argumentative and narrative tasks, and Fathi et al. (2024, SSLA) found L2 writing grit directly predicted writing achievement. However, the sentence's attached citation (PMC11687022) is a different study on grit/burnout/motivated behavior that never measured writing performance, so the citation link should be swapped to the actual Zhang & Zhang (2023) article."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 10,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 12228,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 280384,
+  "output_tokens": 7662,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#23#192",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 457.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "Table 2 SCRG and BSF values of the nine methods — TOPHAT, Sequence 1: SCRG 2.3839, BSF 4.10; PROPOSED, Sequence 1: SCRG 180.09, BSF 199.46",
+  "reason": "Table 2 of the cited paper (Sun et al., J. Infrared Millim. Waves 2025, 44(2):263) shows Top-hat at SCRG 2.3839/BSF 4.10 on Sequence 1 while the proposed tensor-nuclear-norm (model-driven optimization) method reaches SCRG 180.09/BSF 199.46 on the same sequence, matching the claimed ≈2.4/≈4 vs ≈180/≈199. Caveat: the method compared is model-driven, not a deep network, but the claim's own wording says 'model-driven' and is accurate."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 36617,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 234048,
+  "output_tokens": 13067,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

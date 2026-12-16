@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#63#569",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 308.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://single-market-economy.ec.europa.eu/sectors/construction_en",
+  "quote": "Up to 95% of construction, architecture, and civil engineering firms are micro-enterprises or small and medium-sized enterprise (SMES)",
+  "reason": "Official European Commission data confirms SMEs' significant presence in construction (~95% of firms), and the construction-AI literature I examined (e.g., Gardiner & Theobald's barriers piece, which discusses unaffordable costs for the 'bulk of the industry' but contains no policy/funding discussion) corroborates that policy's role in mitigating SME cost barriers is not well-documented; cross-sector policy documents (OECD 2025) exist but do not document construction-specific policy, matching the claim as scoped."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 31682,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 125312,
+  "output_tokens": 10902,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

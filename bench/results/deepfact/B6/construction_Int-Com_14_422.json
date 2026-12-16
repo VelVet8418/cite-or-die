@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#14#422",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 64.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "uses a combination of structured light and infrared depth sensing technology to capture 3D data ... Photogrammetry takes images as input and produces a map, a sketch, a measurement, or a 3D model",
+  "reason": "The cited study (and the CV-in-construction literature generally) processes raw site imagery via 3D reconstruction — structured-light depth sensing, photogrammetry, point clouds, scan-to-BIM — plus segmentation and point-cloud methods, not 'only object detection or image classification.' The 'only' restriction is false; the sentence should drop it and name the broader algorithm set."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 27769,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25600,
+  "output_tokens": 1814,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

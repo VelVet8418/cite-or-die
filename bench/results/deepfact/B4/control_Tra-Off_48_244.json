@@ -1,0 +1,50 @@
+{
+ "uid": "control_Tra-Off#48#244",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 153.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.mdpi.com/2072-4292/11/5/559",
+  "quote": "this paper uses quantitative evaluation indicators such as the receiver operating characteristic (ROC) curve",
+  "reason": "The one LRSD paper fetched in full reports ROC, SCR Gain, BSF and iteration number, and search snippets of other LRSD papers list SCRG, BSF and ROC/AUC, not F1. The claim that F1 is widely adopted and routinely used in LRSD literature overstates its scope and cites only a general F1 guide."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 417,
+  "cache_creation_input_tokens": 10234,
+  "cache_read_input_tokens": 65105,
+  "output_tokens": 3043,
+  "output_tokens_details": {
+   "thinking_tokens": 1045
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10234,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#3#460",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 142.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pms2022.sciencesconf.org",
+  "quote": "The first workshop was held in Lisbon in July 1988.",
+  "reason": "The official website of the International Workshop on Project Management and Scheduling series states verbatim 'The first workshop was held in Lisbon in July 1988', contradicting both the city (Zurich vs. Lisbon) and year (1978 vs. 1988) in the claim. The report's own cited source [1] (Ghent RCPSP page) mentions no conference at all, so the historical anchor is unsupported and misstated."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 30927,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 181248,
+  "output_tokens": 3840,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

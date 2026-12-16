@@ -1,0 +1,24 @@
+All 16 claims verified. Every cited URL loaded and every quoted sentence was found verbatim on its page.
+
+## Verdicts — Track 3
+
+| ID | Verdict | Reason | Evidence | Correction |
+|---|---|---|---|---|
+| T3-01 | KEEP | — | Quote found at URL. PAHO news release dated 17 Nov 2026; sentence "Following the Commission's assessment and recommendations, which were accepted by PAHO Director Dr. Jarbas Barbosa, endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States." appears verbatim. | — |
+| T3-02 | KEEP | — | Quote found at URL. "All three countries have therefore lost their measles elimination status." appears verbatim, directly following the sentence in T3-01 ("therefore" ties the loss to the re-established transmission). | — |
+| T3-03 | KEEP | — | Quote found at URL. "The call follows the 10–13 November meeting of the Measles, Rubella and Congenital Rubella Syndrome Elimination Regional Monitoring and Re-Verification Commission (RVC)…" appears verbatim; the T3-01 sentence confirms recommendations "were accepted by PAHO Director Dr. Jarbas Barbosa". Year 2026 is the release's own context (dated 17 Nov 2026). | — |
+| T3-04 | KEEP | — | Quote found at URL. "Under the Commission's criteria, endemic transmission is considered re-established when the same measles virus genotype and lineage circulate uninterrupted for 12 months or more in a country." appears verbatim. | — |
+| T3-05 | KEEP | — | Quote found at URL. PAHO Q&amp;A (17 Nov 2026), Q2 list "The relevant periods of sustained transmission are:" includes verbatim: "United States: outbreak began on 20 January 2025; the 12-month threshold was reached on 20 January 2026." | — |
+| T3-06 | KEEP | — | Quote found at URL. Verbatim bullet: "Mexico: outbreak began on 1 February 2025; the 12-month threshold was reached on 1 February 2026." | — |
+| T3-07 | KEEP | — | Quote found at URL. Verbatim bullet: "Bolivia: outbreak began on 16 April 2025; the 12-month threshold was reached on 16 April 2026." | — |
+| T3-08 | KEEP | — | Quote found at URL. CDC HAN CDCHAN-00534, 4 Dec 2026, "Ongoing Measles Transmission in the United States…", states (Summary and Background): "…the Pan American Health Organization (PAHO) determined in November 2026 that the United States no longer holds measles elimination status." Claim correctly attributes the determination to PAHO. | — |
+| T3-09 | KEEP | — | Quote found at URL. Page loads as "Joint Statement: Loss of U.S. Measles Elimination Status | CDC Newsroom" with "For immediate release: November 17, 2026" directly below the heading. | — |
+| T3-10 | KEEP | — | Quote found at URL. PAHO Q&amp;A Q10 states verbatim: "In January 2026, WHO announced that six countries in the European Region had lost their measles elimination status: Armenia, Austria, Azerbaijan, Spain, the United Kingdom and Uzbekistan." | — |
+| T3-11 | KEEP | — | Quote found at URL. Verbatim: "The decisions were made by the European Regional Verification Commission in September 2025, based on epidemiological data from 2024, which demonstrated that endemic measles transmission had been re-established in these countries." | — |
+| T3-12 | KEEP | — | Quote found at URL. Crisis24 article (pub. 23 Feb 2026) contains verbatim: "On Jan. 26, 2026, the WHO announced that Armenia, Austria, Azerbaijan, Spain, the UK, and Uzbekistan had lost their measles elimination status due to uninterrupted transmission for 12 or more months in defined geographical areas." Claim is correctly framed as secondary ("is reported as"). | — |
+| T3-13 | KEEP | — | Quote found at URL. SSI EPI-NEWS No 6/2026 (updated 3 Mar 2026) contains verbatim: "The WHO European Region has now published the final evaluation of elimination status for all 53 Member States in 2024." followed by "Unfortunately, six countries have lost their elimination status… Armenia, Austria, Azerbaijan, Spain, the United Kingdom (UK) and Uzbekistan." | — |
+| T3-14 | KEEP | — | Quote found at URL. Verbatim: "Meanwhile, Canada has interrupted the chain of transmission associated with the outbreak that led to its loss of status and is working to regain elimination status." ("As of 17 Nov 2026" is the release date.) | — |
+| T3-15 | KEEP | — | Quote found at URL. Verbatim: "The Region of the Americas, the first in the world to eliminate measles, regained its elimination status in 2024 after successfully interrupting endemic transmission in Venezuela and Brazil." Page's only regain reference; Canada still "working to regain" per T3-14 quote. | — |
+| T3-16 | KEEP | — | Quote found at URL. Verbatim: "However, the loss of regional status in November 2025, following sustained transmission in Canada, was a major setback." directly follows the 2024-regain sentence. | — |
+
+Checked: 16 · KEEP: 16 · FIX: 0 · KILL: 0

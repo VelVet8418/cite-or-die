@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#22#191",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 126.9,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.joca.cn/EN/Y2025/V45/I1/284",
+  "quote": "| ACM | 79.917 | 12.284 | 0.545 | 0.633 | 0.774 | 0.670 |",
+  "reason": "No source gives a ~10% SCRG boost or a marginal BSF edge for deep detectors. Traditional methods on IRSTD-1K (e.g., IPI SCRG 151/BSF 118) and deep methods (e.g., ACM SCRG 79.9/BSF 12.3) come from different protocols and don't settle the claim. The cited PDF couldn't be read, and the report says its best method is model-driven, not learning-based."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 419,
+  "cache_creation_input_tokens": 32951,
+  "cache_read_input_tokens": 67223,
+  "output_tokens": 2774,
+  "output_tokens_details": {
+   "thinking_tokens": 1078
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 32951,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

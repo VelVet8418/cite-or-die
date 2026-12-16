@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#12#222",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 106.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18276v1",
+  "quote": "Infrared small target detection is a crucial task in military and civilian fields using Infrared Search and Track (IRST)",
+  "reason": "The task's criticality is well supported, but sources restrict it to enumerated domains (military/civilian surveillance, early warning, remote sensing) with hedged wording like 'often used in different civilian and military applications' — none supports the universal 'across all advanced sensing and monitoring applications'. Replace 'all' with the specific domains the literature names."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 16047,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 8512,
+  "output_tokens": 2994,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

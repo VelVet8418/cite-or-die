@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#110#276",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 30.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2508.04190v1",
+  "quote": "To mitigate inter-stage transmission loss in the BAM, we introduce a Memory-Augmented Module (MAM) ... To address feature degradation across stages, we introduce a Memory-Augmented Module (MAM) that reinforces background information adaptively.",
+  "reason": "The RPCANet++ paper explicitly states the MAM was introduced to mitigate inter-stage (across-stage) transmission loss/degradation of background features, exactly as the claim words it."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 17566,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 16064,
+  "output_tokens": 743,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

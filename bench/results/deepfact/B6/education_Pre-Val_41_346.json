@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#41#346",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 198.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10506257/",
+  "quote": "the role of personality strength (grit) in language learning has been gradually uncovered in recent years, though studies are few in number compared with other positive constructs ... although research which examines the role of grit has entered a fast growth phase since 2020, there is still a need for expansion and diversification in scopes ... Shehzad et al. (2022) specified the relationship between grit (PE and CI), self-efficacy beliefs toward pronunciation, and pronunciation performance based on 350 Saudi Arabian EFL university students.",
+  "reason": "A systematic review of all 32 empirical grit-in-SLA studies (2017-2022) shows speaking-related scores were almost never the direct outcome (only Shehzad et al.'s pronunciation study) while grit research overall was 'few in number' yet in a 'fast growth phase since 2020' via indirect WTC/mediation studies, matching the claim's 'few direct, indirect growing'. Independent searches confirmed only a handful of direct speaking-performance studies exist (Sun et al. 2024; Róg & Krawiec 2024; Wu & Rose 2025)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 114059,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 397632,
+  "output_tokens": 10861,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

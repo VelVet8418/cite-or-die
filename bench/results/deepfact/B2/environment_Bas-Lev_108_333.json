@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Bas-Lev#108#333",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 351.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/sciadv.abq8015?fields=title,abstract",
+  "quote": "Here, a global analysis of 1088 soil metagenomic samples detected 558 ARGs in soils ... ARG abundance in agricultural habitats was higher than that in nonagricultural habitats",
+  "reason": "Each testable component holds: Zheng et al. 2022 (Sci Adv) detected 558 ARGs across 1088 soils globally with higher abundance in agricultural habitats (worldwide agricultural baseline); the 'legacy of decades of antibiotic use' matches archived-soil evidence ('growing abundance of ARGs since 1940', Nat Commun 2025) and the review statement 'The pervasive utilization of antibiotics has led to the accumulation of ARGs in the soil'; and the benchmark purpose matches Abramova et al. 2023 (Environ Int), a paper explicitly establishing a global qPCR baseline for environmental AMR surveillance."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 22,
+ "usage": {
+  "input_tokens": 27803,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 309696,
+  "output_tokens": 8356,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 23,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

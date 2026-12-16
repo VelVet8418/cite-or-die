@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#637#453",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 342.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://patents.google.com/patent/US10713737B1/en",
+  "quote": "obtaining an image and/or obtaining information from an electronic device regarding items delivered to a construction site ... Terms of a smart contract for the delivery are referenced on the distributed ledger in the storage medium. ... where the delivery satisfies the smart contract, electronic payment may be provided for the delivery to the supply company",
+  "reason": "The claim is a hedged design suggestion, and a published patent describes the same pattern: a smart contract releases payment to the supplier once image-based delivery info from the construction site meets its terms."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 373,
+  "cache_creation_input_tokens": 83864,
+  "cache_read_input_tokens": 176885,
+  "output_tokens": 2430,
+  "output_tokens_details": {
+   "thinking_tokens": 466
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 83864,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#273#614",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 172.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/en-us/media-center/news/press-releases/2025/march/new-implementation-study-data",
+  "quote": "The proportion of individuals covered by PrEP during follow-up was highest in the CAB LA group (96.2%, 221,273/ 229,951 days), followed by the oral PrEP group within The Choice Cohort (64.1%, 32,272/ 50,310 days) and lowest in the comparison group (47.4%, 191,765/ 404,781 days).",
+  "reason": "The 96.2% and 64.1% figures match the cited ViiV release, but both come from the same ImPrEP CAB Brasil study (The Choice Cohort), not from 'another observational study' — the external comparator cohort covered PrEP on only 47.4% of days. The attribution of the 64.1% to a different study is incorrect."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 26203,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 48576,
+  "output_tokens": 2034,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

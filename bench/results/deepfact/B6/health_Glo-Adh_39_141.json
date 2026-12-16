@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#39#141",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 333.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1186/s12879-018-3463-4",
+  "quote": "results from a series of recent open label papers and abstracts suggest high adherence in a variety of real-world settings ... One open label intervention of daily PrEP found 80% of participants had protective plasma drug levels at 48 weeks",
+  "reason": "A global systematic review of oral PrEP adherence (Sidebottom et al. 2018) states that recent open-label real-world studies — including US, UK, and Canada MSM implementation studies — report high adherence among continuing users (e.g., 80% with protective drug levels at 48 weeks in a US study; 86% risk reduction in UK/Canada clinical deployment), matching the claim that those who continue in North America/Europe generally maintain high adherence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 21945,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 162368,
+  "output_tokens": 5996,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

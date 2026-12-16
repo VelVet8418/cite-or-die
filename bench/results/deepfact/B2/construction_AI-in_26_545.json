@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#26#545",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 265.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://bura.brunel.ac.uk/bitstream/2438/23473/3/FullText.pdf",
+  "quote": "The use of 4G (LTE/max) communication technologies have been able to solve this problem to a considerable extent. The emergence of 5G offers even greater reliability for construction sites due to its high data rate, reduced latency, energy saving, cost reduction, higher system capacity, and massive device connectivity.",
+  "reason": "The cited paper (Abioye et al. 2021, JOBE 44:103299) discusses 4G/5G only qualitatively and contains no 30% statistic or any 2020–2025 adoption measurement anywhere in its full text — a 2021 paper reviewing literature from 1960–2020 could not measure that period. The attributed quantification is fabricated."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 9,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 40484,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 184192,
+  "output_tokens": 5118,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

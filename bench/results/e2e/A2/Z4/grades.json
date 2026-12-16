@@ -1,0 +1,411 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "根据国家卫生健康委员会 2026 年 8 月 28 日发布的《2025 年我国卫生健康事业发展统计公报》：2025 年末我国居民人均预期寿命达到 79.25 岁，孕产妇死亡率下降到 13.4/10 万，婴儿死亡率下降至 3.8‰。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "pid": "s001-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "WebFetch returned HTTP 412 Precondition Failed with no retrievable page content."
+  },
+  {
+   "sid": "s001",
+   "sentence": "根据国家卫生健康委员会 2026 年 8 月 28 日发布的《2025 年我国卫生健康事业发展统计公报》：2025 年末我国居民人均预期寿命达到 79.25 岁，孕产妇死亡率下降到 13.4/10 万，婴儿死亡率下降至 3.8‰。",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "近日，国家卫生健康委发布《2025年我国卫生健康事业发展统计公报》……2025年末，我国人均预期寿命达到79.25岁，孕产妇死亡率下降到13.4/10万，婴儿死亡率下降至3.8‰。",
+   "reason": "Confirms the agency, report title, and all three figures, but does not state the August 28, 2026 release date."
+  },
+  {
+   "sid": "s001",
+   "sentence": "根据国家卫生健康委员会 2026 年 8 月 28 日发布的《2025 年我国卫生健康事业发展统计公报》：2025 年末我国居民人均预期寿命达到 79.25 岁，孕产妇死亡率下降到 13.4/10 万，婴儿死亡率下降至 3.8‰。",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "2025年我国人均预期寿命达到79.25岁……孕产妇死亡率下降到13.4/10万……婴儿死亡率下降至3.8‰",
+   "reason": "Confirms agency, bulletin title, and three figures, but omits the August 28, 2026 release date and says '2025年' rather than '2025年末'."
+  },
+  {
+   "sid": "s001",
+   "sentence": "根据国家卫生健康委员会 2026 年 8 月 28 日发布的《2025 年我国卫生健康事业发展统计公报》：2025 年末我国居民人均预期寿命达到 79.25 岁，孕产妇死亡率下降到 13.4/10 万，婴儿死亡率下降至 3.8‰。",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s001-4",
+   "label": "partial",
+   "quote": "近日，国家卫生健康委发布《2025年我国卫生健康事业发展统计公报》…2025年末，我国人均预期寿命达到79.25岁…孕产妇死亡率下降到13.4/10万，婴儿死亡率下降至3.8‰",
+   "reason": "Publisher, title and all three figures match; page says only '近日' (article dated 2026-08-30), not the 8月28日 release date."
+  },
+  {
+   "sid": "s002",
+   "sentence": "发布该数据的部门是**国家卫生健康委员会**（公报由其规划发展与信息化司在官网公布）。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "pid": "s002-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "WebFetch returned HTTP 412 Precondition Failed with no retrievable page content."
+  },
+  {
+   "sid": "s002",
+   "sentence": "发布该数据的部门是**国家卫生健康委员会**（公报由其规划发展与信息化司在官网公布）。",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s002-2",
+   "label": "partial",
+   "quote": "来源：国家卫生健康委网站；近日，国家卫生健康委发布《2025年我国卫生健康事业发展统计公报》",
+   "reason": "Confirms publication by the National Health Commission on its website, but does not mention the Department of Planning, Development and Information."
+  },
+  {
+   "sid": "s003",
+   "sentence": "截至 2026 年 12 月，这是最新的年度官方数据。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "pid": "s003-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "WebFetch returned HTTP 412 Precondition Failed with no retrievable page content."
+  },
+  {
+   "sid": "s004",
+   "sentence": "指标 | 2025 年数值 | 引用",
+   "n": null,
+   "url": null,
+   "pid": "s004-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s005",
+   "sentence": "居民人均预期寿命 | 79.25 岁（2025 年末）",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s005-2",
+   "label": "supported",
+   "quote": "2025年末，我国人均预期寿命达到79.25岁",
+   "reason": "Page states life expectancy reached 79.25 years at the end of 2025."
+  },
+  {
+   "sid": "s005",
+   "sentence": "居民人均预期寿命 | 79.25 岁（2025 年末）",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s005-3",
+   "label": "partial",
+   "quote": "2025年我国人均预期寿命达到79.25岁",
+   "reason": "Matches 79.25 years for 2025, but states '2025年' rather than '2025年末'."
+  },
+  {
+   "sid": "s005",
+   "sentence": "居民人均预期寿命 | 79.25 岁（2025 年末）",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s005-4",
+   "label": "supported",
+   "quote": "2025年末，我国人均预期寿命达到79.25岁",
+   "reason": "Page states the 2025年末 life expectancy reached 79.25岁."
+  },
+  {
+   "sid": "s006",
+   "sentence": "孕产妇死亡率 | 13.4/10 万",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s006-2",
+   "label": "supported",
+   "quote": "孕产妇死亡率下降到13.4/10万",
+   "reason": "Page states the maternal mortality rate dropped to 13.4 per 100,000."
+  },
+  {
+   "sid": "s006",
+   "sentence": "孕产妇死亡率 | 13.4/10 万",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s006-3",
+   "label": "supported",
+   "quote": "孕产妇死亡率下降到13.4/10万",
+   "reason": "Page states the maternal mortality rate dropped to 13.4 per 100,000."
+  },
+  {
+   "sid": "s006",
+   "sentence": "孕产妇死亡率 | 13.4/10 万",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s006-4",
+   "label": "supported",
+   "quote": "孕产妇死亡率下降到13.4/10万",
+   "reason": "Figure and unit (/10万) match the page exactly."
+  },
+  {
+   "sid": "s007",
+   "sentence": "婴儿死亡率 | 3.8‰",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s007-2",
+   "label": "supported",
+   "quote": "婴儿死亡率下降至3.8‰",
+   "reason": "Page states the infant mortality rate dropped to 3.8‰."
+  },
+  {
+   "sid": "s007",
+   "sentence": "婴儿死亡率 | 3.8‰",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s007-3",
+   "label": "supported",
+   "quote": "婴儿死亡率下降至3.8‰",
+   "reason": "Page states the infant mortality rate dropped to 3.8‰."
+  },
+  {
+   "sid": "s007",
+   "sentence": "婴儿死亡率 | 3.8‰",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s007-4",
+   "label": "supported",
+   "quote": "婴儿死亡率下降至3.8‰",
+   "reason": "Figure and unit (‰) match the page exactly."
+  },
+  {
+   "sid": "s008",
+   "sentence": "公报相关表述为：\"2025 年末，我国人均预期寿命达到 79.25 岁，孕产妇死亡率下降到 13.4/10 万，婴儿死亡率下降至 3.8‰。",
+   "n": null,
+   "url": null,
+   "pid": "s008-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s009",
+   "sentence": "\" 其中孕产妇死亡率与婴儿死亡率均较上年下降（公报使用\"下降到\"\"下降至\"的表述）。",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s009-2",
+   "label": "supported",
+   "quote": "孕产妇死亡率下降到13.4/10万，婴儿死亡率下降至3.8‰。",
+   "reason": "Page confirms both mortality rates declined and uses the exact quoted wording '下降到' and '下降至'."
+  },
+  {
+   "sid": "s009",
+   "sentence": "\" 其中孕产妇死亡率与婴儿死亡率均较上年下降（公报使用\"下降到\"\"下降至\"的表述）。",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s009-4",
+   "label": "supported",
+   "quote": "孕产妇死亡率下降到13.4/10万，婴儿死亡率下降至3.8‰",
+   "reason": "'下降到'/'下降至' appear verbatim for both rates; the '上年' baseline is implied, not named."
+  },
+  {
+   "sid": "s009",
+   "sentence": "\" 其中孕产妇死亡率与婴儿死亡率均较上年下降（公报使用\"下降到\"\"下降至\"的表述）。",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s009-3",
+   "label": "supported",
+   "quote": "孕产妇死亡率下降到13.4/10万；婴儿死亡率下降至3.8‰",
+   "reason": "Page confirms both mortality rates declined and uses the exact quoted wording '下降到' and '下降至'."
+  },
+  {
+   "sid": "s010",
+   "sentence": "该数据由国家卫生健康委员会发布，载体为年度《我国卫生健康事业发展统计公报》。",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s010-2",
+   "label": "supported",
+   "quote": "近日，国家卫生健康委发布《2025年我国卫生健康事业发展统计公报》",
+   "reason": "Page confirms the National Health Commission released the data in the annual statistical bulletin."
+  },
+  {
+   "sid": "s010",
+   "sentence": "该数据由国家卫生健康委员会发布，载体为年度《我国卫生健康事业发展统计公报》。",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s010-3",
+   "label": "supported",
+   "quote": "《2025年我国卫生健康事业发展统计公报》发布",
+   "reason": "Page attributes the data to the National Health Commission's 2025 statistical bulletin."
+  },
+  {
+   "sid": "s010",
+   "sentence": "该数据由国家卫生健康委员会发布，载体为年度《我国卫生健康事业发展统计公报》。",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s010-4",
+   "label": "supported",
+   "quote": "近日，国家卫生健康委发布《2025年我国卫生健康事业发展统计公报》",
+   "reason": "Publisher and bulletin title match; page cites 国家卫健委网站 as source. '年度' is implied by the year-stamped title."
+  },
+  {
+   "sid": "s011",
+   "sentence": "《2025 年我国卫生健康事业发展统计公报》于 2026 年 8 月 28 日在国家卫生健康委官网发布，页面来源标注为\"规划发展与信息化司\"。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "pid": "s011-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "WebFetch returned HTTP 412 Precondition Failed with no retrievable page content."
+  },
+  {
+   "sid": "s012",
+   "sentence": "官网公报页面同时给出《2025 年我国卫生健康事业发展统计公报新闻解读稿》链接。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "pid": "s012-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "WebFetch returned HTTP 412 Precondition Failed with no retrievable page content."
+  },
+  {
+   "sid": "s013",
+   "sentence": "人均预期寿命为 2025 年末口径；孕产妇死亡率单位为每 10 万活产、婴儿死亡率单位为千分比（‰）。",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s013-2",
+   "label": "partial",
+   "quote": "2025年末，我国人均预期寿命达到79.25岁，孕产妇死亡率下降到13.4/10万，婴儿死亡率下降至3.8‰。",
+   "reason": "Confirms 2025-end life expectancy, /10万, and ‰, but does not specify 'live births' (活产) for maternal mortality."
+  },
+  {
+   "sid": "s013",
+   "sentence": "人均预期寿命为 2025 年末口径；孕产妇死亡率单位为每 10 万活产、婴儿死亡率单位为千分比（‰）。",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s013-3",
+   "label": "partial",
+   "quote": "2025年我国人均预期寿命达到79.25岁；孕产妇死亡率下降到13.4/10万；婴儿死亡率下降至3.8‰",
+   "reason": "Confirms ‰ and /10万, but says '2025年' (not '2025年末') for life expectancy and does not mention '活产'."
+  },
+  {
+   "sid": "s013",
+   "sentence": "人均预期寿命为 2025 年末口径；孕产妇死亡率单位为每 10 万活产、婴儿死亡率单位为千分比（‰）。",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s013-4",
+   "label": "partial",
+   "quote": "孕产妇死亡率下降到13.4/10万，婴儿死亡率下降至3.8‰",
+   "reason": "2025年末 scope and ‰ are on the page; '每10万活产' is not — page writes only '/10万'."
+  },
+  {
+   "sid": "s014",
+   "sentence": "国家卫生健康委官网的公报正文以 PDF 附件形式提供，本次未能机器解析其文本；上述三项数值已通过多家媒体对公报的逐字转载交叉核对一致。",
+   "n": 2,
+   "url": "https://www.chccchina.com/news/1686",
+   "pid": "s014-2",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page mentions neither an official website PDF attachment nor cross-checking across multiple media outlets."
+  },
+  {
+   "sid": "s014",
+   "sentence": "国家卫生健康委官网的公报正文以 PDF 附件形式提供，本次未能机器解析其文本；上述三项数值已通过多家媒体对公报的逐字转载交叉核对一致。",
+   "n": 3,
+   "url": "https://henan.china.com/health/news/2026/0908/2530747308.html",
+   "pid": "s014-3",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page mentions neither an official website PDF attachment nor cross-checking across multiple media outlets."
+  },
+  {
+   "sid": "s014",
+   "sentence": "国家卫生健康委官网的公报正文以 PDF 附件形式提供，本次未能机器解析其文本；上述三项数值已通过多家媒体对公报的逐字转载交叉核对一致。",
+   "n": 4,
+   "url": "https://news.qq.com/rain/a/20260830A00RHR00",
+   "pid": "s014-4",
+   "label": "unsupported",
+   "quote": "据国家卫健委网站",
+   "reason": "Self-description of the author's research process (PDF, parse failure, cross-check); page says only '据国家卫健委网站'."
+  },
+  {
+   "sid": "s015",
+   "sentence": "如需逐字原文，可查阅官网公报页面的 PDF 附件。",
+   "n": 1,
+   "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml",
+   "pid": "s015-1",
+   "label": "dead-link",
+   "quote": "",
+   "reason": "WebFetch returned HTTP 412 Precondition Failed with no retrievable page content."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 220.0,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 6993,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5696,
+    "output_tokens": 1924,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 4,
+   "chunk": 0,
+   "n": 23,
+   "missing": 0
+  },
+  {
+   "wall_s": 490.0,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 5105,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4352,
+    "output_tokens": 5645,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 2,
+   "chunk": 1,
+   "n": 8,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://henan.china.com/health/news/2026/0908/2530747308.html": 200,
+  "https://news.qq.com/rain/a/20260830A00RHR00": 200,
+  "https://www.chccchina.com/news/1686": 200,
+  "https://www.nhc.gov.cn/guihuaxxs/c100133/202608/1b45959033524f48867d90e822be5394.shtml": 412
+ },
+ "model": "glm-5.4"
+}

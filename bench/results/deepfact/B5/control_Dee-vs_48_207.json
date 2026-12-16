@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#48#207",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 118.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2103.14201",
+  "quote": "Second, limited to the datasets scale and the lack of interpretability, deep models usually suffer from an over-fitting problem, which causes false alarms and missing detection on some dim targets.",
+  "reason": "Closed-book judgement from memory, no page fetched, quote unverified: on NUAA-SIRST/IRSTD-1k the deep methods (e.g. ACM/ALCNet, ISNet) report higher aggregate Pd/IoU than the model-driven baselines, which supports fewer misses overall, but I recall no source stating that deep nets preserve dim targets specifically, and ISNet (CVPR 2022) describes the opposite tendency (over-fitted deep models miss some dim targets). Evidence is mixed, so narrow the sentence to higher overall detection probability with a direct citation."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 299,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 7104,
+  "output_tokens": 8492,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

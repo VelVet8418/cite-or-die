@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#63#323",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 374.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/36444046/",
+  "quote": "Eleven years after discontinuing manure application, most soil ARG levels declined but remained elevated.",
+  "reason": "Zhang et al. 2023 (J. Hazard. Mater., PMID 36444046) states verbatim that eleven years after discontinuing manure application, most soil ARG levels declined but remained elevated, matching the claim's direction, timescale (~a decade) and above-background persistence. Note the report's own citation (Lin et al. 2019 grassland study) only covers short-term dissipation and cannot document a decade; the correct primary support is Zhang et al. 2023."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 26365,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 212416,
+  "output_tokens": 7182,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

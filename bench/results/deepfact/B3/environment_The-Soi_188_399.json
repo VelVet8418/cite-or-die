@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#188#399",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 253.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.nature.com/articles/s44296-024-00030-y",
+  "quote": "However, adsorption of eDNA by kaolinite showed a reduced degradation of ARGs by DNase.",
+  "reason": "A peer-reviewed review states directly that adsorption of eDNA to clay (kaolinite) reduces DNase-mediated degradation of ARGs, and that clay minerals adsorb nucleic acids via cation bridging and inhibit their dispersal in soil; classic primary studies (Pietramellara 2001; Cai 2006; Romanowski 1991) likewise show clay-bound DNA is physically protected from nuclease degradation. This matches the claim that clay adsorption increases ARG persistence by protecting them from degradation and keeping them in the soil matrix."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 27797,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 208256,
+  "output_tokens": 5089,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

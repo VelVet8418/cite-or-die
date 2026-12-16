@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#5#336",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 416.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/is-there-much-ado-about-grit-in-l2-learning-a-critical-examination-of-l2-grit-and-its-facets/0C577BB76F0445D49866827FDC890C56",
+  "quote": "L2 grit showed stronger associations with motivation, emotions, and language proficiency than domain-general grit",
+  "reason": "Peer-reviewed SLA research, including Teimouri's critical examination and replication in Studies in Second Language Acquisition and Zhao's (2023) systematic review in Frontiers in Psychology, directly confirms that domain-specific L2 grit measures exhibit stronger predictive power for language outcomes than domain-general grit scales."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 16315,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 63680,
+  "output_tokens": 1461,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 2
+}

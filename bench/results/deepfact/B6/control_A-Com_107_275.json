@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#107#275",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 141.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2311.00917v1",
+  "quote": "this framework uses neural layers to approximate the sparsity constraint function within a target extraction module (TEM). ... we adopt simple convolution layers and ReLU to simulate the function ∇𝒮 ... we learn the function ∇𝒮 end-to-end without complex matrix operations such as soft thresholding",
+  "reason": "The cited RPCANet paper (WACV 2024; arXiv 2311.00917, same paper — CVF PDF was 403) states verbatim that the target extraction module approximates the sparsity constraint using simple convolution layers (with ReLU), learned end-to-end in place of soft-thresholding. The claim's substance holds as worded; only the module's name differs (report uses RPCANet++'s 'OEM' vs. this paper's 'TEM'), which is immaterial."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 17252,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 32320,
+  "output_tokens": 2060,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

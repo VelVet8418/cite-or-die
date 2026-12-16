@@ -1,0 +1,50 @@
+{
+ "uid": "construction_A-Sys#48#465",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 501.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.projectmanagement.ugent.be/research/project_scheduling/rcpsp",
+  "quote": "The Multi-Mode RCPSP, abbreviated as the MMRCPSP, that assumes that activities have multiple possible durations, each with a different resource requirement",
+  "reason": "Authoritative RCPSP documentation from Ghent University's Operations Research & Scheduling Research Group confirms that the Multi-Mode RCPSP assigns activities multiple possible execution modes with distinct durations and resource requirements, which is further corroborated by Artelys's MRCPSP model description stating that both the duration and resource consumptions of tasks depend on the assigned mode."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 25020,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 114624,
+  "output_tokens": 1272,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

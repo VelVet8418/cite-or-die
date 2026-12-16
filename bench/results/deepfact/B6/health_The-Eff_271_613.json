@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#271#613",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 69.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2025/march/new-implementation-study-data",
+  "quote": "Eighty-three percent of the 1,447 participants who were free to choose either CAB LA or oral PrEP chose CAB LA ... covered by PrEP during follow-up was highest in the CAB LA group (96.2%, 221,273/229,951 days), followed by the oral PrEP group within The Choice Cohort (64.1%, 32,272/50,310 days) ... offering CAB LA injections significantly improved PrEP coverage and HIV prevention for young key populations",
+  "reason": "The cited primary source confirms the ImPrEP CAB Brasil (Choice Cohort) study gave 1,447 participants a choice of CAB-LA or oral PrEP (83% chose CAB-LA) and measured the impact on coverage (96.2% vs 64.1% PrEP-covered days), directly supporting both components of the claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 25081,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23296,
+  "output_tokens": 1505,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

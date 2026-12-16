@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#95#163",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 90.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://iris.who.int/bitstream/handle/10665/279834/WHO-CDS-HIV-18.10-eng.pdf",
+  "quote": "Indicator PrEP 2. Continuation on PrEP Indicator definition Percentage of PrEP users who continued on oral PrEP for three consecutive months after having initiated PrEP in the last 12 months. ... All people who return for the three-month visit and took PrEP until that time should be counted, whether or not they chose to continue with PrEP after the three-month visit.",
+  "reason": "WHO's PrEP Monitoring and Evaluation module defines continuation/retention at 3 months (measured by return for the three-month visit, when refills are dispensed) as core indicator PrEP 2 for routine program monitoring, alongside PEPFAR's PrEP_CURR — confirming 3-month refill retention is a common program metric."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 61582,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 52864,
+  "output_tokens": 3596,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

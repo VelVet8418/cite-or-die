@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#297#620",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 142.0,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/news/item/28-07-2022-who-recommends-long-acting-cabotegravir-for-hiv-prevention",
+  "quote": "That means overcoming critical barriers in low- and middle-income countries, including implementation challenges and costs.",
+  "reason": "The delivery-complexity paradox (RNA testing before every injection, bimonthly clinic visits) is real and documented, but no source supports the superlative that it is the 'single greatest barrier' to scale-up; WHO lists implementation challenges and costs together without ranking, and MSF's access brief on 'places where it is needed most' names price, registration, licensing, and supply — not testing complexity — as the constraining factors. The sentence should be softened to 'a major barrier' rather than the unranked 'single greatest'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 31422,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 225088,
+  "output_tokens": 4654,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

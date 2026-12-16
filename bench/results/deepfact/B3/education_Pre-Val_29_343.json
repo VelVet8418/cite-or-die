@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#29#343",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 378.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/is-there-much-ado-about-grit-in-l2-learning-a-critical-examination-of-l2-grit-and-its-facets/0C577BB76F0445D49866827FDC890C56",
+  "quote": "from a meta-analytic perspective, L2 grit exhibits a markedly stronger correlation with L2 achievement (r = .41, 95% CI [.31, .51]) ... while L2 grit had a strong positive relationship with language proficiency (r = .42)",
+  "reason": "The claim's r≈0.5–0.7 range overstates the evidence: the meta-analytic grit–achievement correlation is r = .41 (95% CI .31–.51), Mikami's replication reported r = .42, and study-level values are typically r ≈ .14–.42. The 'moderate' characterization stands, but the numeric range should be corrected to roughly r ≈ .3–.45."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 12751,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 114688,
+  "output_tokens": 4609,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

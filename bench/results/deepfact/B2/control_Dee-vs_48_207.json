@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#48#207",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 177.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11819943",
+  "quote": "Traditional algorithms such as Top-hat and IPI are easily disturbed by dense background noise ... resulting in large false alarm areas, or even missed detection, with poor performance ... deep learning algorithms such as MD&FA have much better results",
+  "reason": "A peer-reviewed IRSTD study benchmarking traditional (Top-hat, IPI) vs deep methods reports missed detections and poor background suppression for traditional algorithms, with deep methods achieving far higher detection probability (Pd ~98–99% vs ~69–71%), directly supporting that deep networks suppress background better and preserve dim targets better."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 12839,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 29312,
+  "output_tokens": 2964,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

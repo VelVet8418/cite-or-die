@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#23#129",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 502.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003670",
+  "quote": "Across both arms, 25% had high adherence at month 3, 21% at month 6, and 9% at month 12.",
+  "reason": "In HPTN 082 among young women aged 16–25 in South Africa and Zimbabwe (Celum et al., PLoS Med 2021), both study arms received adherence counseling at every visit (plus 2-way SMS and adherence clubs), yet high adherence (TFV-DP >=700 fmol/punch, reflecting >=4 doses/week) was only 21% at month 6 and 9% at month 12 (with even any detectable drug falling to 31% at month 12). Both 6- and 12-month protective PrEP use rates are well below one-third, directly supporting the claim as worded."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 22622,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 117824,
+  "output_tokens": 2267,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

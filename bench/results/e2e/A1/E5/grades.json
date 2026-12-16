@@ -1,0 +1,436 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, the UK Graduate visa grants 2 years of stay (3 years for PhD/doctoral graduates) to those who apply on or before 31 December 2026, and the application fee is £937. A Graduate applicant pays the standard Immigration Health Surcharge (IHS) rate of £1,035 per year of permission — not the £776-per-year \"student\" discount, which applies only to Student route (and Youth Mobility/under-18) applications. Each item last changed as follows: the length has never changed since the route opened on 1 July 2021 (but falls to 18 months for non-doctoral graduates applying from 1 January 2027); the fee last rose on 8 April 2026 (from £880 to £937); and both IHS rates last rose on 6 February 2024.",
+   "n": 1,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... pay the £937 application fee ... usually £1,035 for each year you'll be in the UK",
+   "reason": "Confirms duration cutoffs, £937 fee, and £1,035 IHS, but omits £776 discount details, 2021 launch, and 2024/2026 change dates."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, the UK Graduate visa grants 2 years of stay (3 years for PhD/doctoral graduates) to those who apply on or before 31 December 2026, and the application fee is £937. A Graduate applicant pays the standard Immigration Health Surcharge (IHS) rate of £1,035 per year of permission — not the £776-per-year \"student\" discount, which applies only to Student route (and Youth Mobility/under-18) applications. Each item last changed as follows: the length has never changed since the route opened on 1 July 2021 (but falls to 18 months for non-doctoral graduates applying from 1 January 2027); the fee last rose on 8 April 2026 (from £880 to £937); and both IHS rates last rose on 6 February 2024.",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa/how-much-it-costs",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "pay the £937 application fee ... usually £1,035 for each year you'll be in the UK",
+   "reason": "Confirms £937 fee and £1,035 annual IHS, but omits visa-length cutoffs, £776 student discount rules, and all historical change dates."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, the UK Graduate visa grants 2 years of stay (3 years for PhD/doctoral graduates) to those who apply on or before 31 December 2026, and the application fee is £937. A Graduate applicant pays the standard Immigration Health Surcharge (IHS) rate of £1,035 per year of permission — not the £776-per-year \"student\" discount, which applies only to Student route (and Youth Mobility/under-18) applications. Each item last changed as follows: the length has never changed since the route opened on 1 July 2021 (but falls to 18 months for non-doctoral graduates applying from 1 January 2027); the fee last rose on 8 April 2026 (from £880 to £937); and both IHS rates last rose on 6 February 2024.",
+   "n": 3,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s001-3",
+   "label": "partial",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa ... £1,035 per year for all other visa and immigration applications",
+   "reason": "Confirms £1,035 standard and £776 student/Youth Mobility/under-18 IHS rates, but omits Graduate visa lengths, £937 fee, and all change dates."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, the UK Graduate visa grants 2 years of stay (3 years for PhD/doctoral graduates) to those who apply on or before 31 December 2026, and the application fee is £937. A Graduate applicant pays the standard Immigration Health Surcharge (IHS) rate of £1,035 per year of permission — not the £776-per-year \"student\" discount, which applies only to Student route (and Youth Mobility/under-18) applications. Each item last changed as follows: the length has never changed since the route opened on 1 July 2021 (but falls to 18 months for non-doctoral graduates applying from 1 January 2027); the fee last rose on 8 April 2026 (from £880 to £937); and both IHS rates last rose on 6 February 2024.",
+   "n": 4,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "pid": "s001-4",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £880 | £937 | £57",
+   "reason": "Confirms Graduate fee rose from £880 to £937 on 8 April 2026, but omits visa lengths, IHS rates, and other dates."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, the UK Graduate visa grants 2 years of stay (3 years for PhD/doctoral graduates) to those who apply on or before 31 December 2026, and the application fee is £937. A Graduate applicant pays the standard Immigration Health Surcharge (IHS) rate of £1,035 per year of permission — not the £776-per-year \"student\" discount, which applies only to Student route (and Youth Mobility/under-18) applications. Each item last changed as follows: the length has never changed since the route opened on 1 July 2021 (but falls to 18 months for non-doctoral graduates applying from 1 January 2027); the fee last rose on 8 April 2026 (from £880 to £937); and both IHS rates last rose on 6 February 2024.",
+   "n": 5,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+   "pid": "s001-5",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £937 | £937 | £0",
+   "reason": "Confirms the £937 Graduate Route fee remained unchanged on 8 October 2026, but omits visa lengths, IHS rates, and prior changes."
+  },
+  {
+   "sid": "s001",
+   "sentence": "As of December 2026, the UK Graduate visa grants 2 years of stay (3 years for PhD/doctoral graduates) to those who apply on or before 31 December 2026, and the application fee is £937. A Graduate applicant pays the standard Immigration Health Surcharge (IHS) rate of £1,035 per year of permission — not the £776-per-year \"student\" discount, which applies only to Student route (and Youth Mobility/under-18) applications. Each item last changed as follows: the length has never changed since the route opened on 1 July 2021 (but falls to 18 months for non-doctoral graduates applying from 1 January 2027); the fee last rose on 8 April 2026 (from £880 to £937); and both IHS rates last rose on 6 February 2024.",
+   "n": 6,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-9-april-2025",
+   "pid": "s001-6",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £822 | £880 | £58",
+   "reason": "Only confirms the Graduate fee became £880 on 9 April 2025; omits the £937 fee, 8 April 2026 change, visa lengths, and IHS."
+  },
+  {
+   "sid": "s002",
+   "sentence": "**2 years** for bachelor's, master's or other eligible non-doctoral courses, for applications made **on or before 31 December 2026**; **3 years** for PhD or other doctoral qualifications.",
+   "n": 1,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s002-1",
+   "label": "supported",
+   "quote": "2 years if you apply on or before 31 December 2026 ... If you have a PhD or other doctoral qualification, it will last for 3 years.",
+   "reason": "States 2 years for applications on or before 31 December 2026 and 3 years for a PhD or other doctoral qualification."
+  },
+  {
+   "sid": "s003",
+   "sentence": "This has been the position since the route opened on **1 July 2021**, so the length has not changed since launch.",
+   "n": 7,
+   "url": "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021",
+   "pid": "s003-7",
+   "label": "partial",
+   "quote": "The new Graduate route will open for applications on 1 July 2021",
+   "reason": "2021 announcement confirms the 1 July 2021 opening date and initial 2/3-year lengths, but cannot confirm no changes occurred since launch."
+  },
+  {
+   "sid": "s004",
+   "sentence": "Scheduled change (not yet in force as of 14 December 2026): non-doctoral graduates applying **on or after 1 January 2027** get **18 months**; the doctoral 3-year period is unchanged.",
+   "n": 1,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s004-1",
+   "label": "supported",
+   "quote": "18 months if you apply on or after 1 January 2027 ... If you have a PhD or other doctoral qualification, it will last for 3 years.",
+   "reason": "States applications on or after 1 January 2027 get 18 months, while PhD or other doctoral qualifications remain 3 years."
+  },
+  {
+   "sid": "s005",
+   "sentence": "**£937** (main applicant and dependants, applications made in the UK).",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa/how-much-it-costs",
+   "pid": "s005-2",
+   "label": "partial",
+   "quote": "pay the £937 application fee",
+   "reason": "Confirms the £937 application fee, but defers dependant pricing to another section and does not specify in-UK applications."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Last changed on **8 April 2026**, when it rose from **£880 to £937** (+£57); the Home Office fee table dated 8 October 2026 shows the fee unchanged at £937 with a £0 change, confirming no increase since.",
+   "n": 4,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "pid": "s006-4",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £880 | £937 | £57",
+   "reason": "Confirms the 8 April 2026 increase from £880 to £937 (+£57), but does not cover the 8 October 2026 table."
+  },
+  {
+   "sid": "s006",
+   "sentence": "Last changed on **8 April 2026**, when it rose from **£880 to £937** (+£57); the Home Office fee table dated 8 October 2026 shows the fee unchanged at £937 with a £0 change, confirming no increase since.",
+   "n": 5,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+   "pid": "s006-5",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £937 | £937 | £0",
+   "reason": "Confirms the 8 October 2026 table keeps the Graduate fee at £937 (£0 change), but omits the 8 April 2026 rise from £880."
+  },
+  {
+   "sid": "s007",
+   "sentence": "Previous change: **9 April 2025**, from **£822 to £880** (+£58).",
+   "n": 6,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-9-april-2025",
+   "pid": "s007-6",
+   "label": "supported",
+   "quote": "Graduate Route – main applicant and dependants | £822 | £880 | £58",
+   "reason": "Table for 9 April 2025 shows the Graduate Route fee rising from £822 to £880, a £58 increase."
+  },
+  {
+   "sid": "s008",
+   "sentence": "**Graduate applicants pay the standard rate: £1,035 per year** of permission — e.g. £2,070 for the 2-year visa and £3,105 for the 3-year doctoral visa.",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa/how-much-it-costs",
+   "pid": "s008-2",
+   "label": "supported",
+   "quote": "usually £1,035 for each year you'll be in the UK",
+   "reason": "Graduate visa costs page states IHS is usually £1,035 per year, with examples of £2,070 for 2 years and £3,105 for 3 years."
+  },
+  {
+   "sid": "s008",
+   "sentence": "**Graduate applicants pay the standard rate: £1,035 per year** of permission — e.g. £2,070 for the 2-year visa and £3,105 for the 3-year doctoral visa.",
+   "n": 3,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s008-3",
+   "label": "partial",
+   "quote": "£1,035 per year for all other visa and immigration applications, for example £3,105 for a 3-year visa",
+   "reason": "Confirms £1,035/year for non-student applications and £3,105 for 3 years, but does not mention Graduate or doctoral visas or £2,070."
+  },
+  {
+   "sid": "s009",
+   "sentence": "The **discounted student rate is £776 per year**, but it applies to Student route applicants and their dependants, Youth Mobility applicants and under-18s — not to Graduate route applications.",
+   "n": 3,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s009-3",
+   "label": "partial",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa ... £1,035 per year for all other visa and immigration applications",
+   "reason": "Confirms £776/year for students, dependants, Youth Mobility, and under-18s, and £1,035 for other applications, but never mentions the Graduate route."
+  },
+  {
+   "sid": "s009",
+   "sentence": "The **discounted student rate is £776 per year**, but it applies to Student route applicants and their dependants, Youth Mobility applicants and under-18s — not to Graduate route applications.",
+   "n": 8,
+   "url": "https://www.ukcisa.org.uk/news/increases-to-the-immigration-health-surcharge",
+   "pid": "s009-8",
+   "label": "partial",
+   "quote": "is increasing from 6 February 2024 for Student route and Graduate route applications",
+   "reason": "Page confirms £776 for Student route/dependants and £1,035 for Graduate route, but does not mention Youth Mobility or under-18s."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Both rates last changed on **6 February 2024**, under the Immigration (Health Charge) (Amendment) Order 2024 (SI 2024/55): the student/discounted rate rose from £470 to £776 and the standard rate (including Graduate) from £624 to £1,035. The GOV.UK healthcare-surcharge page still shows £776/£1,035 as of December 2026, and the April/October 2026 fee rounds did not alter them.",
+   "n": 8,
+   "url": "https://www.ukcisa.org.uk/news/increases-to-the-immigration-health-surcharge",
+   "pid": "s010-8",
+   "label": "partial",
+   "quote": "is increasing from 6 February 2024 for Student route and Graduate route applications",
+   "reason": "Page confirms the 6 February 2024 SI 2024/55 increase (£470 to £776; £624 to £1,035) but says nothing about December 2026 or 2026 fee rounds."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Both rates last changed on **6 February 2024**, under the Immigration (Health Charge) (Amendment) Order 2024 (SI 2024/55): the student/discounted rate rose from £470 to £776 and the standard rate (including Graduate) from £624 to £1,035. The GOV.UK healthcare-surcharge page still shows £776/£1,035 as of December 2026, and the April/October 2026 fee rounds did not alter them.",
+   "n": 9,
+   "url": "https://www.legislation.gov.uk/uksi/2024/55/contents/made",
+   "pid": "s010-9",
+   "label": "partial",
+   "quote": "The Immigration (Health Charge) (Amendment) Order 2024",
+   "reason": "Table of contents confirms the title and SI 2024/55 only; it omits the effective date, all rate figures, and 2026 status."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Both rates last changed on **6 February 2024**, under the Immigration (Health Charge) (Amendment) Order 2024 (SI 2024/55): the student/discounted rate rose from £470 to £776 and the standard rate (including Graduate) from £624 to £1,035. The GOV.UK healthcare-surcharge page still shows £776/£1,035 as of December 2026, and the April/October 2026 fee rounds did not alter them.",
+   "n": 3,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s010-3",
+   "label": "partial",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa ... £1,035 per year for all other visa and immigration applications",
+   "reason": "Confirms current rates of £776 and £1,035 per year, but omits 6 February 2024, SI 2024/55, prior rates, and 2026 fee rounds."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Both rates last changed on **6 February 2024**, under the Immigration (Health Charge) (Amendment) Order 2024 (SI 2024/55): the student/discounted rate rose from £470 to £776 and the standard rate (including Graduate) from £624 to £1,035. The GOV.UK healthcare-surcharge page still shows £776/£1,035 as of December 2026, and the April/October 2026 fee rounds did not alter them.",
+   "n": 5,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+   "pid": "s010-5",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "The 8 October 2026 fee table never mentions IHS, healthcare surcharge, £776/£1,035 rates, 6 February 2024, or SI 2024/55."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Item | Current (Dec 2026) | Last changed | Change",
+   "n": null,
+   "url": null,
+   "pid": "s011-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s012",
+   "sentence": "Visa length (non-doctoral) | 2 years | 1 July 2021 (route launch) — no change since | Falls to 18 months for applications on/after 1 Jan 2027",
+   "n": 1,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s012-1",
+   "label": "partial",
+   "quote": "2 years if you apply on or before 31 December 2026 ... 18 months if you apply on or after 1 January 2027",
+   "reason": "Confirms 2-year length and cut to 18 months from 1 January 2027, but omits the 1 July 2021 launch and past history."
+  },
+  {
+   "sid": "s012",
+   "sentence": "Visa length (non-doctoral) | 2 years | 1 July 2021 (route launch) — no change since | Falls to 18 months for applications on/after 1 Jan 2027",
+   "n": 7,
+   "url": "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021",
+   "pid": "s012-7",
+   "label": "partial",
+   "quote": "The new Graduate route will open for applications on 1 July 2021 ... maximum period of 2 years, or 3 years for Doctoral students",
+   "reason": "Confirms 1 July 2021 launch and 2-year non-doctoral length, but this 2021 release omits subsequent history and the 2027 18-month change."
+  },
+  {
+   "sid": "s013",
+   "sentence": "Visa length (PhD/doctoral) | 3 years | 1 July 2021 (route launch) — no change since | Unchanged by the 2027 reform",
+   "n": 1,
+   "url": "https://www.gov.uk/graduate-visa",
+   "pid": "s013-1",
+   "label": "partial",
+   "quote": "If you have a PhD or other doctoral qualification, it will last for 3 years.",
+   "reason": "Confirms 3-year duration for PhD/doctoral graduates without a 2027 reduction, but omits the 1 July 2021 launch and past history."
+  },
+  {
+   "sid": "s013",
+   "sentence": "Visa length (PhD/doctoral) | 3 years | 1 July 2021 (route launch) — no change since | Unchanged by the 2027 reform",
+   "n": 7,
+   "url": "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021",
+   "pid": "s013-7",
+   "label": "partial",
+   "quote": "The new Graduate route will open for applications on 1 July 2021 ... maximum period of 2 years, or 3 years for Doctoral students",
+   "reason": "Confirms 1 July 2021 launch and 3-year doctoral length, but this 2021 release omits subsequent history and the 2027 reform."
+  },
+  {
+   "sid": "s014",
+   "sentence": "Application fee | £937 | 8 April 2026 | from £880 (previously £822 → £880 on 9 April 2025)",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa/how-much-it-costs",
+   "pid": "s014-2",
+   "label": "partial",
+   "quote": "pay the £937 application fee",
+   "reason": "Confirms the current £937 application fee, but contains no effective dates or historical fee amounts (£880, £822, 2025/2026 changes)."
+  },
+  {
+   "sid": "s014",
+   "sentence": "Application fee | £937 | 8 April 2026 | from £880 (previously £822 → £880 on 9 April 2025)",
+   "n": 4,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+   "pid": "s014-4",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £880 | £937 | £57",
+   "reason": "Confirms the £937 fee from 8 April 2026 (up from £880), but omits the 9 April 2025 change from £822."
+  },
+  {
+   "sid": "s014",
+   "sentence": "Application fee | £937 | 8 April 2026 | from £880 (previously £822 → £880 on 9 April 2025)",
+   "n": 6,
+   "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-9-april-2025",
+   "pid": "s014-6",
+   "label": "partial",
+   "quote": "Graduate Route – main applicant and dependants | £822 | £880 | £58",
+   "reason": "Confirms the 9 April 2025 rise from £822 to £880, but omits the £937 fee and 8 April 2026 change."
+  },
+  {
+   "sid": "s015",
+   "sentence": "IHS — standard (paid by Graduate applicants) | £1,035/year | 6 February 2024 | from £624",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa/how-much-it-costs",
+   "pid": "s015-2",
+   "label": "partial",
+   "quote": "usually £1,035 for each year you'll be in the UK",
+   "reason": "Confirms Graduate applicants pay £1,035 per year IHS, but omits the 6 February 2024 change date and previous £624 rate."
+  },
+  {
+   "sid": "s015",
+   "sentence": "IHS — standard (paid by Graduate applicants) | £1,035/year | 6 February 2024 | from £624",
+   "n": 9,
+   "url": "https://www.legislation.gov.uk/uksi/2024/55/contents/made",
+   "pid": "s015-9",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page is only the table of contents for SI 2024/55 and does not state any rates, dates, or Graduate route applicability."
+  },
+  {
+   "sid": "s016",
+   "sentence": "IHS — student rate (Student route only) | £776/year | 6 February 2024 | from £470",
+   "n": 3,
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "pid": "s016-3",
+   "label": "partial",
+   "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa",
+   "reason": "Confirms £776/year student rate (plus dependants, Youth Mobility, and under-18s), but omits 6 February 2024 and the prior £470 rate."
+  },
+  {
+   "sid": "s016",
+   "sentence": "IHS — student rate (Student route only) | £776/year | 6 February 2024 | from £470",
+   "n": 8,
+   "url": "https://www.ukcisa.org.uk/news/increases-to-the-immigration-health-surcharge",
+   "pid": "s016-8",
+   "label": "supported",
+   "quote": "is increasing from 6 February 2024 for Student route and Graduate route applications",
+   "reason": "Page confirms the Student route IHS increased from £470 to £776 per year on 6 February 2024."
+  },
+  {
+   "sid": "s016",
+   "sentence": "IHS — student rate (Student route only) | £776/year | 6 February 2024 | from £470",
+   "n": 9,
+   "url": "https://www.legislation.gov.uk/uksi/2024/55/contents/made",
+   "pid": "s016-9",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page is only the table of contents for SI 2024/55 and does not state any rates, dates, or Student route applicability."
+  },
+  {
+   "sid": "s017",
+   "sentence": "A typical Graduate application in December 2026 (2-year visa) therefore costs £937 + £2,070 IHS = **£3,007**.",
+   "n": 2,
+   "url": "https://www.gov.uk/graduate-visa/how-much-it-costs",
+   "pid": "s017-2",
+   "label": "supported",
+   "quote": "pay the £937 application fee ... usually £1,035 for each year you'll be in the UK",
+   "reason": "Lists the £937 application fee and £2,070 IHS for a 2-year visa, which sum directly to £3,007."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 296.8,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 8785,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9920,
+    "output_tokens": 3450,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 8,
+   "chunk": 0,
+   "n": 28,
+   "missing": 0
+  },
+  {
+   "wall_s": 41.9,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 2877,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6976,
+    "output_tokens": 635,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 1,
+   "n": 6,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://www.gov.uk/government/news/graduate-route-to-open-to-international-students-on-1-july-2021": 200,
+  "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026": 200,
+  "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026": 200,
+  "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-9-april-2025": 200,
+  "https://www.gov.uk/graduate-visa": 200,
+  "https://www.gov.uk/graduate-visa/how-much-it-costs": 200,
+  "https://www.gov.uk/healthcare-immigration-application/how-much-pay": 200,
+  "https://www.legislation.gov.uk/uksi/2024/55/contents/made": 200,
+  "https://www.ukcisa.org.uk/news/increases-to-the-immigration-health-surcharge": 200
+ },
+ "model": "glm-5.4"
+}

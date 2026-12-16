@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#31#134",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 239.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.iapac.org/wp-content/uploads/2022/11/Weiming-Tang.pdf",
+  "quote": "Economies status of study sites High income economies 43 30.5 (25.3 -36.4) ... [slide pools all follow-up lengths; the paper's 6-month estimate is:] The pooled proportion of PrEP discontinuation within six months after PrEP initiation was 41.0% (95% CI: 18.8–63.5%)",
+  "reason": "The cited meta-analysis presentation does report ~30% discontinuation for high-income economies (30.5%, 95% CI 25.3–36.4), but that pooled figure spans all follow-up lengths, not 6 months; the 6-month-restricted estimate in the same meta-analysis is 41.0% overall, so '~30% by 6 months (≈70% retention)' misstates the time scope. The direction (significantly better than sub-Saharan Africa, 47.5%, higher than other regions p<0.001) is supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 72191,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 212288,
+  "output_tokens": 9792,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,271 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "**直接回答：** 2026年全国高考报名人数为**1290万人**，由教育部于2026年6月3日发布，全国统一高考于6月7日开考。",
+   "n": 1,
+   "url": "https://www.news.cn/20260603/8c64a5880000444d9f3ce86864b064e1/c.html",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "记者6月3日从教育部获悉，2026年全国高考报名人数为1290万人。",
+   "reason": "1290万 and June 3 confirmed; page never mentions June 7 exam start."
+  },
+  {
+   "sid": "s001",
+   "sentence": "**直接回答：** 2026年全国高考报名人数为**1290万人**，由教育部于2026年6月3日发布，全国统一高考于6月7日开考。",
+   "n": 2,
+   "url": "http://edu.people.com.cn/n1/2026/0603/c1006-40733283.html",
+   "pid": "s001-2",
+   "label": "supported",
+   "quote": "记者今天从教育部获悉，今年全国高考报名人数为1290万人，将于6月7日开考。",
+   "reason": "Article dated 2026-06-03; all three facts stated. Loaded via alternate reader after TLS error."
+  },
+  {
+   "sid": "s002",
+   "sentence": "至于招生计划：截至2026年12月14日，教育部**没有公开发布**2026年全国普通本科和高职（专科）分项招生计划的总量数字，招生计划按\"分省分专业\"方式编制下达，由各省级招生考试机构向社会公布。",
+   "n": 4,
+   "url": "https://www.neea.edu.cn/xhtml1/report/2601/60-1.htm",
+   "pid": "s002-4",
+   "label": "partial",
+   "quote": "要进一步加大招生计划宏观调控力度，服务国家重大战略和民生需求。",
+   "reason": "MOE notice summary contains no plan totals; nothing on 分省分专业 compilation or provincial publication."
+  },
+  {
+   "sid": "s002",
+   "sentence": "至于招生计划：截至2026年12月14日，教育部**没有公开发布**2026年全国普通本科和高职（专科）分项招生计划的总量数字，招生计划按\"分省分专业\"方式编制下达，由各省级招生考试机构向社会公布。",
+   "n": 5,
+   "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+   "pid": "s002-5",
+   "label": "partial",
+   "quote": "编制本校的分省（区、市）分专业招生计划（即招生来源计划）",
+   "reason": "Gansu notice supports 分省分专业 and provincial publication; silent on MOE publishing no national totals. Loaded via alternate reader."
+  },
+  {
+   "sid": "s002",
+   "sentence": "至于招生计划：截至2026年12月14日，教育部**没有公开发布**2026年全国普通本科和高职（专科）分项招生计划的总量数字，招生计划按\"分省分专业\"方式编制下达，由各省级招生考试机构向社会公布。",
+   "n": 6,
+   "url": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/258fe47c6fc94493a66859d1ef69335a.shtml",
+   "pid": "s002-6",
+   "label": "partial",
+   "quote": "共有1620所高等学校在我省安排招生计划387657人",
+   "reason": "Shows Jiangsu-level plan publication only; nothing on MOE totals or 分省分专业 compilation."
+  },
+  {
+   "sid": "s003",
+   "sentence": "可作参照的最近官方数字是2025年实际招生规模：普通本科503.71万人、职业本科15.41万人、高职（专科）551.70万人。",
+   "n": 7,
+   "url": "https://news.eol.cn/yaowen/202607/t20260708_2753911.shtml",
+   "pid": "s003-7",
+   "label": "supported",
+   "quote": "普通本科招生503.71万人，另有专科起点本科招生85.42万人。职业本科招生15.41万人，另有专科起点本科招生4.66万人。高职(专科)招生551.70万人",
+   "reason": "All three 2025 enrolment figures stated in the statistical bulletin report."
+  },
+  {
+   "sid": "s003",
+   "sentence": "可作参照的最近官方数字是2025年实际招生规模：普通本科503.71万人、职业本科15.41万人、高职（专科）551.70万人。",
+   "n": 8,
+   "url": "https://m.bjnews.com.cn/detail/1783484112168176.html",
+   "pid": "s003-8",
+   "label": "partial",
+   "quote": "普通本科招生503.71万人，另有专科起点本科招生85.42万人。",
+   "reason": "503.71万 and 15.41万 confirmed; 高职（专科）招生551.70万人 is not on page."
+  },
+  {
+   "sid": "s004",
+   "sentence": "2026年6月3日，新华社报道\"记者6月3日从教育部获悉，2026年全国高考报名人数为1290万人\"。",
+   "n": 1,
+   "url": "https://www.news.cn/20260603/8c64a5880000444d9f3ce86864b064e1/c.html",
+   "pid": "s004-1",
+   "label": "supported",
+   "quote": "新华社北京6月3日电（记者齐琪）记者6月3日从教育部获悉，2026年全国高考报名人数为1290万人。",
+   "reason": "Xinhua report dated 2026-06-03; quoted sentence matches verbatim."
+  },
+  {
+   "sid": "s005",
+   "sentence": "人民网同日刊发《教育部：2026年全国高考报名人数为1290万人》，报道全国统一高考将于6月7日开考。",
+   "n": 2,
+   "url": "http://edu.people.com.cn/n1/2026/0603/c1006-40733283.html",
+   "pid": "s005-2",
+   "label": "supported",
+   "quote": "教育部：2026年全国高考报名人数为1290万人 … 今年全国高考报名人数为1290万人，将于6月7日开考。",
+   "reason": "People's Daily Online article of 2026-06-03 with that exact title; June 7 start stated."
+  },
+  {
+   "sid": "s006",
+   "sentence": "这一数字比2025年的1335万人减少45万人。",
+   "n": 1,
+   "url": "https://www.news.cn/20260603/8c64a5880000444d9f3ce86864b064e1/c.html",
+   "pid": "s006-1",
+   "label": "unsupported",
+   "quote": "记者6月3日从教育部获悉，2026年全国高考报名人数为1290万人。",
+   "reason": "Page gives only 1290万; no 2025 figure 1335万 and no 45万 decrease."
+  },
+  {
+   "sid": "s006",
+   "sentence": "这一数字比2025年的1335万人减少45万人。",
+   "n": 3,
+   "url": "https://www.news.cn/politics/20250528/1bed6e1b106f4b988b684634d8d92694/c.html",
+   "pid": "s006-3",
+   "label": "partial",
+   "quote": "2025年全国高考报名人数1335万人。",
+   "reason": "2025 figure 1335万 confirmed; page has no 1290万 comparison or 45万 decrease."
+  },
+  {
+   "sid": "s007",
+   "sentence": "2026年1月，教育部印发《关于做好2026年普通高校招生工作的通知》（教学〔2026〕1号），对招生计划仅作原则性部署——\"进一步加大招生计划宏观调控力度\"\"继续实施国家支援中西部地区招生协作计划、重点高校面向农村和脱贫地区招生专项计划\"——文中没有全国本科或高职（专科）计划的具体人数。",
+   "n": 4,
+   "url": "https://www.neea.edu.cn/xhtml1/report/2601/60-1.htm",
+   "pid": "s007-4",
+   "label": "supported",
+   "quote": "继续实施国家支援中西部地区招生协作计划、重点高校面向农村和脱贫地区招生专项计划",
+   "reason": "Both quotes verbatim, dated Jan 2026, no plan numbers; document number 教学〔2026〕1号 not shown on page."
+  },
+  {
+   "sid": "s007",
+   "sentence": "2026年1月，教育部印发《关于做好2026年普通高校招生工作的通知》（教学〔2026〕1号），对招生计划仅作原则性部署——\"进一步加大招生计划宏观调控力度\"\"继续实施国家支援中西部地区招生协作计划、重点高校面向农村和脱贫地区招生专项计划\"——文中没有全国本科或高职（专科）计划的具体人数。",
+   "n": 5,
+   "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+   "pid": "s007-5",
+   "label": "partial",
+   "quote": "依据《教育部关于做好2026年普通高校招生工作的通知》（教学〔2026〕1号）要求",
+   "reason": "Title and document number confirmed; January date and the two quoted sentences are not on page."
+  },
+  {
+   "sid": "s008",
+   "sentence": "各高校的分省（区、市）分专业招生来源计划，按照教育部办公厅《关于做好2026年全国普通高等学校分省分专业招生计划编制和管理工作的通知》编制和管理；该通知未见公开发布全国分本科、高职（专科）的总规模。",
+   "n": 5,
+   "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+   "pid": "s008-5",
+   "label": "partial",
+   "quote": "全省普通高等学校招生来源计划按照《教育部办公厅关于做好2026年全国普通高等学校分省分专业招生计划编制和管理工作的通知》执行",
+   "reason": "Governing notice title confirmed; page does not reproduce it or address absence of national totals."
+  },
+  {
+   "sid": "s010",
+   "sentence": "以江苏省为例：2026年全省52.1万人报名高考，1620所高校在苏安排统招计划387,657人，其中本科268,542人、高职（专科）119,115人，另有前期已下达的高职院校提前招生专科计划127,414人。",
+   "n": 6,
+   "url": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/258fe47c6fc94493a66859d1ef69335a.shtml",
+   "pid": "s010-6",
+   "label": "supported",
+   "quote": "全省共有52.1万人报名参加高考…共有1620所高等学校在我省安排招生计划387657人，其中本科计划268542人…专科计划119115人。此外，前期已下达高职院校提前招生专科计划127414人。",
+   "reason": "All six figures match the page exactly."
+  },
+  {
+   "sid": "s011",
+   "sentence": "因此，\"2026年普通本科和高职（专科）招生计划分别是多少\"在全国层面没有官方公开数字可引；如需具体计划数，应查询各省教育考试院公布的招生计划（汇编于各省《招生专业目录》）或教育部\"阳光高考\"平台。",
+   "n": 4,
+   "url": "https://www.neea.edu.cn/xhtml1/report/2601/60-1.htm",
+   "pid": "s011-4",
+   "label": "unsupported",
+   "quote": "要推进“阳光志愿”信息服务系统建设",
+   "reason": "Page mentions no 招生专业目录 or 阳光高考 and does not state where plan numbers are published."
+  },
+  {
+   "sid": "s011",
+   "sentence": "因此，\"2026年普通本科和高职（专科）招生计划分别是多少\"在全国层面没有官方公开数字可引；如需具体计划数，应查询各省教育考试院公布的招生计划（汇编于各省《招生专业目录》）或教育部\"阳光高考\"平台。",
+   "n": 5,
+   "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+   "pid": "s011-5",
+   "label": "supported",
+   "quote": "2026年甘肃省普通高校招生来源计划在省教育考试院指定的《2026年甘肃省普通高等学校招生专业目录》中公布。",
+   "reason": "Provincial 招生专业目录 and 教育部“阳光高考”平台 both named; no national totals appear."
+  },
+  {
+   "sid": "s011",
+   "sentence": "因此，\"2026年普通本科和高职（专科）招生计划分别是多少\"在全国层面没有官方公开数字可引；如需具体计划数，应查询各省教育考试院公布的招生计划（汇编于各省《招生专业目录》）或教育部\"阳光高考\"平台。",
+   "n": 6,
+   "url": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/258fe47c6fc94493a66859d1ef69335a.shtml",
+   "pid": "s011-6",
+   "label": "partial",
+   "quote": "《江苏招生考试2026招生计划专刊》公布的计划为全国高校今年在我省招收统考考生计划",
+   "reason": "Illustrates provincial plan publication; no mention of 《招生专业目录》, 阳光高考, or missing national figure."
+  },
+  {
+   "sid": "s012",
+   "sentence": "教育部2026年7月发布《2025年全国教育事业发展统计公报》：2025年普通本科招生503.71万人（另专科起点本科招生85.42万人），职业本科招生15.41万人（另专科起点本科招生4.66万人），高职（专科）招生551.70万人（另五年制高职转入专科招生58.74万人）；高等教育毛入学率为61.30%。",
+   "n": 7,
+   "url": "https://news.eol.cn/yaowen/202607/t20260708_2753911.shtml",
+   "pid": "s012-7",
+   "label": "partial",
+   "quote": "7月7日，教育部发布《2025年全国教育事业发展统计公报》。",
+   "reason": "All enrolment figures and July release confirmed; 毛入学率 61.30% does not appear on page."
+  },
+  {
+   "sid": "s012",
+   "sentence": "教育部2026年7月发布《2025年全国教育事业发展统计公报》：2025年普通本科招生503.71万人（另专科起点本科招生85.42万人），职业本科招生15.41万人（另专科起点本科招生4.66万人），高职（专科）招生551.70万人（另五年制高职转入专科招生58.74万人）；高等教育毛入学率为61.30%。",
+   "n": 8,
+   "url": "https://m.bjnews.com.cn/detail/1783484112168176.html",
+   "pid": "s012-8",
+   "label": "partial",
+   "quote": "高等教育毛入学率61.30%",
+   "reason": "Release date, 503.71, 85.42, 15.41, 4.66 and 61.30% confirmed; 551.70万 and 58.74万 absent."
+  },
+  {
+   "sid": "s013",
+   "sentence": "注意：这是上一统计年度的**实际招生数**（统计结果），不是2026年的计划数。",
+   "n": 7,
+   "url": "https://news.eol.cn/yaowen/202607/t20260708_2753911.shtml",
+   "pid": "s013-7",
+   "label": "supported",
+   "quote": "公报显示，2025年，全国共有高等学校3167所。",
+   "reason": "Figures are 2025 statistics from the 2025 statistical bulletin, not 2026 plans."
+  },
+  {
+   "sid": "s013",
+   "sentence": "注意：这是上一统计年度的**实际招生数**（统计结果），不是2026年的计划数。",
+   "n": 8,
+   "url": "https://m.bjnews.com.cn/detail/1783484112168176.html",
+   "pid": "s013-8",
+   "label": "supported",
+   "quote": "7月6日，教育部发布《2025年全国教育事业发展统计公报》。",
+   "reason": "Figures are reported 2025 results in the statistical bulletin, not 2026 plans."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 1233.2,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 135745,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 167168,
+    "output_tokens": 68314,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 13,
+   "chunk": 0,
+   "n": 22,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "http://edu.people.com.cn/n1/2026/0603/c1006-40733283.html": 200,
+  "https://m.bjnews.com.cn/detail/1783484112168176.html": 200,
+  "https://news.eol.cn/yaowen/202607/t20260708_2753911.shtml": 200,
+  "https://www.ganseea.cn/gaokaogaozhao/1884.html": 412,
+  "https://www.neea.edu.cn/xhtml1/report/2601/60-1.htm": 200,
+  "https://www.news.cn/20260603/8c64a5880000444d9f3ce86864b064e1/c.html": 200,
+  "https://www.news.cn/politics/20250528/1bed6e1b106f4b988b684634d8d92694/c.html": 200,
+  "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/258fe47c6fc94493a66859d1ef69335a.shtml": 200
+ },
+ "model": "glm-5.4"
+}

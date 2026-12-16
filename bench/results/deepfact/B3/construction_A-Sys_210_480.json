@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#210#480",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 369.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://api.semanticscholar.org/graph/v1/paper/9877bf04ef7774323357548d064bd3a57b24f426?fields=title,abstract,year,venue,authors,externalIds",
+  "quote": "investigated by comparison with heuristic rules",
+  "reason": "The cited source [44] (Sung/Choi/Nielsen 2020, IFAC-PapersOnLine) evaluates its RL algorithm only by comparison with 'heuristic rules' — its abstract makes no comparison with metaheuristics or commercial solvers and claims no consistent superiority, so the attribution is wrong. The word 'consistently' is also contradicted by other recent studies (e.g., arXiv 2511.13214, where DRL gaps 'increase greatly' on 120-job instances)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 20,
+ "usage": {
+  "input_tokens": 37875,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 447424,
+  "output_tokens": 9500,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 21,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

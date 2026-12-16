@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#98#165",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 289.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380582/",
+  "quote": "By 6 months, 84% of the intervention group continued to have drug levels consistent with daily TDF/FTC use, while only 63% of the comparison group had similar levels (p=0.03) ... For 824 out of 1,028 total weeks of follow-up (80.2% of total study time), participants had achieved adherence of 80% or higher as measured by real-time adherence monitoring (Wisepill™).",
+  "reason": "In the underlying U.S. study (Mayer et al. 2017, described in the cited Garrison 2021 review), 84% is the intervention arm's plasma drug-level result at 6 months — not a refill rate (the trial dispensed study product, no refills were measured) — and the ~80% figure (80.2%) refers to weeks with ≥80% Wisepill electronic-monitoring adherence, not '80% achieving protective blood drug levels'. Both numbers are attached to the wrong constructs and the claimed correlation is not reported."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 39107,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 225920,
+  "output_tokens": 6954,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

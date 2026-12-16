@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#30#232",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 89.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "http://journal.sitp.ac.cn/hwyhmb/hwyhmben/ch/reader/view_abstract.aspx?file_no=2024136",
+  "quote": "The abstract on this page contains no figures like 27% or 12%, and no quantitative runtime or accuracy numbers — the method is only 'superior to the other advanced algorithms in detection performance and background suppression.'",
+  "reason": "The source abstract contains no quantitative results at all: the 27% efficiency improvement and 12% accuracy gain attributed to the authors appear nowhere in it, which reports only qualitative superiority in detection performance and background suppression. The numbers are fabricated and even contradict the report's own statement that source 1 lacks quantitative metrics."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 18115,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 32128,
+  "output_tokens": 2094,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

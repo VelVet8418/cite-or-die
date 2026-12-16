@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#4#215",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 78.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://arxiv.org/html/2610.18276v1",
+  "quote": "low-rank and sparse decomposition models (model-based models) with 154 papers ... These methods have been the SOTA algorithms between 2012 and the rise of deep learning methods",
+  "reason": "The claim attributes the analysis's constraint to 'limited availability of domain-specific studies', but the domain literature is abundant: a survey counts 154 papers on low-rank and sparse decomposition models for infrared small target detection, and another 2026 paper calls LRSDF the mainstream framework for multiframe detection. The report's narrowness reflects its own source selection, not a scarce literature."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 16996,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 9344,
+  "output_tokens": 2799,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

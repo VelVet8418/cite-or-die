@@ -1,0 +1,19 @@
+{
+ "uid": "construction_AI-in#18#539",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": "timeout",
+ "wall_s": 1500.1,
+ "verdict": null,
+ "models": [],
+ "fallback": false,
+ "model_ok": false,
+ "api_retries": 10,
+ "n_tool_calls": 69,
+ "usage": {},
+ "num_turns": null,
+ "contaminated": [],
+ "status": "timeout",
+ "stderr_tail": "",
+ "attempts": 1
+}

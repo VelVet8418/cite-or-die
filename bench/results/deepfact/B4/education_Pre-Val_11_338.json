@@ -1,0 +1,62 @@
+{
+ "uid": "education_Pre-Val#11#338",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 79.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1347678",
+  "quote": "L2 grit was found to be positively related to students' language learning motivation and achievement above and beyond domain-general grit.",
+  "reason": "The abstract of Teimouri, Plonsky & Tabandeh (2022, LTR) reports, for 191 EFL learners, that the newly developed L2 grit measure was positively related to achievement above and beyond domain-general grit, as the claim states."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 421,
+  "cache_creation_input_tokens": 18018,
+  "cache_read_input_tokens": 125476,
+  "output_tokens": 1852,
+  "output_tokens_details": {
+   "thinking_tokens": 202
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18018,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 576,
+    "cache_read_input_tokens": 21744,
+    "cache_creation_input_tokens": 356,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 356
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

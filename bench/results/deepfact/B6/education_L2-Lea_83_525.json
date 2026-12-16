@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#83#525",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 185.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.sagepub.com/doi/abs/10.1177/13621688211001289",
+  "quote": "Table 4 shows that 65.2% of reports in this pool (73 studies) adopted a generic notion of engagement as participatory behavior of any kind within language learning contexts... These reports featured ambiguity or no specific information regarding how that engagement is conceptualized, operationalized, and/or measured. ... There were also lingering issues with murkiness in many reports regarding the distinctions between engagement and constructs such as motivation, agency, autonomy, and strategy use.",
+  "reason": "The review verbatim reports 65.2% of the 112 reports adopted a generic, ambiguous notion of engagement and frames this as the foremost definitional limitation, and it verbatim states many studies conflated engagement with motivation; the claim's disjunctive 'motivation or task persistence' is satisfied by the motivation half, though 'task persistence' itself is an embellishment not named in the review."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 54949,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 49536,
+  "output_tokens": 7452,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

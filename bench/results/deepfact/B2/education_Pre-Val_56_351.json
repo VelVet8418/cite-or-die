@@ -1,0 +1,19 @@
+{
+ "uid": "education_Pre-Val#56#351",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": "timeout",
+ "wall_s": 1500.1,
+ "verdict": null,
+ "models": [],
+ "fallback": false,
+ "model_ok": false,
+ "api_retries": 13,
+ "n_tool_calls": 46,
+ "usage": {},
+ "num_turns": null,
+ "contaminated": [],
+ "status": "timeout",
+ "stderr_tail": "",
+ "attempts": 1
+}

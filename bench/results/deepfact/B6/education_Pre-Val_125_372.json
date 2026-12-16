@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#125#372",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 143.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/closer-look-at-grit-and-language-mindset-as-predictors-of-foreign-language-achievement/220C7A3BF3279C910FB3804E8EF6FA6A",
+  "quote": "Finally, only growth language mindset was a weak, positive predictor of L2 achievement.",
+  "reason": "The word 'consistently' overstates the evidence: Khajavy et al. (SSLA, N=1,178) found only growth mindset — not perseverance of effort — predicted L2 achievement, and Wang et al. (2021) report that Alamer (2021) found initial L2 grit 'could not explain later variance of achievement in L2 vocabulary.' PE is the more reliable facet than CI (e.g., Elahi Shirvan & Alamer 2022 found PE functioned where CI failed), but its benefit is not consistent across studies, so the sentence should be softened rather than deleted."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 119721,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 235072,
+  "output_tokens": 10539,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

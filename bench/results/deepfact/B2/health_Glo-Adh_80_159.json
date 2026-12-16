@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#80#159",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 162.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cdc.gov/hivnexus/hcp/prep/index.html",
+  "quote": "The 2-1-1 dosing method has only been studied in adult gay and bisexual men.",
+  "reason": "CDC confirms on-demand 2-1-1 PrEP is only studied/recommended for gay and bisexual men, leaving daily oral F/TDF as the oral regimen for women and heterosexual men; and the Zhang 2022 Lancet HIV meta-analysis shows greater adherence challenges in this group (43.3% discontinuation within 6 months among cisgender girls and women vs 31.5% among GBMSM/TGW)."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 17798,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 71424,
+  "output_tokens": 3007,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

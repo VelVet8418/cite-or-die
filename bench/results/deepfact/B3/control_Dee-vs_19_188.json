@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#19#188",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 298.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.nature.com/articles/s41598-025-88956-8",
+  "quote": "Owing to their powerful model fitting ability, deep learning-based methods outperform the traditional methods.",
+  "reason": "Multiple representative comparative studies explicitly report a clear margin for deep learning over traditional methods: Sci Rep 2025 states deep learning methods outperform traditional ones (traditional methods impractical for dim targets), DNANet calls its improvements over traditional methods 'significant', and MEFA-Net reports higher IoU/Pd and lower Fa than traditional FKRW/PSTNN on NUAA-SIRST and IRSTD-1k. The directional claim holds as worded, though the SCRG/BSF-specific numbers in the following bullets rest on a non-deep model-driven source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 20,
+ "usage": {
+  "input_tokens": 37033,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 221248,
+  "output_tokens": 13426,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 21,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

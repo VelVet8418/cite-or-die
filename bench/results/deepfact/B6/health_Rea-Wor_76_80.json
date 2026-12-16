@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#76#80",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 145.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://saludporderecho.org/en/lenacapavir-and-global-funding-cuts-how-restricted-access-and-reduced-financing-put-the-hiv-response-at-risk",
+  "quote": "However, access to lenacapavir is highly unequal. ... still falls short of the 18 billion dollars needed to adequately meet current needs",
+  "reason": "The claim's assertion that current funding mechanisms are effective in achieving equitable access is contradicted by sources stating access to lenacapavir is highly unequal and funding falls short of needs; the report's own findings (0.8–1.4% U.S. uptake, $28,000/dose pricing, unquantified Global Fund rollout) point the same way. The first half (need for region-specific policies) is fine, but the funding-effectiveness detail should be corrected to a need to strengthen funding mechanisms."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 14147,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 21632,
+  "output_tokens": 4294,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

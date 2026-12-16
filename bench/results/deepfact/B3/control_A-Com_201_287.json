@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#201#287",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 117.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/1811.05255",
+  "quote": "the top current background subtraction methods in CDnet 2014 are based on deep neural networks",
+  "reason": "No primary source supports the superlative that deep unfolding networks are 'the superior choice for a broader and more critical set of applications': RPCANet's superiority is limited to infrared small-target detection, and refRPCA-Net/DUST-RPCA beat only other RPCA networks on synthetic moving MNIST, never supervised single-frame baselines on real benchmarks. The cited review states DNN-based methods dominate CDnet 2014, so the sentence is an editorial recommendation that should be softened (e.g., 'a strong choice when interpretability and data efficiency are required') rather than stated as established fact."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 22190,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 137664,
+  "output_tokens": 6312,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

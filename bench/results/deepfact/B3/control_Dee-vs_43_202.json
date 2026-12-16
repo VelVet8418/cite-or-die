@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#43#202",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 319.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "we designed a double-neighborhood local contrast based on direction residual weighting method （DNLCDRW） combined with the partial sum of tensor nuclear norm （PSTNN） to achieve effective background suppression and recovery of infrared small targets. (Table 2: PROPOSED BSF = 199.46 / 423.12 / 107.85; baselines TOPHAT, LIG, TLCM, MPCM, IPI, RIPT, NRAM, SRWS — no deep learning method)",
+  "reason": "The cited paper's BSF values in the hundreds belong to its proposed PSTNN tensor-nuclear-norm + local-contrast (model-driven, non-deep) method, and its nine-method comparison contains no deep learning model; canonical deep detectors on NUAA-SIRST such as DNANet do not report BSF at all. The claim therefore misattributes these values to deep learning, though it could be fixed by attributing them to model-driven low-rank methods."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 44051,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 242816,
+  "output_tokens": 14633,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#21#576",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 210.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://i-base.info/htb/27161",
+  "quote": "In iPrEx OLE, much of the potential protection was lost because of suboptimal adherence.",
+  "reason": "The claim (about daily oral TDF/FTC PrEP) matches the literature: iPrEx showed only 44% overall efficacy but 92% with detectable drug levels, and the cited adherence–response analysis confirms ~99% efficacy only at the highest adherence levels, showing real-world effectiveness is limited by adherence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 4025,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 99264,
+  "output_tokens": 3078,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

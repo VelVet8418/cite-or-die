@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#98#165",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 135.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380582/",
+  "quote": "By 6 months, 84% of the intervention group continued to have drug levels consistent with daily TDF/FTC use",
+  "reason": "The 84% is the share of the Life-Steps intervention arm with daily-level plasma tenofovir at 6 months, not a refill rate (the study measured no refills). The 80% protective-level figure comes from a separate Thai study, so the claimed refill–drug-level correlation is invented."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 371,
+  "cache_creation_input_tokens": 31674,
+  "cache_read_input_tokens": 60845,
+  "output_tokens": 1568,
+  "output_tokens_details": {
+   "thinking_tokens": 304
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 31674,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#22#543",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 335.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "Compromised AI models could provide access to customer information, or lead to incorrect answers.",
+  "reason": "Full text of the actual 2025 Journal of Internet Technology scoping review (Lai et al. 26(1):1-12) never contains 'adversarial', 'attack', 'catastrophic', or any discussion of computer-vision manipulation for budgeting, so the attribution is false. The actually cited [4] (SMACNA trade article) describes model-poisoning leading to data exposure or 'incorrect answers' — not catastrophic financial miscalculations or project overruns."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 28036,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 245248,
+  "output_tokens": 9823,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

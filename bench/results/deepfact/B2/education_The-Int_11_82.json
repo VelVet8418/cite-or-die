@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#11#82",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 254.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-328X/15/1/39",
+  "quote": "The rapid advancement of internet technology has significantly contributed to the growth of synchronous online instruction ... Motivation is a key factor for effective learning, important for both traditional and distance learners",
+  "reason": "The claim is framing rhetoric, but both factual premises check out against peer-reviewed sources: rapid growth of digital/online modalities with understanding of motivational drivers (achievement goals) called critical (MDPI 2025), and increasingly diverse higher-education students, 'more racially, ethnically, and ability diverse' (PMC9769473). No source contradicts any element."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 18973,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 117760,
+  "output_tokens": 4407,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

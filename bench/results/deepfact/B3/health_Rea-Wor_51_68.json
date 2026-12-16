@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#51#68",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 118.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://aidsmap.com/news/injectable-prep-use-leads-zero-new-hiv-infections-among-gay-trans-and-non-binary",
+  "quote": "Overall, 94% of injections were given on time and adherence remained high even into the later months of the study.",
+  "reason": "Primary data support the comparison's direction: ImPrEP CAB Brasil reported 94% on-time injections, 95% PrEP coverage and only 6% loss to follow-up, versus the US OPERA cohort's 68% of complete initiators receiving all injections on-time and ~50-75% 12-month persistence in US real-world data. Caveat: the table's Brazilian cell '83% persistence at 12 months' is actually the share choosing CAB-LA (median follow-up ~7 months), but the claim sentence itself, which is qualitative, holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 12481,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 60736,
+  "output_tokens": 6468,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

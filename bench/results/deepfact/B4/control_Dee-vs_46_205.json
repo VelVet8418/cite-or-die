@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#46#205",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 34.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "Tophat always performed the worst since the simple structural elements could not handle the complex background.",
+  "reason": "The cited 2018 paper compares only traditional methods on its own real scenes. It never mentions IRSTD-1k or deep networks, so the claim about IRSTD-1k scenes and deep learning is wrongly attributed to it."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 365,
+  "cache_creation_input_tokens": 15738,
+  "cache_read_input_tokens": 8164,
+  "output_tokens": 1059,
+  "output_tokens_details": {
+   "thinking_tokens": 255
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15738,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

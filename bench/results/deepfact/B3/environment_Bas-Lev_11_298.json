@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#11#298",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 838.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://academic.oup.com/femsec/article/95/6/fiz071/5487228",
+  "quote": "Sulfonamide resistance genes (i.e. sul1, sul2 and sul3) are often found on transferable plasmids",
+  "reason": "Multiple fetched primary sources support all parts: sul2 often co-occurs with sul1 and both are plasmid-borne (Dungan 2019; Wang 2014: 'The sul1 and sul2 genes were also frequently detected together in the plasmids'), sul2 sits within an order of magnitude of sul1 in soils (Kopmann 2013 paired data), and the 10^4-10^6 copies/g band is consistent with sul1 median 1.6x10^5 copies/g (Dungan 2019) and sul genes at 10^-4-10^-3 per 16S in the cited review. Minor nuance: sul1 and sul2 usually occupy different mobile elements (integron vs IncQ plasmid), but the claim does not assert a shared element."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 36466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 286400,
+  "output_tokens": 10991,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

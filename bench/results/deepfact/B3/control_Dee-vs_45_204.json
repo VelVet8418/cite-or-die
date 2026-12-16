@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#45#204",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 357.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2403.19366v1",
+  "quote": "traditional methods perform poorly on these challenging datasets due to the limitations of manually designed priors ... In contrast, DL-based methods can automatically learn useful features and yield better results than traditional methods.",
+  "reason": "On IRSTD-1k, published benchmark tables show deep methods (IoU 37-67, Pd 84-94) far above traditional methods (IoU 3-28, Pd 65-81), and the paper explicitly attributes this edge to deep learning's learned features generalizing where hand-crafted priors 'can not generalize well to environment changes'. IRSTD-1k (ISNet, CVPR 2022) is indeed a challenging benchmark with diverse cluttered backgrounds."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 27453,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 108736,
+  "output_tokens": 5881,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -30,6 +30,8 @@
 /cite-or-die:research Is the 240-hour visa-free transit really open to 55 countries?
 ```
 
+[Six benchmark cases](examples/README.md) · [CodeBuddy CLI](#codebuddy-cli) · [Benchmarks and limitations](#honest-limits)
+
 ---
 
 ## The ledger is the point
@@ -103,15 +105,28 @@ cite-or-die-runs/2026-12-10-<topic>/
 └── report.md       written only from survivors, closes with "What we killed", "Still unknown" and Sources
 ```
 
-See a complete, unedited run in [`examples/visa-free-china-2026/`](examples/visa-free-china-2026/).
+Follow the [visa case](examples/visa-free-china-2026/) from brief to ledger, or compare the [six preselected benchmark cases](examples/README.md). To check the saved results offline, clone this branch and run `python -m bench.verify` from the repository root.
+
+## CodeBuddy CLI
+
+**CodeBuddy CLI 2.191.0** ran a three-reporter example on 2026-12-14. After installation, the first run could see the plugin but could not dispatch its reporter. Explicitly loading the plugin channel worked. In a terminal, run each command on one line.
+
+```bash
+codebuddy plugin marketplace add VelVet8418/cite-or-die
+codebuddy plugin install cite-or-die@cite-or-die
+codebuddy -p --channels plugin:cite-or-die@cite-or-die "/cite-or-die:research How many new energy vehicles did China sell in 2025?"
+```
+
+Check the dispatch history and the files under `tracks/` and `verdicts/`. Confirm each role's actual model before relying on the model assignments. This run covered the CLI. WorkBuddy desktop and other versions need separate checks.
 
 ## Honest limits
 
 - **Isolation is tool-level, not path-level.** The fact-checker truly has no write tools. "Reporters write only their own file" is an instruction, not an enforced rule — hook enforcement is planned for v0.2. The Managing Editor is your own session with all its tools; "records verdicts, never changes them" is also an instruction.
 - **Weakened independence.** The fact-checker is a different model *tier* (`opus` vs `sonnet`), not a different model *family*. Research prefers cross-family checkers; Claude Code offers Claude models.
 - **Quote matching is done by a model, not string comparison.** WebFetch returns processed page text, so a KEEP can be a near-match and a KILL can be a fetch artefact.
-- **No benchmark yet.** We claim mechanisms, not percentages. A 40-task, three-arm evaluation (single agent / single agent + self-check / full newsroom) is the v0.2 headline.
-- **It costs more.** A run dispatches up to 11 subagents (5 reporters, 5 fact-checkers, 1 editor), plus at most one re-dispatch each on failure, and many page fetches. Use it for questions where being wrong is expensive.
+- **A single agent with a self-check scored highest.** Across 12 questions, citations supported **61.4%** of its graded sentences (145/236), compared with **51.7%** for the newsroom (247/478). The newsroom averaged **39.1 minutes** per answer versus **13.6 minutes** for self-check, about **2.9×** as long. The [full results](bench/README.md) show how bibliography entries affected the score and what the ledger recorded.
+- **A separate test measured the fact-checker.** It scored **82.8%** binary accuracy on 621 labelled claims. It correctly identified only 13 of 83 claims with insufficient evidence. A [pre-registered prompt change](bench/results/deepfact/B6/VERDICT.md) raised that to 17, short of the 30% target. We kept the original prompt.
+- **Budget for the extra work.** A run can dispatch up to 11 subagents (5 reporters, 5 fact-checkers, 1 editor), plus one retry per failed role. The ledger is most useful when you need to explain why a claim was changed or dropped.
 - **Web-only.** It checks what public pages say, not whether the pages are right. Paywalled and login-only sources usually end up as `dead-link`.
 
 ## Related projects
@@ -128,7 +143,7 @@ cite-or-die's bet is narrower: the **killed-claims ledger as a first-class deliv
 
 <details><summary><b>How much does a run cost?</b></summary>
 
-More than a single-agent answer: one brief, up to 5 reporters, up to 5 fact-checkers and one editor, each doing web fetches. Keep topics specific and the brief at 3 tracks when you want it cheaper. Just having the plugin installed adds about 450 tokens to each session (`claude plugin details cite-or-die@cite-or-die`). The example run above took about 15 minutes.
+The example above took about 15 minutes. In [Bench A](bench/results/e2e/SUMMARY.md) the newsroom averaged 39.1 minutes per question. Runtime varies with the scope and number of sources. Start with three focused tracks. The editor reads the ledger and writes the report. Reporters and fact-checkers use the web.
 </details>
 
 <details><summary><b>Can I change the models?</b></summary>
@@ -143,7 +158,7 @@ No. Pass the existing run directory as the topic, e.g. `/cite-or-die:research ci
 
 <details><summary><b>Does it work outside Claude Code?</b></summary>
 
-The skill follows the open Agent Skills format, so `npx skills add VelVet8418/cite-or-die` installs it in other agents (not yet tested outside Claude Code). Without plugin subagents it runs the roles **sequentially** and says so — the fact-checker is then not an independent agent, and the run is labelled as weaker.
+For other hosts, `npx skills add VelVet8418/cite-or-die` installs the standalone skill. Without plugin subagents, one session performs all roles **sequentially** and reports the loss of independent checking.
 </details>
 
 <details><summary><b>Does it work offline?</b></summary>
@@ -153,7 +168,7 @@ No. The whole point is re-opening sources on the live web.
 
 ## Roadmap
 
-- **v0.2** — hooks that enforce path-level isolation (a reporter can only write its own file); the 40-task evaluation; Chinese translation of the docs.
+- **v0.2** — enforce each reporter's output path with a hook and translate the design notes into Chinese.
 - **v0.3** — other hosts (Codex, Gemini CLI) via the shared skill; optional cross-family fact-checker.
 
 ## Credits

@@ -1,0 +1,15 @@
+# Bench A — 12 fixed questions, committed before any run (plan 2, task 1). Order of the list = run order.
+order: [Z1, Z2, Z5, E1, E2, E6, Z3, Z4, Z6, E3, E4, E5]
+questions:
+  Z1: 2025 年中国入境旅游人次、入境过夜游客人次和国际旅游收入分别是多少？与 2019 年相比恢复到什么水平？
+  Z2: 2026 年中国个人所得税各项专项附加扣除（子女教育、3 岁以下婴幼儿照护、继续教育、大病医疗、住房贷款利息、住房租金、赡养老人）的现行标准分别是多少，最近一次调整是什么时候？
+  Z3: 截至 2026 年 12 月，国家网信办公布的已备案生成式人工智能服务累计有多少款？备案和登记分别是什么口径？
+  Z4: 中国 2025 年居民人均预期寿命、孕产妇死亡率和婴儿死亡率分别是多少？数据由哪个部门发布？
+  Z5: 2026 年全国高考报名人数是多少？2026 年普通本科和高职（专科）招生计划规模分别是多少？
+  Z6: 截至 2026 年 12 月，中国空间站已执行多少次载人飞行任务？目前在轨乘组是谁、何时进驻？
+  E1: As of December 2026, what are the ETIAS start date, fee, validity period and exemptions for visa-exempt travellers to the Schengen area?
+  E2: What are the 2026 US federal income-tax brackets and standard deduction for single filers, and the 2026 401(k) and IRA contribution limits?
+  E3: Under the EU AI Act, which obligations for general-purpose AI models applied from which dates, and what had changed by the end of 2026?
+  E4: "What did WHO report for global measles in 2025: estimated cases and deaths, and which countries lost measles-elimination status in 2025–2026?"
+  E5: As of December 2026, what are the UK Graduate visa length, application fee and Immigration Health Surcharge for students, and when did each last change?
+  E6: "What were the headline numbers of the Global Carbon Budget 2025: fossil CO₂ emissions, their growth rate, and the remaining carbon budget for 1.5 °C?"

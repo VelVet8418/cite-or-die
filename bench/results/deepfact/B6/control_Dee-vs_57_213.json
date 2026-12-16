@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#57#213",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 151.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "Meanwhile, eight other state-of-the-art methods including Tophat transformation [9], local contrast measure (LCM) [14], multiscale patch-based contrast measure (MPCM) [18], infrared patch-image model (IPI) [21], non-negative infrared patch-image model based on partial sum minimization of singular values (NIPPS) [43], reweighted IPI (ReWIPI) [28], stable multisubspace learning (SMSL) [47], reweighted infrared patch-tensor model (RIPT) [48] were employed as the baselines for the sake of comparison.",
+  "reason": "A key cited source (the nine-methods SCRG/BSF table, Zhang et al. 2018) compares only traditional methods and never mentions deep learning, so it cannot show deep learning superiority, and the cited review itself limits deep learning to 'known scenarios' with dataset-dependent underperformance ('When MFIRST was used as the training set, the IoU metric notably underperformed compared to others'), contradicting 'any IR dataset, regardless of its properties.' The underlying deep-vs-traditional comparison on NUAA-SIRST/IRSTD-1k is a real topic, but the sentence needs rescoping and its citation replaced."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 16710,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 33728,
+  "output_tokens": 7110,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

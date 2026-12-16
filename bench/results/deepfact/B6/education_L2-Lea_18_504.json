@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#18#504",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 199.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.868825/full",
+  "quote": "Reliability analysis indicated that this unidimensional scale had very high internal consistency (Cronbach's α = 0.974).",
+  "reason": "Study [2] is a 2025 study (published Feb 3, 2025, JMMD 47(4):2168–2187) of 1,509 multilingual English learners — not a 2022 study — and the UWES-S adaptation with Cronbach's α = 0.974 is verbatim from a different paper (ref [13], a 2022 survey of 21,157 Chinese secondary school students). The sample size and the finding that achievement emotions significantly predict engagement are correct, but the year and the instrument/alpha attribution conflate the two studies."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 19,
+ "usage": {
+  "input_tokens": 27261,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 125888,
+  "output_tokens": 9288,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

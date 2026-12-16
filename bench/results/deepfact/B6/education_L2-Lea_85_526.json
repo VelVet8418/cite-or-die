@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#85#526",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 117.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researchgate.net/publication/350159322_Engagement_in_language_learning_A_systematic_review_of_20_years_of_research_methods_and_definitions",
+  "quote": "In addition to the 56 studies (50%) which took place in conventional instructed language settings, our pool showed that the next most frequent instructional setting was online, app-based, or a virtual learning environment (19.6%).",
+  "reason": "The cited Hiver et al. (2021) systematic review of 112 reports states exactly that 19.6% (22 studies) took place in online/app/VLE settings, with conventional instructed (classroom) settings the most frequent at 50%, matching both the figure and the direction of the claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 99751,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 108480,
+  "output_tokens": 5293,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

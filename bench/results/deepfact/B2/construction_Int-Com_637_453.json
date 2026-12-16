@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#637#453",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 447.6,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://iopscience.iop.org/article/10.1088/1755-1315/1101/4/042013/meta",
+  "quote": "such smart contract can be used for delivery, acceptance, and payment (DAP) process automation in the construction industry",
+  "reason": "The building blocks are documented separately (construction DAP smart contracts; vision-verified payment administration per Hamledari & Fischer), but no quotable source describes an escrow contract holding payment for a prefab component until CV confirms its arrival and condition; the specific composition appears only in this report."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 50748,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 535552,
+  "output_tokens": 15351,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

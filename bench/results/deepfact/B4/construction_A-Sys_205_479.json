@@ -1,0 +1,62 @@
+{
+ "uid": "construction_A-Sys#205#479",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 50.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "http://gpbib.cs.ucl.ac.uk/gp-html/Zhao_2022_SSCI.html",
+  "quote": "by training on small instances, our method can learn scheduling policy that performs well on a wide range of problem scales",
+  "reason": "The fragment completes the sentence 'A key advantage of the GNN-based approach is its potential for generalization'; the cited GNN-based DRL paper (Zhao et al. 2022) says its policy, trained on small instances, performs well across a wide range of problem scales."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 35473,
+  "cache_read_input_tokens": 67006,
+  "output_tokens": 1504,
+  "output_tokens_details": {
+   "thinking_tokens": 399
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 35473,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 843,
+    "cache_read_input_tokens": 34827,
+    "cache_creation_input_tokens": 646,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 646
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

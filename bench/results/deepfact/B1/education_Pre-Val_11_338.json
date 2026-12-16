@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#11#338",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 985.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/product/identifier/S0261444822000544/type/journal_article",
+  "quote": "While the initial study reported only simple Pearson's correlations, this study went a step further ... The incremental validity of the L2-Grit scale was not assessed in the initial study.",
+  "reason": "Teimouri et al. (2022) did introduce the L2-Grit scale and found positive correlations with Iranian EFL learners' achievement (phrased in their abstract as 'above and beyond domain-general grit'), but they did not statistically control for domain-general grit. As Mikami's (2024) peer-reviewed replication documents, Teimouri et al. reported only simple bivariate Pearson correlations comparing L2 grit and domain-general grit and did not assess incremental validity."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 15,
+ "n_tool_calls": 53,
+ "usage": {
+  "input_tokens": 36465,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 611840,
+  "output_tokens": 6220,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 54,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 2
+}

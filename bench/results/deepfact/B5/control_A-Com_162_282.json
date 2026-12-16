@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#162#282",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 71.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/38039164/",
+  "quote": "The proposed model is designed to learn from a small training set, such as a single video, and generalize well to unseen videos.",
+  "reason": "Closed-book judgement from memory of ref [42] (Belhasin et al., ROMAN, IEEE TPAMI 2024), whose abstract says the model learns from a small training set, such as a single video, and generalizes well to unseen videos, matching the claim's direction, scope and attribution. The quote was not re-fetched, and the source says 'well' rather than 'much better' and does not mention 'novel scenarios' in the sentence I recall, so the intensifier is a mild overstatement."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 15484,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 6175,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#293#418",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 188.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1584660/full",
+  "quote": "highlight the need to integrate soil ecology into AMR mitigation strategies within the One Health framework",
+  "reason": "Cited source [36] (Szadziul et al. 2025) invokes the One Health framework and the threat of resistome transfer to pathogens, but the word 'epidemiological' never appears and it never recommends coupling environmental monitoring with clinical/epidemiological data — its call is only to integrate soil ecology into One Health mitigation and study interacting soil factors. The substance is plausible in the wider One Health literature, but the citation does not support the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 29780,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 128768,
+  "output_tokens": 4653,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

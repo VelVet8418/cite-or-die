@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#46#205",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 130.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "Tophat always performed the worst since the simple structural elements could not handle the complex background.",
+  "reason": "The cited paper (Remote Sensing 2018, 10(11):1821) predates the IRSTD-1k dataset (introduced CVPR 2022), never mentions IRSTD-1k or any deep learning method, and compares only traditional baselines on its own eight scenes — it cannot support the claim's attribution, scope, or the deep-vs-classical comparison. No fetched source states scene-wise fluctuating detection rates of classical algorithms on IRSTD-1k versus uniform deep-network handling."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 20601,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 9664,
+  "output_tokens": 4179,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

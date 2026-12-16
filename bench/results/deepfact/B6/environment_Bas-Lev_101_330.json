@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#101#330",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 406.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1186/s43170-023-00174-2",
+  "quote": "Therefore primers qSUL653f, qSUL719r and probe tpSUL1, directing sul1 (Heuer and Smalla 2007), primers qSUL2_595f and qSUL2_654r and probe tpSUL2_614, directing sul2 (Heuer et al. 2008), and the broad-coverage bacterial qPCR system, BactQuant, directing the V3-V4 region of bacterial16S rRNA genes (Liu et al. 2012) were applied.",
+  "reason": "The Heuer & Smalla attribution for sul1 qPCR primers and the 10^4–10^5 copies/g detection-limit figure are each confirmed verbatim in fetched sources, but the detection-limit number comes from Marti et al. 2013's conventional end-point PCR (not qPCR) and no fetched source supports the '~100–200 bp' amplicon detail — the Heuer & Smalla-attributed qSUL653f/qSUL719r pair implies a ~66 bp product. The row is on-topic and largely correct but carries unverifiable/wrong details, warranting FIX."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 356892,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 854720,
+  "output_tokens": 17360,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

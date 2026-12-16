@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#196#400",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 146.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.asm.org/doi/10.1128/aem.00324-19",
+  "quote": "Across aggregate structures, pore spaces may range from 10 to 30 μm in interaggregate pore spaces (i.e., the surfaces of aggregates) to 1 to 2 μm within intra-aggregate pores (Table 1) (9, 36). ... Aggregate structure also controls the hydrological connectivity of soils (7, 48). This seems likely to have a profound effect on the microbial community, isolating the intra-aggregate communities from one another during dry periods and allowing for the transport of solutes, metabolites, genetic material, and viral particles when wet.",
+  "reason": "The report's cited source (Wilpiszeski et al. 2019, AEM, ref 38) verbatim describes soil aggregates as having two distinct pore domains (10–30 μm interaggregate vs 1–2 μm intra-aggregate) and states this aggregate structure controls hydrological connectivity, profoundly affects the microbial community, and enables transport of genetic material when wet — supporting the dual-porosity claim as worded. 'Dual-porosity' is the standard soil-physics term for exactly this intra-/inter-aggregate two-pore-domain structure."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 74350,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 103872,
+  "output_tokens": 4944,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

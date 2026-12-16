@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#109#170",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 328.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003670",
+  "quote": "women who accepted PrEP were randomized to standard adherence support (counseling, 2-way SMS, and adherence clubs) or enhanced support with adherence feedback from intracellular tenofovir-diphosphate (TFV-DP) levels in dried blood spots ... to determine whether drug level feedback improved PrEP adherence in the initial 6 months after PrEP initiation. ... Plasma tenofovir monitoring among men who have sex with men (MSM) in a United States demonstration project was used to trigger more intensive counseling support among those who had undetectable plasma tenofovir levels and was associated with sustained improved PrEP adherence in 50%.",
+  "reason": "A peer-reviewed randomized trial report (HPTN 082) directly documents drug-level feedback and drug-level-based adherence coaching incorporated into trials/demonstration projects to improve adherence outcomes, with no contradicting evidence; only the quantifier 'many large trials' is mildly generous."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 18732,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 99520,
+  "output_tokens": 8329,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

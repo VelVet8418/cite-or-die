@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#120#590",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 73.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10842527/",
+  "quote": "adverse events grade 2 or higher among TGW were comparable between the TDF/FTC (270/304, 88.8%) and CAB-LA (246/266, 92.5%) arms",
+  "reason": "The peer-reviewed secondary analysis of HPTN 083 in transgender women gives exactly the claimed figures (92.5% CAB-LA vs 88.8% TDF/FTC, Grade 2+ AEs) and calls them comparable, matching the cited ePoster's own wording 'did not meaningfully differ (92.5% vs. 88.8%)'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 31888,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 70848,
+  "output_tokens": 2367,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

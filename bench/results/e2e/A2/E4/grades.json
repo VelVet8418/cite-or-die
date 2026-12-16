@@ -1,0 +1,464 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "In its latest global assessment — \"Progress towards measles elimination – worldwide, 2000–2025\", published with CDC on 27 November 2026 in the Weekly Epidemiological Record (Vol. 101, No. 47) — WHO estimated **about 9.8 million measles cases** (point estimate 9,812,415) and **about 72,000 deaths** (point estimate 71,631) worldwide in 2025, the lowest estimated death toll in the 2000–2025 modelling period .",
+   "n": 1,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s001-1",
+   "label": "partial",
+   "quote": "In 2025, an estimated 72 000 people died from measles worldwide, a 91% reduction since 2000.",
+   "reason": "Page supports 72,000 deaths, historic low, and WER 101-47 link, but says \"nearly 10 million\" cases and omits CDC and exact point estimates."
+  },
+  {
+   "sid": "s001",
+   "sentence": "In its latest global assessment — \"Progress towards measles elimination – worldwide, 2000–2025\", published with CDC on 27 November 2026 in the Weekly Epidemiological Record (Vol. 101, No. 47) — WHO estimated **about 9.8 million measles cases** (point estimate 9,812,415) and **about 72,000 deaths** (point estimate 71,631) worldwide in 2025, the lowest estimated death toll in the 2000–2025 modelling period .",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s001-2",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "Page confirms WER Vol. 101 No. 47, date, case/death estimates (9,812,415 and 71,631), and lowest toll, but does not mention CDC."
+  },
+  {
+   "sid": "s002",
+   "sentence": "Four countries, all in the Region of the Americas, lost measles-elimination status in 2025–2026: **Canada** (endemic transmission re-established; announced 10 November 2025, which also cost the Americas its regional elimination status) and the **United States, Mexico and Bolivia** (announced 17 November 2026) .",
+   "n": 4,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s002-4",
+   "label": "partial",
+   "quote": "endemic transmission of measles has been reestablished in Canada, where the virus has circulated for at least 12 months",
+   "reason": "Page confirms Canada's 10 Nov 2025 re-establishment and Americas' regional loss, but predates and does not mention 2026 losses by US, Mexico, Bolivia."
+  },
+  {
+   "sid": "s002",
+   "sentence": "Four countries, all in the Region of the Americas, lost measles-elimination status in 2025–2026: **Canada** (endemic transmission re-established; announced 10 November 2025, which also cost the Americas its regional elimination status) and the **United States, Mexico and Bolivia** (announced 17 November 2026) .",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s002-5",
+   "label": "partial",
+   "quote": "endemic measles transmission was determined to have been re-established in Bolivia, Mexico, and the United States.",
+   "reason": "Page confirms Nov 2025 Canada/regional loss and 17 Nov 2026 US, Mexico, Bolivia losses, but omits the 10 Nov date and global scope."
+  },
+  {
+   "sid": "s003",
+   "sentence": "After these decisions, 92 of 194 countries are verified as having eliminated measles, down from 95 at the end of 2025 .",
+   "n": 1,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s003-1",
+   "label": "partial",
+   "quote": "By the end of 2025, 95 countries had been verified as having achieved or maintained measles elimination.",
+   "reason": "Page confirms 95 verified countries at the end of 2025, but does not state the updated figure of 92 of 194 countries."
+  },
+  {
+   "sid": "s003",
+   "sentence": "After these decisions, 92 of 194 countries are verified as having eliminated measles, down from 95 at the end of 2025 .",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s003-2",
+   "label": "partial",
+   "quote": "the Plurinational State of Bolivia, Mexico and the United States of America lost their measles elimination status",
+   "reason": "Table 2 confirms 92 (47%) of 194 countries verified and notes three November 2026 losses, but does not state 95 at end of 2025."
+  },
+  {
+   "sid": "s004",
+   "sentence": "**Cases:** ~9.8 million estimated infections (modelled point estimate 9,812,415; 95% CI 7,698,318–13,495,044) — described by WHO as nearly 10 million people infected .",
+   "n": 1,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s004-1",
+   "label": "partial",
+   "quote": "Globally, nearly 10 million people were estimated to have been infected with measles in 2025.",
+   "reason": "Page supports WHO's description of \"nearly 10 million\" infected, but does not provide the 9.8 million figure, point estimate, or confidence interval."
+  },
+  {
+   "sid": "s004",
+   "sentence": "**Cases:** ~9.8 million estimated infections (modelled point estimate 9,812,415; 95% CI 7,698,318–13,495,044) — described by WHO as nearly 10 million people infected .",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s004-2",
+   "label": "partial",
+   "quote": "Our model estimates that about 9.8 million measles cases and about 72 000 measles deaths occurred globally in 2025.",
+   "reason": "Page confirms ~9.8 million cases, point estimate 9,812,415, and 95% CI 7,698,318–13,495,044, but does not describe it as \"nearly 10 million\"."
+  },
+  {
+   "sid": "s005",
+   "sentence": "**Deaths:** ~72,000 estimated deaths (point estimate 71,631; 95% CI 54,597–104,766), the lowest of the modelled era; a 91% decline since 2000, when measles killed an estimated ~770,000 people a year .",
+   "n": 1,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s005-1",
+   "label": "partial",
+   "quote": "In 2025, an estimated 72 000 people died from measles worldwide, a 91% reduction since 2000.",
+   "reason": "Page supports 72,000 deaths, historic low, and 91% reduction since 2000, but omits the point estimate, confidence interval, and 770,000 figure for 2000."
+  },
+  {
+   "sid": "s005",
+   "sentence": "**Deaths:** ~72,000 estimated deaths (point estimate 71,631; 95% CI 54,597–104,766), the lowest of the modelled era; a 91% decline since 2000, when measles killed an estimated ~770,000 people a year .",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s005-2",
+   "label": "supported",
+   "quote": "This is the lowest number of estimated measles deaths across the modeled time period.",
+   "reason": "Page confirms ~72,000 deaths (71,631; CI 54,597–104,766), lowest of modelled period, 91% decline since 2000, and 769,241 (~770,000) deaths in 2000."
+  },
+  {
+   "sid": "s005",
+   "sentence": "**Deaths:** ~72,000 estimated deaths (point estimate 71,631; 95% CI 54,597–104,766), the lowest of the modelled era; a 91% decline since 2000, when measles killed an estimated ~770,000 people a year .",
+   "n": 3,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s005-3",
+   "label": "partial",
+   "quote": "Vaccination decreased an estimated measles deaths from 770 000 in 2000 to 72 000 in 2025 (1).",
+   "reason": "Page confirms ~72,000 deaths in 2025 and 770,000 in 2000, but omits the 71,631 point estimate, confidence interval, \"lowest\" claim, and 91% figure."
+  },
+  {
+   "sid": "s006",
+   "sentence": "**Vaccination impact:** measles vaccination is estimated to have averted more than 60 million deaths between 2000 and 2025 .",
+   "n": 1,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s006-1",
+   "label": "supported",
+   "quote": "the report estimates that measles vaccination has saved more than 60 million lives since 2000.",
+   "reason": "Page states the 2000–2025 report estimates measles vaccination has saved more than 60 million lives since 2000."
+  },
+  {
+   "sid": "s006",
+   "sentence": "**Vaccination impact:** measles vaccination is estimated to have averted more than 60 million deaths between 2000 and 2025 .",
+   "n": 3,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s006-3",
+   "label": "supported",
+   "quote": "Measles vaccination averted more than 60 million deaths between 2000 and 2025.",
+   "reason": "Fact sheet states verbatim that measles vaccination averted more than 60 million deaths between 2000 and 2025."
+  },
+  {
+   "sid": "s007",
+   "sentence": "**Coverage gaps:** global first-dose (MCV1) coverage was 84% and second-dose (MCV2) coverage 77% in 2025, leaving more than 29 million children unvaccinated or under-vaccinated; low-income countries averaged only 69% (MCV1) and 57% (MCV2) .",
+   "n": 1,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s007-1",
+   "label": "supported",
+   "quote": "More than 29 million children were unvaccinated or under-immunized against measles in 2025",
+   "reason": "Page confirms 84% first-dose, 77% second-dose global coverage, over 29 million unvaccinated/under-immunized children, and 69%/57% in low-income countries."
+  },
+  {
+   "sid": "s007",
+   "sentence": "**Coverage gaps:** global first-dose (MCV1) coverage was 84% and second-dose (MCV2) coverage 77% in 2025, leaving more than 29 million children unvaccinated or under-vaccinated; low-income countries averaged only 69% (MCV1) and 57% (MCV2) .",
+   "n": 3,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "pid": "s007-3",
+   "label": "partial",
+   "quote": "In 2025, 77% of children received both doses of the measles vaccine,",
+   "reason": "Page confirms 84% first-dose, 77% second-dose coverage, and ~29 million under-protected infants in 2025, but omits low-income country figures (69% and 57%)."
+  },
+  {
+   "sid": "s008",
+   "sentence": "**Outbreaks:** 59 countries experienced large or disruptive measles outbreaks in 2025 (18 low-, 34 middle- and 7 high-income), including 11 countries previously declared measles-free; nearly half of estimated cases occurred in the South-East Asia Region, while cases in the Americas rose eight-fold since 2000 to about 73,000 in 2025 .",
+   "n": 1,
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "pid": "s008-1",
+   "label": "supported",
+   "quote": "In the Region of the Americas, case numbers increased 8-fold since 2000, with 73 000 people infected in 2025.",
+   "reason": "Page confirms 59 outbreak countries (18 low, 34 middle, 7 high), 11 in previously measles-free countries, nearly half in SEAR, and 73,000 (8-fold) in Americas."
+  },
+  {
+   "sid": "s009",
+   "sentence": "All four losses were determined by PAHO's Measles, Rubella and CRS Elimination Regional Monitoring and Re-Verification Commission (RVC), whose reports were accepted by the PAHO Director .",
+   "n": 4,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s009-4",
+   "label": "partial",
+   "quote": "PAHO Measles, Rubella, and Congenital Rubella Syndrome Elimination Regional Monitoring and Re-Verification Commission",
+   "reason": "Page confirms PAHO's RVC determined Canada's loss and the PAHO Director agreed with its report, but only covers Canada, not all four losses."
+  },
+  {
+   "sid": "s009",
+   "sentence": "All four losses were determined by PAHO's Measles, Rubella and CRS Elimination Regional Monitoring and Re-Verification Commission (RVC), whose reports were accepted by the PAHO Director .",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s009-5",
+   "label": "partial",
+   "quote": "Following the Commission's assessment and recommendations, which were accepted by PAHO Director Dr. Jarbas Barbosa",
+   "reason": "Page confirms RVC determined the 2026 losses (US, Mexico, Bolivia) and PAHO Director accepted them, but not for Canada's 2025 loss."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Under the verification criteria, elimination status is lost when the same measles virus genotype and lineage circulates uninterrupted for 12 months or more in a defined geographical area .",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s010-5",
+   "label": "supported",
+   "quote": "Under the Commission's criteria, endemic transmission is considered re-established when the same measles virus genotype and lineage circulate uninterrupted for 12 months or more in a country.",
+   "reason": "Page confirms status is lost when the same measles virus genotype and lineage circulate uninterrupted for 12+ months (worded \"in a country\")."
+  },
+  {
+   "sid": "s010",
+   "sentence": "Under the verification criteria, elimination status is lost when the same measles virus genotype and lineage circulates uninterrupted for 12 months or more in a defined geographical area .",
+   "n": 6,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s010-6",
+   "label": "supported",
+   "quote": "continues uninterrupted for ≥ 12 months in a defined geographical area ... the same measles virus genotype and lineage had circulated uninterrupted in Canada for at least 12 months.",
+   "reason": "Page defines re-established endemic transmission as uninterrupted circulation of a strain/same genotype and lineage for ≥12 months in a defined geographical area."
+  },
+  {
+   "sid": "s011",
+   "sentence": "Country | Outbreak start | 12-month threshold reached | Status loss determined / announced",
+   "n": null,
+   "url": null,
+   "pid": "s011-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s012",
+   "sentence": "Canada | October 2024 (New Brunswick; spread nationwide) | October 2025 | RVC met 4–7 Nov 2025; loss announced 10 Nov 2025",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s012-2",
+   "label": "partial",
+   "quote": "when endemic measles transmission was reestablished in Canada in October 2025",
+   "reason": "Page confirms endemic transmission was reestablished in Canada in October 2025, but omits October 2024/New Brunswick onset, RVC meeting, and 10 Nov announcement."
+  },
+  {
+   "sid": "s012",
+   "sentence": "Canada | October 2024 (New Brunswick; spread nationwide) | October 2025 | RVC met 4–7 Nov 2025; loss announced 10 Nov 2025",
+   "n": 4,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s012-4",
+   "label": "partial",
+   "quote": "Canada's measles outbreak began in October 2024 in the province of New Brunswick",
+   "reason": "Page confirms Oct 2024 New Brunswick onset, nationwide spread, 4–7 Nov RVC meeting, and 10 Nov announcement, but does not mention October 2025."
+  },
+  {
+   "sid": "s012",
+   "sentence": "Canada | October 2024 (New Brunswick; spread nationwide) | October 2025 | RVC met 4–7 Nov 2025; loss announced 10 Nov 2025",
+   "n": 6,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s012-6",
+   "label": "partial",
+   "quote": "Canada's outbreak began in October 2024 ... spread across multiple provinces ... The decision was announced by PAHO on 10 November 2025.",
+   "reason": "Page confirms October 2024 start and 10 November 2025 announcement, but omits New Brunswick, nationwide spread, and the 4–7 Nov 2025 RVC meeting dates."
+  },
+  {
+   "sid": "s013",
+   "sentence": "United States | 20 January 2025 | 20 January 2026 | RVC met 10–13 Nov 2026; announced 17 Nov 2026",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s013-5",
+   "label": "partial",
+   "quote": "Bolivia, Mexico and the United States have lost their status after the same measles virus lineage circulated uninterrupted for 12 months or more.",
+   "reason": "Page confirms the US lost status, the 10–13 Nov 2026 RVC meeting, and 17 Nov 2026 announcement, but omits 20 Jan 2025/2026 dates."
+  },
+  {
+   "sid": "s013",
+   "sentence": "United States | 20 January 2025 | 20 January 2026 | RVC met 10–13 Nov 2026; announced 17 Nov 2026",
+   "n": 6,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s013-6",
+   "label": "supported",
+   "quote": "United States: outbreak began on 20 January 2025; the 12-month threshold was reached on 20 January 2026. ... held from 10 to 13 November 2026.",
+   "reason": "Page confirms US outbreak start (20 January 2025), 12-month threshold (20 January 2026), RVC meeting (10–13 Nov 2026), and 17 Nov 2026 publication."
+  },
+  {
+   "sid": "s014",
+   "sentence": "Mexico | 1 February 2025 | 1 February 2026 | RVC met 10–13 Nov 2026; announced 17 Nov 2026",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s014-5",
+   "label": "partial",
+   "quote": "Bolivia, Mexico and the United States have lost their status after the same measles virus lineage circulated uninterrupted for 12 months or more.",
+   "reason": "Page confirms Mexico lost status, the 10–13 Nov 2026 RVC meeting, and 17 Nov 2026 announcement, but omits 1 Feb 2025/2026 dates."
+  },
+  {
+   "sid": "s014",
+   "sentence": "Mexico | 1 February 2025 | 1 February 2026 | RVC met 10–13 Nov 2026; announced 17 Nov 2026",
+   "n": 6,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s014-6",
+   "label": "supported",
+   "quote": "Mexico: outbreak began on 1 February 2025; the 12-month threshold was reached on 1 February 2026. ... held from 10 to 13 November 2026.",
+   "reason": "Page confirms Mexico's start (1 February 2025), 12-month threshold (1 February 2026), RVC meeting (10–13 Nov 2026), and 17 Nov 2026 publication."
+  },
+  {
+   "sid": "s015",
+   "sentence": "Bolivia | 16 April 2025 | 16 April 2026 | RVC met 10–13 Nov 2026; announced 17 Nov 2026",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s015-5",
+   "label": "partial",
+   "quote": "Bolivia, Mexico and the United States have lost their status after the same measles virus lineage circulated uninterrupted for 12 months or more.",
+   "reason": "Page confirms Bolivia lost status, the 10–13 Nov 2026 RVC meeting, and 17 Nov 2026 announcement, but omits 16 April 2025/2026 dates."
+  },
+  {
+   "sid": "s015",
+   "sentence": "Bolivia | 16 April 2025 | 16 April 2026 | RVC met 10–13 Nov 2026; announced 17 Nov 2026",
+   "n": 6,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s015-6",
+   "label": "supported",
+   "quote": "Bolivia: outbreak began on 16 April 2025; the 12-month threshold was reached on 16 April 2026. ... held from 10 to 13 November 2026.",
+   "reason": "Page confirms Bolivia's start (16 April 2025), 12-month threshold (16 April 2026), RVC meeting (10–13 Nov 2026), and 17 Nov 2026 publication."
+  },
+  {
+   "sid": "s016",
+   "sentence": "**Canada (2025):** The RVC found endemic transmission re-established in Canada, where the same genotype/lineage had circulated for at least 12 months; as of 7 November 2025 the Americas region had recorded 12,596 confirmed cases and 28 deaths across ten countries, ~95% of them in Canada, Mexico and the US, with Canada alone reporting more than 5,000 cases .",
+   "n": 4,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s016-4",
+   "label": "supported",
+   "quote": "As of 7 November 2025, 12,596 confirmed measles cases have been reported across ten countries",
+   "reason": "Page confirms RVC's Canada finding (≥12 months), 12,596 cases and 28 deaths across 10 countries (7 Nov 2025), ~95% share, and >5,000 in Canada."
+  },
+  {
+   "sid": "s017",
+   "sentence": "**Regional consequence:** Because of Canada, the Region of the Americas — the first region ever to eliminate measles, which had regained regional verification in 2024 — lost its regional measles-elimination status in November 2025 for the second time .",
+   "n": 4,
+   "url": "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status",
+   "pid": "s017-4",
+   "label": "supported",
+   "quote": "the Americas, which was the first region in the world to eliminate measles twice,",
+   "reason": "Page confirms Canada caused Americas' Nov 2025 regional loss, Americas eliminated measles twice (first region), and regained elimination status in 2024."
+  },
+  {
+   "sid": "s017",
+   "sentence": "**Regional consequence:** Because of Canada, the Region of the Americas — the first region ever to eliminate measles, which had regained regional verification in 2024 — lost its regional measles-elimination status in November 2025 for the second time .",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s017-5",
+   "label": "supported",
+   "quote": "The Region of the Americas, the first in the world to eliminate measles, regained its elimination status in 2024",
+   "reason": "Page confirms Americas was first to eliminate measles, regained status in 2024 after Venezuela/Brazil, and lost regional status in Nov 2025 due to Canada."
+  },
+  {
+   "sid": "s018",
+   "sentence": "**United States, Mexico, Bolivia (2026):** At its sixth annual meeting (10–13 November 2026) the RVC concluded all three countries had lost their verification as free from endemic measles; as of 13 November 2026 the Americas reported 58,213 confirmed measles cases and 82 deaths in 2026 .",
+   "n": 5,
+   "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+   "pid": "s018-5",
+   "label": "partial",
+   "quote": "As of 13 November 2026, the Region has reported 58,213 confirmed measles cases and 82 deaths,",
+   "reason": "Page confirms the 10–13 Nov meeting, RVC findings for US/Mexico/Bolivia, and 58,213 cases / 82 deaths (13 Nov 2026), but omits \"sixth annual meeting\"."
+  },
+  {
+   "sid": "s018",
+   "sentence": "**United States, Mexico, Bolivia (2026):** At its sixth annual meeting (10–13 November 2026) the RVC concluded all three countries had lost their verification as free from endemic measles; as of 13 November 2026 the Americas reported 58,213 confirmed measles cases and 82 deaths in 2026 .",
+   "n": 6,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s018-6",
+   "label": "partial",
+   "quote": "As of epidemiological week (EW) 44 (6 November 2026), 58,213 measles cases have been reported ... A total of 114 deaths have been reported",
+   "reason": "RVC conclusion and 58,213 cases match, but the page reports 114 deaths (not 82) as of 6 November 2026 (not 13 November 2026)."
+  },
+  {
+   "sid": "s019",
+   "sentence": "CDC issued a joint statement on 17 November 2026 acknowledging the loss of US elimination status and pledging to regain it .",
+   "n": 7,
+   "url": "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html",
+   "pid": "s019-7",
+   "label": "supported",
+   "quote": "Joint Statement: Loss of U.S. Measles Elimination Status ... November 17, 2026 ... committed to stopping measles outbreaks, protecting Americans, and regaining measles elimination status.",
+   "reason": "CDC Newsroom published a joint statement on November 17, 2026 acknowledging the loss of U.S. measles elimination status and committing to regain it."
+  },
+  {
+   "sid": "s020",
+   "sentence": "**Current count:** Ninety-two of 194 WHO Member States are now classified as verified as having eliminated measles .",
+   "n": 2,
+   "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47",
+   "pid": "s020-2",
+   "label": "supported",
+   "quote": "92 (47%)",
+   "reason": "Table 2 reports 92 (47%) of 194 countries verified as having eliminated measles as of 17 November 2026."
+  },
+  {
+   "sid": "s021",
+   "sentence": "Canada declared its outbreak over on 19 October 2026, but this does not automatically restore its elimination status .",
+   "n": 6,
+   "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public",
+   "pid": "s021-6",
+   "label": "supported",
+   "quote": "Announcement that the multijurisdictional measles outbreak is over (19 October 2026). ... this does not automatically restore Canada's elimination status",
+   "reason": "Page cites the 19 October 2026 announcement that Canada's outbreak is over and states this does not automatically restore elimination status."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 904.6,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 26008,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7232,
+    "output_tokens": 37237,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 7,
+   "chunk": 0,
+   "n": 29,
+   "missing": 0
+  },
+  {
+   "wall_s": 92.2,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 3674,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7168,
+    "output_tokens": 1318,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 3,
+   "chunk": 1,
+   "n": 8,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html": 403,
+  "https://www.paho.org/en/news/10-11-2025-paho-calls-regional-action-americas-lose-measles-elimination-status": 200,
+  "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public": 200,
+  "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards": 200,
+  "https://www.who.int/news-room/fact-sheets/detail/measles": 200,
+  "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress": 200,
+  "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47": 200
+ },
+ "model": "glm-5.4"
+}

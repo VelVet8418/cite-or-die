@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#87#386",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 217.0,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9314185/",
+  "quote": "",
+  "reason": "The cited source [11] contains no mention of pH; the pH 4/7/10 TRG and gene-transfer finding comes from Huang et al. 2016, which studied anaerobic treatment of waste sludge, not a field soil experiment. I could not fetch that abstract to quote it, so the claim is mis-cited and mis-described rather than verifiably contradicted."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 477,
+  "cache_creation_input_tokens": 34831,
+  "cache_read_input_tokens": 470566,
+  "output_tokens": 3722,
+  "output_tokens_details": {
+   "thinking_tokens": 557
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 34831,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

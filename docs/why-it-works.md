@@ -73,8 +73,8 @@ AI research agents most often fail at citation faithfulness, not at search. One 
 ## What we are not claiming
 
 - **Not first.** IMACS already makes Belbin roles, Mintzberg coordination, and RACI accountability into executable multi-agent configurations [23]. Workerville applies organizational-behavior theory to agent safety [24], and CoordClaw builds a multi-agent system on management and organization theory [25]. The verification mechanisms we use also have prior art. Claim-level fact verification comes from FActScore [26] and SAFE [27], and a dedicated citation step appears in Anthropic's research system [16].
-- **No accuracy improvement figures.** There is no benchmark yet. For v0.2 we plan a 40-task evaluation with three arms (single agent; single agent plus one self-check; full pipeline). The primary metric will be the claim-level citation support rate. Until that runs, this document describes mechanisms, not percentage gains. Figures quoted here come from other people's systems in their own settings and do not predict our results.
-- **Not cheaper.** Anthropic reports that agents use about 4× the tokens of chat and multi-agent systems about 15× [16]. cite-or-die costs more than a single agent. Use it when citation errors would cost more than the extra tokens.
+- **Evidence for the full workflow is limited.** In [Bench A](../bench/results/e2e/SUMMARY.md), a single agent with a self-check achieved 61.4% pooled sentence support across 12 questions. The newsroom achieved 51.7%. A [separate benchmark](../bench/README.md) tested the fact-checker on 621 labelled claims and found 82.8% binary accuracy. That test cannot establish whether the whole workflow improves a report.
+- **Time and cost depend on the workload.** In Bench A the newsroom averaged 39.1 minutes per answer versus 13.6 minutes for self-check. These are elapsed times. A monetary comparison would also require prices and consistent usage accounting across subagents.
 
 ## Related work
 

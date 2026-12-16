@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#52#246",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 87.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html",
+  "quote": "Compute the F1 score, also known as balanced F-score or F-measure. The F1 score can be interpreted as a harmonic mean of the precision and recall, where an F1 score reaches its best value at 1 and worst score at 0.",
+  "reason": "Closed-book judgement from memory, no page fetched: sources 2-6 (a general ML accuracy-interpretability comparison, three generic F1 explainers, and Sensors 2020 on anomaly-detection models in smart environments) are general ML references with no LRSD or infrared content, so the 'general' half holds; the 'cannot substitute' half is an evaluative inference that follows from that scope and is not stated verbatim by any source."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 262,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5632,
+  "output_tokens": 6960,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

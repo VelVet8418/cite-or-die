@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#206#603",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 73.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599849/",
+  "quote": "Delays in detection of HIV infections at study sites were observed in both study arms, but were more frequent and longer in the CAB arm. ... In the CAB arm, detection of infection was delayed at study sites in all 4 baseline cases and 7 (58.3%) of 12 incident cases (median delay [range], 62 [28–72] days for baseline cases and 98 [35–185] days for incident cases).",
+  "reason": "The cited source (Marzinke et al., HPTN 083 characterization paper) states delays were 'more frequent and longer in the CAB arm', with delayed detection in 11/16 (68.8%) CAB-arm cases vs 10/42 (23.8%) TDF/FTC cases, and a median delay of 98 [35–185] days for CAB-arm incident infections (vs 31 days in TDF/FTC). The Lancet HIV 2023 secondary analysis independently confirms the 98-day median."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 37895,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 98368,
+  "output_tokens": 3078,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

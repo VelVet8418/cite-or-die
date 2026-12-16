@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#21#128",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 134.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003670",
+  "quote": "Most (95%) started PrEP... Of those with DBS, 84% had detectable TFV-DP levels at month 3, 57% at month 6, and 31% at month 12.",
+  "reason": "The cited HPTN 082 paper (Celum et al., PLoS Med 2021) reports exactly these figures: 95% of the 451 enrolled AGYW aged 16–25 in South Africa and Zimbabwe initiated PrEP, and detectable TFV-DP levels were 57% at month 6 and 31% at month 12."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 16198,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 54656,
+  "output_tokens": 2176,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

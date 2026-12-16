@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#130#594",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 246.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.croiconference.org/abstracts/cabotegravir-for-hiv-prep-in-us-black-men-and-transgender-women-who-have-sex-with-men/",
+  "quote": "On-time CAB-LA injection was high (89.7%) and similar among Black and non-Black MSM and TGW.",
+  "reason": "The cited CROI 2023 abstract #161 (Scott et al., HPTN 083) states on-time CAB-LA injection adherence was high (89.7%) and similar between Black and non-Black US participants, directly supporting the claim's wording, in contrast to lower DBS-measured oral TDF/FTC adherence among Black participants (64.7% vs 81.2%)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 37121,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 234816,
+  "output_tokens": 4099,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

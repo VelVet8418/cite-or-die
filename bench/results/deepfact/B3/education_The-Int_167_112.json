@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#167#112",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 79.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journal.psych.ac.cn/xlkxjz/EN/10.3724/SP.J.1042.2024.01104",
+  "quote": "the mediating effect of student engagement was only significant for students in the middle school group",
+  "reason": "Primary literature supports the synthesis claim: a 2024 meta-analysis (67 studies) found the goals-achievement-engagement pathway moderated by age stage and significant only for middle schoolers (not university students), while a distance-learning study found only mastery-approach goals significantly predicted engagement, the other three orientations non-significant. These confirm the relationship is context-dependent and mediated rather than a simple, direct causal link as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 20085,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 15552,
+  "output_tokens": 3538,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

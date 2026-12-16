@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#33#13",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 257.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.611912/full",
+  "quote": "By day 120, the manure-borne tet(M) and tet(O) were still detected ... the occurrence of tet(M) and tet(O) were unaffected by manure treatment or soil moisture (100% of samples were positive)",
+  "reason": "The 2020 winter-incubation study supports the antecedent persistence fact (tet(M)/tet(O) 100% positive and tet(X) detected at day 120) but never states ARGs show 'greater adaptability' to stressors or compares them with intrinsic genes — indeed it reports tet gene diversity fell from 8.9 to 3.8 during incubation and tet(X) was eliminated by lime treatment. The comparative interpretation is the report's own editorial gloss, so the sentence should be reworded to the supported persistence finding."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 21084,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 34560,
+  "output_tokens": 5808,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

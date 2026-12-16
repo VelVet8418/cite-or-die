@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#167#112",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 72.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0310817",
+  "quote": "The literature suggests a complex interplay between achievement goals and learning engagement. ... Although achievement goals can directly or indirectly affect learning engagement, this effect is not static. ... the teaching mode moderates the mediating effect of learning engagement on the relationship between mastery approach and English performance",
+  "reason": "A fetched peer-reviewed study (Tan et al. 2025, PLOS ONE, 953 college students) verbatim describes a 'complex interplay' between achievement goals and engagement, shows engagement only partially mediates goal effects, and empirically demonstrates that teaching modality moderates the mastery-approach-to-engagement path (significant in classroom, non-significant online). This directly supports the claim that the relationship is a complex, context-dependent system rather than a simple direct causal link."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 42192,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 128640,
+  "output_tokens": 4543,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

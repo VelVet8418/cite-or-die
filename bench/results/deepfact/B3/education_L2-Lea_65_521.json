@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#65#521",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 61.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.mdpi.com/2226-471X/10/9/207",
+  "quote": "employed Perusall, a social annotation platform, to examine reading behaviors and peer interactions",
+  "reason": "Cited source [6] is a dead link redirecting to a generic SMU Simmons homepage with no content on annotations, ESM, or heritage learners. The closest real study (Velásquez 2025, Languages) contradicts the claim's details: published 2025 not 2023, used Perusall analytics and surveys rather than ESM, and did not track emotional responses."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 18570,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 19008,
+  "output_tokens": 1992,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

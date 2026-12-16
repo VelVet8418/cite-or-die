@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#109#369",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 357.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/closer-look-at-grit-and-language-mindset-as-predictors-of-foreign-language-achievement/220C7A3BF3279C910FB3804E8EF6FA6A",
+  "quote": "A Closer Look at Grit and Language Mindset as Predictors of Foreign Language Achievement — the study (N=1,178) modeled only grit (POE/CI) and language mindset (growth/fixed) as predictors of L2 achievement; anxiety is not mentioned in the abstract, ERIC record, or systematic review",
+  "reason": "Khajavy, MacIntyre & Hariri (2021) did include language mindset in their model, but no anxiety measure exists in the study — the abstract/ERIC/review all enumerate only grit, mindset, gender, and achievement — so 'perhaps anxiety' misattributes model contents, and the dilution/cultural explanations are unsourced speculation."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 21699,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 59264,
+  "output_tokens": 8969,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

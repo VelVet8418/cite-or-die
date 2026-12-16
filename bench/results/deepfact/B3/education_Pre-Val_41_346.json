@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#41#346",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 182.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.emerald.com/lthe/article/18/1/32/275371/The-nexus-between-grit-and-pronunciation",
+  "quote": "However, the relationship of grit with English pronunciation performance has not been investigated.",
+  "reason": "Primary sources confirm the claim's two parts: Shehzad et al. explicitly state no prior studies examined grit and pronunciation performance (a direct speaking-score measure), and searches found only a handful of direct studies (Sun 2024; Wu 2025). The indirect evidence is verifiably growing — recent studies (e.g., PMC12007161) measure self-reported willingness to communicate rather than scored speech, confirming the indirect pattern."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 19905,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 111808,
+  "output_tokens": 4170,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

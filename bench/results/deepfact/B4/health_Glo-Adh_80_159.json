@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#80#159",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 180.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.catie.ca/prevention-in-focus/whats-the-411-on-prep-2-1-1-on-demand-prep-for-preventing-hiv",
+  "quote": "can consider this approach",
+  "reason": "Guidance does not limit heterosexual men to daily PrEP: CATIE's summary of Canada's draft guidelines says cis heterosexual men 'can consider this approach', and WHO 2022 extended event-driven PrEP to all cisgender men; only cis women are excluded. No source was found for the claim that heterosexual men face greater adherence challenges."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 421,
+  "cache_creation_input_tokens": 56738,
+  "cache_read_input_tokens": 112777,
+  "output_tokens": 3892,
+  "output_tokens_details": {
+   "thinking_tokens": 1330
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 56738,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

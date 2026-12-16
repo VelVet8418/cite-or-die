@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#6#535",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 121.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0926580526003535",
+  "quote": "Despite these contributions, the applied use of XAI in CEM has not been reviewed with respect to model types, data structures, construction task domains, and reported study limitations.",
+  "reason": "The report never actually highlights these trends: XAI appears only in this abstract sentence and nowhere in the body, while the Conclusion states the policy role is 'not well-documented' — contradicting the claim. External reviews confirm XAI in construction is only an emerging post-2025 theme with its first dedicated review published in 2026, outside the report's 2013–2025 evidence base."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 24277,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 49024,
+  "output_tokens": 6935,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

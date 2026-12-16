@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#289#487",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 725.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2511.13214v1",
+  "quote": "However, with larger datasets, CP-based approaches struggle to find solutions. ... For datasets with 90 or 120 jobs, the gap increases greatly for CP-50 ... it even reaches time out for the 120 jobs ukn datasets.",
+  "reason": "All three cells' substance is corroborated by primary sources: exact/CP approaches time out at 90-120 jobs ('struggle to find solutions'), exact algorithms are only optimal for small-scale projects with J60/J90/J120 unsolved while metaheuristics dominate those sets, and Zhao et al. 2022 shows a policy trained on small instances 'performs well on a wide range of problem scales'. However, the in-report citations are wrong — [26] and [54] contain no such statements and [12] is an ILP (not CP) study — so the row needs re-citing (FIX), not deletion."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 32,
+ "usage": {
+  "input_tokens": 51248,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 711104,
+  "output_tokens": 21797,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 33,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 2
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#26#545",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1109.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2352710221011578",
+  "quote": "Journal of Building Engineering … Date: December 2021 … Article: 103299 … Volume: Volume 44 … Review article … © 2021 The Authors. Published by Elsevier Ltd.",
+  "reason": "Reference [5] is Abioye et al.'s literature review, published online 5 October 2021 (December 2021 issue, vol. 44, art. 103299), so it cannot have quantified a 30% rise in AI adoption 'between 2020 and 2025', and no other source for that figure was found. The full text could not be retrieved, so the verdict rests on the publication date shown on the publisher's page."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 56,
+ "usage": {
+  "input_tokens": 61349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 905024,
+  "output_tokens": 28409,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 57,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

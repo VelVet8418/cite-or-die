@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#46#205",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 277.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "",
+  "reason": "Closed-book judgement from memory, no verbatim quote available: the cited Remote Sensing 10(11):1821 article is a 2018 traditional sparse-decomposition detector paper (Dai et al.), which predates IRSTD-1k (released 2021-2022) and compares no deep networks, so it cannot be a study that observed this on IRSTD-1k. The substance (classical methods unstable across IRSTD-1k scenes, deep models more robust) is consistent with later deep-vs-traditional comparisons such as DNA-Net, but it needs a correct post-2022 citation."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 7480,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 18718,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

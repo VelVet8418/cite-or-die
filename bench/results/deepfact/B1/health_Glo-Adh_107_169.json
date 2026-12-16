@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#107#169",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 600.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0083736",
+  "quote": "Incorporating measures of drug exposure as biomarkers of PrEP adherence has been critical to interpreting PrEP trials. [...] the efficacy of FTC/TDF in iPrEx rose from 44% overall to an estimated 92% among those with detectable blood drug levels [...] Given that adherence is the \"Achilles' heel\" of PrEP",
+  "reason": "Peer-reviewed PrEP literature explicitly describes adherence as the \"Achilles' heel\" of PrEP and documents that objective drug-level biomarker monitoring in major trials (such as iPrEx, FEM-PrEP, and VOICE) proved that low actual adherence—frequently concealed by high self-report—underlies reduced PrEP effectiveness."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 22,
+ "usage": {
+  "input_tokens": 22123,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 150848,
+  "output_tokens": 2359,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 23,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#17#301",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 47.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12031239/",
+  "quote": "Contamination levels of ARGs in farmland soils vary geographically. ... the relative abundance of nine ARGs in greenhouse and open field soils spanned five orders of magnitude ... pH, salinity (EC), and total nitrogen indices significantly influenced the variation and distribution of ARGs",
+  "reason": "Peer-reviewed reviews and field studies directly confirm that ARG abundance ranges in agricultural soils are approximate and vary with local conditions such as geography, soil properties (pH, salinity, nitrogen), and management (manure application, tillage). The caveat as worded is accurate."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 28011,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1155,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

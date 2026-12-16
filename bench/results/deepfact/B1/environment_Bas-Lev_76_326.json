@@ -1,0 +1,50 @@
+{
+ "uid": "environment_Bas-Lev#76#326",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 227.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0156889",
+  "quote": "The abundance of tet genes expressing ribosomal protection proteins (tetM, tetO, tetQ, tetT and tetW) ... was higher than that expressing efflux pump proteins (tetA, tetC, tetE and tetG) in each type of samples.",
+  "reason": "Wang et al. (2016, PLOS ONE) explicitly identify tetA and tetG as efflux pump genes detected in soil and manure samples and report that their abundance was lower than that of ribosomal protection tet genes across all sample types."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 13912,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 47360,
+  "output_tokens": 616,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#162#111",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 108.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/25298743/",
+  "quote": "In contrast to the scale developers' findings, confirmatory factor analysis supported a superior model fit for the AGQ compared with the AGQ-R, in all countries under study. ... Validating measures of achievement goal motivation for use in pharmacy education is necessary",
+  "reason": "The report's own cited source (Alrakaf et al. 2014) states the AGQ/AGQ-R were developed and validated only with US undergraduates, found performance 'in contrast to the scale developers' findings' across other countries, and concluded validation 'is necessary' — i.e., the tools are not accepted to function identically across cultural or linguistic contexts, the opposite of the claim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 8567,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 128256,
+  "output_tokens": 3634,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

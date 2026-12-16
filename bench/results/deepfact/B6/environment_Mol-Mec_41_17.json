@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#41#17",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 61.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.611912/full",
+  "quote": "the occurrence of tet(M) and tet(O) were unaffected by manure treatment or soil moisture (100% of samples were positive); the low-moisture soil (10% WHC) receiving raw manure retained tet(A), tet(B), and tet(C) at a greater frequency... when compared to higher moisture soil receiving raw manure (6, 19, and 31%, respectively, after Day 0); (20 detections out of 24 tests, or 83%) [for tet(X)]",
+  "reason": "The cited paper reports tet(O) at 100% detection in all samples regardless of moisture — no 83%/31% moisture split for tet(O) exists. The 83% figure belongs to tet(X) and the 31% figure to tet(C); the claim misattributes numbers from other genes."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 16817,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 6656,
+  "output_tokens": 1560,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

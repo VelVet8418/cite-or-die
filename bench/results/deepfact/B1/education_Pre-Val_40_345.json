@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#40#345",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1142.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232161/",
+  "quote": "Specifically, grittier learners are inclined to maintain perseverance in their efforts and consistency of interest in the process of L2 learning despite previous setbacks and frustrations. [...] Concerning the positive influence of grit on learners' L2 WTC, it can be inferred that gritty individuals are enthusiastic about finishing challenging tasks (e.g., oral communication), and they may seize every possible opportunity to start conversations with their teachers and peers.",
+  "reason": "Peer-reviewed EFL grit literature supports this hedged generalization: Yang, Cui, and Yao (2024) report that grittier learners persevere through L2 setbacks, engage with challenging oral tasks, and seize opportunities to converse, corroborated by Wang et al. (2022), Heydarnejad et al. (2022), and Ma and Shi (2026) on extra study time, demanding oral tasks, and overcoming communication anxiety and barriers."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 44,
+ "usage": {
+  "input_tokens": 40372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 474688,
+  "output_tokens": 3761,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 45,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

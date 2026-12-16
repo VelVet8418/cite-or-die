@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#13#183",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 241.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18276v1",
+  "quote": "However, these methods often amplify non-target edges providing to false alarms in complex scenes.",
+  "reason": "Multiple primary sources confirm traditional IR small-target methods enhance targets while amplifying residual edge/clutter (survey: 'amplify non-target edges providing to false alarms'; WLCV study: 'Interference noise is amplified and output'), and comparative tables (STIDNet, MDPI RS 17(2):250) show their SCRG/BSF (e.g., SCRG 6.6, BSF 2.1) are far below deep networks' values, supporting 'lower SCRG/BSF'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 36554,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 157824,
+  "output_tokens": 7656,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

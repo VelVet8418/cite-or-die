@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#11#181",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 869.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/16/7/1255",
+  "quote": "A higher SCRG value indicates the target enhancement is better, and a higher BSF value expresses the background suppression level is significant",
+  "reason": "In context, 'This' refers to cleaner output images with a bright, isolated target on a dark background, which directly corresponds to high SCRG (strong target enhancement relative to clutter) and high BSF (strong reduction in background clutter variance). Peer-reviewed IR small-target detection literature confirms that higher SCRG indicates stronger target enhancement and higher BSF indicates stronger background suppression."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 22,
+ "usage": {
+  "input_tokens": 17059,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 166400,
+  "output_tokens": 2112,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 23,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

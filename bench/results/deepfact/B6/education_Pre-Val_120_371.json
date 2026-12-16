@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#120#371",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 45.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1305727",
+  "quote": "However, the correlation between the factors was stronger in the EFL than in the ESL sample. Moreover, the L2 grit subscales had differential predictive validity: Perseverance of Effort was a significant positive predictor of proficiency in the EFL context, while Consistency of Interest was a significant negative predictor in the ESL context. This study represents one of the first inquiries into L2 grit and how it relates to the learning context in particular.",
+  "reason": "The abstract of Sudina et al. (2021) explicitly reports that L2 grit subscales had differential predictive validity between the EFL and ESL samples (PE positive in EFL, CI negative in ESL), confirming the claim that the observed context contrast shows environment influences how grit relates to success. The claim's generic wording matches the source even though the report's surrounding detail reverses which facet behaved which way."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 16425,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 38016,
+  "output_tokens": 1646,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

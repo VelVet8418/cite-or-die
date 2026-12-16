@@ -1,0 +1,50 @@
+{
+ "uid": "control_Tra-Off#43#241",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 574.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7070423/",
+  "quote": "a multi-objective optimization solution to find acceptable trade-offs between model accuracy and resource consumption",
+  "reason": "Four of the five sources explicitly discuss ML trade-offs: source 2 ('highlighting the trade-off between performance and interpretability'), sources 3 and 5 (precision vs recall), and source 6 (accuracy vs resource consumption). Only source 4, the scikit-learn f1_score API page, is a bare metric reference with no trade-off discussion, a minor over-inclusion in an otherwise accurate collective framing."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 60925,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 93696,
+  "output_tokens": 11566,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

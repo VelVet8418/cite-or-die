@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#22#304",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 503.8,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12349694",
+  "quote": "The abundance of the sul1 gene varied from about 10^5 to 10^7 copies.g-1 sdw and that of sul2 from about 5x10^6 to 10^9 copies.g-1 sdw",
+  "reason": "Sul1's ubiquity across compartments and its class 1 integron association are well supported, but the specific range (~10^2 copies/mL in groundwater to ~10^11 copies/g in raw manure) was not found in any primary source, and the cited Lin et al. (2019) grassland-soil study does not report groundwater or raw-manure abundances. A fetched source reports sul1 in raw waste at only 10^5–10^7 copies/g, so the numeric anchors should be re-sourced or corrected."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 21,
+ "usage": {
+  "input_tokens": 188190,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 781184,
+  "output_tokens": 14341,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 22,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 2
+}

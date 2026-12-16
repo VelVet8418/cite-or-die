@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#55#88",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 146.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4852289",
+  "quote": "a general pattern of positive academic emotions (such as enjoyment, hope and interest) corresponding to mastery-approach ... and performance-approach goals ... and negative emotions (such as anxiety, anger, and sadness) corresponding to mastery-avoidance (-0.38) ... and performance-avoidance goals (-0.31)",
+  "reason": "Meta-analytic evidence (Huang 2011, as reported in PMC4852289) shows approach goals correspond to positive emotions (enjoyment, hope, interest) and avoidance goals to negative emotions including anxiety, matching the claim's hedged valence-emotion wording; the attribution to Elliot & McGregor (2001)'s approach/avoidance framework is correct."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 41139,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 57664,
+  "output_tokens": 5429,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

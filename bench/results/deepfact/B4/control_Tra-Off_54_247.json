@@ -1,0 +1,50 @@
+{
+ "uid": "control_Tra-Off#54#247",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 92.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "http://journal.sitp.ac.cn/hwyhmb/hwyhmben/article/abstract/2024136",
+  "quote": "",
+  "reason": "Source 1's abstract could not be fetched (certificate error, mirrors scrambled). Search summaries indicate it says LRSD methods suffer 'low detection performance and slow detection speed in complex scenes', not specifically in large-scale sequences, so the large-scale framing and the 'balancing' wording look like the report's own additions."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 423,
+  "cache_creation_input_tokens": 20560,
+  "cache_read_input_tokens": 97726,
+  "output_tokens": 3006,
+  "output_tokens_details": {
+   "thinking_tokens": 656
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 20560,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

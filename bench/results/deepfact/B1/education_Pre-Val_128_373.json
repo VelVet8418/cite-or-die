@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#128#373",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 401.4,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/interplay-of-mindsets-aptitude-grit-and-language-achievement-what-role-does-gender-play/9FE47B4F633C8E59BD657A9BCDCAE574",
+  "quote": "Both aptitude and L2 grit had similar positive effects on L2 achievement",
+  "reason": "Although research supports that L2 grit and aptitude both independently predict L2 achievement, the claim is largely a normative synthesis and no quotable source verifies that grit complements effective strategies by providing the drive to utilize them (some studies instead model strategy use as contributing to grit)."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 23,
+ "usage": {
+  "input_tokens": 21407,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 174592,
+  "output_tokens": 2208,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 24,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

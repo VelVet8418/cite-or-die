@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#52#147",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 195.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://connectsci.au/sh/article/18/1/104/21584/Prepped-for-PrEP-Acceptability-continuation-and",
+  "quote": "By M3, PrEP survival analysis for PrEP continuation indicated that 88.7% of MSM and 87.1% of TGW continued on PrEP.",
+  "reason": "Vietnam's first PrEP program reported ~89% continuation at 3 months (not mass 3–6 month drop-off), and India's early Ashodaya project reported 99% of 647 participants completing 16 months of follow-up. Perceived lower risk was only a minority-cited reason (~16%) in Vietnam, with cost the top reason, so both the magnitude and the attribution in the claim are contradicted by the primary sources."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 32952,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 122176,
+  "output_tokens": 4682,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

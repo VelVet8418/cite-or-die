@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#196#602",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 59.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.aidsmap.com/news/mar-2022/no-breakthrough-hiv-infections-seen-women-using-injectable-prep",
+  "quote": "Two women allocated to cabotegravir never actually took the drug. One attended her first injection appointment after her initial visit seven weeks late and had not taken the 'lead-in' cabotegravir pills. She tested HIV positive at that point. ... This left one participant who, though she did not take the lead-in pills, did receive nine cabotegravir injections. Before testing HIV positive, however, she missed one injection and at the time of her positive test had blood plasma drug levels of about 250 micrograms per millilitre, which is less than a quarter of the level regarded as offering full protection.",
+  "reason": "The cited aidsmap article reporting the primary HPTN 084 infection analysis states exactly four infections occurred in the cabotegravir arm, one of which was a baseline infection present before enrollment, leaving three incident infections; two were in women who never received injections and one was in a woman who missed an injection and had drug levels below a quarter of the protective threshold. All elements of the claim match the source verbatim."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 27301,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 47296,
+  "output_tokens": 2639,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

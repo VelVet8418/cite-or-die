@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#21#505",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 206.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-328X/15/1/16",
+  "quote": "The study employed exploratory and confirmatory factor analyses to establish the scale's theoretical underpinnings ... a confirmatory factor analysis was undertaken to reinforce the construct validity with the second group ... a general consensus has emerged to characterize engagement in a language class as a dynamic, four-component construct",
+  "reason": "Two independently fetched peer-reviewed L2 engagement studies (Yu & Wu 2025 ILES, N=306; the 2022 Frontiers large-scale L2 survey) verbatim confirm EFA/CFA (and SEM-type factor modeling) being used to establish construct validity of multidimensional engagement constructs. The general claim that SEM/CFA are widely used for this purpose holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 25559,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 133824,
+  "output_tokens": 5155,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#46#205",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 246.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "eight other state-of-the-art methods including Tophat transformation [9], local contrast measure (LCM) [14], multiscale patch-based contrast measure (MPCM) [18]",
+  "reason": "The cited 2018 NRAM paper predates IRSTD-1k (introduced at CVPR 2022), never mentions the dataset, and compares only classical baselines with no deep-learning methods, so it cannot support observations about classical vs. deep performance across IRSTD-1k scenes. The substance is only partially supported elsewhere (e.g., MEFA-Net 2025 notes classical methods' poor robustness and false alarms on IRSTD-1k), so the claim should be re-cited, not killed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 19946,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 136768,
+  "output_tokens": 8043,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

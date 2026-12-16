@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#23#192",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 497.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "Algorithm TOPHAT LIG TLCM MPCM IPI RIPT NRAM SRWS PROPOSED Sequence 1 （k） | SCRG 2. 3839 19. 44 14. 29 10. 41 2. 24 4. 78 29. 34 23. 82 180. 09 | BSF 4. 10 46. 60 18. 87 25. 52 22. 45 15. 59 26. 01 34. 07 199. 46",
+  "reason": "Table 2 of Sun et al. (2025) gives, on Sequence 1 (frame k), TOPHAT SCRG 2.3839 and BSF 4.10 against the proposed method's SCRG 180.09 and BSF 199.46, matching the claimed ≈2.4/≈4 vs ≈180/≈199 on the same scene. The proposed method is a tensor low-rank model rather than deep learning, which the claim correctly labels 'model-driven'."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 27319,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 118080,
+  "output_tokens": 5484,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

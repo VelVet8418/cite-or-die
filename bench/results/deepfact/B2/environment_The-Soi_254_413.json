@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#254#413",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 251.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.01283/full",
+  "quote": "Of interest, when tetracycline ARG results were sorted by gene mechanism, the efflux genes were generally present in higher frequency in the prairie soils, while the ribosomal protection and enzymatic genes were more frequently detected in organic farm soils, suggesting a possible ecological role for specific tetracycline resistance mechanisms.",
+  "reason": "Cadena et al. 2018 (the cited study) verbatim confirms that organic farm soils were enriched in ribosomal protection and enzymatic resistance genes while prairie soils favored efflux genes, matching the claim's direction that farm management favors the more complex resistance mechanisms; the source itself suggests an ecological role for mechanism-specific differences, consistent with the claim's hedged wording. (The report's preceding sentence reverses this finding, but the target claim as worded matches the source.)"
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 22703,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 65408,
+  "output_tokens": 6568,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

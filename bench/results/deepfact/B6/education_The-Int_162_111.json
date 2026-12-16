@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#162#111",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 91.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.tandfonline.com/doi/full/10.1080/00313831.2018.1544170",
+  "quote": "Hence, results indicate that the model is not freely transferable between countries.",
+  "reason": "The literature does not accept identical cross-cultural functioning of the AGQ/AGQ-R: cross-cultural studies find non-equivalence (AGQ-R poor fit outside the US, factor structures differing between countries) and explicitly urge researchers to avoid assuming universality. The sentence inverts the field's position and even contradicts the report's own next sentence, which says rigorous validation is essential; it should read that these tools cannot be assumed to function identically."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 70013,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 50496,
+  "output_tokens": 4423,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

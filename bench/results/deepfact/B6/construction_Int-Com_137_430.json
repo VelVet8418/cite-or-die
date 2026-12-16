@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#137#430",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 158.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2507.07637v1",
+  "quote": "Large ML model parameters... are often too large for direct on-chain storage. ... need for off-chain storage to avoid ledger bloat. ... [For larger artifacts] data is stored in a distributed off-chain system like IPFS, with only its immutable hash (CID) being passed through the transaction.",
+  "reason": "Both mechanisms check out: EIP-2028 confirms Ethereum charges gas per byte of data ('68 gas per byte', reduced to 16), and Fabric-based research (HLF-FSL) verbatim states large data is 'too large for direct on-chain storage' and requires 'off-chain storage to avoid ledger bloat', keeping only hashes on-chain — exactly the claim's hybrid-storage rationale."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 32551,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 282240,
+  "output_tokens": 4642,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,19 @@
+{
+ "uid": "control_A-Com#207#289",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": "timeout",
+ "wall_s": 1500.2,
+ "verdict": null,
+ "models": [],
+ "fallback": false,
+ "model_ok": false,
+ "api_retries": 6,
+ "n_tool_calls": 44,
+ "usage": {},
+ "num_turns": null,
+ "contaminated": [],
+ "status": "timeout",
+ "stderr_tail": "",
+ "attempts": 1
+}

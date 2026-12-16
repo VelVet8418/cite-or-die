@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#151#597",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 207.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.hptn.org/sites/default/files/inline-files/CROI%202023_Marzinke.pdf",
+  "quote": "",
+  "reason": "Closed-book judgement from memory: Marzinke et al.'s HPTN 084 delayed-injection PK analysis (CROI 2023) reported 98% of women with injections delayed up to six weeks (about 14 weeks after the last injection) kept cabotegravir concentrations above 4x PA-IC90, matching the claim. No verbatim quote is retrievable, the URL is the report's citation and is unverified, and whether the 98% counts women or visits is not confirmable from memory."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 23115,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 15697,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

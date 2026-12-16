@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#85#470",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 440.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s10732-010-9142-2",
+  "quote": "\"The chromosome representation of the problem is based on random keys.\" ... \"the priorities of the activities are defined by the genetic algorithm\" (Gonçalves, Mendes & Resende 2011, RCPSP); \"Represent a feasible solution as a list of activities\" (arXiv 2502.18330v1); \"a random key is a real number randomly generated in the continuous interval [0,1)\" (arXiv 2506.02120v2)",
+  "reason": "Primary literature confirms both representations: activity-list (permutation/priority list) and random-key vectors (a real number per activity whose sorted order sets priorities) are established, commonly used RCPSP encodings in Mendes/Gonçalves/Resende's random-key GAs and subsequent GA work."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 8,
+ "n_tool_calls": 38,
+ "usage": {
+  "input_tokens": 27793,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 827840,
+  "output_tokens": 15732,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 39,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

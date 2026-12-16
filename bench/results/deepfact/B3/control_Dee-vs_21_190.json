@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#21#190",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 347.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9571038",
+  "quote": "| Top-hat | 6.77 | 6.89 | 24.96 | 7.28 | 10.27 | (avg SCR) ... | Top-hat | 1.05 | 3.43 | 8.39 | 2.05 | 0.81 | (avg BSF)",
+  "reason": "Peer-reviewed comparison tables (Sensors 2022, 22(19):7327) show simple top-hat filters yielding average SCRG of 6.77–7.28 and BSF of 1.05–3.43 in several real IR sequences, matching the claim's hedged 'order of 2–7' and 'around 1–5'; remaining values (SCRG 10.27/24.96, BSF 0.81/8.39) are the same order of magnitude and compatible with the wording. The cited Chinese PDF is the correct paper but its table could not be extracted, so support rests on independent literature."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 29712,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 146880,
+  "output_tokens": 10339,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

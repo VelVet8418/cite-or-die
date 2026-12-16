@@ -1,0 +1,50 @@
+{
+ "uid": "health_Glo-Adh#47#144",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 35.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10442968/",
+  "quote": "Overall, there were 885.1 PY in the HIV incidence analyses, including 593.1 PY on PrEP and 292.0 PY not on PrEP. ... the ten seroincident HIV infections all occurred during time without PrEP use",
+  "reason": "The cited study reports 593.1 person-years on PrEP, and all ten HIV seroconversions happened while participants were off PrEP, so none occurred on PrEP. This matches the claim."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 365,
+  "cache_creation_input_tokens": 26394,
+  "cache_read_input_tokens": 8164,
+  "output_tokens": 752,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 26394,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

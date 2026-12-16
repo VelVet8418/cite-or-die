@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#31#233",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 141.0,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.researching.cn/articles/OJ2d93f1fe8d4ad8ce",
+  "quote": "Meanwhile, a symmetric GaussSeidel (sGS) based alternating direction method of multipliers algorithm (sGSADMM) is designed to solve the proposed method. Different from ADMM, the sGSADMM algorithm can use more structural information to obtain higher accuracy.",
+  "reason": "The paper confirms only that the non-convex rank approach norm avoids presetting ranks for robustness; it never mentions preprocessing time or any overhead added by sGSADMM, and it frames slow detection speed as the problem being solved, with sGSADMM credited only with higher solution accuracy. Both computational effects in the claim are unattributed speculation absent from the primary source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 32269,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 47616,
+  "output_tokens": 7624,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#74#268",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1494.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2508.04190v1",
+  "quote": "combining the interpretability of model-driven methods with the generalizability of data-driven learning.",
+  "reason": "Both ends of the range are documented: RPCANet++ is an unfolded RPCA network presented as combining model-driven RPCA with data-driven learning, and the Monga/Li/Eldar IEEE SPM survey calls unfolding 'a concrete and systematic connection between iterative algorithms ... and deep neural networks'. The sequential end is backed by Remote Sensing 15(6):1542 ('use matrix decomposition as a preprocessing step') and an LRSD-then-PCANet cascade (arXiv 2001.06252), though I found no video-specific paper chaining LRSD output into a deep net."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 9,
+ "n_tool_calls": 54,
+ "usage": {
+  "input_tokens": 142215,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1196800,
+  "output_tokens": 26463,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 55,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

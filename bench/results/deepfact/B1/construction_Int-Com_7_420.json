@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#7#420",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1329.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "A chain-link is then used to securely relay these data to the blockchain system. … scan-to-BIM behaves as a chain-link to connect real-world data from off-chain to on-chain sources. … The contractor begins the process by submitting a full report on the quantities",
+  "reason": "The scan-to-BIM capture, Ethereum smart contracts and owner/contractor/consultant parties match the paper, but it never names Chainlink or implements an oracle: its 'chain-link' is scan-to-BIM itself, and the contractor submits quantities that the consultant verifies. Replace 'an oracle (Chainlink)' with the paper's wording and note that no Chainlink oracle was used."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 9,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 44349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 374336,
+  "output_tokens": 7130,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

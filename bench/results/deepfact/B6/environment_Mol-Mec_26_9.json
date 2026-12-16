@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#26#9",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 209.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0012754",
+  "quote": "The qacEΔ1 gene and the sul1 gene (grey arrows), and the open reading frame orf5 (not shown) are located in the 3′-CS.",
+  "reason": "The general association of intI1 with acquired ARGs in manure-amended soils is supported, but the claim misstates the mechanism: sul1 is a conserved gene of the integron's 3′-CS backbone, not a gene cassette integrated by IntI1 (cassettes such as aadA/dfrA insert at attI1), and tetG is likewise not a typical integron cassette. Additionally, no Guo et al. (2019) paper on this topic could be located."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 26665,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 76032,
+  "output_tokens": 8257,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

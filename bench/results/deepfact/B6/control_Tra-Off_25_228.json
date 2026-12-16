@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#25#228",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 72.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.mdpi.com/2072-4292/18/6/892",
+  "quote": "they suffer from high computational cost, excessive memory consumption... As a result, they are often computationally intensive and suffer from low detection efficiency.",
+  "reason": "The claim that iterative rank adjustments are 'generally accomplished with minimal computational resources' inverts the literature: low-rank/tensor decomposition for infrared small target detection is repeatedly described as computationally intensive, with expensive SVD and extremely time-consuming optimization — the very bottleneck that efficient variants (fixed-rank, CUR, sGSADMM) were proposed to solve. No source supports the 10,000×10,000 example either."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 16542,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5824,
+  "output_tokens": 2667,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

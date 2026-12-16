@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#108#96",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 146.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053018",
+  "quote": "Classroom goal structures refer to messages in the learning environment ... make certain achievement goals salient (Ames, 1992); Murayama & Elliot (2009): \"some cross-level interactions between personal achievement goals and classroom goal structures were observed\" indicating \"both goal match and goal mismatch effects\"",
+  "reason": "Primary literature directly supports the claim: Ames (1992) frames classroom structures by 'how they make different types of achievement goals salient,' and Murayama & Elliot (2009) found cross-level goal×structure interactions ('goal match and goal mismatch effects'), showing environmental cues shape which goals are salient and adaptive. The term 'situational press' is established usage in achievement motivation research."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 24452,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 138752,
+  "output_tokens": 4469,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

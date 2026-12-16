@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#222#605",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 300.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://academic.oup.com/jac/article/80/4/962/7978118",
+  "quote": "cabotegravir-associated resistance may negatively affect efficacy of bictegravir- and elvitegravir-based regimens",
+  "reason": "Peer-reviewed phenotypic analysis of cabotegravir-associated resistance mutations (including R263K, Q148R, G140A/S) shows reduced susceptibility to bictegravir and predicted intermediate/high dolutegravir resistance in some isolates, and guidelines now require resistance testing and careful non-INSTI regimen selection after CAB-LA PrEP failure — substantiating that the clinical implications are profound as the claim states."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 7172,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 157120,
+  "output_tokens": 6039,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

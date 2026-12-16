@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#35#199",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 232.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2504.16487v1",
+  "quote": "Given cross-domain training data, the state-of-the-art models meet a performance degradation",
+  "reason": "A 2025 study experimenting across NUAA-SIRST, IRSTD-1K and real-world data reports SOTA models still suffer performance degradation with cross-domain/diverse training data and that generalization remains limited, contradicting the claim that modern deep models have become quite robust on these datasets. The only direct robustness evidence found (SIRST-5K, TGRS 2024) concerns NUDT-SIRST only and never evaluates NUAA-SIRST or IRSTD-1k, so the attribution does not hold as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 25318,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 38208,
+  "output_tokens": 8428,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

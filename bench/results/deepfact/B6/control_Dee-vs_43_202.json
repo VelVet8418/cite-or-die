@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#43#202",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 165.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/ArticlePdf/m00032/2025/44/2/263.pdf",
+  "quote": "We compare this paper's algorithm with the other algorithms Top-hat， MPCM， TLLCM， LIG， IPI， RIPT， NRAM and SRWS ... Table 2 SCRG and BSF values of the nine methods ... Sequence 1 （k） ... PROPOSED ... BSF 4.10 46.60 18.87 25.52 22.45 15.59 26.01 34.07 199.46 ; Sequence 2 （l） BSF 3.71 816.49 27.71 24.80 19.76 12.56 25.05 24.26 423.12",
+  "reason": "The cited paper evaluates no deep learning method at all: its BSF values in the hundreds (199.46, 423.12, 107.85) belong to the authors' own PSTNN+DNLCDRW algorithm, a model-driven tensor-nuclear-norm (traditional low-rank-sparse) method, while traditional LIG also reaches BSF 46.60-816.49. The claim's attribution of hundreds-level BSF to deep models misrepresents the source, though the magnitude and the ~0.5%-of-original math (BSF=σin/σout) are themselves correct."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 42791,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8420,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

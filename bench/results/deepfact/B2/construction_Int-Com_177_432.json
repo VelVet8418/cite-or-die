@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#177#432",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 64.8,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "The sentence is a colon-ending lead-in to a list of design recommendations, not a verifiable factual claim — no number, attribution, or scope to check. The underlying topic (blockchain smart contracts for construction progress payments) is well documented, but no quotable source can support the fragment as worded."
+ },
+ "models": [
+  "glm-5.3"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 27922,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25920,
+  "output_tokens": 2099,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#97#164",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 200.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2019.00721/full",
+  "quote": "Device-assisted medication event monitoring system (MEMS)-caps (Musinguzi et al., 2016) is moderately correlated with drug concentrations ... Pill counting and medication possession ratios (i.e., pharmacy refills) have weaker concordance to electronic monitoring, as they assume all unaccounted doses were ingested and can be manipulated by patients. (Haberer et al., 2015).",
+  "reason": "The cited source attributes 'moderately correlated with drug concentrations' to MEMS electronic monitoring (Musinguzi et al., 2016), not to refills; for pharmacy refills it reports only 'weaker concordance to electronic monitoring' (Haberer et al., 2015), and the report's '(Musinguzi et al, 2015)' citation does not exist on the page. The moderate-concordance finding is misattributed to refill-based studies."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 13955,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23488,
+  "output_tokens": 2622,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

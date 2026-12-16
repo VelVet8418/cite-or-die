@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#189#118",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 63.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844555/",
+  "quote": "As Romania has a low score on individualism (Hofstede Insights, 2020), this could explain why performance-avoidance orientation goals may be adaptative for Romanian university students.",
+  "reason": "该声明的审慎事实核心——不同的成就目标取向在不同环境下对不同学生可能具有适应性——得到了所引用的关于罗马尼亚研究的逐字支持（在集体主义背景下，回避目标与成绩呈正相关），并得到了奠基性文献的独立印证（例如，Harackiewicz 等人的 'When Are They Adaptive for College Students and Why?' 以及 Darnon 等人关于社会阶层调节目标效度的研究）。"
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 63100,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 65856,
+  "output_tokens": 3479,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

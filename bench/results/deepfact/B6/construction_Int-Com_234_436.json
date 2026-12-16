@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#234#436",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 471.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://electricajournal.org/index.php/pub/article/view/1294?inlineGalley=1414",
+  "quote": "a monolithic architecture that combines all these functions in a single contract\" vs. \"a modular architecture with five interacting contracts",
+  "reason": "A peer-reviewed comparative analysis directly documents the exact design decision the claim describes — one contract combining all functions versus multiple separate interacting contracts — as a recognized architectural choice ('Two contract structures were used that perform the same function'), and blockchain design-pattern literature confirms factory-deployed contract instances and inter-contract communication. The uncited guidance sentence's substance holds as worded, with no contradicting source found."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 23,
+ "usage": {
+  "input_tokens": 72142,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 550080,
+  "output_tokens": 15528,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 24,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#34#512",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 115.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.868825/full",
+  "quote": "L2 proficiency and parental attention, respectively, explained 21.7% and 10.0% of the variance in L2 engagement ... \"L2 proficiency (21.7–34.2%)\" and \"parental attention (1.4–10.0%)\" ... \"Among the valid sample of 21,157 Chinese students\" — figures from Wang (2022), Frontiers in Psychology, not from cited ref [2], which is a 2025 study (Semantic Scholar: Year 2025) of \"1509 multilingual English learners\"",
+  "reason": "The ΔR² values (21.7–34.2%, 1.4–10.0%) are verbatim from Wang (2022) 'Exploring L2 Engagement' in Frontiers in Psychology, a survey of 21,157 Chinese secondary school students, not from the cited study [2], which is Kirkpatrick et al. (2025) in JMMD. The claim misdates the study (2025, not 2022) and misattributes the regression findings to the 1,509-participant achievement-emotions study; the correct source is ref [13] (Wang 2022) with corrected participant description."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 22435,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 46272,
+  "output_tokens": 5741,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

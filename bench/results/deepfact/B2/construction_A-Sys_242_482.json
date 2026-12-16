@@ -1,0 +1,50 @@
+{
+ "uid": "construction_A-Sys#242#482",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 317.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2506.13566v2",
+  "quote": "Although RL training can be resource-intensive, once trained, RL agents can be deployed efficiently, enabling real-time applications with minimal computational overhead.",
+  "reason": "Fetched sources directly state that trained RL agents deploy efficiently with minimal overhead, enabling real-time applications, and RCPSP-specific work (Cai et al. 2024, RCIM) validates DRL for reactive rescheduling under resource disruptions with competitive computational time; the claim's direction and scope hold."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 20,
+ "usage": {
+  "input_tokens": 45009,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 524160,
+  "output_tokens": 8065,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 21,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

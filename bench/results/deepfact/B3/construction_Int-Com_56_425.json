@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#56#425",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 101.9,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "no-source",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "the proposed model drastically reduced the payment processing time to 1 to 2 days",
+  "reason": "The specific figure 'over 50% in overall project delivery time and errors' appears without citation and could not be found in any primary source; the report's main cited paper (Elsharkawi et al. 2025) contains no 50% statistic and only reports payment processing dropping from 2–3 weeks to 1–2 days, with no safety-monitoring or delivery-time/error savings quantified. Closest matches (vendor claims of ~50% delay reduction) differ in scope and metric, so the claim as worded is unverifiable and should be killed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 5447,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 108032,
+  "output_tokens": 2643,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

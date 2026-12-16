@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#142#596",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 101.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961543/",
+  "quote": "long-acting formulations of PrEP appear to be particularly well suited for their psychological stage of development ... Favourable features cited by study participants included its ability to be used discreetly and the infrequent dosing ... highly valued by adolescents seeking PrEP for HIV prevention ... Adolescent challenges with adherence and persistence are substantial hurdles to the use of daily oral PrEP",
+  "reason": "The HPTN 084-01 (LIFT) trial paper directly supports both elements: long-acting PrEP is described as particularly well-suited to adolescents and discreet use as highly valued by them, and it states adolescent adherence/persistence challenges are substantial hurdles to daily oral PrEP. The report's citation [3] only partially covers this, but the claim as worded is backed by peer-reviewed primary evidence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 3711,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 97216,
+  "output_tokens": 2417,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

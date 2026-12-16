@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#234#436",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 201.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://research.csiro.au/blockchainpatterns/general-patterns/contract-structural-patterns",
+  "quote": "Following patterns present several ways we can structure smart contracts ... different structural designs of smart contracts may affect performance because more or fewer transactions may be required.",
+  "reason": "CSIRO's blockchain patterns catalog confirms contract structuring (single vs. multiple contracts) is a real design decision affecting performance, and a five-organization Fabric study (PMC11073480) documents the per-organization option in practice: 'There are four chaincodes or smart contracts that are deployed separately for each channel that joins the IC.' Both alternatives named in the claim are recognized architectures, so the design-decision statement holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 35836,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 219584,
+  "output_tokens": 5731,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

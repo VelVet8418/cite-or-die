@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#22#543",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 171.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "The research of construction management has also been conducted on intelligent construction management evaluation [3], cyber risk management and other related areas.",
+  "reason": "The full text of the 2025 Journal of Internet Technology scoping review (Lai et al., Vol. 26 No. 1) contains no mention of adversarial attacks, computer vision budget manipulation, or catastrophic financial outcomes — cyber risk appears only as a passing related-area mention, and the sentence's [4] SMACNA article likewise never uses 'adversarial attack'. The claimed attribution and scenario are fabricated."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 49139,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 28800,
+  "output_tokens": 5350,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

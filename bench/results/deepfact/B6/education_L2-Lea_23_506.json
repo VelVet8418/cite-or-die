@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#23#506",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 361.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://researchportal.scu.edu.au/view/pdfCoverPage?instCode=61SCU_INST&filePid=13119257440002368&download=true",
+  "quote": "Task relevance TR1 .758 *** TR2 .827 *** TR3 .831 *** (Table 1, Factor loadings / Regression coefficients (β)); task relevance was a significant and robust predictor of utility value (β = 0.587, p <.001)",
+  "reason": "Vo (2023)'s Table 1 reports task relevance item loadings of .758, .827, and .831 for TR1–TR3, exactly the claimed 0.758–0.831 range in the correct measurement model, and the paper's findings on task relevance predicting utility value support the perceived-value interpretation."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 13,
+ "usage": {
+  "input_tokens": 58040,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 138432,
+  "output_tokens": 9382,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 14,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

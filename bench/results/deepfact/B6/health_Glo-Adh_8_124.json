@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#8#124",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 221.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9124596",
+  "quote": "There was a significant regional variation in PrEP discontinuation ... We observed highly variable discontinuation rates comparing different key populations. ... Studies in Sub-Saharan Africa pooled a higher rate of discontinuation (47.5% [95% CI: 29.4-66.4%]) versus other regions",
+  "reason": "The cited Zhang et al. 2022 Lancet HIV meta-analysis directly reports significant regional variation (discontinuation 8.9% in South America to 47.5% in sub-Saharan Africa, P<0.001) and highly variable rates across key populations (31.5% in GBMSM/TGW to 72.4% in heterosexual men and women). The claim's wording is fully backed by the primary source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 13909,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23424,
+  "output_tokens": 1815,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

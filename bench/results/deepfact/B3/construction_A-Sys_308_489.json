@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#308#489",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 186.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2502.18330v1",
+  "quote": "The proposed GANS algorithm seeks to preserve the randomness of the Genetic Algorithm search and enhance solution quality through a neighborhood search conducted at specific points during the GA iterations.",
+  "reason": "Primary literature on hybrid metaheuristics for RCPSP confirms exactly this design: a GA produces a schedule and a neighborhood around it is defined for local search ('For a given feasible schedule ... the NS operator reschedules a set of activities while maintaining the start times of all other activities'), consistent with the LNS destroy-and-repair paradigm around the current solution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 4931,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 90368,
+  "output_tokens": 2479,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

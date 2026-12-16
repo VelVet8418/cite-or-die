@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#40#16",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 153.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.611912/full",
+  "quote": "the interaction of low soil moisture (10% WHC) and application of raw manure yielded greater frequency of tet(A), tet(B), and tet(C) retention (detection frequencies of 75, 50, and 100%, respectively), in samples on Day 120; In comparison, tet(A), tet(B), and tet(C) were found at a frequency of 25% or less in other treatment combinations.",
+  "reason": "The paper reports tet(A) at 75% but tet(B) at only 50% on Day 120 (low-moisture, raw manure), and the '6%' figure is the post-Day-0 average for tet(A) alone in high-moisture soil, not a Day 120 detection rate — all genes in other treatments were ≤25% at Day 120. Both numbers as worded misstate the source, so the claim needs correction rather than deletion."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 17019,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1693,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#20#225",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 92.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.researching.cn/articles/OJ2d93f1fe8d4ad8ce",
+  "quote": "Although existing low-rank Tuck decomposition methods have achieved satisfactory detection performance in complex scenes, they need to define ranks in advance according to experience, and estimating the ranks too large or too small will lead to missed detection or false alarms.",
+  "reason": "The cited paper's abstract states verbatim that existing low-rank Tucker decomposition methods for infrared small target detection must define ranks in advance according to experience, with mis-set ranks causing missed detections or false alarms — matching the claim that traditional methods rely on Tucker decomposition with manual rank estimation for the background component."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 22192,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23424,
+  "output_tokens": 3206,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

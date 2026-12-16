@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#154#109",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 152.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ojed.org/jis/article/view/9014",
+  "quote": "International students in China face academic and cultural challenges that affect their educational outcomes.",
+  "reason": "Peer-reviewed sources confirm international students navigate a new academic culture (e.g., 'International students in China face academic and cultural challenges that affect their educational outcomes'), and the cited ERIC study (Korobova & Starobin) explicitly uses international vs. American students' engagement as a comparative lens, matching the sentence as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 19840,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 88704,
+  "output_tokens": 3309,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

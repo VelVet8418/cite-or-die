@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#52#561",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 100.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1798096/full",
+  "quote": "a rapidly expanding and interdisciplinary body of knowledge ... high-impact journals increasingly prioritise interdisciplinary AI research ... established automation research hubs and collaborative academic networks",
+  "reason": "Bibliometric evidence describes AI-in-construction research as an interdisciplinary field with established collaborative academic networks and clusters, contradicting 'almost entirely absent.' The documented gap is research-to-industry transfer (a 'maturity gap between academic innovation and industry absorption capacity'), not absence of interdisciplinary collaboration; the report should say collaboration is limited or needs strengthening."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 38177,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 72128,
+  "output_tokens": 4799,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#96#364",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 349.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1238788/full",
+  "quote": "grit appears to significantly and positively predict learning motivation, engagement, and English language achievement ... PE and CI significantly predicted EFL learning performance and success across China, Iran, and Saudi Arabia ... grit was found to be only moderately associated with performance ... The participants came from Chinese contexts (including Hong Kong and Taiwan, N = 12), Iran (N = 7), Saudi Arabia (N = 4)",
+  "reason": "The systematic review of grit in SLA (Zhao 2023) directly confirms a moderate positive grit-achievement link across many independent studies in China, Iran, and Saudi Arabia, and Mikami (2024, ERIC EJ1435889: 'L2 grit was a consistent predictor of L2-specific Grade Point Average and standardized test score' among 106 Japanese English majors) covers Japan; only the minor 'Europe' item of the illustrative region list lacked a directly quotable source."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 23651,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 168384,
+  "output_tokens": 7328,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

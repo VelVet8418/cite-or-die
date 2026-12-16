@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#213#604",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 223.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cdc.gov/hivnexus/hcp/prep/index.html",
+  "quote": "Test for HIV with antigen/antibody and HIV-1 RNA assays and assess for signs or symptoms of acute infection. ... Administer CAB injection.",
+  "reason": "CDC's official PrEP clinical guidance lists both antigen/antibody and HIV-1 RNA testing before initiation and at every injection visit (month 1 and every 2 months thereafter), and the NCCC PrEP Quick Guide cited by the report schedules both tests at baseline and every 2 months to coincide with injections."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 33413,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 168512,
+  "output_tokens": 6280,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#174#431",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 201.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "Information in SCs is defined through coding, based on the principle that the code serves as the governing law. ... Blockchain-enabled smart contracts automate the execution of payments upon meeting contract conditions. ... SCs are automated agreements guaranteed to run by code on a decentralized blockchain ... ensuring every transaction is recorded, transparent, and irreversible",
+  "reason": "The cited primary source (Elsharkawi et al., Buildings 2025) states verbatim that smart contracts encode rules as governing code and execute them automatically with transparent, recorded transactions, which supports the claim's functional content; ethereum.org independently confirms that smart contracts 'define rules ... and automatically enforce them via the code.' The 'logical core' phrasing is the report's own design framing, but every substantive assertion it makes is backed by quoted primary text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 28118,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25600,
+  "output_tokens": 3164,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

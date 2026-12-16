@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#16#502",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 319.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://eric.ed.gov/?q=definition+&ff1=subTeaching+Methods&id=EJ1405652",
+  "quote": "",
+  "reason": "The cited review (Hiver et al., LTR, online 2021) exists and covered 112 reports, but its full text could not be fetched, and no accessible source confirms that 37.5% of studies used surveys or that self-reports were the most prevalent method."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 481,
+  "cache_creation_input_tokens": 21019,
+  "cache_read_input_tokens": 284403,
+  "output_tokens": 4997,
+  "output_tokens_details": {
+   "thinking_tokens": 607
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 21019,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

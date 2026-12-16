@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#16#224",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 130.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/20/4/1176",
+  "quote": "We propose a multi-objective optimization solution to find acceptable trade-offs between model accuracy and resource consumption to enable the deployment of machine learning models in resource constrained smart environments. We demonstrate the feasibility of our approach by means of an anomaly detection use case.",
+  "reason": "The claim asserts sources 2-6 provide evidence 'directly related to infrared-specific metrics,' but fetched sources show they are general ML works: source 2 tests MNIST/news datasets for interpretability trade-offs, source 3 is a generic F1-score guide, and source 6 studies resource trade-offs for anomaly detection in smart environments — none mention infrared. The sentence states the opposite of what the sources contain (and of what the report itself says elsewhere), so it needs rewriting to reflect that sources 2-6 offer only general, non-infrared evidence."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 19190,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 42048,
+  "output_tokens": 4261,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

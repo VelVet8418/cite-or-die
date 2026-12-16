@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#28#230",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 132.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/html/2024136",
+  "quote": "为了解决这一问题，本文采用非凸秩接近范数约束低秩塔克分解的潜在因子，无需手动设置秩，从而显著提升了算法在不同场景中的鲁棒性。",
+  "reason": "The paper's abstract says existing Tucker methods must pre-define the rank by experience (rank varies across scenes, causing missed detections or false alarms), while the proposed non-convex rank approximation norm requires no manual rank setting and significantly improves robustness across different scenes. The claim's 'dynamically adjusts' is a faithful paraphrase of 'no manual rank setting required', with attribution, direction, and scope all matching."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 13240,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 35200,
+  "output_tokens": 4332,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

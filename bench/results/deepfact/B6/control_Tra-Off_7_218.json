@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#7#218",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 161.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/2024136",
+  "quote": "Extensive experiment results show that the proposed method is superior to the other advanced algorithms in detection performance and background suppression.",
+  "reason": "The verbatim abstract of source 1 contains no numbers at all (no precision/recall/F1, Pd/Fa, or percentages), and the paper's own evaluation section uses only Pd/Fa/AUC metrics, never precision, recall or F1. The companion sources are general ML references — source 2's full text confirms it tests on MNIST/news data with no infrared content — so the claimed absence of quantitative metrics and infrared-specific benchmarks holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 54480,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 80320,
+  "output_tokens": 7095,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

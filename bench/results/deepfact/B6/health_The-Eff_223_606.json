@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#223#606",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 236.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370791/",
+  "quote": "Although Q148R alone may not affect response to INSTIs used for first-line treatment, it can reduce susceptibility to dolutegravir and bictegravir in combination with mutations at codons 140 and 138 in the integrase gene | Q148R (an INSTI resistance-associated mutation [RAM] selected by CAB) | cross-resistance to INSTI-based ART regimens, which are first-line globally",
+  "reason": "The report's own cited primary source (Koss et al., the first real-world CAB-LA resistance case) states verbatim that Q148R combined with codon-140/138 mutations (i.e., G140A/S) can reduce susceptibility to dolutegravir and bictegravir, and that INSTI-based regimens are first-line globally; HPTN 083 phenotyping (CAB FC 13 for G140A+Q148R) and the IAS-USA 2025 mutation list confirm high-level cabotegravir resistance and class cross-resistance for these pathways."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 125693,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 216064,
+  "output_tokens": 12518,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

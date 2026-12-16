@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#30#194",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 369.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://journal.sitp.ac.cn/hwyhmb/hwyhmben/article/pdf/2024143",
+  "quote": "We compare this paper's algorithm with the other algorithms such as Top-hat［31］， MPCM［11］， TLLCM［13］， LIG［12］， IPI［15］， RIPT［17］， NRAM［18］ and SRWS［19］ ... Table 2 SCRG and BSF values of the nine methods: ... PROPOSED Sequence 2（l） SCRG 205.34 BSF 423.12",
+  "reason": "The cited paper is itself a traditional/model-driven PSTNN+local-contrast method whose Table 2 compares only nine traditional algorithms (no deep network) on ten single-frame images and three 256×256 infrared sequences, with IRSTD-1k never mentioned. The 'dozens of times higher' values (PROPOSED SCRG 205.34/BSF 423.12 vs Top-hat 7.00/3.718) belong to a non-deep method on custom sequences, contradicting the claim's attribution to segmentation-based deep networks on IRSTD-1k."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 65898,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 234368,
+  "output_tokens": 12701,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

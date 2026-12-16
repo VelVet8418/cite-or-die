@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#127#592",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 210.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.medpagetoday.com/meetingcoverage/croi/103218",
+  "quote": "HIV transmission rates among the Black U.S. participants were reduced from 2.11 per 100 person-years with the oral PrEP combination of tenofovir and emtricitabine (TDF-FTC) to 0.58 per 100 person-years with long-acting cabotegravir (HR 0.28, 95% CI 0.096-0.834), reported Hyman Scott, MD",
+  "reason": "The HR 0.28 (95% CI 0.096-0.834) and incidences (0.58 vs 2.11 per 100 PY) for US Black participants in HPTN 083 match the Scott et al. CROI 2023 subgroup analysis verbatim, and the cited GSK document corroborates the same subgroup (HR 0.28, 0.10-0.84; 0.58 vs 2.10). The CI excludes 1 and 1-0.28=72%, supporting the claim's superiority statement."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 29716,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 396160,
+  "output_tokens": 7157,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

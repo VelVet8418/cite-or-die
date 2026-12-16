@@ -1,0 +1,62 @@
+{
+ "uid": "construction_A-Sys#139#471",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 84.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ibmdecisionoptimization.github.io/docplex-doc/cp/docplex.cp.modeler.py.html",
+  "quote": "If both interval variables _a_ and _b_ are present, then _b_ cannot start before _start\\_of(a) + delay_.",
+  "reason": "IBM's docplex documentation shows CP interval-variable precedence constraints include start_before_start(a, b, delay), a start-to-start relation with a time lag in the same syntax family as endBeforeStart. That supports the claim that this syntax extends to generalized precedence relations."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 421,
+  "cache_creation_input_tokens": 32323,
+  "cache_read_input_tokens": 212217,
+  "output_tokens": 2122,
+  "output_tokens_details": {
+   "thinking_tokens": 340
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 32323,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 841,
+    "cache_read_input_tokens": 35958,
+    "cache_creation_input_tokens": 447,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 447
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

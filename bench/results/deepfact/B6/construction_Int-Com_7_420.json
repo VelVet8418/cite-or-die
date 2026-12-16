@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#7#420",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 119.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "A chain-link is then used to securely relay these data to the blockchain system. ... Regular scans of the construction site were conducted using a 3D scanning tool (Matterport Pro 2 camera). ... Ethereum was chosen as the BC platform. ... The project owner, consultant, and contractor are the SC parties, ensuring transparency and trust.",
+  "reason": "The cited Elsharkawi et al. 2025 paper confirms the three-step architecture: 3D-camera scan-to-BIM as off-chain data capture, Ethereum smart contracts with secure relaying of scan data, and owner/contractor/consultant as smart-contract parties. Only caveat: the paper says 'chain-link' generically rather than naming the Chainlink platform, so '(Chainlink)' is a plausible gloss of the source's own term rather than an explicit confirmation."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 29683,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 53120,
+  "output_tokens": 5546,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#587#449",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 51.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "Blockchain-enabled smart contracts automate the execution of payments upon meeting contract conditions. ... the system automatically initiates payments from the owner to the contractor ... payments were initiated only after verified work completion. ... Ethereum was chosen as the BC platform. [Paper: Elsharkawi et al., 'Construction Payment Automation Through Scan-to-BIM and Blockchain-Enabled Smart Contract', Buildings 2025, 15(2), 213]",
+  "reason": "The cited paper is confirmed as Elsharkawi et al. (2025), Buildings 15(2):213, and its fetched text verbatim states that scan-to-BIM (reality-capture) data feeds Ethereum smart contracts that automatically initiate payments once work completion is verified. Attribution, method, and outcome all match the claim as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 27630,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 25344,
+  "output_tokens": 1258,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

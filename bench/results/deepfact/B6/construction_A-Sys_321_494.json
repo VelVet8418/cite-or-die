@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#321#494",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 274.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2405896320335588",
+  "quote": "Considering the stochastic nature of project execution, we formulate the resource allocation as a Markov decision process and seek the best resource allocation policy using a deep reinforcement learning algorithm. ... The feasibility and performance of applying the algorithm to the resource allocation is then investigated by comparison with heuristic rules.",
+  "reason": "The cited paper's verbatim abstract frames RL around the 'stochastic nature of project execution' but never states that a learned policy yields 'instantaneous, high-quality decisions in a changing environment' — quality there is only 'investigated by comparison with heuristic rules' — and the full text was unreachable (403/bot walls) to verify such a sentence. The general direction is plausible in the broader RL-RCPSP literature (e.g., Tassel et al. state high-quality schedules 'within seconds'), so the claim should be softened or re-attributed rather than kept as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 30913,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 225536,
+  "output_tokens": 5839,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#40#345",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 489.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "http://www.emerald.com/lthe/article/18/1/32-48/275371",
+  "quote": "Saudi EFL learners exerted higher amount of effort and retained their interest in learning English pronunciation ... they can overcome this challenge through perseverance of effort and consistency of interest in learning it",
+  "reason": "Shehzad et al. (2022, N=350 Saudi EFL learners) found gritty learners exerted more effort in learning pronunciation and could overcome that speaking challenge through perseverance of effort, with self-efficacy mediating grit's link to pronunciation performance (β=0.751, p=0.000); Yin & Zhou (2025, N=643) independently show grit significantly predicts speaking-related willingness to communicate (β=0.340). Both parts of the hedged claim hold as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 23,
+ "usage": {
+  "input_tokens": 28043,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 325312,
+  "output_tokens": 9908,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 24,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#16#186",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 45.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/17/14/2502",
+  "quote": "except for UNet and ALCNet, which produce false alarms",
+  "reason": "The cited MEFA-Net paper shows several deep networks (UNet, ALCNet, UIUNet, DNANet, DMFNet, ISTDU-Net) producing false alarms or missing targets on NUAA-SIRST and IRSTD-1k, so deep methods do not handle varied clutter 'perfectly'; it also offers no basis for 'all traditional approaches fail'."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 20667,
+  "cache_read_input_tokens": 16660,
+  "output_tokens": 1257,
+  "output_tokens_details": {
+   "thinking_tokens": 318
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 20667,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

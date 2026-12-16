@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#147#104",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 363.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ssrlsig.org/wp-content/uploads/2018/01/karabenick-2004-perceived-achievement-goal-structure-and-college-student-help-seeking.pdf",
+  "quote": "The statistically independent avoidance pattern consists of perceived threat to self-esteem, generalized intentions to avoid seeking help, and a preference for expedient help (i.e., work avoidance).",
+  "reason": "Primary literature from individualistic contexts supports each descriptor: PAV is tied to fear of failure and anxiety (Frontiers 2018: 'fear of failure... prone to test anxiety'), ego-protection via perceived threat to self-esteem (Karabenick 2004), and isolation via strong positive prediction of help-seeking avoidance from teachers and peers (r=.50). No source contradicts the characterization or its scope."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 107658,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 296320,
+  "output_tokens": 6850,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

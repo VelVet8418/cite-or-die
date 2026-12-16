@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#46#556",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1374.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "There may be several reasons for this reluctance. For one, due to the risky and costly nature of most projects, unproven tech is often not used. Also, since every construction project and site is unique, the value of data collected from one project is limited, unless the AI solution can adapt to a changing environment. And there is a lack of trust in solutions that don’t explain why a certain decision or prediction was made.",
+  "reason": "The PlanHub article (the report's own ref [1]) states the same two roots of the industry's reluctance—risk of unproven tech and distrust of unexplained decisions—and peer-reviewed reviews corroborate (Regona et al. 2022: 'Traditional methods are prioritized over un-trusted technologies due to the risk associated with construction'). The Journal of Internet Technology review cited alongside it does not contain this statement, so the sentence should be attributed to PlanHub/Regona rather than that review."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 16,
+ "n_tool_calls": 43,
+ "usage": {
+  "input_tokens": 124295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 997184,
+  "output_tokens": 28231,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 44,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

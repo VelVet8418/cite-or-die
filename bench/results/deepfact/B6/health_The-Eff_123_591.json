@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#123#591",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 331.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.hptn.org/research/studies/hptn-083",
+  "quote": "To compare HIV incidence among the subgroups of participants ... by region, age, race, ethnicity, baseline risk, and gender identity (secondary objective); 'Half of the participants in the United States identified as Black or African American.'",
+  "reason": "The trial's pre-specified secondary objectives included comparing HIV incidence by race subgroup, and the dedicated US Black participant analysis (Scott et al.) exists with the reported HR 0.28; the cited press release confirms 'Half of the participants in the United States identified as Black or African American,' matching the ~49.7% (844/1698) figure in primary trial materials."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 21,
+ "usage": {
+  "input_tokens": 25905,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 410048,
+  "output_tokens": 8007,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 22,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

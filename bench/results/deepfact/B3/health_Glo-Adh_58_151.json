@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#58#151",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 221.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/groups/global-prep-network/global-state-of-prep",
+  "quote": "In 2023, more than 3.5 million people received PrEP at least once. Over 75% of these (2.6 million) were in the African region. | Studies in Sub-Saharan Africa pooled a higher rate of discontinuation (47.5%) versus other regions (P<0.001)",
+  "reason": "WHO confirms Africa held >75% of the 3.5 million people who received oral PrEP in 2023 (CDC MMWR: 96% of CDC-supported initiations were in sub-Saharan Africa), and the Lancet HIV 2022 meta-analysis found sub-Saharan Africa had the highest pooled 6-month discontinuation (47.5%, P<0.001) and suboptimal adherence (51.7%) of any region. Both parts of the claim hold as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 17169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 70592,
+  "output_tokens": 2177,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

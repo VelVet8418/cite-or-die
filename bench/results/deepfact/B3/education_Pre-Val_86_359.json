@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#86#359",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 315.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://akaturk.com/akademisyenler/makaleler/16382262?lang=en",
+  "quote": "this longitudinal study examined multiple individual differences as predictors of attrition among Duolingo users ... 601 beginners learning Spanish or French participated",
+  "reason": "The referenced 'Botes et al., 2025' Duolingo study does not exist in the scholarly record; the actual 2025 MALL grit study (Sudina, Teimouri & Plonsky, Learn Individ Differ, 601 beginners) measured attrition, not listening outcomes, and the real beginners'-listening Duolingo study is Jiang et al. (2021, N=225, Foreign Language Annals) with no grit measure. The sentence is fixable only by reattributing to Jiang et al. (2021) and discarding the fabricated 'grit determined listening scores' details."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 20,
+ "usage": {
+  "input_tokens": 23232,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 299904,
+  "output_tokens": 12153,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 21,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

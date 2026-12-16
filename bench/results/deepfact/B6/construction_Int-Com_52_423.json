@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#52#423",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 96.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://viso.ai/computer-vision/cost-of-computer-vision/",
+  "quote": "One of the most significant cost factors of computer vision is the infrastructure technology for running AI inference",
+  "reason": "Each cost category in the claim is confirmed verbatim: camera/scanning equipment costs (MDPI 15/2/213: 'upfront investment required for purchasing scanning equipment'), CV computing infrastructure including GPUs (viso.ai: infrastructure for AI inference 'from a GPU to a data center'), and blockchain transaction costs (WazirX: 'Ethereum uses ETH to pay gas fees'). The claim is a generic, accurately scoped cost decomposition with no quantitative or attributional details to fail."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 3428,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 78272,
+  "output_tokens": 2269,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

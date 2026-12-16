@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#15#185",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 245.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/17/14/2502",
+  "quote": "All methods successfully detect the bright targets and the faint target except for ISTDU-Net and DMFNet ... other methods tend to generate varying degrees of false alarms while detecting small targets",
+  "reason": "The cited MEFA-Net paper's own qualitative results show deep networks (ISTDU-Net, DMFNet) missing a faint target and multiple deep networks (UNet, ALCNet, UIUNet, DNANet, ACM, DMFNet) producing false alarms in complex scenes; robustness is claimed only for the proposed MEFA-Net, not for deep networks as a class."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 20456,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 32000,
+  "output_tokens": 2751,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

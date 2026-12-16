@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#48#207",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 209.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://ar5iv.labs.arxiv.org/html/2106.00487",
+  "quote": "The improvements achieved by our DNA-Net over traditional methods are significant. ... traditional methods suffers dramatic performance decrease while our DNA-Net maintains high accuracy. (NUAA-SIRST Pd: DNA-Net 98.48 vs Top-Hat 79.84, Max-Median 69.20, IPI 85.55, NRAM 74.52, PSTNN 77.95)",
+  "reason": "The DNANet paper (which introduced NUAA-SIRST) reports markedly higher probability of detection for a deep network than nine traditional methods on both NUAA-SIRST and NUDT-SIRST (e.g., Pd 98.48% vs 47–86%), and explicitly states traditional methods suffer performance decreases while the network maintains high accuracy. A Sensors 2024 review likewise states deep learning significantly improved dim small target detection accuracy while traditional filtering methods cannot solve low detection rates, supporting that deep networks preserve dim targets (fewer misses) and suppress background better."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 21169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 22208,
+  "output_tokens": 3318,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

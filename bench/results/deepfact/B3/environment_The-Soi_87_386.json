@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#87#386",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 246.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9314185/fullTextXML",
+  "quote": "HGT can occur in any environment, particularly when bacterial loads are high, for example, in soil, in wastewater treatment plants",
+  "reason": "Reference [11] is a review of in vivo (animal) models of ARG spread whose full text never mentions pH, pH 4/7/10, or any field soil experiment — the claimed pH-4-promotes-TRG-transfer finding does not exist in it. No other primary source was found describing a field soil experiment showing acidic pH 4 significantly promoted horizontal transfer of TRGs versus pH 7."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 27092,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 197888,
+  "output_tokens": 6002,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

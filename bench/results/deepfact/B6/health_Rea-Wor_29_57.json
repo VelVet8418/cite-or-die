@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#29#57",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 699.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://aidsmap.com/news/injectable-prep-use-leads-zero-new-hiv-infections-among-gay-trans-and-non-binary",
+  "quote": "There were no cases of HIV transmission among those taking injectable PrEP. In the oral PrEP choice cohort, there was one serocoversion over 100.3 person-years of follow-up (incidence rate: 1.0, 95% Confidence Interval: 0.0-5.6 per 100 person-years). In the oral PrEP comparator group, there were nine cases of HIV transmission over 607.1 person-years",
+  "reason": "The CROI 2025 conference report of the ImPrEP Cab Brasil study states the oral PrEP choice cohort had one seroconversion over 100.3 person-years, not zero as the claim states; the comparison group figure of 9 is correct, and zero CAB-LA acquisitions is correct. The claim's '745.2 person-years' figure for the CAB-LA group appears in no source (aidsmap reports 314,447 person-days; ViiV reports 798.4 person-years for the whole Choice Cohort)."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 39926,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 191872,
+  "output_tokens": 10824,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

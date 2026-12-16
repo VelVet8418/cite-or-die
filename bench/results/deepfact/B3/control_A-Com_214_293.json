@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#214#293",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 168.8,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2501.03737",
+  "quote": "self-supervised methods offer an alternative by enabling learning from under-sampled data alone",
+  "reason": "The claim is an unhedged future-tense prediction ('would create... truly autonomous visual understanding') that no source can verify; the literature only shows the direction is plausible — self-supervised deep unfolding networks already exist in niches and SSL learns 'general image and video features from large-scale unlabeled data' without human labels. FIX by softening to 'could/may' and anchoring to existing self-supervised unfolding results."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 7212,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 75392,
+  "output_tokens": 6395,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

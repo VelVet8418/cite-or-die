@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#74#268",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 251.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2311.00917",
+  "quote": "By unfolding the iterative optimization updating steps into a deep-learning framework, time-consuming and complex matrix calculations are replaced by theory-guided neural networks",
+  "reason": "Primary sources confirm both ends of the claimed spectrum: RPCANet and the algorithm-unrolling survey show deep unfolding networks that fuse RPCA/LRSD optimization with deep learning ('interpretable deep network', 'concrete and systematic connection between iterative algorithms and deep neural networks'), while e.g. arXiv:2105.04690 shows simple sequential RPCA-preprocessing pipelines feeding deep learning. Note the report's citation [21] for the sequential end is misattributed, but the claim as worded is independently supported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 26375,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 196672,
+  "output_tokens": 7544,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

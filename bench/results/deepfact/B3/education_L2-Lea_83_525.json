@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#83#525",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 112.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.sagepub.com/doi/10.1177/13621688211001289",
+  "quote": "Table 4 shows that 65.2% of reports in this pool (73 studies) adopted a generic notion of engagement as participatory behavior of any kind within language learning contexts. ... There were also lingering issues with murkiness in many reports regarding the distinctions between engagement and constructs such as motivation, agency, autonomy, and strategy use. In many cases these were used as indicators or proxies for engagement.",
+  "reason": "The 2021 systematic review (Hiver et al.) indeed reports 65.2% of its 112 studies used generic/ambiguous engagement definitions and frames definitional imprecision as its foremost limitation, with motivation explicitly documented as conflated with engagement. Minor nuance: the review's conflated-construct list includes agency, autonomy, and strategy use rather than 'task persistence', but the claim's number, scope, and attribution all hold."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 102960,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 55424,
+  "output_tokens": 7386,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

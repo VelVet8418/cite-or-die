@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#7#177",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 210.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/24/12/3885",
+  "quote": "traditional methods rely on manually crafted features, and require prior knowledge of the background scene ... perform poorly in the face of complex and dynamic real-world scenarios; Deep-learning-based object detection algorithms automatically extract features of objects; The accuracy of infrared dim small target detection has been significantly improved based on deep learning methods.",
+  "reason": "The sentence's substance is corroborated by review literature: traditional hand-crafted filters/contrast methods rely on manually crafted features and perform poorly in complex backgrounds, while deep learning methods automatically extract features and significantly improve detection accuracy. Note the attached ResearchGate citation (NRAM paper, Remote Sensing 2018) compares only nine traditional methods and never mentions deep learning, so the footnote is misattached — but the claim itself holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 18146,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 65344,
+  "output_tokens": 7080,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

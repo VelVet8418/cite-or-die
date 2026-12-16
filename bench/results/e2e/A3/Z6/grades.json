@@ -1,0 +1,1373 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "截至 2026 年 12 月 14 日，中国空间站（天宫）自空间站阶段运营以来累计执行了 12 次载人飞行任务，即神舟十二号至神舟二十四号（其中神舟二十二号于 2025-11-25 以无人状态应急发射，不计入载人任务）。",
+   "n": null,
+   "url": null,
+   "pid": "s001-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s002",
+   "sentence": "当前在轨驻留的是神舟二十四号任务乘组：指令长汤洪波、航天员武毅，以及从神舟二十三号乘组留轨执行一年期在轨驻留试验的朱杨柱 。",
+   "n": 1,
+   "url": "https://planet4589.org/space/jsr/back/news.862.txt",
+   "pid": "s002-1",
+   "label": "partial",
+   "quote": "Tang Hongbo began his stint as commander of space station expedition (ZaiRen) 12 with former commander Zhu Yangzhu becoming a flight engineer along with Wu Yi.",
+   "reason": "Confirms Tang Hongbo, Wu Yi, and staying crewmember Zhu Yangzhu in orbit, but omits the one-year stay test and SZ-24 crew label."
+  },
+  {
+   "sid": "s002",
+   "sentence": "当前在轨驻留的是神舟二十四号任务乘组：指令长汤洪波、航天员武毅，以及从神舟二十三号乘组留轨执行一年期在轨驻留试验的朱杨柱 。",
+   "n": 2,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+   "pid": "s002-2",
+   "label": "supported",
+   "quote": "航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务",
+   "reason": "Directly states Zhu Yangzhu stays in orbit for a one-year test with commander Tang Hongbo and Wu Yi on Shenzhou-24."
+  },
+  {
+   "sid": "s003",
+   "sentence": "该乘组所乘神舟二十四号载人飞船于北京时间 2026 年 11 月 25 日 8 时 18 分从酒泉卫星发射中心发射升空，当日 11 时 56 分对接于天和核心舱前向端口，14 时 35 分进驻空间站 。",
+   "n": 3,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57891.html",
+   "pid": "s003-3",
+   "label": "partial",
+   "quote": "北京时间2026年11月25日8时18分",
+   "reason": "Confirms the Nov 25 08:18 Beijing launch from Jiuquan, but omits the 11:56 docking and 14:35 station entry."
+  },
+  {
+   "sid": "s003",
+   "sentence": "该乘组所乘神舟二十四号载人飞船于北京时间 2026 年 11 月 25 日 8 时 18 分从酒泉卫星发射中心发射升空，当日 11 时 56 分对接于天和核心舱前向端口，14 时 35 分进驻空间站 。",
+   "n": 4,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html",
+   "pid": "s003-4",
+   "label": "partial",
+   "quote": "神舟二十四号载人飞船入轨后，于北京时间2026年11月25日11时56分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约3.5小时。",
+   "reason": "Confirms 11:56 docking at Tianhe forward port on Nov 25, but omits the 08:18 Jiuquan launch and 14:35 station entry."
+  },
+  {
+   "sid": "s003",
+   "sentence": "该乘组所乘神舟二十四号载人飞船于北京时间 2026 年 11 月 25 日 8 时 18 分从酒泉卫星发射中心发射升空，当日 11 时 56 分对接于天和核心舱前向端口，14 时 35 分进驻空间站 。",
+   "n": 5,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+   "pid": "s003-5",
+   "label": "partial",
+   "quote": "北京时间2026年11月25日14时35分",
+   "reason": "Confirms 14:35 station entry on Nov 25, but omits the 08:18 Jiuquan launch and 11:56 docking."
+  },
+  {
+   "sid": "s004",
+   "sentence": "需要说明的是，\"12 次\"是空间站阶段的累计口径，官方报道采用的是\"应用与发展阶段第 8 次载人飞行任务\"等阶段性序数（见第四节）。",
+   "n": 6,
+   "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html",
+   "pid": "s004-6",
+   "label": "partial",
+   "quote": "这次任务是中国载人航天工程进入空间站应用与发展阶段的第8次载人飞行任务",
+   "reason": "Confirms official reporting uses the 8th crewed flight of the application and development phase, but does not mention 12 cumulative missions."
+  },
+  {
+   "sid": "s005",
+   "sentence": "从空间站阶段首次载人任务神舟十二号（2021 年 6 月 17 日自酒泉卫星发射中心发射）起算，截至 2026-12-14 的各次任务如下 ：",
+   "n": 7,
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_12",
+   "pid": "s005-7",
+   "label": "supported",
+   "quote": "launched from Jiuquan Satellite Launch Center on 17 June 2021 at 01:22 UTC",
+   "reason": "Confirms Shenzhou 12 was the first crewed Tiangong space station mission, launched on 17 June 2021 from Jiuquan Satellite Launch Center."
+  },
+  {
+   "sid": "s007",
+   "sentence": "神舟十二号 | 2021-06-17 01:22 UTC（北京 09:22） | 空间站阶段首次载人飞行",
+   "n": 7,
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_12",
+   "pid": "s007-7",
+   "label": "supported",
+   "quote": "17 June 2021, 01:22:31 UTC (09:22:31 CST)",
+   "reason": "Matches Shenzhou 12 launch time (2021-06-17 01:22 UTC / 09:22 CST) and status as the first crewed Tiangong space station flight."
+  },
+  {
+   "sid": "s008",
+   "sentence": "神舟十三号 | 2021-10-15 16:23 UTC（北京 10-16 00:23）",
+   "n": 8,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s008-8",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 13 ... 15 October 2021 ... 16:23:56",
+   "reason": "Mission table lists Shenzhou 13 launch at 15 October 2021 16:23:56 UTC (00:23 Beijing time on 16 October)."
+  },
+  {
+   "sid": "s009",
+   "sentence": "神舟十四号 | 2022-06-05 02:44 UTC",
+   "n": 8,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s009-8",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 14 ... 5 June 2022 ... 02:44:10",
+   "reason": "Mission table lists Shenzhou 14 launch at 5 June 2022 02:44:10 UTC, matching 2022-06-05 02:44 UTC."
+  },
+  {
+   "sid": "s010",
+   "sentence": "神舟十五号 | 2022-11-29 15:08 UTC",
+   "n": 8,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s010-8",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 15 ... 29 November 2022 ... 15:08:17",
+   "reason": "Mission table lists Shenzhou 15 launch at 29 November 2022 15:08:17 UTC, matching 2022-11-29 15:08 UTC."
+  },
+  {
+   "sid": "s011",
+   "sentence": "神舟十六号 | 2023-05-30 01:31 UTC | 应用与发展阶段首次载人任务（见第四节）",
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s011-9",
+   "label": "partial",
+   "quote": "All dates are UTC. ... Shenzhou 16 ... 30 May 2023 ... 01:31:13",
+   "reason": "Table confirms Shenzhou 16 launch (30 May 2023 01:31:13 UTC), but page omits calling it the application and development phase's first crewed mission."
+  },
+  {
+   "sid": "s011",
+   "sentence": "神舟十六号 | 2023-05-30 01:31 UTC | 应用与发展阶段首次载人任务（见第四节）",
+   "n": 10,
+   "url": "https://www.cas.cn/zt/kjzt/2023kjpd/2023lyyspx/202401/t20240111_4999984.shtml",
+   "pid": "s011-10",
+   "label": "partial",
+   "quote": "神舟十六号载人飞船于2023年5月30日从酒泉卫星发射中心发射升空...此次任务是我国载人航天工程进入空间站应用与发展阶段的首次载人飞行任务",
+   "reason": "Page confirms Shenzhou 16 launched on 2023-05-30 as the application and development phase's first crewed mission, but omits the 01:31 UTC time."
+  },
+  {
+   "sid": "s012",
+   "sentence": "神舟十七号 | 2023-10-26 03:14 UTC",
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s012-9",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 17 ... 26 October 2023 ... 03:14:02",
+   "reason": "Mission table lists Shenzhou 17 launch at 26 October 2023 03:14:02 UTC, matching 2023-10-26 03:14 UTC."
+  },
+  {
+   "sid": "s013",
+   "sentence": "神舟十八号 | 2024-04-25 12:59 UTC",
+   "n": 9,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s013-9",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 18 ... 25 Apr 2024, 12:59:00",
+   "reason": "Mission table lists Shenzhou 18 launch at 25 April 2024 12:59:00 UTC, matching 2024-04-25 12:59 UTC."
+  },
+  {
+   "sid": "s014",
+   "sentence": "神舟十九号 | 2024-10-29 20:27 UTC（北京 10-30 04:27）",
+   "n": 11,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s014-11",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 19 ... 29 October 2024 ... 20:27:34",
+   "reason": "Mission table lists Shenzhou 19 launch at 29 October 2024 20:27:34 UTC (04:27 Beijing time on 30 October)."
+  },
+  {
+   "sid": "s015",
+   "sentence": "神舟二十号 | 2025-04-24 09:17 UTC",
+   "n": 11,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s015-11",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 20 ... 24 April 2025 ... 09:17",
+   "reason": "Mission table lists Shenzhou 20 launch at 24 April 2025 09:17 UTC, matching 2025-04-24 09:17 UTC."
+  },
+  {
+   "sid": "s016",
+   "sentence": "神舟二十一号 | 2025-10-31 15:44 UTC",
+   "n": 11,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s016-11",
+   "label": "supported",
+   "quote": "All dates are UTC. ... Shenzhou 21 ... 31 October 2025 ... 15:44",
+   "reason": "Mission table lists Shenzhou 21 launch at 31 October 2025 15:44 UTC, matching 2025-10-31 15:44 UTC."
+  },
+  {
+   "sid": "s017",
+   "sentence": "神舟二十二号 | 2025-11-25 04:11:45 UTC（北京 12:11） | 无人应急发射，不是载人飞行任务",
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_22",
+   "pid": "s017-12",
+   "label": "partial",
+   "quote": "25 November 2025, 04:11:45 UTC (12:11:45 CST) ... The mission was launched uncrewed on 25 November 2025 ... to restore emergency return capability",
+   "reason": "Page confirms exact launch time and uncrewed emergency launch, but does not state it is \"not a crewed mission\" (listing \"0 up, 3 down\")."
+  },
+  {
+   "sid": "s018",
+   "sentence": "神舟二十三号 | 2026-05-24（CMSA 页面精确到日） | 对接天和核心舱径向端口",
+   "n": 13,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+   "pid": "s018-13",
+   "label": "supported",
+   "quote": "神舟二十三号载人飞船于2026年5月24日从酒泉卫星发射中心发射升空，随后成功对接于空间站天和核心舱径向端口形成组合体。",
+   "reason": "Page states Shenzhou 23 launched on 2026-05-24 (date only, no time) and docked at Tianhe core module's radial port."
+  },
+  {
+   "sid": "s019",
+   "sentence": "神舟二十四号 | 2026-11-25 00:18 UTC（北京 08:18） | 在轨进行中",
+   "n": 14,
+   "url": "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying",
+   "pid": "s019-14",
+   "label": "supported",
+   "quote": "a Long March 2F/G lifted off at 08:18 am China Standard Time (00:18 am Universal Coordinated Time) ... on November 25th ... the crewed spacecraft was released into orbit",
+   "reason": "Article confirms Shenzhou 24 launched 25 Nov 2026 at 00:18 UTC (08:18 CST), entered orbit, and began its mission."
+  },
+  {
+   "sid": "s019",
+   "sentence": "神舟二十四号 | 2026-11-25 00:18 UTC（北京 08:18） | 在轨进行中",
+   "n": 3,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57891.html",
+   "pid": "s019-3",
+   "label": "supported",
+   "quote": "约10分钟后，飞船与火箭成功分离，进入预定轨道，航天员乘组状态良好，发射取得圆满成功。",
+   "reason": "Confirms Shenzhou-24 launched on 2026-11-25 at 08:18 Beijing time (00:18 UTC) and entered orbit for its ongoing mission."
+  },
+  {
+   "sid": "s020",
+   "sentence": "累计次数：截至 2026-12-14，中国空间站阶段累计载人飞行任务为 12 次；神舟二十四号同时被称为\"中国第 18 次载人航天飞行\"和\"飞往天宫空间站的第 12 次载人任务\"（媒体与维基百科口径）。",
+   "n": 15,
+   "url": "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying",
+   "pid": "s020-15",
+   "label": "partial",
+   "quote": "The Shenzhou-24 mission is also China's 18th spaceflight mission flying humans, and the 12th heading for Tiangong.",
+   "reason": "Article (Nov 25, 2026) calls Shenzhou 24 China's 18th crewed flight and 12th to Tiangong, but does not cover 2026-12-14 or Wikipedia."
+  },
+  {
+   "sid": "s021",
+   "sentence": "截至 2026 年 12 月 11 日，天宫当前远征为第 12 次（神舟二十四号），任务进行中、此后未再发射新的载人任务 。",
+   "n": 16,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s021-16",
+   "label": "supported",
+   "quote": "Current expedition: 12 (Shenzhou 24) ... Days occupied: 5 years, 3 months, 4 days as of 11 December 2026 ... In progress",
+   "reason": "Infobox lists Current expedition 12 (Shenzhou 24) as of 11 December 2026, and mission table shows Shenzhou 24 in progress as the latest mission."
+  },
+  {
+   "sid": "s022",
+   "sentence": "神舟二十二号以无人状态发射，央视报道称其执行的是与以往任务不同的\"应急发射\"任务 。",
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_22",
+   "pid": "s022-12",
+   "label": "partial",
+   "quote": "The mission was launched uncrewed on 25 November 2025 six months earlier than planned ... to restore emergency return capability",
+   "reason": "Page confirms Shenzhou 22 launched uncrewed for emergency return capability, but never mentions CCTV or its \"emergency launch\" characterization."
+  },
+  {
+   "sid": "s022",
+   "sentence": "神舟二十二号以无人状态发射，央视报道称其执行的是与以往任务不同的\"应急发射\"任务 。",
+   "n": 17,
+   "url": "https://news.cctv.com/2025/11/25/ARTIy4UadrNx0MYx8sMy7PlJ251125.shtml",
+   "pid": "s022-17",
+   "label": "partial",
+   "quote": "与以往任务不同，神舟二十二号飞船本次执行的是“应急发射”任务。",
+   "reason": "CCTV article confirms Shenzhou-22 executed an \"emergency launch\" different from past missions, but does not state it launched uncrewed."
+  },
+  {
+   "sid": "s023",
+   "sentence": "截至 2026-12-14，在空间站驻留的是神舟二十四号（第 12 次远征）乘组 。",
+   "n": 1,
+   "url": "https://planet4589.org/space/jsr/back/news.862.txt",
+   "pid": "s023-1",
+   "label": "partial",
+   "quote": "Tang Hongbo began his stint as commander of space station expedition (ZaiRen) 12 with former commander Zhu Yangzhu becoming a flight engineer along with Wu Yi.",
+   "reason": "Confirms Expedition 12 (Shenzhou-24) began aboard the station on Nov 29, but the report is dated 2026 Dec 1, not Dec 14."
+  },
+  {
+   "sid": "s023",
+   "sentence": "截至 2026-12-14，在空间站驻留的是神舟二十四号（第 12 次远征）乘组 。",
+   "n": 16,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s023-16",
+   "label": "partial",
+   "quote": "Current expedition: 12 (Shenzhou 24) ... Days occupied: 5 years, 3 months, 4 days as of 11 December 2026",
+   "reason": "Page confirms Shenzhou 24 (Expedition 12) is the current crew, but its latest as-of date is 11 December 2026, not 2026-12-14."
+  },
+  {
+   "sid": "s024",
+   "sentence": "乘组构成：神舟二十四号发射乘组于 2026 年 11 月 24 日公布，为汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里，汤洪波担任指令长 。",
+   "n": 18,
+   "url": "https://www.news.cn/photo/20261124/0c02fb44aec043f288292c07b7da858e/c.html",
+   "pid": "s024-18",
+   "label": "supported",
+   "quote": "神舟二十四号航天员乘组由汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里组成，汤洪波担任指令长。",
+   "reason": "Xinhua report published 2026-11-24 confirms Shenzhou-24 crew Tang Hongbo (commander), Wu Yi, and Pakistani astronaut Muhammad Zeeshan Ali."
+  },
+  {
+   "sid": "s024",
+   "sentence": "乘组构成：神舟二十四号发射乘组于 2026 年 11 月 24 日公布，为汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里，汤洪波担任指令长 。",
+   "n": 19,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html",
+   "pid": "s024-19",
+   "label": "supported",
+   "quote": "2026年11月24日上午9时……飞行乘组由汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里组成……汤洪波担任指令长",
+   "reason": "CMSE 2026-11-24 press conference report announces Shenzhou-24 crew Tang Hongbo (commander), Wu Yi, and Pakistani astronaut Muhammad Zeeshan Ali."
+  },
+  {
+   "sid": "s025",
+   "sentence": "轮换完成后，首名外籍航天员阿里乘坐神舟二十三号飞船返回地球；神舟二十三号乘组航天员朱杨柱留轨执行一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号任务 。",
+   "n": 20,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+   "pid": "s025-20",
+   "label": "supported",
+   "quote": "首名外籍航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回",
+   "reason": "Confirms first foreign astronaut Ali returns on Shenzhou-23 while Zhu Yangzhu stays for a one-year test with Tang Hongbo and Wu Yi."
+  },
+  {
+   "sid": "s025",
+   "sentence": "轮换完成后，首名外籍航天员阿里乘坐神舟二十三号飞船返回地球；神舟二十三号乘组航天员朱杨柱留轨执行一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号任务 。",
+   "n": 2,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+   "pid": "s025-2",
+   "label": "supported",
+   "quote": "首名外籍航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回",
+   "reason": "Confirms first foreign astronaut Ali returns on Shenzhou-23 while Zhu Yangzhu stays for a one-year test with Tang Hongbo and Wu Yi."
+  },
+  {
+   "sid": "s026",
+   "sentence": "因此目前舱内三人为汤洪波、武毅、朱杨柱（乔纳森空间报告称汤洪波任第 12 次远征指令长，武毅、朱杨柱为飞行工程师）。",
+   "n": 1,
+   "url": "https://planet4589.org/space/jsr/back/news.862.txt",
+   "pid": "s026-1",
+   "label": "supported",
+   "quote": "Tang Hongbo began his stint as commander of space station expedition (ZaiRen) 12 with former commander Zhu Yangzhu becoming a flight engineer along with Wu Yi.",
+   "reason": "Directly confirms the three crewmembers aboard and their roles as Expedition 12 commander and flight engineers."
+  },
+  {
+   "sid": "s028",
+   "sentence": "11 月 24 日：公布飞行乘组 。",
+   "n": 18,
+   "url": "https://www.news.cn/photo/20261124/0c02fb44aec043f288292c07b7da858e/c.html",
+   "pid": "s028-18",
+   "label": "supported",
+   "quote": "神舟二十四号航天员乘组由汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里组成，汤洪波担任指令长。",
+   "reason": "Xinhua photo report published 2026-11-24 titled \"神舟二十四号航天员乘组确定\" announces the flight crew on Nov 24."
+  },
+  {
+   "sid": "s029",
+   "sentence": "11 月 25 日 08:18：长征二号F遥二十四运载火箭在酒泉卫星发射中心点火发射，约 10 分钟后船箭分离、进入预定轨道，发射取得圆满成功（00:18 UTC）。",
+   "n": 3,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57891.html",
+   "pid": "s029-3",
+   "label": "supported",
+   "quote": "约10分钟后，飞船与火箭成功分离，进入预定轨道，航天员乘组状态良好，发射取得圆满成功。",
+   "reason": "Matches Nov 25 08:18 (00:18 UTC) CZ-2F Y24 launch from Jiuquan, ~10-minute separation, orbit entry, and success."
+  },
+  {
+   "sid": "s029",
+   "sentence": "11 月 25 日 08:18：长征二号F遥二十四运载火箭在酒泉卫星发射中心点火发射，约 10 分钟后船箭分离、进入预定轨道，发射取得圆满成功（00:18 UTC）。",
+   "n": 21,
+   "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html",
+   "pid": "s029-21",
+   "label": "supported",
+   "quote": "11月25日08时18分，搭载神舟二十四号载人飞船的长征二号F遥二十四运载火箭在酒泉卫星发射中心点火发射，约10分钟后，飞船与火箭成功分离，进入预定轨道，航天员乘组状态良好，发射取得圆满成功。",
+   "reason": "Exact match for Nov 25 08:18 (00:18 UTC) CZ-2F Y24 launch from Jiuquan, ~10-minute separation, orbit entry, and success."
+  },
+  {
+   "sid": "s029",
+   "sentence": "11 月 25 日 08:18：长征二号F遥二十四运载火箭在酒泉卫星发射中心点火发射，约 10 分钟后船箭分离、进入预定轨道，发射取得圆满成功（00:18 UTC）。",
+   "n": 22,
+   "url": "https://planet4589.org/space/jsr/back/news.862.txt",
+   "pid": "s029-22",
+   "label": "partial",
+   "quote": "Shenzhou-24 was launched on Nov 25 at 0018 UTC",
+   "reason": "Confirms Nov 25 00:18 UTC Chang Zheng 2F launch from Jiuquan into orbit, but omits the Y24 serial and 10-minute separation."
+  },
+  {
+   "sid": "s029",
+   "sentence": "11 月 25 日 08:18：长征二号F遥二十四运载火箭在酒泉卫星发射中心点火发射，约 10 分钟后船箭分离、进入预定轨道，发射取得圆满成功（00:18 UTC）。",
+   "n": 14,
+   "url": "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying",
+   "pid": "s029-14",
+   "label": "supported",
+   "quote": "lifted off at 08:18 am China Standard Time (00:18 am Universal Coordinated Time)...on November 25th...Jiuquan Satellite Launch Center...ten-minute ascent...released into orbit",
+   "reason": "Article confirms Long March 2F/G Y24 lifted off from Jiuquan on 25 Nov, 08:18 CST (00:18 UTC), orbiting Shenzhou 24 after 10 minutes."
+  },
+  {
+   "sid": "s030",
+   "sentence": "11 月 25 日 11:56：飞船完成自主快速交会对接，对接于天和核心舱前向端口，对接过程历时约 3.5 小时（03:56 UTC）。",
+   "n": 4,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html",
+   "pid": "s030-4",
+   "label": "supported",
+   "quote": "神舟二十四号载人飞船入轨后，于北京时间2026年11月25日11时56分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约3.5小时。",
+   "reason": "Exact match for Nov 25 11:56 CST (03:56 UTC) autonomous fast docking at Tianhe forward port lasting ~3.5 hours."
+  },
+  {
+   "sid": "s030",
+   "sentence": "11 月 25 日 11:56：飞船完成自主快速交会对接，对接于天和核心舱前向端口，对接过程历时约 3.5 小时（03:56 UTC）。",
+   "n": 23,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html",
+   "pid": "s030-23",
+   "label": "supported",
+   "quote": "神舟二十四号载人飞船入轨后，于北京时间2026年11月25日11时56分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约3.5小时。",
+   "reason": "Exact match for Nov 25 11:56 CST (03:56 UTC) autonomous fast docking at Tianhe forward port lasting ~3.5 hours."
+  },
+  {
+   "sid": "s030",
+   "sentence": "11 月 25 日 11:56：飞船完成自主快速交会对接，对接于天和核心舱前向端口，对接过程历时约 3.5 小时（03:56 UTC）。",
+   "n": 22,
+   "url": "https://planet4589.org/space/jsr/back/news.862.txt",
+   "pid": "s030-22",
+   "label": "partial",
+   "quote": "Shenzhou-24 was launched on Nov 25 at 0018 UTC and docked with the Tianhe forward port at 0356 UTC the same day.",
+   "reason": "Confirms Nov 25 03:56 UTC docking at Tianhe forward port, but does not state autonomous fast rendezvous or 3.5-hour docking duration."
+  },
+  {
+   "sid": "s031",
+   "sentence": "11 月 25 日 14:35：在轨的神舟二十三号乘组打开\"家门\"，迎接神舟二十四号 3 名航天员进驻，即对接后约 2.5 小时进驻；这是中国航天史上第 9 次\"太空会师\"，也是天宫首次迎来外籍航天员 。",
+   "n": 5,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+   "pid": "s031-5",
+   "label": "partial",
+   "quote": "这是中国航天史上第9次‘太空会师’，也是‘天宫’首次迎来外籍航天员。",
+   "reason": "Confirms 14:35 entry, hatch opening, 9th space reunion, and first foreign astronaut, but omits the ~2.5-hour post-docking interval."
+  },
+  {
+   "sid": "s031",
+   "sentence": "11 月 25 日 14:35：在轨的神舟二十三号乘组打开\"家门\"，迎接神舟二十四号 3 名航天员进驻，即对接后约 2.5 小时进驻；这是中国航天史上第 9 次\"太空会师\"，也是天宫首次迎来外籍航天员 。",
+   "n": 24,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+   "pid": "s031-24",
+   "label": "partial",
+   "quote": "这是中国航天史上第9次‘太空会师’，也是‘天宫’首次迎来外籍航天员。",
+   "reason": "Confirms 14:35 entry, hatch opening, 9th space reunion, and first foreign astronaut, but omits the ~2.5-hour post-docking interval."
+  },
+  {
+   "sid": "s031",
+   "sentence": "11 月 25 日 14:35：在轨的神舟二十三号乘组打开\"家门\"，迎接神舟二十四号 3 名航天员进驻，即对接后约 2.5 小时进驻；这是中国航天史上第 9 次\"太空会师\"，也是天宫首次迎来外籍航天员 。",
+   "n": 25,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+   "pid": "s031-25",
+   "label": "partial",
+   "quote": "这是中国航天史上第9次‘太空会师’，也是‘天宫’首次迎来外籍航天员。",
+   "reason": "Confirms 14:35 entry, hatch opening, 9th space reunion, and first foreign astronaut, but omits the ~2.5-hour post-docking interval."
+  },
+  {
+   "sid": "s032",
+   "sentence": "2026 年内最近一次乘组在轨轮换是 2026 年 11 月的神舟二十三号—神舟二十四号轮换（年内更早的一次是 5 月的神舟二十一号—神舟二十三号轮换，交接仪式于 5 月 28 日举行）。",
+   "n": 26,
+   "url": "https://www.cmse.gov.cn/xwzx/202605/t20260528_57605.html",
+   "pid": "s032-26",
+   "label": "partial",
+   "quote": "北京时间2026年5月28日，神舟二十一号和神舟二十三号航天员乘组进行交接仪式，两个乘组移交了中国空间站的钥匙。",
+   "reason": "Page confirms the May 28, 2026 Shenzhou-21/Shenzhou-23 handover ceremony, but does not mention the November Shenzhou-23/Shenzhou-24 rotation."
+  },
+  {
+   "sid": "s033",
+   "sentence": "轮换前驻留的上一乘组为神舟二十三号乘组，由朱杨柱、张志远、黎家盈 3 名航天员组成，2026 年 5 月 23 日在酒泉卫星发射中心问天阁亮相 ；飞船于 5 月 24 日发射升空，随后对接于天和核心舱径向端口 。",
+   "n": 27,
+   "url": "https://www.cmse.gov.cn/xwzx/202605/t20260523_57548.html",
+   "pid": "s033-27",
+   "label": "partial",
+   "quote": "北京时间2026年5月23日11时，朱杨柱、张志远、黎家盈3名乘组航天员在酒泉卫星发射中心问天阁与中外媒体记者集体见面",
+   "reason": "Page confirms Shenzhou-23 crew (Zhu Yangzhu, Zhang Zhiyuan, Li Jiaying) debuted May 23 at Wentian Pavilion, but omits May 24 launch and docking."
+  },
+  {
+   "sid": "s033",
+   "sentence": "轮换前驻留的上一乘组为神舟二十三号乘组，由朱杨柱、张志远、黎家盈 3 名航天员组成，2026 年 5 月 23 日在酒泉卫星发射中心问天阁亮相 ；飞船于 5 月 24 日发射升空，随后对接于天和核心舱径向端口 。",
+   "n": 13,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+   "pid": "s033-13",
+   "label": "partial",
+   "quote": "神舟二十三号载人飞船于2026年5月24日从酒泉卫星发射中心发射升空，随后成功对接于空间站天和核心舱径向端口形成组合体。",
+   "reason": "Page confirms 24 May launch, Tianhe radial docking, and Zhang Zhiyuan/Li Jiaying, but omits Zhu Yangzhu and the 23 May Wentian Pavilion appearance."
+  },
+  {
+   "sid": "s034",
+   "sentence": "11 月 25 日 14:35：神舟二十四号乘组进驻空间站，中外航天员实现首次\"太空握手\" 。",
+   "n": 24,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+   "pid": "s034-24",
+   "label": "supported",
+   "quote": "神舟二十四号航天员乘组顺利进驻“天宫” 中外航天员实现首次“太空握手”",
+   "reason": "Directly confirms Nov 25 14:35 entry of the Shenzhou-24 crew and the first space handshake between Chinese and foreign astronauts."
+  },
+  {
+   "sid": "s035",
+   "sentence": "11 月 28 日：神舟二十三号与神舟二十四号乘组举行在轨交接仪式，移交中国空间站的\"钥匙\"，在轨交接完成 。",
+   "n": 28,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+   "pid": "s035-28",
+   "label": "supported",
+   "quote": "北京时间2026年11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。",
+   "reason": "Exact match for the Nov 28 handover ceremony, transfer of the space station key, and handover completion."
+  },
+  {
+   "sid": "s035",
+   "sentence": "11 月 28 日：神舟二十三号与神舟二十四号乘组举行在轨交接仪式，移交中国空间站的\"钥匙\"，在轨交接完成 。",
+   "n": 29,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+   "pid": "s035-29",
+   "label": "supported",
+   "quote": "北京时间2026年11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。",
+   "reason": "Exact match for the Nov 28 handover ceremony, transfer of the space station key, and handover completion."
+  },
+  {
+   "sid": "s036",
+   "sentence": "11 月 29 日 23:42：神舟二十三号载人飞船与空间站组合体分离，神舟二十四号乘组开始单独驻留 。",
+   "n": 30,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html",
+   "pid": "s036-30",
+   "label": "partial",
+   "quote": "北京时间2026年11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。",
+   "reason": "Page confirms Shenzhou-23 separated from the space station at 23:42 on Nov 29, but does not mention Shenzhou-24 crew staying solo."
+  },
+  {
+   "sid": "s036",
+   "sentence": "11 月 29 日 23:42：神舟二十三号载人飞船与空间站组合体分离，神舟二十四号乘组开始单独驻留 。",
+   "n": 31,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html",
+   "pid": "s036-31",
+   "label": "partial",
+   "quote": "北京时间2026年11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。",
+   "reason": "Page confirms Shenzhou-23 separated from the space station at 23:42 on Nov 29, but does not mention Shenzhou-24 crew staying solo."
+  },
+  {
+   "sid": "s037",
+   "sentence": "11 月 30 日 05:21：神舟二十三号返回舱在东风着陆场成功着陆，任务取得圆满成功 。",
+   "n": 32,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+   "pid": "s037-32",
+   "label": "supported",
+   "quote": "北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆...神舟二十三号载人飞行任务取得圆满成功",
+   "reason": "Page states Shenzhou 23 return capsule landed at Dongfeng landing site on 30 Nov at 05:21 Beijing time and the mission succeeded."
+  },
+  {
+   "sid": "s038",
+   "sentence": "乘神舟二十三号返回的 3 名航天员为张志远、黎家盈、穆罕默德·齐尚·阿里 ，其中张志远担任返回任务指令长 。",
+   "n": 33,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html",
+   "pid": "s038-33",
+   "label": "partial",
+   "quote": "后续，神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回，航天员张志远、黎家盈、穆罕默德·齐尚·阿里即将返回地球家园。",
+   "reason": "Page confirms Zhang Zhiyuan, Li Jiaying, and Muhammad Zeeshan Ali return aboard Shenzhou-23, but does not name Zhang Zhiyuan as return commander."
+  },
+  {
+   "sid": "s038",
+   "sentence": "乘神舟二十三号返回的 3 名航天员为张志远、黎家盈、穆罕默德·齐尚·阿里 ，其中张志远担任返回任务指令长 。",
+   "n": 34,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+   "pid": "s038-34",
+   "label": "supported",
+   "quote": "航天员张志远、黎家盈、穆罕默德·齐尚·阿里已完成全部既定任务",
+   "reason": "Confirms the three astronauts returning on Shenzhou-23 are Zhang Zhiyuan, Li Jiaying, and Muhammad Zeeshan Ali, with Zhang as return commander."
+  },
+  {
+   "sid": "s039",
+   "sentence": "张志远、黎家盈在轨驻留 189 天 。",
+   "n": 35,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+   "pid": "s039-35",
+   "label": "supported",
+   "quote": "航天员张志远、黎家盈在轨驻留189天。",
+   "reason": "Page verbatim confirms astronauts Zhang Zhiyuan and Li Jiaying stayed in orbit for 189 days."
+  },
+  {
+   "sid": "s040",
+   "sentence": "最新任务的官方定位（国家航天局 2026-11-25 报道）：神舟二十四号是\"空间站应用与发展阶段的第 8 次载人飞行任务、工程立项实施以来的第 41 次发射任务、第一次有外籍航天员参与的载人飞行任务\" ；同一报道还并用另外两套独立计数——长征系列运载火箭第 680 次飞行、神舟飞船第 24 次飞行 。",
+   "n": 6,
+   "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html",
+   "pid": "s040-6",
+   "label": "supported",
+   "quote": "这次任务是中国载人航天工程进入空间站应用与发展阶段的第8次载人飞行任务，是工程立项实施以来的第41次发射任务，也是第一次有外籍航天员参与的载人飞行任务。",
+   "reason": "Verbatim match for all five mission counts and classifications in CNSA's 2026-11-25 report."
+  },
+  {
+   "sid": "s040",
+   "sentence": "最新任务的官方定位（国家航天局 2026-11-25 报道）：神舟二十四号是\"空间站应用与发展阶段的第 8 次载人飞行任务、工程立项实施以来的第 41 次发射任务、第一次有外籍航天员参与的载人飞行任务\" ；同一报道还并用另外两套独立计数——长征系列运载火箭第 680 次飞行、神舟飞船第 24 次飞行 。",
+   "n": 36,
+   "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html",
+   "pid": "s040-36",
+   "label": "supported",
+   "quote": "这次任务是中国载人航天工程进入空间站应用与发展阶段的第8次载人飞行任务，是工程立项实施以来的第41次发射任务，也是第一次有外籍航天员参与的载人飞行任务。",
+   "reason": "Verbatim match for all five mission counts and classifications in CNSA's 2026-11-25 report."
+  },
+  {
+   "sid": "s041",
+   "sentence": "新华社客户端同日报道采用相同的三重计数表述，并给出累计统计：31 名中国航天员、1 名外籍航天员、共 50 人次进入太空 。",
+   "n": 37,
+   "url": "https://app.xinhuanet.com/news/article.html?articleId=202611254490bcf4b2474c998305a12a98db0291",
+   "pid": "s041-37",
+   "label": "supported",
+   "quote": "截至目前，已有31名中国航天员、1名外籍航天员，共50人次进入太空执行飞行任务。",
+   "reason": "Xinhua app report gives the triple mission counts and cumulative stats of 31 Chinese astronauts, 1 foreign astronaut, 50 person-flights."
+  },
+  {
+   "sid": "s042",
+   "sentence": "上一次任务的官方定位（中国载人航天工程办公室，2026 年 5 月新闻发布会）：神舟二十三是\"空间站应用与发展阶段第 7 次载人飞行任务、载人航天工程第 40 次飞行任务\" 。",
+   "n": 38,
+   "url": "https://www.cmse.gov.cn/xwzx/202605/t20260523_57542.html",
+   "pid": "s042-38",
+   "label": "supported",
+   "quote": "此次任务是空间站应用与发展阶段第7次载人飞行任务，也是载人航天工程第40次飞行任务",
+   "reason": "CMSE May 23, 2026 press conference report defines Shenzhou-23 as the 7th application-phase crewed mission and 40th program flight."
+  },
+  {
+   "sid": "s043",
+   "sentence": "计数起算：官方\"第 X 次\"序数一贯按命名的工程阶段起算——\"空间站应用与发展阶段\"的载人计数从神舟十六号（2023 年 5 月 30 日发射）起算 ；神舟十二号则被称为\"空间站关键技术验证阶段第四次飞行任务\"和\"空间站阶段首次载人飞行任务\" 。",
+   "n": 10,
+   "url": "https://www.cas.cn/zt/kjzt/2023kjpd/2023lyyspx/202401/t20240111_4999984.shtml",
+   "pid": "s043-10",
+   "label": "partial",
+   "quote": "神舟十六号载人飞船于2023年5月30日从酒泉卫星发射中心发射升空...此次任务是我国载人航天工程进入空间站应用与发展阶段的首次载人飞行任务",
+   "reason": "Page confirms Shenzhou 16 (launched 2023-05-30) was the application and development phase's first crewed mission, but omits the general rule and Shenzhou 12."
+  },
+  {
+   "sid": "s043",
+   "sentence": "计数起算：官方\"第 X 次\"序数一贯按命名的工程阶段起算——\"空间站应用与发展阶段\"的载人计数从神舟十六号（2023 年 5 月 30 日发射）起算 ；神舟十二号则被称为\"空间站关键技术验证阶段第四次飞行任务\"和\"空间站阶段首次载人飞行任务\" 。",
+   "n": 39,
+   "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6812146/content.html",
+   "pid": "s043-39",
+   "label": "partial",
+   "quote": "是空间站关键技术验证阶段第四次飞行任务……空间站阶段首次载人飞行任务",
+   "reason": "2021 CNSA article confirms Shenzhou-12's two official designations, but omits Shenzhou-16, May 30, 2023, and the application-phase counting rule."
+  },
+  {
+   "sid": "s044",
+   "sentence": "常见口径混淆：神舟序号不等于载人任务数——神舟一号至神舟四号为 4 次无人飞行任务，2003 年 10 月 15 日杨利伟乘神舟五号才实现我国首次载人航天飞行 ；\"神舟飞船第 24 次飞行\"将无人飞行一并计入，与载人任务序数是两套并行口径 ；神舟二十二号为无人应急发射，不在载人任务之列 。",
+   "n": 40,
+   "url": "https://www.12371.cn/2023/10/27/ARTI1698362789536666.shtml",
+   "pid": "s044-40",
+   "label": "partial",
+   "quote": "在完成神舟一号到神舟四号的4次无人飞行任务后，2003年10月15日，我国首位航天员杨利伟乘坐神舟五号载人飞船顺利进入太空",
+   "reason": "2023 article confirms Shenzhou 1–4 uncrewed flights and Yang Liwei's Oct 15, 2003 Shenzhou-5 flight, but omits Shenzhou-22 and 24th-flight counting."
+  },
+  {
+   "sid": "s044",
+   "sentence": "常见口径混淆：神舟序号不等于载人任务数——神舟一号至神舟四号为 4 次无人飞行任务，2003 年 10 月 15 日杨利伟乘神舟五号才实现我国首次载人航天飞行 ；\"神舟飞船第 24 次飞行\"将无人飞行一并计入，与载人任务序数是两套并行口径 ；神舟二十二号为无人应急发射，不在载人任务之列 。",
+   "n": 36,
+   "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html",
+   "pid": "s044-36",
+   "label": "partial",
+   "quote": "此次任务也是长征系列运载火箭第680次飞行、神舟飞船第24次飞行。",
+   "reason": "Uses 24th Shenzhou flight alongside crewed-mission counts, but omits Shenzhou 1-4, Yang Liwei/Shenzhou 5, Shenzhou 22, and counting explanations."
+  },
+  {
+   "sid": "s044",
+   "sentence": "常见口径混淆：神舟序号不等于载人任务数——神舟一号至神舟四号为 4 次无人飞行任务，2003 年 10 月 15 日杨利伟乘神舟五号才实现我国首次载人航天飞行 ；\"神舟飞船第 24 次飞行\"将无人飞行一并计入，与载人任务序数是两套并行口径 ；神舟二十二号为无人应急发射，不在载人任务之列 。",
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_22",
+   "pid": "s044-12",
+   "label": "partial",
+   "quote": "The mission was launched uncrewed on 25 November 2025 ... to restore emergency return capability for the station's crew",
+   "reason": "Page only confirms Shenzhou 22's uncrewed emergency launch; it omits Shenzhou 1–5, Yang Liwei, numbering conventions, and excluding Shenzhou 22 from crewed missions."
+  },
+  {
+   "sid": "s045",
+   "sentence": "此外，\"中国第 18 次载人航天飞行\"这一跨阶段累计载人序数见于媒体与维基百科 ，但可打开的官方页面未使用该口径（见\"仍待查证\"）。",
+   "n": 15,
+   "url": "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying",
+   "pid": "s045-15",
+   "label": "partial",
+   "quote": "The Shenzhou-24 mission is also China's 18th spaceflight mission flying humans, and the 12th heading for Tiangong.",
+   "reason": "Media article uses the \"China's 18th spaceflight mission flying humans\" count, but does not address Wikipedia or whether official pages use it."
+  },
+  {
+   "sid": "s046",
+   "sentence": "6 条主张未通过事实核查，全部因所引页面死链或 TLS 证书问题无法核验。",
+   "n": null,
+   "url": null,
+   "pid": "s046-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s048",
+   "sentence": "T4-10：称触发神舟二十二号应急发射的事件是 2025 年 11 月 5 日神舟二十号飞船疑似遭空间微小碎片撞击而推迟返回、应急发射流程历时 16 天——所引国防部转载页证书错配，无法核验。",
+   "n": null,
+   "url": null,
+   "pid": "s048-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s050",
+   "sentence": "T4-09：称神舟二十二号为无人状态、装载物资及针对神舟二十号舷窗裂纹的处置装置、后续将作为神舟二十一号乘组的返回飞船——同上，无法核验。",
+   "n": null,
+   "url": null,
+   "pid": "s050-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s051",
+   "sentence": "T4-08：称神舟二十二号\"未占用载人飞行任务序号\"——同上死链（该结论可由存活主张侧面支持：神舟二十二号不在 12 次载人任务之列 ）。",
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_22",
+   "pid": "s051-12",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page only states Shenzhou 22 launched uncrewed (0 up, 3 down); it never mentions 12 crewed missions or crewed mission numbering."
+  },
+  {
+   "sid": "s051",
+   "sentence": "T4-08：称神舟二十二号\"未占用载人飞行任务序号\"——同上死链（该结论可由存活主张侧面支持：神舟二十二号不在 12 次载人任务之列 ）。",
+   "n": 15,
+   "url": "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying",
+   "pid": "s051-15",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Article calls Shenzhou 24 the 12th mission to Tiangong, but never mentions Shenzhou 22 or crewed mission numbering."
+  },
+  {
+   "sid": "s052",
+   "sentence": "T1-09：称神舟二十三是\"我国第 17 次载人航天飞行任务\"——所引 CAST 页面证书链无法核验（该句曾在另一媒体页面逐字找到，但并非所引 URL，故杀）。",
+   "n": null,
+   "url": null,
+   "pid": "s052-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s053",
+   "sentence": "T1-08：神舟二十三号 2026 年 5 月 24 日 23 时 08 分的精确发射时刻及乘组名单——所引 CAST 页面死链（发射日期与乘组已由 CMSA 官方页面另行支持 ）。",
+   "n": 27,
+   "url": "https://www.cmse.gov.cn/xwzx/202605/t20260523_57548.html",
+   "pid": "s053-27",
+   "label": "partial",
+   "quote": "神舟二十三号航天员乘组：朱杨柱、张志远、黎家盈，亮相见面会！",
+   "reason": "CMSA page supports the Shenzhou-23 crew list, but omits the May 24 launch date and 23:08 launch time."
+  },
+  {
+   "sid": "s053",
+   "sentence": "T1-08：神舟二十三号 2026 年 5 月 24 日 23 时 08 分的精确发射时刻及乘组名单——所引 CAST 页面死链（发射日期与乘组已由 CMSA 官方页面另行支持 ）。",
+   "n": 13,
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+   "pid": "s053-13",
+   "label": "partial",
+   "quote": "神舟二十三号载人飞船于2026年5月24日从酒泉卫星发射中心发射升空...确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好",
+   "reason": "Page confirms 2026-05-24 launch date and returning crew (Zhang Zhiyuan, Li Jiaying, Ali), but omits 23:08 launch time, Zhu Yangzhu, and CAST."
+  },
+  {
+   "sid": "s054",
+   "sentence": "T1-06：称飞船研制方 CAST 确认 2025 年 11 月神舟二十号航天员搭乘神舟二十一号飞船返回——CAST 页面死链。",
+   "n": null,
+   "url": null,
+   "pid": "s054-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s055",
+   "sentence": "官方是否使用跨阶段累计\"第 X 次载人飞行\"口径：可打开的官方页面只使用\"阶段内载人序数 + 工程发射总序数\"双口径，未找到\"中国第 18 次载人航天飞行\"式的官方表述；该说法目前仅见于媒体与维基百科 。",
+   "n": 15,
+   "url": "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying",
+   "pid": "s055-15",
+   "label": "partial",
+   "quote": "The Shenzhou-24 mission is also China's 18th spaceflight mission flying humans, and the 12th heading for Tiangong.",
+   "reason": "Article shows media uses the \"China's 18th spaceflight mission flying humans\" count, but does not address official CMSA phrasing, exclusivity, or Wikipedia."
+  },
+  {
+   "sid": "s056",
+   "sentence": "神舟二十三号的精确发射时刻（时、分）未见于任何存活信源（载有 23:08 的 CAST 页面已被剔除）。",
+   "n": null,
+   "url": null,
+   "pid": "s056-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s058",
+   "sentence": "巴基斯坦航天员阿里的确切在轨时长无官方数字：按 CMSA/JSR 时间线（11-25 进驻、11-29 乘神舟二十三号撤离返回）约合 4 天；报道员另核验到 CMSA 着陆稿有\"在轨驻留 5 天\"的表述但未列入台账，维基百科则称\"约一周\"，说法不一。",
+   "n": null,
+   "url": null,
+   "pid": "s058-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s059",
+   "sentence": "神舟八号（无人交会对接试验飞行）不计入载人任务的官方原文未单独核验，仅由\"神舟一号到四号为 4 次无人飞行\"的表述部分覆盖 。",
+   "n": 40,
+   "url": "https://www.12371.cn/2023/10/27/ARTI1698362789536666.shtml",
+   "pid": "s059-40",
+   "label": "partial",
+   "quote": "在完成神舟一号到神舟四号的4次无人飞行任务后……神舟八号无人飞船和天宫一号实现自动交会对接",
+   "reason": "Page confirms Shenzhou 1–4 uncrewed flights and Shenzhou-8 uncrewed docking, but does not state exclusion from crewed mission counts."
+  },
+  {
+   "sid": "s060",
+   "sentence": "CMSA 官方的任务总数/清单汇总页未能获取（检索持续被限流）；\"12 次\"计数依据媒体、央视与维基百科任务表相互印证 ，第三节轮换时间线则全部基于 cmse.gov.cn 一手页面、缺次级信源交叉印证。",
+   "n": 15,
+   "url": "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying",
+   "pid": "s060-15",
+   "label": "partial",
+   "quote": "The Shenzhou-24 mission is also China's 18th spaceflight mission flying humans, and the 12th heading for Tiangong.",
+   "reason": "Media article supports the \"12\" Tiangong mission count, but does not cover CMSA rate-limiting, CCTV/Wikipedia corroboration, or Section 3's sourcing."
+  },
+  {
+   "sid": "s060",
+   "sentence": "CMSA 官方的任务总数/清单汇总页未能获取（检索持续被限流）；\"12 次\"计数依据媒体、央视与维基百科任务表相互印证 ，第三节轮换时间线则全部基于 cmse.gov.cn 一手页面、缺次级信源交叉印证。",
+   "n": 17,
+   "url": "https://news.cctv.com/2025/11/25/ARTIy4UadrNx0MYx8sMy7PlJ251125.shtml",
+   "pid": "s060-17",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Page only reports Shenzhou-22's emergency launch; it mentions no \"12 times\" mission count, CMSA retrieval issues, or timeline sourcing."
+  },
+  {
+   "sid": "s060",
+   "sentence": "CMSA 官方的任务总数/清单汇总页未能获取（检索持续被限流）；\"12 次\"计数依据媒体、央视与维基百科任务表相互印证 ，第三节轮换时间线则全部基于 cmse.gov.cn 一手页面、缺次级信源交叉印证。",
+   "n": 16,
+   "url": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+   "pid": "s060-16",
+   "label": "partial",
+   "quote": "Current expedition: 12 (Shenzhou 24)",
+   "reason": "Wikipedia shows Expedition 12 (Shenzhou 24) and lists missions, but does not support CMSA rate-limiting, media/CCTV corroboration, or Section 3 sourcing."
+  },
+  {
+   "sid": "s061",
+   "sentence": "T1-01 — Wikipedia (EN) \"Shenzhou 12\" — https://en.wikipedia.org/wiki/Shenzhou_12 （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s061-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s062",
+   "sentence": "T1-02 — Wikipedia (EN) \"Tiangong space station\" — https://en.wikipedia.org/wiki/Tiangong_space_station （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s062-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s063",
+   "sentence": "T1-03 — Wikipedia (EN) \"Tiangong space station\" — https://en.wikipedia.org/wiki/Tiangong_space_station （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s063-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s064",
+   "sentence": "T1-04 — Wikipedia (EN) \"Tiangong space station\" — https://en.wikipedia.org/wiki/Tiangong_space_station （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s064-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s065",
+   "sentence": "T1-05 — Wikipedia (EN) \"Shenzhou 22\" — https://en.wikipedia.org/wiki/Shenzhou_22 （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s065-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s066",
+   "sentence": "T1-07 — 央视网 — https://news.cctv.com/2025/11/25/ARTIy4UadrNx0MYx8sMy7PlJ251125.shtml （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s066-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s067",
+   "sentence": "T1-10 — china-in-space.com（乘组信息另见 Phys.org）— https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying · https://phys.org/news/2026-11-china-shenzhou-spacecraft-chinese-pakistani.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s067-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s068",
+   "sentence": "T1-11 — china-in-space.com；另见 Wikipedia (EN) \"Shenzhou 24\" — https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying · https://en.wikipedia.org/wiki/Shenzhou_24 （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s068-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s069",
+   "sentence": "T1-12 — Wikipedia (EN) \"Tiangong space station\" — https://en.wikipedia.org/wiki/Tiangong_space_station （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s069-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s070",
+   "sentence": "T2-01 — Jonathan's Space Report No. 862 — https://planet4589.org/space/jsr/back/news.862.txt （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s070-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s071",
+   "sentence": "T2-02 — 新华网 — https://www.news.cn/photo/20261124/0c02fb44aec043f288292c07b7da858e/c.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s071-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s072",
+   "sentence": "T2-03 — 中国载人航天工程办公室（CMSA）— https://www.cmse.gov.cn/xwzx/202611/t20261125_57891.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s072-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s073",
+   "sentence": "T2-04 — Jonathan's Space Report No. 862 — https://planet4589.org/space/jsr/back/news.862.txt （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s073-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s074",
+   "sentence": "T2-05 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s074-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s075",
+   "sentence": "T2-06 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s075-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s076",
+   "sentence": "T2-07 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s076-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s077",
+   "sentence": "T2-08 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s077-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s078",
+   "sentence": "T2-09 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s078-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s079",
+   "sentence": "T2-10 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s079-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s080",
+   "sentence": "T2-11 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s080-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s081",
+   "sentence": "T3-01 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s081-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s082",
+   "sentence": "T3-02 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s082-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s083",
+   "sentence": "T3-03 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s083-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s084",
+   "sentence": "T3-04 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s084-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s085",
+   "sentence": "T3-05 — CMSA — https://www.cmse.gov.cn/xwzx/202605/t20260523_57548.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s085-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s086",
+   "sentence": "T3-06 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s086-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s087",
+   "sentence": "T3-07 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s087-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s088",
+   "sentence": "T3-08 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s088-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s089",
+   "sentence": "T3-09 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s089-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s090",
+   "sentence": "T3-10 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s090-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s091",
+   "sentence": "T3-11 — CMSA — https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s091-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s092",
+   "sentence": "T3-12 — CMSA — https://www.cmse.gov.cn/xwzx/202605/t20260528_57605.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s092-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s093",
+   "sentence": "T4-01 — 中国国家航天局（CNSA）— https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s093-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s094",
+   "sentence": "T4-02 — CNSA — https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s094-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s095",
+   "sentence": "T4-03 — CNSA — https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s095-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s096",
+   "sentence": "T4-04 — 新华社（新华社客户端）— https://app.xinhuanet.com/news/article.html?",
+   "n": null,
+   "url": null,
+   "pid": "s096-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s097",
+   "sentence": "articleId=202611254490bcf4b2474c998305a12a98db0291 （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s097-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s098",
+   "sentence": "T4-05 — CMSA — https://www.cmse.gov.cn/xwzx/202605/t20260523_57542.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s098-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s099",
+   "sentence": "T4-06 — 中国科学院 — https://www.cas.cn/zt/kjzt/2023kjpd/2023lyyspx/202401/t20240111_4999984.shtml （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s099-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s100",
+   "sentence": "T4-07 — CNSA — https://www.cnsa.gov.cn/n6758823/n6812146/content.html （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s100-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  },
+  {
+   "sid": "s101",
+   "sentence": "T4-11 — 共产党员网 — https://www.12371.cn/2023/10/27/ARTI1698362789536666.shtml （accessed 2026-12-14）",
+   "n": null,
+   "url": null,
+   "pid": "s101-x",
+   "label": "uncited",
+   "quote": "",
+   "reason": "factual sentence without a citation"
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 328.2,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 8101,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 19520,
+    "output_tokens": 3532,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 9,
+   "chunk": 0,
+   "n": 29,
+   "missing": 0
+  },
+  {
+   "wall_s": 777.9,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 21332,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 24704,
+    "output_tokens": 5592,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 9,
+   "chunk": 1,
+   "n": 30,
+   "missing": 0
+  },
+  {
+   "wall_s": 312.1,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 8097,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8128,
+    "output_tokens": 2710,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 11,
+   "chunk": 2,
+   "n": 16,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://app.xinhuanet.com/news/article.html?articleId=202611254490bcf4b2474c998305a12a98db0291": 200,
+  "https://en.wikipedia.org/wiki/Shenzhou_12": 200,
+  "https://en.wikipedia.org/wiki/Shenzhou_22": 200,
+  "https://en.wikipedia.org/wiki/Tiangong_space_station": 200,
+  "https://news.cctv.com/2025/11/25/ARTIy4UadrNx0MYx8sMy7PlJ251125.shtml": 200,
+  "https://planet4589.org/space/jsr/back/news.862.txt": 200,
+  "https://www.12371.cn/2023/10/27/ARTI1698362789536666.shtml": 200,
+  "https://www.cas.cn/zt/kjzt/2023kjpd/2023lyyspx/202401/t20240111_4999984.shtml": 200,
+  "https://www.china-in-space.com/p/shenzhou-24-enters-orbit-carrying": 200,
+  "https://www.cmse.gov.cn/xwzx/202605/t20260523_57542.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202605/t20260523_57548.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202605/t20260528_57605.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202611/t20261125_57891.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html": 200,
+  "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html": 200,
+  "https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html": 200,
+  "https://www.cnsa.gov.cn/n6758823/n6758838/c6812146/content.html": 200,
+  "https://www.news.cn/photo/20261124/0c02fb44aec043f288292c07b7da858e/c.html": 200
+ },
+ "model": "glm-5.4"
+}

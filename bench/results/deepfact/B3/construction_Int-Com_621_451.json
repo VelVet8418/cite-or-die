@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#621#451",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 184.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/1/143",
+  "quote": "an investigation after an accident—there is a trustworthy ledger of what was done when, and by whom ... This can speed up investigations and accountability ... a subcontractor cannot hide an incident from the GC, and the GC cannot unilaterally alter data to blame the subcontractor",
+  "reason": "Both halves hold: an incident-investigation source states that understanding the precise sequence of events lets investigators better identify contributing factors (root causes), and an MDPI Buildings paper on blockchain safety compliance states that after an accident the immutable ledger shows what was done when and by whom, speeding investigations and accountability/preventing blame-shifting between parties. Jurisdictional admissibility of blockchain records in litigation (Frontiers) further supports the liability-determination use, so the claim stands as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 8548,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 202560,
+  "output_tokens": 4130,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

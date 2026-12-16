@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#47#86",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 56.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2022.851019/full",
+  "quote": "Behavioral engagement refers to active responses to learning activities and is indicated by participation, persistence, and/or positive conduct.",
+  "reason": "A peer-reviewed source cited by the report (Hollister et al., 2022, Frontiers in Education) states verbatim that behavioral engagement is one of the three accepted engagement dimensions and consists of active responses indicated by participation and positive conduct, supporting the claim that this dimension includes students' observable actions and participation."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 48197,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 100736,
+  "output_tokens": 2375,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

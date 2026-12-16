@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#62#568",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 132.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://planhub.com/resources/ai-in-construction-challenges-and-limitations/",
+  "quote": "Companies will be limited in their use of AI based on the availability of electricity, computing power, and connectivity.",
+  "reason": "The claim's own cited source [1] (PlanHub) prominently cites infrastructure limitations (electricity, computing power, connectivity) as a barrier to AI in construction, directly contradicting 'infrastructure limitations rarely cited as a barrier [1]', and contains no quantitative analysis of AI adoption in developing regions. Broader literature on developing-country construction (Pakistan, Nigeria, UNIDO) likewise cites infrastructure as a critical, commonly-cited barrier."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 13569,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 23232,
+  "output_tokens": 2952,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

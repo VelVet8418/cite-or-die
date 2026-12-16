@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#5#534",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 223.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "ethical and social considerations must be addressed to ensure that the use of AI promotes fairness, transparency, and accountability while minimizing negative impacts on workers, the environment, and society. Finally, the future of AI in Construction 4.0 requires a more holistic and integrated approach. This requires collaborations among researchers, practitioners, and policymakers to develop innovative AI solutions that address the unique challenges of construction projects. By fostering interdisciplinary research and leveraging the expertise of diverse stakeholders, the construction industry can realize the full potential of AI",
+  "reason": "All three components hold in primary sources: the cited JIT 2025 scoping review explicitly names ethical/social considerations as a requirement and states AI adoption requires collaborations among researchers, practitioners, and policymakers (interdisciplinary research); Regona et al. 2022 (MDPI) documents organizational/cultural resistance ('Traditional methods are prioritized over un-trusted technologies') and lists ethical, moral, and legal issues among AI adoption challenges."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 14,
+ "usage": {
+  "input_tokens": 87069,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 98560,
+  "output_tokens": 7131,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 15,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

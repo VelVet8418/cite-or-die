@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#317#493",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 141.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/15/3/1211",
+  "quote": "by combining RL with established optimization techniques ... can develop efficient, scalable and adaptive solvers",
+  "reason": "The claim's substance is corroborated: construction scheduling research demonstrably extends beyond makespan (multi-objective, uncertainty, BIM integration per the JCEMI 2025 scientometric review), and hybrid/integrated methods are the field's documented direction (Pellerin et al. EJOR 2020: movement 'from pure metaheuristic methods... to hybrid methods'; MDPI: RL combined with optimization yields efficient, scalable solvers). But the strong wording 'essential' is a normative forecast no fetched source literally asserts, so the claim as worded cannot be fully verified."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 38085,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 120000,
+  "output_tokens": 6888,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

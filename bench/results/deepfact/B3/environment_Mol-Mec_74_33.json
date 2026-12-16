@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#74#33",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 115.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.611912/full",
+  "quote": "tet(X) was no longer detectable in the soil receiving HLAS-treated manure ... bacterial species harboring these tet resistances may be particularly sensitive to high pH and easily disrupted during HLAS",
+  "reason": "The cited Miller et al. (2020) study shows HLAS (pH ~11.5) eliminated intrinsic tet(X) ('no longer detectable in the soil receiving HLAS-treated manure') while acquired tet(M)/tet(O) persisted at 100% frequency regardless of treatment — the opposite of the claim. The paper never distinguishes intrinsic vs acquired genes or states pH treatments target only one class."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 17479,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 2358,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

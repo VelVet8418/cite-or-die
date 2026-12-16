@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#22#191",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 306.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "http://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/pdf/2024143",
+  "quote": "We compare this paper's algorithm with the other algorithms such as Top -hat, MPCM, TLLCM, LIG, IPI, RIPT, NRAM and SRWS. ... Table 2 SCRG and BSF values of the nine methods: Top-hat Sequence 1 (k) SCRG 2.3839, BSF 4.10; ... PROPOSED Sequence 1 (k) SCRG 180.09, BSF 199.46. However, the deep learning method is too dependent on a large amount of sample data learning, resulting in a long time, which is not suitable for application in daily production.",
+  "reason": "The cited source compares only eight traditional/model-based methods plus its own tensor model — no learning-based detectors and no 10% figure anywhere; its actual SCRG/BSF gaps (~2.4 vs ~180) are orders of magnitude, contradicting the 'about 10%' and 'BSF marginally exceeding' details."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 50510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 144576,
+  "output_tokens": 9206,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

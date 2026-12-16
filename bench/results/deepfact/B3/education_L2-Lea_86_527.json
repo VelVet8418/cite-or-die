@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#86#527",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 95.5,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://link.springer.com/article/10.1007/s11760-021-01869-7",
+  "quote": "propose[s] a new automatic multimodal approach to measure student engagement levels in real time ... emotions from facial expressions, keyboard keystrokes, and mouse movements",
+  "reason": "The cited source [10] is a 2025 Engageli marketing blog post with zero mentions of L2, grammar drills, vocabulary practice, or L2-specific validation — it is not a 2021 behavioral analytics study at all. The actual 2021 study (Altuwairqi et al., PMID 34007342) also never mentions L2-specific validation or language-learning tasks, so the attributed statement is fabricated."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 21770,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 60544,
+  "output_tokens": 4515,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

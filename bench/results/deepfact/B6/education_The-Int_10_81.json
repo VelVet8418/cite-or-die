@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#10#81",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 35.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.tandfonline.com/doi/full/10.1080/03075079.2024.2354903",
+  "quote": "One of the key aspects of engagement lies in its malleability, as it arises from the dynamic interaction between individuals and their environment. Hence, academic and social conditions, such as school practices, have the potential to either enhance or hinder it.",
+  "reason": "The cited source explicitly states that engagement's malleability is a key aspect, arising from the dynamic interaction between individuals and their environment, and that academic/social conditions such as school practices can enhance or hinder it — directly supporting the claim that engagement is a malleable state shaped by individual characteristics and institutional practices."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 34305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 48512,
+  "output_tokens": 2301,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

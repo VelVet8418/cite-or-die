@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#4#215",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 220.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2610.18276",
+  "quote": "low-rank and sparse decomposition models (model-based models) with 159 papers ... Low-rank and Sparse Decomposition Models (70 papers)",
+  "reason": "A field survey explicitly catalogues 159 low-rank sparse decomposition model-based papers for infrared small target detection, and recent work states LRSD has 'become the mainstream optimization framework' for this task, so domain-specific studies are abundant rather than of 'limited availability'. The report's constraint stems from its own narrow bibliography (only 1 of 6 references is domain-specific), not from the literature."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 13193,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 29120,
+  "output_tokens": 5810,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

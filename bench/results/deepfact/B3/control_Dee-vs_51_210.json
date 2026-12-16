@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#51#210",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 124.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1424-8220/24/12/3885",
+  "quote": "SCRG reflects the enhancement degree of target input and output relative to the background ... SCRG and BSF could be used to verify the target enhancement ability and background suppression ability",
+  "reason": "SCRG is defined as SCRout/SCRin and 'reflects the enhancement degree of target input and output relative to the background', so a target lost during noise filtering yields low SCRG while higher SCRG correlates with the target being preserved and enhanced — matching the claim's correlation wording."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 29135,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 55296,
+  "output_tokens": 5448,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

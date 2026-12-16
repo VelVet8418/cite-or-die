@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#12#182",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 935.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/15/15/3749",
+  "quote": "a large amount of background clutter remains in the results, even drowning out targets … there is still background noise in the results",
+  "reason": "A peer-reviewed Remote Sens. 2023 study evaluated on SIRST and IRSTD-1k reports that Top-Hat leaves large amounts of background clutter in its results and LIG/AAGD leave background noise; Remote Sens. 2018 (10, 1821) similarly states the IPI model 'usually leaves background residuals in the target image' and that filter residual images are 'frequently full of noise and background disturbance', matching the claim's direction, attribution and hedged scope."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 35403,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 72512,
+  "output_tokens": 4481,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

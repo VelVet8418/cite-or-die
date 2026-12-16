@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#38#140",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 108.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/34495772",
+  "quote": "PrEP for key populations: results from the first PrEP demonstration project in the Democratic Republic of the Congo",
+  "reason": "The cited DOI is a journal article about seven clinics in the Democratic Republic of the Congo, not a CDC report on North American city clinics, and it reports 85.8% attendance at six-month visits, not ~50% still returning for refills. Both the attribution and the number are contradicted by the cited source itself."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 6140,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 98304,
+  "output_tokens": 4182,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

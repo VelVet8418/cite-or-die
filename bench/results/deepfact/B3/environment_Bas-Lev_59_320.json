@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#59#320",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 201.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3067416/",
+  "quote": "Sulfonamides are among the most widely used veterinary antibiotics in the European Union ... Pig manure often contains considerable amounts of administered antibiotics that pose a selective pressure on bacterial communities during storage of manure and after application to soil ... Antibiotic resistance genes on transferable plasmids are introduced via manure into agroecosystems and can persist regardless of the viability of the introduced host cell due to horizontal gene transfer.",
+  "reason": "Primary sources corroborate every component of the hedged claim: sulfonamides were among the most widely used veterinary antibiotics (Heuer et al. 2011, citing EU usage estimates), tetracyclines served as feed-additive growth promoters and therapeutics with 'extensive' low-dose use (Merck Vet Manual; US growth-promotion use continued until 2017), and Knapp et al. 2010 shows ARGs kept rising through 2008 despite improved waste management, while Heuer et al. 2011 demonstrates manure-borne antibiotics and ARGs repeatedly applied to soil sustain and accumulate sul gene levels."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 24584,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 83520,
+  "output_tokens": 7759,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

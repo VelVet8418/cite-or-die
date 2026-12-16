@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#4#500",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 603.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://api.openalex.org/works/doi:10.1016/j.system.2023.103098",
+  "quote": "structural equation modelling was employed as the main data analysis technique. Analysis of self-report data from 413 EFL students in Vietnam suggested that task relevance was a more salient predictor of L2 engagement than provision of choice",
+  "reason": "The cited study (Vo 2023, System) verbatim confirms SEM was the main analysis technique on survey data from 413 EFL students assessing L2 engagement components, which citing literature confirms were behavioral, cognitive, and affective/emotional engagement. SEM and regression-based quantitative methods are indeed standard, frequently used tools for measuring these engagement dimensions in L2 research."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 31,
+ "usage": {
+  "input_tokens": 30820,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 356480,
+  "output_tokens": 11972,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 32,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

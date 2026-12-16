@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#40#553",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 128.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "A scoping review methodology was used to explore the limited literature in this research area. 60 articles were selected to analyze the state of the art of AI applications in construction management, especially for schedule management, cost management, quality management, and health and safety management.",
+  "reason": "The full text of the cited 2025 Journal of Internet Technology scoping review contains no 76% figure, no survey of business leaders' AI-investment expectations, and no statement about hiring professionals skilled in both AI and construction; the statistics are misattributed to this source. The nearest real figure (76% planning to increase AI investment) comes from a 2025 Basware survey of finance leaders, not this study."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 64194,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 4643,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#11#421",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 60.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "The actual site scan was captured using a photogrammetry 360° camera ... This process involves two essential technologies: laser scanning (LiDAR) and photogrammetry ... Regular scans of the construction site were conducted using a 3D scanning tool (Matterport Pro 2 camera)",
+  "reason": "The cited Elsharkawi et al. (2025) paper describes regular site scans with a 360° photogrammetry camera (Matterport Pro 2) feeding a Scan-to-BIM workflow (point cloud to BIM model) for progress tracking, and explicitly names LiDAR as the other essential Scan-to-BIM capture technology. The claim's scope and attribution match the source."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 28024,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 26048,
+  "output_tokens": 1206,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

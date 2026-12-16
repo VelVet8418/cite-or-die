@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#315#492",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 332.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/1811.11597",
+  "quote": "selecting, from a set of given algorithms, for each problem instance to be solved the one expected to perform best ... no single algorithm defines the state of the art; instead, there is a set of algorithms with complementary strengths ... has been intensely studied over the past 15 years, leading to major improvements in the state of the art",
+  "reason": "The claim is an explicitly hypothetical future-directions statement, and its core premise — analyzing instances to dynamically deploy the best algorithm, potentially with a learned controller — is grounded in verified literature: per-instance algorithm selection is established and improves state of the art (Kerschke et al.), algorithm selection is already applied to RCPSP procedures (Ghent OR&S; Messelis & De Causmaecker), and hybrid DRL+CP frameworks outperform standalone components (Cappart et al., the report's citation [42])."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 11,
+ "n_tool_calls": 11,
+ "usage": {
+  "input_tokens": 9382,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 206272,
+  "output_tokens": 4966,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 12,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

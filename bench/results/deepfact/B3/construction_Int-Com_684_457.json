@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#684#457",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 55.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "The demonstration used \"a controlled test environment using Ethereum blockchain and predefined conditions\", which \"may not be able to represent the complexity of real-world projects.\" ... \"the individual construction work elements, accounting units, and payments are included in the contract.\" ... \"ideal conditions regarding equipment and light were required for the process of scan-to-BIM.\"",
+  "reason": "The cited study shows feasibility (±1% scan accuracy, automated payments on verified progress) but only for contract-defined work items, tested on a single element type in a controlled environment with ideal lighting, and it warns dust/vibration could impact reliability. The claim's absolutes — 'laser accuracy' and 'every brick... every bolt delivered is verifiably recorded' — overstate the demonstrated scope and are contradicted by the source's own limitations."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 3220,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 51776,
+  "output_tokens": 3122,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

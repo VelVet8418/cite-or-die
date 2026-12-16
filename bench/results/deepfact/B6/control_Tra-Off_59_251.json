@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#59#251",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 74.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "http://journal.sitp.ac.cn/hwyhmb/hwyhmben/ch/reader/view_abstract.aspx?file_no=2024136",
+  "quote": "they need to define ranks in advance according to experience， and estimating the ranks too large or too small will lead to missed detection or false alarms. Meanwhile， the size of rank is different in different scenes. ... this paper uses non-convex rank approach norm to constrain latent factors of low-rank Tucker decomposition， which avoids setting ranks in advance according to experience",
+  "reason": "The dynamic-rank-estimation half is directly supported by source 1's abstract (ranks preset by experience cause errors; the proposed norm avoids presetting), but no source's quoted text supports the 'hardware-optimized algorithms' element — source 1 mentions only 'slow detection speed', and source 6's hardware-accelerator remarks concern smart-environment edge deployment, not LRSD infrared detection."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 66663,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5824,
+  "output_tokens": 5503,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

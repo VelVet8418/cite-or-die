@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#478#445",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 67.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://secure-contracts.com/development-guidelines/guidelines.html",
+  "quote": "Develop an incident response plan. Assume your smart contracts can be compromised. ... Monitor contracts. Observe logs and be prepared to respond in the event of contract or wallet compromise.",
+  "reason": "This is a prescriptive go-live best practice, and authoritative smart-contract deployment guidance (Trail of Bits) verbatim recommends monitoring contracts after deployment, being prepared to respond, and maintaining an incident response plan for contract misbehavior — exactly the standby-readiness the claim describes. The claim as worded holds."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 28131,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 53504,
+  "output_tokens": 1782,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 2
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#51#68",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 245.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://aidsmap.com/news/injectable-prep-use-leads-zero-new-hiv-infections-among-gay-trans-and-non-binary",
+  "quote": "Most chose the injectable option (83%). ... Overall, 94% of injections were given on time ... The median follow-up period was longest for the CAB-LA group at seven months",
+  "reason": "The adherence half is supported (Brazil 94% of injections on time vs U.S. OPERA 69% of complete initiators), but the persistence half rests on a misattributed number: Brazil's 83% is the enrollment choice rate ('83% of participants chose CAB-LA'), not persistence at 12 months, and the Brazilian cohort's median follow-up was only ~7 months with no 12-month persistence reported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 22998,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 117120,
+  "output_tokens": 8447,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

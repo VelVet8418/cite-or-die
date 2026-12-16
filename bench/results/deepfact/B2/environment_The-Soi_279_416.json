@@ -1,0 +1,50 @@
+{
+ "uid": "environment_The-Soi#279#416",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 198.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539525/",
+  "quote": "clarify the individual and compound effects of various environmental and biological factors, establish biogeochemical models, predict the migration and fate of ARGs in soil",
+  "reason": "A peer-reviewed review explicitly calls for establishing biogeochemical models that predict ARG migration and fate in soil from environmental factors, and documents pH and heavy metals as ARG drivers; a global Microbiome atlas already builds ARG predictive models using fine texture, carbon content, and pH as predictors. All four variable classes in the recommendation (pH, texture, SOM, heavy metals) are thus literature-grounded."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 24428,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 166016,
+  "output_tokens": 5586,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

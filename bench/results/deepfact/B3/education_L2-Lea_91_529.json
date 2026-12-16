@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#91#529",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 133.1,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://kyushu-u.elsevierpure.com/en/publications/engagement-in-language-learning-a-systematic-review-of-20-years-o",
+  "quote": "Since then, language engagement research has increased exponentially. ... The results of our analysis of these reports highlighted the adoption of heterogeneous methods and conceptual frameworks in the language engagement literature, as well as indicating a need to refine the definitions and operationalizations of engagement in both quantitative and qualitative research.",
+  "reason": "The cited 20-year review confirms exponential growth and methodological heterogeneity, and the 2025 research agenda confirms diversifying tools, but no fetched source affirms 'significant methodological advancements' as worded; instead the field's own reviews state that 'significant challenges in conceptualizing and measuring task engagement still confront most scholars' and that benchmark/'gold-standard' measures are still lacking. The claim is a vague evaluative overstatement: it should be reworded to the supported facts (rapid growth, methodological diversification) while noting measurement remains underdeveloped."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 94779,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 92608,
+  "output_tokens": 7393,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

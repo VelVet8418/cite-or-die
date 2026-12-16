@@ -30,6 +30,8 @@
 /cite-or-die:research 240 小时过境免签真的对 55 国开放吗？
 ```
 
+[六个实测案例](examples/README.md) · [CodeBuddy CLI 使用方法](#codebuddy-cli) · [评测结果与局限](#坦白说的局限)
+
 ---
 
 ## 重点是账本
@@ -103,15 +105,28 @@ cite-or-die-runs/2026-12-10-<题目>/
 └── report.md       只用存活的说法写成，结尾依次是「我们毙掉了什么」「仍未知」和来源列表
 ```
 
-完整、未经修改的一次运行见 [`examples/visa-free-china-2026/`](examples/visa-free-china-2026/)（英文运行，来源多为中国政府网站）。
+可以从[过境免签示例](examples/visa-free-china-2026/)了解完整流程，也可以对照[评分前选定的六个案例](examples/README.md)。本地检出包含 `bench/` 的分支后，在仓库根目录运行 `python -m bench.verify` 即可离线复核评测结果。
+
+## CodeBuddy CLI
+
+**CodeBuddy CLI 2.191.0** 在 2026-12-14 跑通过一次三名记者并行的调研。第一次安装后能看见插件，派任务时却找不到记者。显式加载插件通道后，三个岗位都可以调度。在终端依次执行以下三条命令，每条写在一行。
+
+```bash
+codebuddy plugin marketplace add VelVet8418/cite-or-die
+codebuddy plugin install cite-or-die@cite-or-die
+codebuddy -p --channels plugin:cite-or-die@cite-or-die "/cite-or-die:research 2025 年中国新能源汽车销量是多少？"
+```
+
+跑完后，核对派发记录、`tracks/` 里的记者稿和 `verdicts/` 里的核查表。各岗位实际调用的模型也要逐个确认。这次验证覆盖 CLI，WorkBuddy 桌面端和其他版本仍需单独验证。
 
 ## 坦白说的局限
 
 - **隔离只到工具级，没到路径级。** 核查员确实没有写工具；但「记者只写自己的文件」目前只是提示词里的规定，v0.2 用 hook 强制。主编就是你自己的会话，拥有全部工具；「只记录判定、不改判定」同样只是提示词里的规定。
 - **独立性是弱化版。** 核查员和记者用的是同一家族的不同档位（`opus` 对 `sonnet`），不是不同家族的模型。文献更推荐跨家族核查，而 Claude Code 只提供 Claude 模型。
 - **原文比对靠模型，不是字符串比较。** WebFetch 返回的是处理过的网页文本，所以 KEEP 可能是近似匹配，KILL 也可能是抓取造成的误判。
-- **还没有评测。** 我们只讲机制，不讲百分比。40 题、三组对照（单 agent / 单 agent + 自查 / 完整编辑部）的评测是 v0.2 的重点。
-- **更费 token。** 一次运行最多派出 11 个子代理（5 名记者、5 名核查员、1 位编辑），失败时每个最多重派一次，还要抓取很多网页。适合「说错代价很高」的问题。
+- **单个 agent 加自查得分最高。** 12 道题里，单人自查的句子引用支持率为 **61.4%**（145/236），编辑部为 **51.7%**（247/478）。编辑部平均每题用时 **39.1 分钟**，约为单人自查（**13.6 分钟**）的 **2.9 倍**。[完整评测](bench/README.md) 列出了参考文献对计分的影响和账本里的删改记录。
+- **单独测试核查员时，最容易漏判的是「证据不足」。** 621 条人工标注的断言中，二元准确率为 **82.8%**。83 条证据不足的断言只判对了 13 条。[预先登记的新提示词](bench/results/deepfact/B6/VERDICT.md) 把这个数字提高到 17 条，仍低于 30% 的采纳门槛，默认提示词保持不变。
+- **预留足够的时间和预算。** 一次运行最多派出 11 个子代理（5 名记者、5 名核查员、1 位编辑），每个岗位失败后最多重试一次。需要向读者说明哪些话改过、哪些删掉、理由是什么时，账本尤其有用。
 - **只看网页。** 它核对的是公开网页怎么说，而不是网页本身对不对。付费墙和需要登录的来源通常会被判 `dead-link`。
 
 ## 相关项目
@@ -128,7 +143,7 @@ cite-or-die 押注的点更窄：**把毙稿账本作为一等交付物**；核�
 
 <details><summary><b>跑一次要花多少？</b></summary>
 
-比单 agent 回答贵：一份任务书、最多 5 名记者、最多 5 名核查员、一位编辑，每个都要抓网页。想省钱就把题目问具体，把轨道控制在 3 个。插件装着不用时，每个会话大约多占 450 token（可用 `claude plugin details cite-or-die@cite-or-die` 查看）。上面的示例运行大约用了 15 分钟。
+上面的示例约耗时 15 分钟。[Bench A](bench/results/e2e/SUMMARY.md) 里，编辑部平均每题用时 39.1 分钟。题目范围和来源数量都会影响耗时。第一次建议把问题限定在三条具体的采访线上。记者和核查员需要联网，编辑负责读账本、写报告。
 </details>
 
 <details><summary><b>能换模型吗？</b></summary>
@@ -143,7 +158,7 @@ cite-or-die 押注的点更窄：**把毙稿账本作为一等交付物**；核�
 
 <details><summary><b>Claude Code 以外能用吗？</b></summary>
 
-skill 遵循开放的 Agent Skills 格式，可以用 `npx skills add VelVet8418/cite-or-die` 装进其他 agent（Claude Code 之外尚未实测）。没有插件子代理时它会**按顺序**扮演各个角色，并明确告诉你：这时核查员不是独立的 agent，这次运行的独立性更弱。
+其他支持 Agent Skills 的宿主可用 `npx skills add VelVet8418/cite-or-die` 安装独立 skill。没有插件子代理时，同一个会话会**依次**扮演各角色，并在交付时说明核查缺少独立性。
 </details>
 
 <details><summary><b>能离线用吗？</b></summary>
@@ -153,7 +168,7 @@ skill 遵循开放的 Agent Skills 格式，可以用 `npx skills add VelVet8418
 
 ## 路线图
 
-- **v0.2**：用 hook 强制路径级隔离（记者只能写自己的文件）；40 题评测；docs 中文版。
+- **v0.2** 计划用 hook 限制记者只能写自己的文件，并补齐设计文档的中文版。
 - **v0.3**：通过共享的 skill 支持其他宿主（Codex、Gemini CLI）；可选的跨家族核查员。
 
 ## 致谢

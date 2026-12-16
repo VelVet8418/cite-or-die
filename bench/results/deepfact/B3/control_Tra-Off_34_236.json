@@ -1,0 +1,49 @@
+{
+ "uid": "control_Tra-Off#34#236",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 58.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s40860-024-00240-0",
+  "quote": "Our experimental evaluation explores the balance between performance (accuracy and response time) and explainability ... However, transparent models exhibited faster response times and greater interpretability, especially under high workload conditions, highlighting the trade-off between performance and interpretability.",
+  "reason": "The paper's own abstract confirms it analyzes accuracy versus response time (a resource metric) for ML models, and the full page contains no mention of LRSD, Tucker decomposition, or infrared detection — both parts of the claim hold as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 51856,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 8320,
+  "output_tokens": 3378,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

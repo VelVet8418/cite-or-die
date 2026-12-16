@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#94#363",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 117.4,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1305727",
+  "quote": "Perseverance of Effort was a significant positive predictor of proficiency in the EFL context",
+  "reason": "Primary sources confirm the claim: Sudina et al. (2021) found perseverance of effort was a significant positive predictor of proficiency in the EFL context, and Mikami's 2024 replication (N=106 Japanese university English majors) found L2 grit consistently predicted L2 GPA and standardized test scores. The synthesis claim about positive association, with perseverance of effort as the key facet, holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 13901,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 12160,
+  "output_tokens": 1898,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

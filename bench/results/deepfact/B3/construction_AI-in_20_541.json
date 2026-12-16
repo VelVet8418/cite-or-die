@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#20#541",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 117.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.contractormag.com/technology/news/55422239/construction-ai-adoption-outpaces-governance-and-cybersecurity-controls",
+  "quote": "Ninety-one percent of respondents said AI adoption has increased their organization's cybersecurity risk exposure.",
+  "reason": "A 2025 Jones Walker survey of 125 US construction executives found 91% said AI adoption increased their cybersecurity risk exposure, and NASBP notes AI adoption 'simultaneously escalates potential cybersecurity threats' in construction, directly supporting the claim that cybersecurity vulnerabilities complicate AI adoption."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 19455,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 41728,
+  "output_tokens": 2120,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

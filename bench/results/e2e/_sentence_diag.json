@@ -1,0 +1,29 @@
+{
+ "A1": {
+  "sentences": 227,
+  "supported": 114,
+  "rate": 50.2,
+  "excl_dead_n": 211,
+  "excl_dead_supported": 114,
+  "excl_dead_rate": 54.0,
+  "dropped": 16
+ },
+ "A2": {
+  "sentences": 236,
+  "supported": 145,
+  "rate": 61.4,
+  "excl_dead_n": 228,
+  "excl_dead_supported": 145,
+  "excl_dead_rate": 63.6,
+  "dropped": 8
+ },
+ "A3": {
+  "sentences": 478,
+  "supported": 247,
+  "rate": 51.7,
+  "excl_dead_n": 430,
+  "excl_dead_supported": 247,
+  "excl_dead_rate": 57.4,
+  "dropped": 48
+ }
+}

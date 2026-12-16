@@ -5,3 +5,11 @@ Thumbs.db
 .omc/
 **/.omc/
 .claude/
+.superpowers/
+
+# Raw session transcripts: 1.07 GB of stream.jsonl across Bench A and B.
+# The records (*.json), scores and reports next to them are committed and are
+# enough to recompute every published number; the transcripts ship as a
+# release asset instead. See PROTOCOL.md "Publication".
+bench/results/**/*stream.jsonl
+dist/

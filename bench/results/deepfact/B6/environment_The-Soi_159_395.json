@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#159#395",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 197.9,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/26370618",
+  "quote": "Complexation between tetracycline and DOM diminished tetracycline bioavailability to E. coli, as indicated by reduced expression of antibiotic resistance genes. ... the DOM could suppress the bioavailability of antibiotics, hence reducing selective pressure on bacteria for development of antibiotic resistance.",
+  "reason": "Chen et al. 2015 (ES&T) directly demonstrated that DOM derived from humic acids complexes tetracycline, diminishing its bioavailability and ARG expression, thereby reducing selective pressure for resistance — matching the claim's chemical-buffering mechanism, while Lima et al. 2020 confirm manure's rich (labile) nutrients create an environment that accelerates HGT-based ARG spread. Both clauses of the claim, including direction and mechanism, are settled by verbatim source text."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 132341,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 205696,
+  "output_tokens": 4998,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

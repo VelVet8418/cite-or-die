@@ -1,0 +1,49 @@
+{
+ "uid": "education_Pre-Val#100#367",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 105.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://eric.ed.gov/?id=EJ1305727",
+  "quote": "the L2 grit subscales had differential predictive validity: Perseverance of Effort was a significant positive predictor of proficiency in the EFL context, while Consistency of Interest was a significant negative predictor in the ESL context.",
+  "reason": "The claim asserts single-mindedness (consistency of interest) is 'always beneficial, even in immersive environments,' but Sudina et al. (2021) found Consistency of Interest was a significant NEGATIVE predictor of proficiency in the immersive ESL context, and only Perseverance of Effort predicted proficiency positively. The sentence inverts the evidence and the report's own conclusions; it should read that single-mindedness is NOT always beneficial."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 15347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 26880,
+  "output_tokens": 3155,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,50 @@
+{
+ "uid": "construction_AI-in#10#536",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 905.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/1996-1073/17/1/182",
+  "quote": "More specifically, between 2017 and 2021, there was a constant increase in the number of research publications published in the research community, with a total of 56 articles, indicating a rising interest in the application of artificial intelligence technology to the construction industry.",
+  "reason": "While authoritative literature confirms the construction industry has historically been slow to digitize, it directly contradicts the claim of 'little change in interest' toward AI: Egwim et al. (2024) document a sharp surge in AI research and integration (56 articles in 2017–2021 vs. 8 in 1993–2013), and 2025 RICS and Zacua Ventures survey reporting likewise shows rising AI investment and an 'AI arms race' among larger contractors even as full-scale adoption lags."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 30,
+ "usage": {
+  "input_tokens": 16369,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 135872,
+  "output_tokens": 3279,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 31,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

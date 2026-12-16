@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#43#85",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 154.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2007_WangBiddleElliot_PSE.pdf",
+  "quote": "\"I am often concerned that I may not learn all that there is to learn in Physical Education class\" (Wang, Biddle & Elliot 2007, Appendix A, Mastery-avoidance items); \"Performance-Avoidance (P-AV), where the individual is motivated to avoid doing worse than others or appearing less talented\" and \"My goal is to avoid performing poorly compared to others\" (Alrakaf et al. 2014, Table 2, Performance-Avoidance – AGQ-R item 1)",
+  "reason": "Both definitions and both example items are verified verbatim against the cited sources: ref 22 (Wang/Biddle/Elliot 2007) contains the exact mastery-avoidance item, and ref 23 (pharmacy validation study) contains the exact performance-avoidance item and a definition matching the 'avoid performing worse than others' wording. The table row's attributions and construct descriptions all hold."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 33333,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 176960,
+  "output_tokens": 6577,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

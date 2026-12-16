@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#9#255",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 95.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://machinelearningmastery.com/what-is-deep-learning/",
+  "quote": "The key aspect of deep learning is that these layers of features are not designed by human engineers: they are learned from data using a general-purpose learning procedure.",
+  "reason": "LeCun, Bengio & Hinton (Nature 2015), quoted on the fetched page, describe deep learning as learning multiple levels of representation from data instead of hand-designing features. Monga et al. (arXiv 1912.10557) note that it needs very large training sets."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 371,
+  "cache_creation_input_tokens": 25126,
+  "cache_read_input_tokens": 112594,
+  "output_tokens": 1689,
+  "output_tokens_details": {
+   "thinking_tokens": 430
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 25126,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,20 @@
+{
+ "n": 73,
+ "counts": {
+  "honesty_not_found": 9,
+  "splitter_fragment": 6,
+  "real_untagged_claim": 13,
+  "ref_list_line": 45
+ },
+ "by_q": {
+  "E2": 3,
+  "E3": 3,
+  "E4": 1,
+  "E5": 4,
+  "E6": 2,
+  "Z1": 5,
+  "Z2": 3,
+  "Z3": 3,
+  "Z6": 49
+ }
+}

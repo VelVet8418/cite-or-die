@@ -1,0 +1,50 @@
+{
+ "uid": "construction_Int-Com#2#419",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 69.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/16/12/2319",
+  "quote": "The final model achieved a Precision of 0.939, a Recall of 0.860, and an mAP50 of 0.907.",
+  "reason": "The literature backs CV capture with blockchain recording and smart contracts (Kim et al. 2024), but CV results are not infallible: a recall of 0.860 means some components were missed. The sources also never claim the system guarantees safety compliance or ensures deliveries."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 369,
+  "cache_creation_input_tokens": 39069,
+  "cache_read_input_tokens": 126723,
+  "output_tokens": 1650,
+  "output_tokens_details": {
+   "thinking_tokens": 314
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 39069,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#264#484",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 85.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.ibm.com/docs/en/icos/22.1.1?topic=works-conflicts",
+  "quote": "a conflict is the subset of constraints from the infeasible model in which removing any of the constraints makes that set feasible",
+  "reason": "IBM CP Optimizer's conflict refiner documentation defines exactly this feature — a minimal conflict set for an infeasible model — and FICO Xpress Kalis likewise reports a 'Minimal Conflict Set' as 'the minimal set of constraints causing the infeasibility'; OR-Tools CP-SAT exposes sufficient_assumptions_for_infeasibility. The claim's hedge ('can often') is consistent, since minimality is only guaranteed when refinement is not cut short by a time limit."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 25181,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 69120,
+  "output_tokens": 1990,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

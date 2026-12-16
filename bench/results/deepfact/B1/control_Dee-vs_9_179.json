@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#9#179",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 262.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/10/11/1821",
+  "quote": "These methods can achieve good performance with a uniform background and are easily implemented. [...] Unfortunately, most backgrounds do not meet the ideal assumption, leading to a high false alarm ratio. [...] When considering complex input, they cannot handle strong target-like edges and, in fact, regard the edges as targets.",
+  "reason": "Zhang et al. (Remote Sensing, 2018) directly confirm that traditional IR small-target detectors rely on assumptions such as background consistency/uniformity or simple local contrast/dissimilarity measures, and struggle with complex backgrounds where strong edges and non-target clutter cause high false-alarm rates."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 7292,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 20352,
+  "output_tokens": 507,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

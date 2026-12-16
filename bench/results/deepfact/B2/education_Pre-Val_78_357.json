@@ -1,0 +1,50 @@
+{
+ "uid": "education_Pre-Val#78#357",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 564.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1712766/full",
+  "quote": "the effects of PE were statistically significant across all levels of writing task complexity",
+  "reason": "Independent sources confirm perseverance of effort (PE) positively predicts EFL writing performance: Zhang & Zhang (2023) found PE effects significant across all writing-task complexity levels (as quoted above), the Vietnamese EFL review notes 'PE had more robust relationships with writing success than CI', and Fathi et al. found L2 writing grit directly predicted L2 writing achievement. The report's attached citation (PMC11687022) is misattributed to a burnout/motivation study that never measured writing, but the claim itself is supported as worded."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 19,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 27642,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 522688,
+  "output_tokens": 10867,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

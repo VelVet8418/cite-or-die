@@ -1,0 +1,49 @@
+{
+ "uid": "education_The-Int#12#83",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 97.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9855184/",
+  "quote": "Zepke (2018) defined \"student engagement\" as a construct used to identify what students do, think about, and feel when learning, and how teachers can improve that doing, thinking, and feeling in instructional settings.",
+  "reason": "The cited source [9] contains the exact 'do, think about, and feel' definition verbatim and describes engagement elements moving from being 'initially viewed in isolation' to accepted 'more comprehensively'; the time-on-task contrast is independently confirmed verbatim by McLaughlin et al. (2005): 'Student content engagement differs from previous conceptualizations of time on task or time spent on learning.'"
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 106314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 116864,
+  "output_tokens": 6012,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

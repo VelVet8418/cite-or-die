@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#587#449",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 24.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "Blockchain-enabled smart contracts automate the execution of payments upon meeting contract conditions. ... This SC is pre-programmed with terms that automatically validate the completion of work and trigger payments. ... The actual quantities derived from scan-to-BIM are inputted into SCs on the Ethereum BC.",
+  "reason": "The cited paper is Elsharkawi et al. (2025), Buildings 15(2):213, a case study (Majid Al Futtaim mall) that feeds scan-to-BIM (reality-capture) quantities into Solidity smart contracts on Ethereum which automatically validate work completion and trigger payments from owner to contractor. All components of the claim (attribution, case study, CV/reality-capture data, Ethereum contracts, automatic payment release on verification) hold as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 2038,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 51840,
+  "output_tokens": 1255,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

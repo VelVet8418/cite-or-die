@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#62#322",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 144.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212510",
+  "quote": "Although the concentrations of total bacteria, Enterococcus spp., class 1 integrons and ARGs in the feeding area ... significantly decreased two years after cattle removal, their concentrations were still higher than that observed in the grazing area.",
+  "reason": "A field experiment sampling soil 1 and 2 years after cattle removal found ARG concentrations remained detectable and higher than in reference grazing areas, concluding a 'lasting effect ... on the persistence of bacteria and ARGs in the soil.' This directly supports the claim that field experiments show ARGs, once established in soil, can persist for years."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 49930,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 37504,
+  "output_tokens": 3320,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

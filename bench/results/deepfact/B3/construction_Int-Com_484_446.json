@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#484#446",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 110.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://mitsloan.mit.edu/ideas-made-to-matter/agile-scale-explained",
+  "quote": "could be scaled up to apply with equal success to other projects or even entire business functions ... If it's successful, the track record of wins can help sway other functions to give it a shot. ... Taking a more iterative approach makes it easier to keep projects aligned, on track and relevant.",
+  "reason": "This is a standard iterative/agile best-practice recommendation, corroborated by MIT Sloan's agile-at-scale guidance: after a successful pilot, practices are scaled up to other projects/functions and additional features are added iteratively via a product backlog. The claim's scope (advice, not an empirical fact) matches what the literature says."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 28882,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 54144,
+  "output_tokens": 1643,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

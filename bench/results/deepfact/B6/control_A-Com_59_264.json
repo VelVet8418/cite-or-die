@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#59#264",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 73.2,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/13/11/6582",
+  "quote": "UNet is considered the top choice for segmentation in the medical field. ... UNet has been widely used for medical video segmentation to detect polyps, blood clots, etc. ... The name UNet is derived from the symmetric shape of the architecture",
+  "reason": "The cited MDPI review confirms UNet's symmetric U-shaped architecture and that it is the top choice for medical segmentation (polyps, blood clots, anatomical structures), applied per-frame in video; the original U-Net paper confirms the contracting/symmetric expanding architecture and effectiveness on biomedical segmentation with few samples."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 16123,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 54080,
+  "output_tokens": 2601,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

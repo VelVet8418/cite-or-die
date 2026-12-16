@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#345#498",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 81.5,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2006.01610",
+  "quote": "the framework introduced outperforms the stand-alone RL and CP solutions, while being competitive with industrial solvers",
+  "reason": "The claim's direction (hybrid integration outperforming standalone paradigms) is corroborated by primary sources such as Cappart et al.'s RL+CP hybrid and the Pellerin et al. EJOR survey's documented shift toward hybrid methods, but the superlative 'most compelling future' is an evaluative forecast no quotable source can settle. It is clearly framed as the author's concluding opinion and is not contradicted by any evidence, so it should be kept as an editorial judgment."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 25853,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 70144,
+  "output_tokens": 3077,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

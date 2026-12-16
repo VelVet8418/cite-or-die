@@ -1,0 +1,35 @@
+# Track 4 — Total emissions and headline context
+
+Questions: (a) What are total global CO₂ emissions (fossil plus land-use change) projected to be in 2025? (b) Does the report describe 2025 as a record high for fossil and/or total CO₂ emissions? (c) What does the report say about how fast emissions must fall to keep 1.5 °C within reach (e.g. percent per year, or by 2030)?
+
+## Claims
+
+[T4-01] The Global Carbon Budget 2025 paper's abstract projects global fossil CO₂ emissions (E_FOS) to increase by +1.0 % (range 0.2 % to 1.7 %) in 2025 relative to 2024. — Source: Friedlingstein et al., Global Carbon Budget 2025, Earth System Science Data (Copernicus) | https://essd.copernicus.org/articles/18/3211/2026 | accessed 2026-12-14 | quote: "Preliminary data for 2025 suggest an increase in E_FOS relative to 2024 of +1.0 % (0.2 % to 1.7 %) globally"
+
+[T4-02] The paper projects fossil CO₂ emissions grew 1.0 % in 2025 to 10.4 GtC (38.1 GtCO2), which it describes as an historical record high. — Source: Friedlingstein et al., Global Carbon Budget 2025, Earth System Science Data (Copernicus), Sect. 3.1.4 | https://essd.copernicus.org/articles/18/3211/2026 | accessed 2026-12-14 | quote: "grew by 1.0 % in 2025 (0.2 % to 1.7 %) to 10.4 GtC (38.1 GtCO2), an historical record high"
+
+[T4-03] The Global Carbon Project announcement states fossil-fuel CO₂ emissions are projected to rise by 1.1 % in 2025 and reach a record high of 38.1 billion tonnes. — Source: Global Carbon Project | https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025 | accessed 2026-12-14 | quote: "Global carbon emissions from fossil fuels are projected to rise by 1.1% in 2025 – reaching a record high"
+
+[T4-04] The paper's executive summary projects land-use change emissions decreased to around 1.1 GtC (4.1 GtCO2 yr−1) in 2025. — Source: Friedlingstein et al., Global Carbon Budget 2025, Earth System Science Data (Copernicus), executive summary | https://essd.copernicus.org/articles/18/3211/2026 | accessed 2026-12-14 | quote: "emissions decreased to around 1.1 GtC (4.1 GtCO2 yr−1)"
+
+[T4-05] The paper projects total 2025 CO₂ emissions (fossil plus land-use change) of 11.5 GtC (42.2 GtCO2), slightly lower than the 2024 estimate of 11.6 GtC (42.4 GtCO2). — Source: Friedlingstein et al., Global Carbon Budget 2025, Earth System Science Data (Copernicus), executive summary | https://essd.copernicus.org/articles/18/3211/2026 | accessed 2026-12-14 | quote: "a slightly lower preliminary estimate of 11.5 GtC yr−1 (42.2 GtCO2 yr−1) for 2025"
+
+[T4-06] Carbon Brief reports total 2025 CO₂ emissions are projected to remain approximately flat at 42.2 GtCO2, a negligible −0.04 % change from 2024. — Source: Carbon Brief | https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers | accessed 2026-12-14 | quote: "are projected to remain approximately flat at 42.2GtCO2, falling by a negligible -0.04% compared to last year."
+
+[T4-07] Carbon Brief describes 2025 fossil CO₂ emissions as a new record high surpassing the prior record set in 2024. — Source: Carbon Brief | https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers | accessed 2026-12-14 | quote: "This represents a new record high and surpasses the prior record set in 2024."
+
+[T4-08] Carbon Brief states that on total CO₂ emissions, 2025 is effectively tied with 2024 as the highest on record. — Source: Carbon Brief | https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-to-set-new-record-in-2025-as-land-sink-recovers | accessed 2026-12-14 | quote: "This means 2025 is effectively tied with 2024 as the highest global CO2 emissions on record."
+
+[T4-09] The paper's executive summary states that from the start of 2026 the remaining carbon budget for a 50 % chance of limiting warming to 1.5 °C is nearly exhausted, at 50 GtC (170 GtCO2), equivalent to around 4 years at 2025 emissions levels. — Source: Friedlingstein et al., Global Carbon Budget 2025, Earth System Science Data (Copernicus), executive summary | https://essd.copernicus.org/articles/18/3211/2026 | accessed 2026-12-14 | quote: "nearly exhausted (50 GtC, 170 GtCO2 left, equivalent to around 4 years at the 2025 emissions levels)"
+
+[T4-10] Averaging its updates of the IPCC AR6 and Forster et al. (2025) estimates, the paper puts remaining carbon budgets (50 % likelihood) from January 2026 at 170, 525 and 1055 GtCO2 for 1.5, 1.7 and 2 °C respectively, corresponding to about 4, 12 and 25 years at 2025 emissions levels. — Source: Friedlingstein et al., Global Carbon Budget 2025, Earth System Science Data (Copernicus), Sect. 4 | https://essd.copernicus.org/articles/18/3211/2026 | accessed 2026-12-14 | quote: "of respectively 45, 145, and 290 GtC (170, 525, 1055 GtCO2) starting from January 2026"
+
+[T4-11] The paper states that reaching net-zero CO₂ emissions by 2050 requires cutting total anthropogenic CO₂ emissions by about 0.5 GtC (1.7 GtCO2) each year on average, i.e. 4 % of 2025 emissions. — Source: Friedlingstein et al., Global Carbon Budget 2025, Earth System Science Data (Copernicus) | https://essd.copernicus.org/articles/18/3211/2026 | accessed 2026-12-14 | quote: "Reaching net-zero CO2 emissions by 2050 entails cutting total anthropogenic CO2 emissions by about 0.5 GtC (1.7 GtCO2), 4 % of 2025 emissions, each year on average"
+
+[T4-12] The Global Carbon Project announcement quotes lead author Pierre Friedlingstein saying the 1.5 °C remaining carbon budget will be exhausted before 2030 at the current emission rate. — Source: Global Carbon Project | https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025 | accessed 2026-12-14 | quote: "will be gone before 2030 at current emission rate"
+
+## Not found / unsure
+
+- Question (c), an explicit 1.5 °C-specific annual decline percentage or a "by 2030" cut target in the Global Carbon Budget report itself — I searched the ESSD paper (abstract, executive summary, Sects. 3.1.4 and 4) and the GCP announcement; the paper frames required cuts via the net-zero-2050 pathway (about 0.5 GtC / 1.7 GtCO2, 4 % of 2025 emissions, per year, claim T4-11) rather than a 1.5 °C-specific percent-per-year figure, and no "emissions must fall X % by 2030" sentence appeared in the portions I could open. A raw full-text pull of the paper failed repeatedly due to rate limits (tool error -429), so later discussion sections could not be checked exhaustively.
+- Discrepancy flagged, not resolved: an initial search-result summary mentioned a ~130 GtCO2 remaining 1.5 °C budget and 2026 emissions projections, but every page I opened (ESSD paper, GCP announcement, Carbon Brief) states 170 GtCO2 from January 2026; I cite only the opened-page figure.
+- Minor inconsistency noted between sources on the 2025 fossil growth rate: the ESSD abstract says +1.0 % (0.2–1.7 %) while the GCP announcement rounds to 1.1 %; both are quoted as published and left for the fact-checker to adjudicate.

@@ -1,0 +1,50 @@
+{
+ "uid": "construction_A-Sys#59#467",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 208.0,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://dokumanapi.bys.subu.edu.tr/File/2022/11/19/0d666db9-5913-44b0-a00f-7155c94e1f22.pdf",
+  "quote": "a resource calendar identifies the working days, shifts, start, and end of normal business hours, weekends, and public holidays when each specific resource is available. Resource calendars also specify when and for how long identified team and physical resources will be available during the project. ... The aim of RCPSP/MTC is to find a schedule the minimizes the project makespan [Eq. (12)] and satisfies the activity duration constraints [Eq. (13)], temporal constraints [Eqs. (14)–(17)], resource calendars constraints [Eq. (18)], and resource capacities [Eq. (19)].",
+  "reason": "The cited paper (Kong & Dou 2021, JCEM 147(2), the report's ref [2]) defines resource calendars via PMBOK as identifying working days, shifts, weekends, and holidays when each resource is available (periods of non-availability), and formulates the RCPSP with resource calendar constraints with the objective of minimizing project makespan — matching the claim's substance."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 15,
+ "usage": {
+  "input_tokens": 69847,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 312768,
+  "output_tokens": 8056,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 16,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

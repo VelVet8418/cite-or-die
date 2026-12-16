@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#47#144",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 187.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10442968/",
+  "quote": "Overall, there were 885.1 PY in the HIV incidence analyses, including 593.1 PY on PrEP and 292.0 PY not on PrEP. Ten HIV seroconversions occurred without PrEP use (incidence rate [IR] = 3.42 per 100 person-years [PY]; 95% CI = 1.64–6.30), while zero cases occurred with PrEP use (IR = 0.0 per 100PY; 95% CI = 0.0–0.62). ... no HIV infections occurred during nearly 600 person-years of PrEP use",
+  "reason": "The COPE study article states ~593 person-years were accrued on PrEP with zero infections during PrEP use, while all ten seroconversions occurred during time not on PrEP; adherence was high (94.2% of quarterly self-reports adherent; 80.3% adequate TFV-DP), matching the claim's wording and attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 1,
+ "usage": {
+  "input_tokens": 13007,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 11520,
+  "output_tokens": 1391,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 2,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

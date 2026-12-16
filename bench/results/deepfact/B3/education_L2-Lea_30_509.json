@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#30#509",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 129.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://link.springer.com/article/10.1007/s11760-021-01869-7",
+  "quote": "We propose a new automatic multimodal approach to measure student engagement levels in real time, considering three modalities ... emotions from facial expressions, keyboard keystrokes, and mouse movements — no mention of language learning, second language, L2, vocabulary, or pronunciation anywhere in the paper's abstract or keywords.",
+  "reason": "The Altuwairqi et al. 2021 study measures engagement only via facial expressions, keyboard keystrokes, and mouse movements in general online learning; its abstract and keywords contain no language-learning or L2 content, confirming it did not address L2-specific behaviors like vocabulary retrieval hesitations or pronunciation practice."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 4,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 21875,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 89344,
+  "output_tokens": 2792,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

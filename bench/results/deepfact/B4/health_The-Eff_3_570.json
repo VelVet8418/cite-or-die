@@ -1,0 +1,50 @@
+{
+ "uid": "health_The-Eff#3#570",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 99.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://icap.columbia.edu/tools_resources/september-2021-hptn-083-trial-results-comparing-efficacy-of-cabotegravir-to-daily-oral-tdf-ftc-for-prep-in-cisgender-men-and-transgender-women/",
+  "quote": "Inadequate TDF-FTC adherence among some participants appeared to drive the overall finding of HIV incidence in that group, as TDF-FTC is known to be highly effective when taken daily.",
+  "reason": "Cabotegravir was superior to TDF/FTC, but the HPTN 083 summary says poor TDF/FTC adherence drove the difference, so 'regardless of adherence level' overstates the finding."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 419,
+  "cache_creation_input_tokens": 170701,
+  "cache_read_input_tokens": 98066,
+  "output_tokens": 2426,
+  "output_tokens_details": {
+   "thinking_tokens": 440
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 170701,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

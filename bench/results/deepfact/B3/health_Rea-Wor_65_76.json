@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#65#76",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 123.5,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2024/october/real-world-studies-for-apretude/",
+  "quote": "CAB LA for PrEP was effective in 99.7% of individuals (762 of 764 were not diagnosed with HIV during the follow-up period).",
+  "reason": "The 99.7% figure is verbatim supported by ViiV's OPERA study announcement (764 U.S. CAB-LA users, 2 HIV cases), and CAB-LA real-world use in the U.S. (OPERA/Trio) and Brazil (ImPrEP CAB Brasil) is documented. However, the preamble overstates scope: lenacapavir's real-world efficacy/adherence is only just emerging in early U.S. data as of 2025 and is not demonstrated in Brazil or Zambia."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 12187,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 43392,
+  "output_tokens": 7157,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

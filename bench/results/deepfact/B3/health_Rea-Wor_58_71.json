@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#58#71",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 58.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://viivhealthcare.com/hiv-news-and-media/news/press-releases/2024/october/real-world-studies-for-apretude/",
+  "quote": "In the PILLAR implementation study, reductions were shown in stigma and anxiety among the 200 individuals ... mean acceptability scores increasing from 4.4 at baseline (SD: 0.69) to 4.6 at six months (SD: 0.61)",
+  "reason": "The cited ViiV release does describe PILLAR as showing reduced stigma/anxiety and convenience benefits, but nowhere reports that 75% of U.S. participants preferred CAB-LA over daily oral PrEP — its quantitative PILLAR outcomes are stigma/anxiety reductions and acceptability scores (4.4→4.6), with no preference percentage. The ViiV Exchange PILLAR page likewise contains no such figure, so the 75% preference number is unsupported attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 5875,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 27456,
+  "output_tokens": 2371,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#51#560",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 98.6,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.elsevier.es/en-revista-journal-innovation-knowledge-376-articulo-artificial-intelligence-adoption-dynamics-knowledge-S2444569X25000320",
+  "quote": "a significant portion of AI adoption studies focuses on the SMEs category (44%) ... large firms frequently have well-established strategic frameworks for tackling ethical AI practices compared to SMEs",
+  "reason": "The cited source is real and does report that 44% of AI adoption studies focus on SMEs, but it is Ayinaddis (2025) in the Journal of Innovation & Knowledge, not the Journal of Building Engineering, and it never discusses biases in hiring or project allocation — those examples are not in the paper. The 44% figure and the SME-ethics-lag direction hold; the journal attribution and the fabricated examples do not."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 116864,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 100352,
+  "output_tokens": 3878,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

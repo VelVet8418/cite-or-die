@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#51#560",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 338.7,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.econstor.eu/handle/10419/327583",
+  "quote": "Journal of Innovation & Knowledge (JIK), Elsevier, Volume 10, Issue 3, 2025 (Article No. 100682). Author: Samuel Godadaw Ayinaddis.",
+  "reason": "The cited paper [8] is Ayinaddis (2025) in the Journal of Innovation & Knowledge, not the Journal of Building Engineering as the claim states, and its content covers 'regulatory compliance' only — nothing on ethical compliance mechanisms or AI bias in hiring/project allocation. The 44% figure likely comes from the paper's finding that ~44% of its 78 reviewed studies focused exclusively on SMEs (per citing literature), so the number is salvageable but the journal attribution and ethics clause are wrong/unsupported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 25,
+ "usage": {
+  "input_tokens": 35821,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 345152,
+  "output_tokens": 13898,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 26,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#41#517",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 403.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.nature.com/articles/s41599-026-08018-w",
+  "quote": "Kirkpatrick et al.'s (2026) multinational study found that achievement emotions strongly predicted behavioral (r = 0.668), cognitive (r = 0.672), and emotional engagement (r = 0.798)",
+  "reason": "The r = 0.798 is the correlation between achievement emotions as a composite (positive AND negative together) and the emotional-engagement component specifically, not a correlation of hope/enjoyment with 'engagement scores'; the abstract names no specific emotions such as hope and states only that 'Correlational analyses uncovered significant associations between achievement emotions and the L2 engagement components.' The claim also asserts anxiety 'reduced participation,' which no fetched text from the study or citing sources states."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 21,
+ "usage": {
+  "input_tokens": 27908,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 217984,
+  "output_tokens": 8066,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 22,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

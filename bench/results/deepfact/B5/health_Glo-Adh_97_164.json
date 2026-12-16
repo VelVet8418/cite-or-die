@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#97#164",
+ "cfg": "B5",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 69.7,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "",
+  "quote": "",
+  "reason": "Closed-book judgement from memory with no tools: I cannot recall any verbatim sentence from Frontiers in Pharmacology 2019 (10.3389/fphar.2019.00721) or Musinguzi et al. 2015 showing that refill-based measures have moderate concordance with drug levels, and 'moderate' is unquantified. Nothing in memory contradicts the claim, so it is unverified rather than wrong."
+ },
+ "models": [
+  "glm-5.4"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 0,
+ "usage": {
+  "input_tokens": 337,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 10560,
+  "output_tokens": 3811,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 1,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

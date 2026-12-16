@@ -1,0 +1,227 @@
+{
+ "pairs": [
+  {
+   "sid": "s001",
+   "sentence": "截至2026年12月14日，国家网信办最新一期备案信息公告于2026年11月20日发布，其中载明：截至2026年10月31日，累计有**1245款**生成式人工智能服务完成备案，另有**955款**生成式人工智能应用或功能完成登记。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s001-1",
+   "label": "supported",
+   "quote": "截至10月31日，累计有1245款生成式人工智能服务完成备案，955款生成式人工智能应用或功能完成登记。",
+   "reason": "Page dated 2026-11-20 states both cumulative figures; 'latest as of Dec 14' cannot be verified from this page alone."
+  },
+  {
+   "sid": "s002",
+   "sentence": "\"备案\"针对直接向境内公众提供生成式人工智能服务（即模型/服务本身）的提供者，经属地网信部门受理后在国家网信办完成备案；\"登记\"则针对通过API接口或其他方式直接调用已备案模型能力的应用或功能（俗称\"套壳\"应用），由地方网信办登记、发放上线编号。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s002-1",
+   "label": "partial",
+   "quote": "对于通过API接口或其他方式直接调用已备案模型能力的生成式人工智能应用或功能，由地方网信办开展登记",
+   "reason": "Backs 登记 for API-calling apps by local CAC and filing at national CAC; not the 备案 target definition, '套壳', or issuance of 上线编号."
+  },
+  {
+   "sid": "s002",
+   "sentence": "\"备案\"针对直接向境内公众提供生成式人工智能服务（即模型/服务本身）的提供者，经属地网信部门受理后在国家网信办完成备案；\"登记\"则针对通过API接口或其他方式直接调用已备案模型能力的应用或功能（俗称\"套壳\"应用），由地方网信办登记、发放上线编号。",
+   "n": 3,
+   "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "pid": "s002-3",
+   "label": "partial",
+   "quote": "应当按照国家有关规定开展安全评估，并按照《互联网信息服务算法推荐管理规定》履行算法备案和变更、注销备案手续",
+   "reason": "Article 2 gives 'to domestic public' scope and Article 17 algorithm filing; no 登记, API, local CAC or 上线编号 text."
+  },
+  {
+   "sid": "s003",
+   "sentence": "由于网信办按双月批次发布公告（下一批应覆盖2026年11月至12月），截至2026年12月中旬尚未有覆盖11月数据的更新公告，1245款即当前最新的官方累计数。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s003-1",
+   "label": "partial",
+   "quote": "截至10月31日，累计有1245款生成式人工智能服务完成备案",
+   "reason": "Only the 1245 figure is on page; bimonthly schedule, Nov–Dec batch and 'no newer announcement' are not stated."
+  },
+  {
+   "sid": "s003",
+   "sentence": "由于网信办按双月批次发布公告（下一批应覆盖2026年11月至12月），截至2026年12月中旬尚未有覆盖11月数据的更新公告，1245款即当前最新的官方累计数。",
+   "n": 2,
+   "url": "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm",
+   "pid": "s003-2",
+   "label": "partial",
+   "quote": "截至8月31日，累计有1112款生成式人工智能服务完成备案，731款生成式人工智能应用或功能完成登记",
+   "reason": "Prior two-month batch (2026年7月至8月, published 09-14) fits a bimonthly pattern; page states no schedule, no 1245, nothing on Nov–Dec."
+  },
+  {
+   "sid": "s004",
+   "sentence": "2026年11月20日发布的《关于发布生成式人工智能服务已备案信息的公告（2026年9月至10月）》显示：2026年9月至10月新增133款生成式人工智能服务在国家网信办完成备案（其中含3款手机端侧生成式人工智能服务和1款拟人化互动生成式人工智能服务），1款服务备案信息发生变更，新增224款生成式人工智能应用或功能完成登记。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s004-1",
+   "label": "supported",
+   "quote": "2026年9月至10月，新增133款生成式人工智能服务在国家网信办完成备案，其中包括3款提供手机端侧生成式人工智能服务和1款提供拟人化互动生成式人工智能服务",
+   "reason": "All figures (133 new incl. 3 on-device and 1 anthropomorphic, 1 changed, 224 registered) and the Nov 20 date match."
+  },
+  {
+   "sid": "s005",
+   "sentence": "该公告明确的累计口径为：**截至2026年10月31日，累计1245款生成式人工智能服务完成备案，955款生成式人工智能应用或功能完成登记**，两项合计2200款。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s005-1",
+   "label": "supported",
+   "quote": "截至10月31日，累计有1245款生成式人工智能服务完成备案，955款生成式人工智能应用或功能完成登记。",
+   "reason": "Both cumulative figures and cutoff date stated verbatim; 2200 total is simple arithmetic."
+  },
+  {
+   "sid": "s006",
+   "sentence": "作为对照，上一期公告（2026年9月14日发布）载明截至2026年8月31日累计1112款服务完成备案、731款应用或功能完成登记，即9—10月两个月备案净增133款、登记净增224款。",
+   "n": 2,
+   "url": "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm",
+   "pid": "s006-2",
+   "label": "supported",
+   "quote": "截至8月31日，累计有1112款生成式人工智能服务完成备案，731款生成式人工智能应用或功能完成登记",
+   "reason": "Date (09-14) and both figures verbatim; 133/224 increments are arithmetic against the Nov 20 announcement, not stated here."
+  },
+  {
+   "sid": "s007",
+   "sentence": "年初参照：新华社2026年3月17日报道，截至2026年2月28日累计796款生成式人工智能服务完成备案。",
+   "n": 4,
+   "url": "https://www.news.cn/tech/20260317/4359a1081f064a0cb4fac6161c08bc36/c.html",
+   "pid": "s007-4",
+   "label": "supported",
+   "quote": "截至今年2月28日，累计有796款生成式人工智能服务完成备案。",
+   "reason": "Xinhua dispatch dated 2026-03-17 states 796 filed as of Feb 28 ('今年' = 2026)."
+  },
+  {
+   "sid": "s008",
+   "sentence": "两项制度均依据《生成式人工智能服务管理暂行办法》（国家网信办等七部门令第15号，2023年7月13日公布、2023年8月15日施行）建立，网信部门会同有关部门持续开展。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s008-1",
+   "label": "partial",
+   "quote": "按照《生成式人工智能服务管理暂行办法》要求，持续开展生成式人工智能服务备案工作",
+   "reason": "Page cites the Measures and ongoing filing work; order number, seven departments and 2023 dates are not on page."
+  },
+  {
+   "sid": "s008",
+   "sentence": "两项制度均依据《生成式人工智能服务管理暂行办法》（国家网信办等七部门令第15号，2023年7月13日公布、2023年8月15日施行）建立，网信部门会同有关部门持续开展。",
+   "n": 3,
+   "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "pid": "s008-3",
+   "label": "partial",
+   "quote": "自2023年8月15日起施行",
+   "reason": "Order No. 15, seven departments, 2023-07-13 release (order dated 07-10) and 2023-08-15 effect match; no 登记 system nor '持续开展' on page."
+  },
+  {
+   "sid": "s014",
+   "sentence": "备案口径的法律基础：《暂行办法》第十七条规定，\"提供具有舆论属性或者社会动员能力的生成式人工智能服务的，应当按照国家有关规定开展安全评估，并按照《互联网信息服务算法推荐管理规定》履行算法备案和变更、注销备案手续\"；第二条界定其适用范围为\"利用生成式人工智能技术向中华人民共和国境内公众提供生成文本、图片、音频、视频等内容的服务\"。",
+   "n": 3,
+   "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "pid": "s014-3",
+   "label": "supported",
+   "quote": "提供具有舆论属性或者社会动员能力的生成式人工智能服务的，应当按照国家有关规定开展安全评估，并按照《互联网信息服务算法推荐管理规定》履行算法备案和变更、注销备案手续",
+   "reason": "Article 17 and the quoted Article 2 clause appear verbatim on the page."
+  },
+  {
+   "sid": "s016",
+   "sentence": "\"",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s016-1",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Sentence is only a stray quotation mark; no claim exists for the page to support."
+  },
+  {
+   "sid": "s016",
+   "sentence": "\"",
+   "n": 2,
+   "url": "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm",
+   "pid": "s016-2",
+   "label": "unsupported",
+   "quote": "",
+   "reason": "Sentence is only a stray quotation mark; no claim exists for the page to support."
+  },
+  {
+   "sid": "s017",
+   "sentence": "两者的公示义务一致：已上线的生成式人工智能应用或功能，应在显著位置或产品详情页面公示所使用已备案或登记生成式人工智能服务情况，注明模型名称、备案号或上线编号。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s017-1",
+   "label": "supported",
+   "quote": "已上线的生成式人工智能应用或功能，应在显著位置或产品详情页面公示所使用已备案或登记生成式人工智能服务情况，注明模型名称、备案号或上线编号。",
+   "reason": "Quoted verbatim on page; the rule covers both 已备案 and 登记 services."
+  },
+  {
+   "sid": "s017",
+   "sentence": "两者的公示义务一致：已上线的生成式人工智能应用或功能，应在显著位置或产品详情页面公示所使用已备案或登记生成式人工智能服务情况，注明模型名称、备案号或上线编号。",
+   "n": 2,
+   "url": "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm",
+   "pid": "s017-2",
+   "label": "supported",
+   "quote": "已上线的生成式人工智能应用或功能，应在显著位置或产品详情页面公示所使用已备案或登记生成式人工智能服务情况，注明模型名称、备案号或上线编号。",
+   "reason": "Quoted verbatim on page; the rule covers both 已备案 and 登记 services."
+  },
+  {
+   "sid": "s018",
+   "sentence": "简言之：自研或自营模型服务走\"备案\"（国家安全评估+备案，进国家网信办名单）；在别人已备案模型之上做调用、封装的应用走\"登记\"（地方网信办登记，拿上线编号），后者监管强度低于前者。",
+   "n": 1,
+   "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+   "pid": "s018-1",
+   "label": "partial",
+   "quote": "对于通过API接口或其他方式直接调用已备案模型能力的生成式人工智能应用或功能，由地方网信办开展登记",
+   "reason": "Backs local-CAC registration for API-calling apps and filing at national CAC; no security assessment or 'lower regulatory intensity' claim."
+  },
+  {
+   "sid": "s018",
+   "sentence": "简言之：自研或自营模型服务走\"备案\"（国家安全评估+备案，进国家网信办名单）；在别人已备案模型之上做调用、封装的应用走\"登记\"（地方网信办登记，拿上线编号），后者监管强度低于前者。",
+   "n": 3,
+   "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "pid": "s018-3",
+   "label": "partial",
+   "quote": "应当按照国家有关规定开展安全评估，并按照《互联网信息服务算法推荐管理规定》履行算法备案和变更、注销备案手续",
+   "reason": "Article 17 backs security assessment plus algorithm filing only; no 登记, local CAC, 上线编号 or relative regulatory-intensity claim."
+  }
+ ],
+ "sessions": [
+  {
+   "wall_s": 536.7,
+   "models": [
+    "glm-5.4",
+    "glm-5.3-flash"
+   ],
+   "usage": {
+    "input_tokens": 15525,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 26246,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "exit": 0,
+   "num_turns": 5,
+   "chunk": 0,
+   "n": 18,
+   "missing": 0
+  }
+ ],
+ "prepass": {
+  "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm": 200,
+  "https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm": 200,
+  "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm": 200,
+  "https://www.news.cn/tech/20260317/4359a1081f064a0cb4fac6161c08bc36/c.html": 200
+ },
+ "model": "glm-5.4"
+}

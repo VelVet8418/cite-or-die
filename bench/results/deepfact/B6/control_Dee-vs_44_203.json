@@ -1,0 +1,49 @@
+{
+ "uid": "control_Dee-vs#44#203",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 392.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/1703.09157v1",
+  "quote": "IPI ... BSF 19256.20 / 172.90 / Inf / 4939.03; PRPCA 20179.12 / 2628.42 / 1982.80 / 20966.41; CWRPCA 602.45 / 58.23 / 201.89 / 2065.42; NIPPS 670.65 / 81.05 / 735.19 / 3103.00; IPT 87797.82 / 17488.27 / Inf / Inf; RIPT Inf (all); footnote: \"Inf, namely infinity, is quite common, which just means that the target neighborhood completely shrinks to zero.\"; \"it is fair to conclude that the proposed RIPT model achieves the most satisfying performance in infrared background suppression\"",
+  "reason": "Advanced traditional (non-deep) methods such as IPI, PRPCA, CWRPCA, NIPPS, IPT and RIPT report BSF values in the hundreds to tens of thousands (even infinite) on the same test sequences, directly contradicting 'even advanced ones usually achieve far lower BSF (often in the single digits or tens)'. Only simple filters (Max-Median, Top-Hat, TDLMS) fall in that range, so the sentence is right about basic filters but wrong about advanced traditional methods."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 22,
+ "usage": {
+  "input_tokens": 62002,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 300096,
+  "output_tokens": 16702,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 23,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

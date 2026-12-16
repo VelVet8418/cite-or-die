@@ -1,0 +1,49 @@
+{
+ "uid": "construction_AI-in#44#555",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 196.0,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://jit.ndhu.edu.tw/article/viewFile/3139/3164",
+  "quote": "No sentence in this article mentions \"33%\". The article also contains no statement about organizations or companies using AI for a single or limited purpose. (closest: \"only 31% of projects stayed within 10% of their budget\" [5])",
+  "reason": "The cited source [6] (Lai et al., Journal of Internet Technology, Jan 2025 scoping review) contains no 33% figure and no statement about organizations using AI for single purposes; its actual statistics (31% budget, 25% timeline, 13% GDP) are unrelated, and it is a 2025 publication, not a 2024 study. The statistic and its attribution are unsupported."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 5,
+ "n_tool_calls": 8,
+ "usage": {
+  "input_tokens": 21058,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 52672,
+  "output_tokens": 4310,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 9,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

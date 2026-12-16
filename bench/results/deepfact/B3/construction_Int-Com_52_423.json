@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#52#423",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 94.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2075-5309/15/2/213",
+  "quote": "increased costs due to the upfront investment required for purchasing scanning equipment ... blockchain networks struggle to handle [large BIM datasets] due to scalability limitations and high transaction costs",
+  "reason": "The cited MDPI study (Elsharkawi et al. 2025) explicitly names upfront costs of purchasing scanning equipment (cameras/sensors) and blockchain 'high transaction costs', and Lee et al. 2023 (PMC9863726) documents a construction CV system requiring a high-end GPU (RTX3080) and an independent server platform, supporting the CV computing-infrastructure cost. The claim is a non-exhaustive list and all three cost categories hold."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 5661,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 138816,
+  "output_tokens": 2930,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

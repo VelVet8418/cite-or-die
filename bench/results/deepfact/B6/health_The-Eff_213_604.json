@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#213#604",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 78.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.cdc.gov/hivnexus/hcp/prep/index.html",
+  "quote": "Test for HIV with antigen/antibody and HIV-1 RNA assays and assess for signs or symptoms of acute infection ... PrEP can be prescribed if a patient shows a negative antigen/antibody test and an undetectable HIV-1 RNA test; both Ag/Ab and HIV-1 RNA are listed 'Baseline and every 2 months thereafter (to coincide with injections)'",
+  "reason": "CDC's PrEP clinical guidance and the UCSF NCCC PrEP Quick Guide (citing 2021 CDC guidelines) both specify co-testing with an HIV Ag/Ab assay and an HIV-1 RNA test at baseline and every 2 months timed to each cabotegravir injection, exactly matching the claim's dual-testing requirement before the first and every subsequent injection."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 26921,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 73600,
+  "output_tokens": 2113,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

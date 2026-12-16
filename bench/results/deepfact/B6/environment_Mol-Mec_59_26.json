@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Mol-Mec#59#26",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 178.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "quote-not-found",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6222124/",
+  "quote": "The _bla_CTX-M-1 gene encoding ESBL resistance was detected in only three isolates and was found in combination with _bla_TEM genes in two _E. coli_ from cilantro. ... In general, a low prevalence of ESBL-producing _E. coli_ was found on produce, which is similar to previous studies",
+  "reason": "The cited paper (Blau et al. 2018, mBio) detected blaCTX-M-1 in only 3 of 63 produce E. coli isolates and calls ESBL prevalence on produce 'low', contradicting 'frequently found'; and its full text contains no mention of root exudates or plasmid movement to plant-associated bacteria via root exudates — its transfer finding points to the human gut, not the rhizosphere."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 69836,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 120576,
+  "output_tokens": 6423,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

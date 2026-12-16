@@ -1,0 +1,49 @@
+{
+ "uid": "health_Rea-Wor#47#65",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 199.8,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.who.int/news/item/26-09-2024-long-acting-injectable-lenacapavir-continues-to-show-promising-results-for-hiv-prevention",
+  "quote": "The PURPOSE 2 trial reported a 96% reduction in the risk of acquiring HIV among study participants",
+  "reason": "The U.S. (69% on-time, OPERA) and Brazil (94% on-time, ImPrEP CAB Brasil) cells are confirmed verbatim by primary sources, but the lenacapavir cell misattributes the 96% PURPOSE 2 efficacy figure (HIV risk reduction) as an adherence/on-time-injection rate; the cited WHO source reports no adherence percentage at all."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 22883,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 186752,
+  "output_tokens": 8035,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

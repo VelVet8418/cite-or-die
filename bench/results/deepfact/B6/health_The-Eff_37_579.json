@@ -1,0 +1,49 @@
+{
+ "uid": "health_The-Eff#37#579",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 63.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://icap.columbia.edu/tools_resources/september-2021-hptn-083-trial-results-comparing-efficacy-of-cabotegravir-to-daily-oral-tdf-ftc-for-prep-in-cisgender-men-and-transgender-women/",
+  "quote": "Participants were randomly assigned (1:1) to receive either active cabotegravir (an integrase strand-transfer inhibitor [INSTI]) with TDF-FTC placebo (cabotegravir group) or active TDF-FTC with cabotegravir placebo (TDF-FTC group) ... participants received a supply of daily oral tablets and an intramuscular injection ... Placebo for CAB-LA was an injectable fat emulsion that was visually similar.",
+  "reason": "The primary trial publication (reproduced by ICAP/NEJM, Landovitz et al. 2021) confirms the double-dummy design exactly as worded: every participant received both daily oral tablets and injections, with the active drug and the placebo determined by randomization arm, to preserve the blind. HPTN 084 used the same double-blind, double-dummy, active-controlled design."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 27105,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 98944,
+  "output_tokens": 2794,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

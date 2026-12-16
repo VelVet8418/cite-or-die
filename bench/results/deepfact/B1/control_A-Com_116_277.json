@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#116#277",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 614.7,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/2010.00929",
+  "quote": "To this end, we perform the unfolding of an iterative algorithm for solving reweighted ℓ1-ℓ1 minimization; this unfolding leads to a different proximal operator (a.k.a. different activation function) adaptively learned per neuron.",
+  "reason": "The abstract of the cited reference-based RPCA paper (Luong, Joukovsky, Eldar, Deligiannis) states verbatim that the authors unfold an iterative algorithm for solving reweighted ℓ1-ℓ1 minimization in order to model temporal correlation between consecutive frames, which is exactly what the claim says; the nickname 'refRPCA-Net' was not confirmed in the paper body (PDFs unparsed) but matches the title."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 6,
+ "n_tool_calls": 7,
+ "usage": {
+  "input_tokens": 20610,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 69888,
+  "output_tokens": 3608,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 8,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

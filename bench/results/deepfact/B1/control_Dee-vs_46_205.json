@@ -1,0 +1,50 @@
+{
+ "uid": "control_Dee-vs#46#205",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1121.4,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2072-4292/17/14/2502",
+  "quote": "Besides our proposed method, UIUNet and DMFNet, other methods tend to generate varying degrees of false alarms while detecting small targets.",
+  "reason": "The thrust is right (classical methods have poorer robustness and worse Pd/Fa on IRSTD-1k than deep ones), but the cited 2018 NRAM paper predates IRSTD-1k, tested only its own eight scenes and six sequences, and compares no deep networks; and on IRSTD-1k eight data-driven methods were not uniform (several give varying false alarms and miss dim targets), so 'uniformly well' is overstated and the citation must be replaced."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 24,
+ "usage": {
+  "input_tokens": 56476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 140416,
+  "output_tokens": 26121,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 25,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

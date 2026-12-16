@@ -1,0 +1,49 @@
+{
+ "uid": "health_Glo-Adh#54#149",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 307.8,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7325508",
+  "quote": "Among those who retained in PrEP service at month 1 (822, 44.3%) and month 3 (457, 24.6%) [MSM] ... month 3 (43, 18.5%) [TGW] ... Retention in PrEP service was low in both MSM and TGW — and, in the COPE study, 85.9% were on PrEP at the 12-months, participants reported adherent PrEP use at 94.2% of quarterly assessments, with HIV incidence 0.0 per 100 person-years on PrEP",
+  "reason": "Primary sources confirm both poles: the supported COPE cohort in Thailand had high persistence (85.9% at 12 months) and 94.2% adherent assessments with zero on-PrEP infections, while Princess PrEP — without intensive adherence support — retained only 24.6% of MSM and 18.5% of TGW at 3 months despite near-universal self-reported effective use among stayers. The dichotomous pattern the summary sentence asserts is directly instantiated in the cited literature."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 10,
+ "usage": {
+  "input_tokens": 7387,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 112960,
+  "output_tokens": 6009,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 11,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#141#279",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 643.1,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/html/2106.03776v4",
+  "quote": "Table VI, 'F-measure comparisons over all of ten categories in the CDnet 2014 dataset', Dynamic Background column: FgSegNet_v2 0.9961 (ranked 1st), FgSegNet_S 0.9958 (2nd), FgSegNet 0.9951 (3rd), Cascade CNN 0.9658; cf. ZBS CVPR 2023: 'Most supervised algorithms, such as FgSegNet [24] and CascadeCNN [40], have nearly perfect F-Measure because they are trained with some frames in test videos.'",
+  "reason": "The cited [44] never says a single-frame model has 'no basis' for distinguishing background motion, and benchmark evidence directly contradicts the absolute: single-frame, frame-independent CNNs (FgSegNet family, CascadeCNN) achieve 0.966–0.996 F-measure on CDnet 2014's Dynamic Background (waving trees) category. Fix by stating the qualified limitation (vulnerable without temporal context or scene-specific training) rather than 'no basis'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 16,
+ "usage": {
+  "input_tokens": 42391,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 252800,
+  "output_tokens": 18523,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 17,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

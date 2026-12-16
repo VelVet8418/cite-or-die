@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#489#448",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 106.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://ml-ops.org/content/mlops-principles",
+  "quote": "All integration tests should be run before the ML model reaches the production environment.",
+  "reason": "The directive to 'always' adopt the latest CV algorithms or blockchain upgrades 'as soon as they are available' is contradicted by authoritative practice: ml-ops.org states all integration tests must run before a model reaches production and models are canaried/validated before serving, and OpenZeppelin requires validating new implementation contracts and testnet operation before mainnet upgrades. Adoption is uniformly gated by testing/validation, not triggered by availability; the unsourced claim should be killed."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 30682,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 54464,
+  "output_tokens": 4351,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

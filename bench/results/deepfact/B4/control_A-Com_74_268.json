@@ -1,0 +1,50 @@
+{
+ "uid": "control_A-Com#74#268",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 68.2,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://arxiv.org/abs/1912.10557",
+  "quote": "a concrete and systematic connection between iterative algorithms",
+  "reason": "The unrolling paper supports deep unfolding as a systematic link between iterative algorithms and neural networks, but no source was found for an LRSD-to-deep-learning sequential pipeline; the report's cited example (MDPI 15/6/1542) uses no deep learning, and 'true fusion' is the report's own framing."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 3,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 24727,
+  "cache_read_input_tokens": 55757,
+  "output_tokens": 2028,
+  "output_tokens_details": {
+   "thinking_tokens": 805
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 24727,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 4,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

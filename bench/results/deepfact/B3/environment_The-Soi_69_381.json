@@ -1,0 +1,49 @@
+{
+ "uid": "environment_The-Soi#69#381",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 88.6,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://wwwnc.cdc.gov/eid/article/19/7/12-0871_article",
+  "quote": "The resistome is as ancient as bacterial metabolism, most likely >3 billion years. ... Human activities have led to radically altered selection pressures ... transfer of resistance genes through bacterial populations at previously unprecedented rates ... at the heart of the current public health crisis in antibiotic resistance.",
+  "reason": "CDC EID (Finley et al. 2013) explicitly states the resistome is billions of years old and that human activities altered selection pressures and accelerated gene mobilization to unprecedented rates, situating this at the heart of the current antibiotic resistance crisis — exactly the claim's attribution."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 3253,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 59200,
+  "output_tokens": 1726,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

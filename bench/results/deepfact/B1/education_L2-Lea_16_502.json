@@ -1,0 +1,50 @@
+{
+ "uid": "education_L2-Lea#16#502",
+ "cfg": "B1",
+ "model_cfg": "glm-5.4",
+ "exit": 0,
+ "wall_s": 1189.3,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://mfr.osf.io/export?url=https%3A%2F%2Fosf.io%2Fdownload%2F9cxkj%2F%3Fdirect%26mode%3Drender&format=html",
+  "quote": "The techniques most frequently adopted were surveys or questionnaires (42 studies; 37.5%) and interviews or focus groups (34 studies; 30.3%), both forms of self-report.",
+  "reason": "The OSF postprint of Hiver et al. (2021, Language Teaching Research) reports surveys/questionnaires as the most frequently adopted data-elicitation technique in 42 of 112 studies (37.5%), matching the number, direction and attribution; the only deviation is that the source frames it as a data-elicitation technique rather than specifically a 'quantitative method'."
+ },
+ "models": [
+  "glm-5.4",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 2,
+ "n_tool_calls": 21,
+ "usage": {
+  "input_tokens": 50551,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 80192,
+  "output_tokens": 4652,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 22,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.4\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}

@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#5#296",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 191.9,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.biorxiv.org/content/10.1101/2022.01.29.478248v1.full-text",
+  "quote": "the typically reported abundances fell in an interval from 10^-5 to 10^-3 copies per 16S rRNA ... roughly corresponding to one ARG copy in a thousand bacteria — Around one in a thousand environmental bacteria carry clinical ARGs",
+  "reason": "The Abramova et al. 2023 global baseline meta-analysis puts typical ARG abundance at 10^-5–10^-3 copies per 16S rRNA ('one ARG copy in a thousand bacteria'), and the report's own cited review gives 10^-4–10^-3 for sulfonamide/tetracycline genes specifically — i.e., ~0.001–0.1%, not the claimed 0.1–0.3%, and one in a thousand cells, not one in 300. The claim overstates the fraction roughly 3–10x, though the underlying topic (per-cell ARG fraction) is genuine."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 6,
+ "usage": {
+  "input_tokens": 17781,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 45120,
+  "output_tokens": 4683,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 7,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

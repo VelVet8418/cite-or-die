@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#343#497",
+ "cfg": "B6",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 196.0,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://gpbib.pmacs.upenn.edu/gp-html/Zhao_2022_SSCI.html",
+  "quote": "by training on small instances, our method can learn scheduling policy that performs well on a wide range of problem scales",
+  "reason": "The generalizable-policy and adaptivity components are supported by RL literature (Zhao 2022; Infantes 2025), but the superlative 'the most promising approach for dynamic and stochastic environments' is the report author's evaluative judgment that no fetched primary source confirms or contradicts, and the near-real-time element could not be verified verbatim (Sung et al. pages returned 403). Soften the superlative (e.g., 'a promising approach') or attribute the ranking."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 12,
+ "usage": {
+  "input_tokens": 27835,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 143616,
+  "output_tokens": 4674,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 13,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

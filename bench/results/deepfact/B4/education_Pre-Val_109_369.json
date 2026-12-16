@@ -1,0 +1,62 @@
+{
+ "uid": "education_Pre-Val#109#369",
+ "cfg": "B4",
+ "model_cfg": "opus",
+ "exit": 0,
+ "wall_s": 42.8,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/closer-look-at-grit-and-language-mindset-as-predictors-of-foreign-language-achievement/220C7A3BF3279C910FB3804E8EF6FA6A",
+  "quote": "Finally, only growth language mindset was a weak, positive predictor of L2 achievement.",
+  "reason": "Khajavy et al.'s model did include language mindset, but anxiety is not in it as far as the visible page shows, and the 'overlap/cultural' explanation is the report's own speculation with no source to confirm it."
+ },
+ "models": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 2,
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 15741,
+  "cache_read_input_tokens": 41045,
+  "output_tokens": 1672,
+  "output_tokens_details": {
+   "thinking_tokens": 606
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15741,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 787,
+    "cache_read_input_tokens": 19054,
+    "cache_creation_input_tokens": 769,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 769
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 3,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "",
+ "attempts": 1
+}

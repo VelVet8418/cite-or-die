@@ -1,0 +1,49 @@
+{
+ "uid": "control_A-Com#53#263",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 74.1,
+ "verdict": {
+  "label": "SUPPORTED",
+  "native": "KEEP",
+  "kill_reason": "",
+  "evidence_url": "https://www.mdpi.com/2076-3417/13/11/6582",
+  "quote": "CNNs are of prime importance in the context of deep-learning-based video analysis.",
+  "reason": "A peer-reviewed review of deep-learning video analysis states verbatim that CNNs are of prime importance in deep-learning-based video analysis and, with LSTM, are the two most commonly used models — supporting the claim that CNNs are the architectural cornerstone of single-frame deep learning methods. The claim is a mild, widely accepted characterization and holds as worded."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 5,
+ "usage": {
+  "input_tokens": 18861,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 51584,
+  "output_tokens": 1631,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 6,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

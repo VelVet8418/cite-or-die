@@ -1,0 +1,49 @@
+{
+ "uid": "construction_A-Sys#2#459",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 211.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.geoweeknews.com/articles/where-the-construction-industry-stands-six-years-after-mckinsey-s-technology-report",
+  "quote": "large projects across asset classes typically take 20 percent longer to finish than scheduled ... are up to 80 percent over budget",
+  "reason": "The claim that effective scheduling 'ensures' success and coordination 'reliably guarantees' it is contradicted by McKinsey's industry statistic that large construction projects typically run 20% over schedule and up to 80% over budget despite scheduling, and by CSF research (e.g., Gunduz 2020) showing project success depends on dozens of factors—funding, manager competence, communication—with scheduling only one input. The topic is real but the guarantee framing must be softened to 'contributes critically to'."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 7,
+ "n_tool_calls": 9,
+ "usage": {
+  "input_tokens": 28273,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 196032,
+  "output_tokens": 4135,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 10,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

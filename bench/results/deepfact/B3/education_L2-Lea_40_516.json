@@ -1,0 +1,49 @@
+{
+ "uid": "education_L2-Lea#40#516",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 584.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://www.tandfonline.com/doi/full/10.1080/01434632.2025.2459857",
+  "quote": "This mixed-methods multinational study examined how achievement emotions predict the cognitive, behavioural, and emotional engagement of multilingual learners ... the quantitative and qualitative data were gleaned via two validated scales and a semi-structured interview, respectively ... Regression analyses further highlighted the strong role of achievement emotions in predicting multilingual learners' L2 engagement.",
+  "reason": "The publisher's abstract confirms a 2025 mixed-methods study on achievement emotions that combined semi-structured-interview data with regression analyses and content analysis, but no accessible source (paywalled full text, ResearchGate blocked, ~100 citing papers checked) confirms the specific 'explanatory sequential design (ESD)' label, so the claim is only partially verified."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 3,
+ "n_tool_calls": 35,
+ "usage": {
+  "input_tokens": 81336,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 728064,
+  "output_tokens": 16643,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 36,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

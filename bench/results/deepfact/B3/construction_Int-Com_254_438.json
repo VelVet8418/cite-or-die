@@ -1,0 +1,49 @@
+{
+ "uid": "construction_Int-Com#254#438",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 98.3,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://rareskills.io/post/ethereum-events",
+  "quote": "The generally accepted best practice for events is to log them whenever a consequential state change happens.",
+  "reason": "Documented best practice is to emit events for every consequential state change (e.g., each task/progress update), and an empirical study found contracts average ~32.8 event uses per project covering ordinary transactions and variable changes — not 'only final actions.' The report's own example event carrying a 'percent' parameter implies intermediate progress emissions, further contradicting the 'only when a project is completed' framing."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 4,
+ "usage": {
+  "input_tokens": 3723,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 80320,
+  "output_tokens": 3345,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 5,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

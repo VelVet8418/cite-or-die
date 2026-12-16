@@ -1,0 +1,49 @@
+{
+ "uid": "environment_Bas-Lev#10#297",
+ "cfg": "B3",
+ "model_cfg": "glm-5.3-flash",
+ "exit": 0,
+ "wall_s": 417.2,
+ "verdict": {
+  "label": "CONTRADICTORY",
+  "native": "FIX",
+  "kill_reason": "",
+  "evidence_url": "https://academic.oup.com/femsec/article/95/6/fiz071/5497921",
+  "quote": "sul1, tet(M), and intI1 were the most frequently detected with 57, 43 and 58 occurrences out of 96 samples",
+  "reason": "The sul1 abundance range (~10^4–10^6 copies/g; median 1.6 × 10^5 copies/g in a 96-soil survey) and its ranking as most prevalent sul gene are supported, but 'found in nearly all farm soils' is contradicted by large surveys detecting sul1 in only 60% (Dungan 2019) and 14–16% (Cadena 2018) of individual farm-soil samples. The claim should qualify that near-universal detection is region/method-dependent, not global."
+ },
+ "models": [
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 0,
+ "n_tool_calls": 18,
+ "usage": {
+  "input_tokens": 30008,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 211840,
+  "output_tokens": 9480,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 19,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"sdk\"}\n",
+ "attempts": 1
+}

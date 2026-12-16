@@ -1,0 +1,50 @@
+{
+ "uid": "education_The-Int#185#115",
+ "cfg": "B2",
+ "model_cfg": "glm-5.3",
+ "exit": 0,
+ "wall_s": 241.3,
+ "verdict": {
+  "label": "INCONCLUSIVE",
+  "native": "KILL",
+  "kill_reason": "not-supported",
+  "evidence_url": "https://www.cambridge.org/core/journals/recall/article/student-satisfaction-and-perceived-learning-in-an-online-second-language-learning-environment-a-replication-of-gray-and-diloreto-2016/095E0305AD31E7C63E30D39E30ADB2EB",
+  "quote": "course structure and instructor presence had a statistically significant impact ... both student satisfaction and perceived learning; 'Quizzes' are never mentioned. Discussion boards appear once, only as a generic example of online tools — 'discussion boards, blogs, wikis, and videoconferencing' — with no mention of automation or effectiveness rankings.",
+  "reason": "The cited source (Gray & DiLoreto 2016, ERIC EJ1103654) is a correlational SEM survey of course structure, interaction, presence, engagement, satisfaction and perceived learning; it never mentions automated discussion boards or frequent quizzes and makes no 'most effective' comparison, so the claim's attributed finding does not exist in the citation or any other source found."
+ },
+ "models": [
+  "glm-5.3",
+  "glm-5.3-flash"
+ ],
+ "fallback": false,
+ "model_ok": true,
+ "api_retries": 1,
+ "n_tool_calls": 17,
+ "usage": {
+  "input_tokens": 30167,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 244992,
+  "output_tokens": 8719,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 18,
+ "contaminated": [],
+ "status": "ok",
+ "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"glm-5.3\",\"query_source\":\"sdk\"}\n[claude-code:unrecognized_model] {\"model\":\"glm-5.3-flash\",\"query_source\":\"web_fetch_apply\"}\n",
+ "attempts": 1
+}
