@@ -1,0 +1,51 @@
+name: "First run · 首次体验"
+description: "Report a setup problem or a verdict that changed your report. 反馈安装问题或真正影响结论的一条判定。"
+title: "[First run] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A short note in English or Chinese is enough. This issue is public.
+        Please omit private topics, customer data, prompts, screenshots, logs, local paths and credentials.
+
+        中英文均可。这里公开可见，请勿上传私人选题、客户资料、提示词、截图、日志、本机路径或凭据。
+  - type: dropdown
+    id: host
+    attributes:
+      label: "Where did you try it? · 使用方式"
+      options:
+        - "Saved example or offline check · 阅读案例或离线检查"
+        - "Claude Code"
+        - "CodeBuddy CLI"
+        - "Another host · 其他宿主"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "How far did you get? · 体验到了哪一步？"
+      options:
+        - "Read an example · 只看了案例"
+        - "Stopped at installation · 安装未完成"
+        - "Installed but could not start · 已安装，未能启动"
+        - "Started but missing files · 已运行，缺少产物"
+        - "Read the report and ledger · 已拿到报告和账本"
+        - "Traced one citation in my own report · 已核对自己报告中的一条引用"
+        - "Checked a saved run · 已尝试离线检查"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "What happened? · 遇到了什么？"
+      description: |
+        What did you expect, and what happened instead? If it worked, did a FIX or KILL change what you would publish?
+        简述预期和实际情况。若运行顺利，可以说说哪次修正或删稿改变了你的判断。
+      placeholder: "Example · 示例 — I saw the command but no reporter started. / 能看到命令，但没派出记者。"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Host version and OS (optional) · 宿主版本和操作系统（选填）"
+      placeholder: "Claude Code 2.1.329, Windows 11"

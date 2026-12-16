@@ -10,12 +10,15 @@
 
 <p align="center">
   <b>Research agents that cite — or die.</b><br>
-  A Claude Code plugin that runs research like a newsroom: reporters must quote their sources,<br>
-  a read-only fact-checker re-opens every link, and you get the report <i>and</i> the list of what got killed.
+  Reporters collect quotes. A read-only fact-checker reopens the sources.<br>
+  This Claude Code plugin gives you a report and a ledger of what changed and why.
 </p>
 
 <p align="center">
-  <a href="examples/visa-free-china-2026/ledger.md"><b>Real run:</b> 58 claims gathered → 2 killed, 3 corrected by the fact-checker</a>
+  <a href="#try-it-in-claude-code"><b>Install</b></a> ·
+  <a href="examples/visa-free-china-2026/report.md"><b>Read the report</b></a> ·
+  <a href="examples/visa-free-china-2026/ledger.md"><b>Inspect the ledger</b></a> ·
+  <a href="examples/README.md">Six more cases</a>
 </p>
 
 <p align="center">
@@ -24,19 +27,34 @@
   <img alt="v0.1.0" src="https://img.shields.io/badge/version-0.1.0-C8372D?style=flat-square">
 </p>
 
+**58 claims → 53 kept, 3 corrected, 2 cut.** A reporter used “updated on 29 May 2026” to support an exemption’s start date. The link worked, but the quote only dated the list. Follow `T3-11` from the [reporter’s notes](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims) to the [checker’s verdict](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md) and [the report’s rejected claims](examples/visa-free-china-2026/report.md#what-we-killed).
+
+## Try it in Claude Code
+
+[Preview offline](#check-a-saved-run) · [CodeBuddy CLI](#codebuddy-cli) · [Benchmarks and limits](#honest-limits)
+
+**1. Install.** Enter each line separately inside Claude Code. After installation, open a new session in a writable folder.
+
 ```text
 /plugin marketplace add VelVet8418/cite-or-die
 /plugin install cite-or-die@cite-or-die
-/cite-or-die:research Is the 240-hour visa-free transit really open to 55 countries?
 ```
 
-[Six benchmark cases](examples/README.md) · [CodeBuddy CLI](#codebuddy-cli) · [Benchmarks and limitations](#honest-limits)
+**2. Ask one public question.** This uses your model quota, subagents, web search and web fetch. The [12-question benchmark](bench/README.md) averaged 39.1 minutes per newsroom run. Choose a topic you can share with search providers.
+
+```text
+/cite-or-die:research Check China's 240-hour visa-free transit rules. Use three tracks covering passports, ports and onward travel. Date the official sources.
+```
+
+**3. Inspect the result.** Open `report.md` and `ledger.md` under the same `cite-or-die-runs/<date>-<topic>/` folder. Pick a citation in the report, find its ID in the ledger, then compare its quote in `tracks/` with the verdict in `verdicts/`. Read the replacement sentence for a **FIX**. A **KILL** should appear only under “What we killed”.
+
+[Missing command or incomplete run?](#first-run-help) · [Share first-run feedback](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml)
 
 ---
 
-## The ledger is the point
+## What the ledger caught
 
-Most AI research tools hand you a confident report. cite-or-die also hands you the **ledger**: every claim the reporters made, what the fact-checker found when it re-opened the source, and why the dead ones died.
+The ledger preserves the reporter’s original wording alongside each correction and rejection. Follow a claim ID to see what changed before publication.
 
 <p align="center">
   <a href="examples/visa-free-china-2026/ledger.md"><picture>
@@ -45,11 +63,11 @@ Most AI research tools hand you a confident report. cite-or-die also hands you t
   </picture></a>
 </p>
 
-In the example run, the fact-checker changed 5 of 58 claims. Four of them:
+Four of the five edits in the visa run illustrate how the ledger works.
 
-- **FIX** — "China announced a 30-day visa-free trial for Russian citizens from 15 September 2025 to 14 September 2026." Accurate when announced, but the end date was extended on 20 May 2026 to **31 Dec 2027**. The checker rewrote the line so the stale date can't be quoted on its own.
-- **FIX** — "Hainan's visa-free scheme covers ordinary-passport holders from 61 countries, for up to 30 days, effective from February 9, 2024." Two dates merged into one: the list was **59** until 20 Aug 2026, when two countries were added.
-- **KILL ×2** — two claims whose "quote" was just the list page's *updated on* line. Both were probably true — the page had the rows — but the reporter quoted the wrong line. No quote, no claim.
+- **FIX** [T4-14](examples/visa-free-china-2026/verdicts/04-regional-special.md) — "China announced a 30-day visa-free trial for Russian citizens from 15 September 2025 to 14 September 2026." Accurate when announced, but the end date was extended on 20 May 2026 to **31 Dec 2027**. The checker rewrote the line so the stale date can't be quoted on its own.
+- **FIX** [T4-01](examples/visa-free-china-2026/report.md#regional-and-special-schemes) — "Hainan's visa-free scheme covers ordinary-passport holders from 61 countries, for up to 30 days, effective from February 9, 2024." Two dates merged into one: the list was **59** until 20 Aug 2026, when two countries were added.
+- **KILL ×2** — `T3-11` and `T3-12` both cited the same update notice. The checker found relevant rows elsewhere on the page and recorded why the submitted quotes failed.
 
 Why bother? Because citations are where AI research breaks. In a benchmark of 14 models, even the strongest kept link validity above 94% yet reached only **39–77%** factual accuracy on what they cited ([arXiv 2605.06635](https://arxiv.org/abs/2605.06635)), and in another study **3–13%** of cited URLs have no archive record and likely never existed ([arXiv 2604.03173](https://arxiv.org/abs/2604.03173)). A link that resolves is not a source that agrees.
 
@@ -105,19 +123,45 @@ cite-or-die-runs/2026-12-10-<topic>/
 └── report.md       written only from survivors, closes with "What we killed", "Still unknown" and Sources
 ```
 
-Follow the [visa case](examples/visa-free-china-2026/) from brief to ledger, or compare the [six preselected benchmark cases](examples/README.md). To check the saved results offline, clone this branch and run `python -m bench.verify` from the repository root.
+## Check a saved run
+
+With a repository checkout and Python 3.10+, run this from the repository root. It uses the saved visa case and the Python standard library. No account, plugin or model calls are needed.
+
+```bash
+python scripts/check_run.py --demo
+```
+
+Expect **58 claims** and **T3-11 KILL**. The [checker](scripts/check_run.py) shows the quote, decision and line numbers. The [original run](examples/visa-free-china-2026/README.md) is a dated example. Check current rules before travelling.
+
+To inspect your own run, replace `--demo` with its **folder path** in quotes. Add `--claim T1-01` to trace a specific ID. The check compares the brief, tracks, verdicts and ledger, then flags unknown or rejected IDs in the report body. A result of **REVIEW** points to rejected IDs mentioned under “Still unknown”. Check whether the report treats them as open questions. **OK** covers these structural checks only. You still need to assess the source and the final wording.
+
+To reproduce the [published benchmark summaries](bench/README.md#reproducing-the-results), run `python -m bench.verify`.
 
 ## CodeBuddy CLI
 
-**CodeBuddy CLI 2.191.0** ran a three-reporter example on 2026-12-14. After installation, the first run could see the plugin but could not dispatch its reporter. Explicitly loading the plugin channel worked. In a terminal, run each command on one line.
+**CodeBuddy CLI 2.191.0** ran a three-reporter example on 2026-12-14. After installation, the first run could see the plugin but could not dispatch its reporter. Explicitly loading the plugin channel worked. Run the setup commands in a terminal. Check that the plugin is enabled before starting research.
 
 ```bash
 codebuddy plugin marketplace add VelVet8418/cite-or-die
 codebuddy plugin install cite-or-die@cite-or-die
+codebuddy plugin list
+```
+
+The next command starts a live run and uses your model quota.
+
+```bash
 codebuddy -p --channels plugin:cite-or-die@cite-or-die "/cite-or-die:research How many new energy vehicles did China sell in 2025?"
 ```
 
 Check the dispatch history and the files under `tracks/` and `verdicts/`. Confirm each role's actual model before relying on the model assignments. This run covered the CLI. WorkBuddy desktop and other versions need separate checks.
+
+## First-run help
+
+- **No `/cite-or-die:research` command.** In a terminal, run `claude plugin list` and look for `cite-or-die@cite-or-die` with status `enabled`. In Claude Code 2.1.329, `claude plugin details cite-or-die@cite-or-die` lists the `research` skill and three agents. Open a fresh session in the same project after enabling it.
+- **No reporter or no sources.** Check subagent availability and permission to use WebSearch and WebFetch. Sequential mode means one session performed every role, with weaker independence. On CodeBuddy, use the [explicit plugin channel](#codebuddy-cli).
+- **Only some files appeared.** Check `brief.md` for the planned tracks. After resolving a timeout or quota limit, pass the actual existing run folder to `/cite-or-die:research` to resume. Keep the original files.
+
+[Tell us where you stopped or which claim changed your mind](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml). Issues are public. Share a short, redacted description. Keep private prompts, run files, logs and credentials out of the issue.
 
 ## Honest limits
 
@@ -143,7 +187,7 @@ cite-or-die's bet is narrower: the **killed-claims ledger as a first-class deliv
 
 <details><summary><b>How much does a run cost?</b></summary>
 
-The example above took about 15 minutes. In [Bench A](bench/results/e2e/SUMMARY.md) the newsroom averaged 39.1 minutes per question. Runtime varies with the scope and number of sources. Start with three focused tracks. The editor reads the ledger and writes the report. Reporters and fact-checkers use the web.
+Cost depends on your provider and the number of calls. The [visa example](examples/visa-free-china-2026/README.md) took about 15 minutes. In [Bench A](bench/results/e2e/SUMMARY.md) the newsroom averaged 39.1 minutes per question. Runtime varies with the scope and number of sources. Start with three focused tracks. The editor reads the ledger and writes the report. Reporters and fact-checkers use the web.
 </details>
 
 <details><summary><b>Can I change the models?</b></summary>
@@ -163,7 +207,7 @@ For other hosts, `npx skills add VelVet8418/cite-or-die` installs the standalone
 
 <details><summary><b>Does it work offline?</b></summary>
 
-No. The whole point is re-opening sources on the live web.
+New research needs live web access. You can [inspect a saved run](#check-a-saved-run) and verify the benchmark summaries offline.
 </details>
 
 ## Roadmap

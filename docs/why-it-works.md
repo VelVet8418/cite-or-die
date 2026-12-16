@@ -58,7 +58,7 @@ AI research agents most often fail at citation faithfulness, not at search. One 
 
 **Evidence.** Cognition argues that every action carries implicit decisions, and that conflicting decisions made by parallel agents produce bad results [18]. LangChain's Open Deep Research produces its final report in a single LLM call over the brief and all findings, and uses multiple agents only for easily parallelized work [19]. Anthropic's system has subagents write their output to files and pass back lightweight references, which cuts down the "game of telephone" [16].
 
-**Limit.** The rule that the Editor uses only ledger claims is enforced by prompt. In v0.1, the Managing Editor spot-checks three cited IDs in `report.md` against the ledger; there is no full, automated check of every citation yet.
+**Limit.** The rule that the Editor uses only ledger claims is enforced by prompt. In v0.1, the Managing Editor spot-checks three cited IDs against the ledger. After a run, the optional [offline checker](../README.md#check-a-saved-run) compares claim IDs and verdicts across files. It can flag a rejected ID in the report body. It cannot tell whether a paraphrase preserves the source’s meaning.
 
 ### 6. Psychological safety: "not found" is a result, not a failure
 

@@ -10,12 +10,15 @@
 
 <p align="center">
   <b>每一句都要有出处，不然就毙掉。</b><br>
-  一个像编辑部一样做调研的 Claude Code 插件：记者必须摘录原文，只读的核查员逐条回到原网页核对，<br>
-  你拿到的不只是报告，还有一本「毙稿账本」。
+  记者摘录原文，只读核查员逐条重看来源。<br>
+  这个 Claude Code 插件交付一份调研报告和一本账本，标出哪些话改过、哪些被删、为什么。
 </p>
 
 <p align="center">
-  <a href="examples/visa-free-china-2026/ledger.md"><b>真实运行：</b>记者交来 58 条说法 → 核查员毙掉 2 条、改正 3 条</a>
+  <a href="#在-claude-code-里跑一次"><b>安装插件</b></a> ·
+  <a href="examples/visa-free-china-2026/report.md"><b>看报告</b></a> ·
+  <a href="examples/visa-free-china-2026/ledger.md"><b>查账本</b></a> ·
+  <a href="examples/README.md">再看六个实测案例</a>
 </p>
 
 <p align="center">
@@ -24,19 +27,34 @@
   <img alt="v0.1.0" src="https://img.shields.io/badge/version-0.1.0-C8372D?style=flat-square">
 </p>
 
+**58 条说法，保留 53 条，改正 3 条，毙掉 2 条。** 免签案例里，记者引用“更新至2026年5月29日”来证明政策生效日期。链接能打开，但摘录只说明名单何时更新。沿着 `T3-11`，可以从[记者原稿](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims)看到[核查理由](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md)，再看[报告如何交代这条删稿](examples/visa-free-china-2026/report.md#what-we-killed)。
+
+## 在 Claude Code 里跑一次
+
+[先离线体验](#离线检查已有结果) · [CodeBuddy CLI](#codebuddy-cli) · [评测结果与局限](#坦白说的局限)
+
+**1. 安装插件。** 在 Claude Code 会话里逐条输入下面两条命令。安装完成后，在一个可写的文件夹里新开会话。
+
 ```text
 /plugin marketplace add VelVet8418/cite-or-die
 /plugin install cite-or-die@cite-or-die
-/cite-or-die:research 240 小时过境免签真的对 55 国开放吗？
 ```
 
-[六个实测案例](examples/README.md) · [CodeBuddy CLI 使用方法](#codebuddy-cli) · [评测结果与局限](#坦白说的局限)
+**2. 选一个公开问题。** 新调研会消耗模型额度，需要子代理、网页搜索和网页读取权限。[12 道题的评测](bench/README.md)中，编辑部平均每题用时 39.1 分钟。请选适合交给搜索服务的问题，避开内部资料。
+
+```text
+/cite-or-die:research 请用官方来源核对中国 240 小时过境免签规定。分三条线查适用护照、入境口岸、前往第三地的要求，分别注明信息日期。
+```
+
+**3. 对照报告和账本。** 在同一个 `cite-or-die-runs/<日期>-<题目>/` 目录打开 `report.md` 和 `ledger.md`。挑一个正文引用编号，到账本查判定，再对照 `tracks/` 的原文摘录与 `verdicts/` 的核查理由。遇到 **FIX** 要读改正后的句子。**KILL** 按规则只应列在报告的「我们毙掉了什么」一节。
+
+[找不到命令或缺文件？](#首次运行排查) · [反馈首次体验](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml)
 
 ---
 
 ## 重点是账本
 
-多数 AI 调研工具只给你一份自信满满的报告。cite-or-die 还会给你一本**账本**：记者写过的每一句话、核查员回到原网页后看到了什么、被毙掉的句子为什么被毙。
+账本把记者的原话、核查员的判定和改动理由放在一起。按编号查一行，就能看到一句话在成稿前经历了什么。
 
 <p align="center">
   <a href="examples/visa-free-china-2026/ledger.md"><picture>
@@ -45,11 +63,11 @@
   </picture></a>
 </p>
 
-示例运行中，核查员改动了 58 条里的 5 条，其中 4 条：
+这次免签调研中，核查员改动了 5 条说法。以下是其中的 4 条。
 
-- **FIX**：「中国宣布自 2025 年 9 月 15 日至 2026 年 9 月 14 日对俄罗斯公民试行 30 天免签。」公告当时没错，但 2026 年 5 月 20 日已延长至 **2027 年 12 月 31 日**；核查员改写了这一句，避免过期的截止日被单独引用。
-- **FIX**：「海南免签政策覆盖 61 国普通护照持有人，最长停留 30 天，自 2024 年 2 月 9 日起生效。」这句把两个日期混在了一起：2026 年 8 月 20 日新增两国之前，名单一直是 **59 国**。
-- **KILL ×2**：两条说法引用的「原文」只是名单页面的「更新于」那一行。这两条多半是对的（页面上确有对应行），但记者摘错了句子。没有原文，就不算数。
+- **FIX** [T4-14](examples/visa-free-china-2026/verdicts/04-regional-special.md)　「中国宣布自 2025 年 9 月 15 日至 2026 年 9 月 14 日对俄罗斯公民试行 30 天免签。」公告当时没错，但 2026 年 5 月 20 日已延长至 **2027 年 12 月 31 日**。核查员改写了这一句，避免过期的截止日被单独引用。
+- **FIX** [T4-01](examples/visa-free-china-2026/report.md#regional-and-special-schemes)　「海南免签政策覆盖 61 国普通护照持有人，最长停留 30 天，自 2024 年 2 月 9 日起生效。」这句把两个日期混在了一起：2026 年 8 月 20 日新增两国之前，名单一直是 **59 国**。
+- **KILL ×2**　`T3-11` 和 `T3-12` 都只引用了名单更新日期。核查员在网页其他位置找到了相关表格行，也记录了原摘录为什么不够。
 
 为什么要这么较真？因为 AI 调研最容易出错的地方就是引用。一项覆盖 14 个模型的基准测试发现，即使最强的模型，引用链接有效率超过 94%，所引内容的事实准确率也只有 **39%–77%**（[arXiv 2605.06635](https://arxiv.org/abs/2605.06635)）；另一项研究发现 **3%–13%** 的引用链接在网页存档里毫无记录，很可能从未存在过（[arXiv 2604.03173](https://arxiv.org/abs/2604.03173)）。链接能打开，不等于来源同意你的说法。
 
@@ -105,19 +123,45 @@ cite-or-die-runs/2026-12-10-<题目>/
 └── report.md       只用存活的说法写成，结尾依次是「我们毙掉了什么」「仍未知」和来源列表
 ```
 
-可以从[过境免签示例](examples/visa-free-china-2026/)了解完整流程，也可以对照[评分前选定的六个案例](examples/README.md)。本地检出包含 `bench/` 的分支后，在仓库根目录运行 `python -m bench.verify` 即可离线复核评测结果。
+## 离线检查已有结果
+
+下载仓库后，在仓库根目录用 Python 3.10 或更高版本执行下面的命令。它只用标准库读取仓库里的免签案例，无需账号、插件或模型调用。
+
+```bash
+python scripts/check_run.py --demo
+```
+
+[检查工具](scripts/check_run.py)会显示 **58 claims** 和 **T3-11 KILL**，附上原文摘录、判定理由和对应行号。[这份示例](examples/visa-free-china-2026/README.md)记录的是当时的核查结果，出行前请另查最新规定。
+
+检查自己的结果时，把 `--demo` 换成用引号括起来的**运行目录路径**。加上 `--claim T1-01` 可以追踪指定编号。工具会比对任务书、记者稿、核查表和账本，并找出报告正文里不存在或已被毙掉的编号。如果显示 **REVIEW**，请复读「仍未知」里提到的删稿编号，确认报告把它作为疑问处理。**OK** 只代表这些结构检查通过。来源是否可靠、改写是否忠实，仍要读原文判断。
+
+若要复核[已公布的评测汇总](bench/README.md#reproducing-the-results)，请运行 `python -m bench.verify`。
 
 ## CodeBuddy CLI
 
-**CodeBuddy CLI 2.191.0** 在 2026-12-14 跑通过一次三名记者并行的调研。第一次安装后能看见插件，派任务时却找不到记者。显式加载插件通道后，三个岗位都可以调度。在终端依次执行以下三条命令，每条写在一行。
+**CodeBuddy CLI 2.191.0** 在 2026-12-14 跑通过一次三名记者并行的调研。第一次安装后能看见插件，派任务时却找不到记者。显式加载插件通道后，三个岗位都可以调度。先在终端安装并检查启用状态。
 
 ```bash
 codebuddy plugin marketplace add VelVet8418/cite-or-die
 codebuddy plugin install cite-or-die@cite-or-die
+codebuddy plugin list
+```
+
+确认已启用后，再执行下面的命令。它会启动联网调研，消耗模型额度。
+
+```bash
 codebuddy -p --channels plugin:cite-or-die@cite-or-die "/cite-or-die:research 2025 年中国新能源汽车销量是多少？"
 ```
 
 跑完后，核对派发记录、`tracks/` 里的记者稿和 `verdicts/` 里的核查表。各岗位实际调用的模型也要逐个确认。这次验证覆盖 CLI，WorkBuddy 桌面端和其他版本仍需单独验证。
+
+## 首次运行排查
+
+- **找不到 `/cite-or-die:research`。** 在终端执行 `claude plugin list`，确认 `cite-or-die@cite-or-die` 显示为 `enabled`。在 Claude Code 2.1.329 中，用 `claude plugin details cite-or-die@cite-or-die` 可以看到 `research` 和三个子代理。启用后，在同一项目里重新打开会话。
+- **派不出记者或查不到来源。** 确认宿主能调度子代理，也允许使用 WebSearch 和 WebFetch。如果提示顺序模式，说明各岗位由同一会话依次完成，核查独立性较弱。CodeBuddy 用户可按上文[显式加载插件通道](#codebuddy-cli)。
+- **只生成了一部分文件。** 打开 `brief.md` 核对计划的采访线。解决超时或额度问题后，保留已有文件，把实际运行目录传给 `/cite-or-die:research` 继续。
+
+[告诉我们你卡在哪一步，或者哪条判定改变了你的判断](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml)。Issue 公开可见，只需简述脱敏后的情况，请勿粘贴私人问题、调研文件、日志或凭据。
 
 ## 坦白说的局限
 
@@ -143,7 +187,7 @@ cite-or-die 押注的点更窄：**把毙稿账本作为一等交付物**；核�
 
 <details><summary><b>跑一次要花多少？</b></summary>
 
-上面的示例约耗时 15 分钟。[Bench A](bench/results/e2e/SUMMARY.md) 里，编辑部平均每题用时 39.1 分钟。题目范围和来源数量都会影响耗时。第一次建议把问题限定在三条具体的采访线上。记者和核查员需要联网，编辑负责读账本、写报告。
+费用取决于服务商计费方式和实际调用次数。[免签示例](examples/visa-free-china-2026/README.md)约耗时 15 分钟。[Bench A](bench/results/e2e/SUMMARY.md) 里，编辑部平均每题用时 39.1 分钟。题目范围和来源数量都会影响耗时。第一次建议把问题限定在三条具体的采访线上。记者和核查员需要联网，编辑负责读账本、写报告。
 </details>
 
 <details><summary><b>能换模型吗？</b></summary>
@@ -163,7 +207,7 @@ cite-or-die 押注的点更窄：**把毙稿账本作为一等交付物**；核�
 
 <details><summary><b>能离线用吗？</b></summary>
 
-不能。它存在的意义就是回到在线的原始来源核对。
+新调研需要联网核对原始来源。已有的运行结果和评测汇总可以[离线检查](#离线检查已有结果)。
 </details>
 
 ## 路线图
