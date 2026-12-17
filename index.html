@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f8faff">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>cite-or-die · 引用核查体验室</title>
+<meta name="description" content="一句话有出处，就能过稿吗？试判三条真实引用，查看删改账本，试用开源调研插件，反馈一次真实经历。">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="wrap">
+<a class="brand" href="./"><img alt="" src="mark.svg" width="38" height="38">cite-or-die</a>
+<nav aria-label="站内导航"><a href="#practice">试判引用</a><a href="#start">亲自试跑</a><a href="#join">反馈</a></nav>
+<a class="repo" href="https://github.com/VelVet8418/cite-or-die" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<section class="hero" id="practice" aria-labelledby="title">
+<div class="wrap spread">
+<div class="intro">
+<p class="topic"><i></i> 开源调研插件的试用现场</p>
+<h1 id="title">一句话有出处，<br>就能<span>过稿吗？<svg viewBox="0 0 260 24" aria-hidden="true"><path d="M3 17Q118 -1 250 8L251 15Q136 9 4 22Z"/><path d="M26 21 Q120 4 257 14" fill="none" stroke-width="2.5"/></svg></span></h1>
+<p>记者摘录原文，核查员重看来源，编辑把改动记进账本。现在换你当编辑。</p>
+<p class="instruction">只看卡片上的摘录，判断它能否支持整句。</p>
+<div class="hero-links"><a href="#start">试跑自己的题目 ↓</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/README.zh-CN.md">中文说明 ↗</a></div>
+</div>
+<div id="quiz">
+<article class="paper" aria-label="引用试判">
+<svg class="clip" viewBox="0 0 55 115" aria-hidden="true"><path d="M12 34V92 C12 119 45 114 45 91V23 C45 -2 18 -2 18 23V84 C18 100 34 100 34 84V37" fill="none" stroke="#153382" stroke-width="6" stroke-linecap="round"/><path d="M14 34V93 Q22 121 43 97 M43 89 V23 Q41 -3 22 16" fill="none" stroke="#809fe3" stroke-width="2"/></svg>
+<div class="fileline"><span id="number">T3-11</span><span>入境游调研　<b id="pos">1 / 3</b></span></div>
+<div id="task" aria-live="polite">
+<p class="tag">待核对的原稿 · 中译</p>
+<h2 id="claim">中国与阿塞拜疆的普通护照互免签证政策于 2025 年 7 月 16 日生效。</h2>
+<div class="snippet">
+<p class="tag" id="from">中国领事服务网 · 记者摘录</p>
+<blockquote><mark id="quote">（更新至2026年5月29日）</mark></blockquote>
+</div>
+</div>
+<div class="answers" role="group" aria-label="这条摘录能否支持原稿？">
+<button type="button" data-choice="yes">足以支持</button>
+<button type="button" data-choice="some">只支持一部分</button>
+<button type="button" data-choice="no">无法支持</button>
+</div>
+<noscript>启用 JavaScript 可试判。也可直接查阅下方公开账本。</noscript>
+<div id="answer" hidden role="status" tabindex="-1">
+<strong id="result"></strong><p id="why"></p>
+<div class="nextline"><a id="original" href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/tracks/03-mutual-exemption.md#L27">核对原稿 ↗</a><button type="button" id="next">再判一条</button></div>
+</div>
+</article>
+<p class="caption">案例来源访问于 2026 年 12 月 10 日，仅用于练习引用核查。<br>出行前请另查最新政策。</p>
+</div>
+</div>
+</section>
+<div class="caseband"><div class="wrap">
+<div><b>这份账本里还有什么？</b><p>58 条说法，53 条保留、3 条改正、2 条删除。</p></div>
+<div class="case-links"><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/ledger.md">查删改账本 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/report.md">对照成稿 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/README.md">再看六个案例 ↗</a></div>
+</div></div>
+<section id="start" class="wrap split" aria-labelledby="begin">
+<div><h2 id="begin">带一个问题来试跑</h2>
+<p>先用保存的案例看看查证过程。要查自己的题目，选择对应的宿主，使用个人额度和适合公开检索的内容。</p>
+<details><summary>下载慢或安装失败？</summary><p>下载 <a href="https://github.com/VelVet8418/cite-or-die/archive/refs/heads/main.zip">仓库 ZIP</a>，解压后在含 README.md 的目录打开 PowerShell。任选对应的一行添加本地插件市场，然后按宿主说明安装插件。请保留这个目录。</p>
+<pre>claude plugin marketplace add "$PWD"
+codebuddy plugin marketplace add "$PWD"</pre><p>用 <code>claude plugin list</code> 或 <code>codebuddy plugin list</code> 确认插件显示 enabled。</p></details>
+</div>
+<div class="run">
+<div role="group" aria-label="选择运行环境" class="tabs">
+<button type="button" aria-pressed="true" data-mode="offline">离线演示</button><button type="button" aria-pressed="false" data-mode="claude">Claude Code</button><button type="button" aria-pressed="false" data-mode="buddy">CodeBuddy CLI</button>
+</div>
+<p id="prepare">先<a href="https://github.com/VelVet8418/cite-or-die/archive/refs/heads/main.zip">下载并解压 ZIP</a>，在仓库根目录用 Python 3.10+ 运行。无需账号，不调用模型。</p>
+<div class="cmd"><pre><code id="cmd">python scripts/check_run.py --demo</code></pre><button type="button" class="copy" data-copy="cmd" aria-label="复制命令">复制</button></div>
+<p id="expect" aria-live="polite">找到 <code>58 claims</code> 和 <code>T3-11 KILL</code>，对照原文、理由和行号。这个命令只检查结构，不会重新访问来源。</p>
+<div id="own" hidden><p id="cost"></p><div class="cmd"><pre><code id="prompt"></code></pre><button type="button" class="copy" data-copy="prompt" aria-label="复制试跑示例">复制</button></div>
+<p>跑完后，在同一目录打开 <code>report.md</code> 和 <code>ledger.md</code>，选一个引用编号回查 <code>tracks/</code> 的摘录和 <code>verdicts/</code> 的理由。</p></div>
+<p class="feedback-copy" role="status" id="clipstatus"></p>
+</div>
+</section>
+<section class="join" id="join" aria-labelledby="join-title"><div class="wrap split">
+<div><h2 id="join-title">哪一步让你停下了？</h2>
+<p>试了一个案例、卡在安装，或真的改了一句报告，都值得反馈。中英文都可以。</p>
+<a class="cta" href="https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml">在 GitHub 填首次体验表 ↗</a>
+<p class="small">需登录 GitHub，提交后公开可见。请勿贴私人问题、客户资料、完整提示词、文件、截图、日志或密钥。</p></div>
+<div><h3>怎么写，才方便复现？</h3>
+<p>写上宿主和版本、最后成功的一步，以及你期望看到什么、实际发生了什么。只要一件具体的事。</p>
+<blockquote class="example">示例 · 离线演示能找到 T3-11，但我不知道如何从账本跳到原始摘录，希望能点编号直达。</blockquote>
+<p>发现引用判错？请附公开案例编号、可公开的来源和你建议的改法。<a href="https://github.com/VelVet8418/cite-or-die/issues">查看已有问题 ↗</a></p></div>
+</div></section>
+</main>
+<footer class="wrap"><p>本页由 AI 辅助制作，案例来自 AI 生成的历史调研。<br>试判只在本页运行，无分析脚本，不自动发送你的选择。</p>
+<div><a href="https://github.com/VelVet8418/cite-or-die/tree/main/bench">评测与局限</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/README.md">English</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/LICENSE">MIT</a></div></footer>
+</body>
+</html>
