@@ -158,6 +158,20 @@ def _review(lines, row):
     return label, spans, part
 
 
+def check_selected(tasks, answers):
+    """Check an independent reading of exactly the selected rows, including agreements."""
+    replies, extra = _answer_lines(answers, tasks)
+    if extra:
+        raise ValueError("unexpected review lines: " + ", ".join(map(str, extra)))
+    results = {}
+    for key, row in tasks.items():
+        label, spans, gap = _review(replies.get(key, []), row)
+        if label == "X":
+            raise ValueError(f"missing, repeated or invalid review for {key}")
+        results[key] = dict(label=label, passages=spans, gap=gap)
+    return results
+
+
 def resolve(rows, whole_text, parts_text, review_text=None):
     """Return a read-only recommendation with auditable evidence coordinates."""
     results, bad = compare(rows, whole_text, parts_text)

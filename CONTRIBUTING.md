@@ -1,8 +1,10 @@
 # Help readers check a citation · 参与引用核查
 
-[试一道题](https://velvet8418.github.io/cite-or-die/community/) · [公开讨论](https://github.com/VelVet8418/cite-or-die/issues) · [反馈首次试跑](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml)
+[试一道题](https://velvet8418.github.io/cite-or-die/community/) · [改稿室](https://github.com/VelVet8418/cite-or-die/discussions) · [问题列表](https://github.com/VelVet8418/cite-or-die/issues) · [反馈首次试跑](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml)
 
 ## 不用写代码也能参与
+
+在 [夜班改稿室](https://github.com/VelVet8418/cite-or-die/discussions/2) 留一句标题就能参与。使用问题放在 [Q&A](https://github.com/VelVet8418/cite-or-die/discussions/categories/q-a)，新玩法放在 [Ideas](https://github.com/VelVet8418/cite-or-die/discussions/categories/ideas)。正式收录、复议和可复现的故障继续用 Issues 跟进。只讨论有权公开的内容，讨论留言不会自动收录为题目或评测数据。
 
 1. **出题**　先[搜索题目](https://github.com/VelVet8418/cite-or-die/issues?q=is%3Aissue%20%22%5BCase%5D%22%20in%3Atitle)。在[出题表](https://github.com/VelVet8418/cite-or-die/issues/new?template=citation-pair.yml)提交一句话、两段短摘录、出处和理由。公开材料保留原文与访问日期。演示材料请注明虚构。每份摘录都要单独判断。
 2. **复判**　在 Issue 下先给自己的判断，再写哪几个字需要证据。可以支持其中一份、两份或都不支持。区分缺失和反驳。讨论原句，友善对待提交人。
@@ -20,9 +22,11 @@
 
 先核实出处、许可与摘录是否准确。再由另一位读者或维护者独立判断，并在原 Issue 解释分歧和处理结果。条件不足时请补充材料。无法核对时暂不收录。收录时保留原出处和 Issue 链接，分配新编号。修订保留编号和变更说明。不要把未经核实的用户反馈写成评测数据。
 
-所有 Issue、评论和 PR 公开可见。请勿提供内部数据、个人信息、带访问参数的链接、模型日志或本地复核文件。仅使用你有权公开的内容。自行创作的贡献按本项目 MIT 许可收录，第三方引文保留原有权利。发现敏感内容请不要引用或传播。
+所有 Discussion、Issue、评论和 PR 公开可见。请勿提供内部数据、个人信息、带访问参数的链接、模型日志或本地复核文件。仅使用你有权公开的内容。自行创作的贡献按本项目 MIT 许可收录，第三方引文保留原有权利。发现敏感内容请不要引用或传播。
 
 ## Contributing in English
+
+[Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) in either language or [ask a question](https://github.com/VelVet8418/cite-or-die/discussions/categories/q-a). Use Issues for reproducible bugs, proposed cases and corrections. We do not automatically add discussion comments to tests or datasets.
 
 Start with a [pair of short excerpts](https://github.com/VelVet8418/cite-or-die/issues/new?template=citation-pair.yml), [request a review](https://github.com/VelVet8418/cite-or-die/issues/new?template=verdict-review.yml) or leave a second reading on an existing issue. Identify the exact words at stake, say which excerpt supports the whole claim on its own, then explain why. Use a public source with a date and a short quote or clearly marked original fiction. Discuss the evidence respectfully. Maintainers check sources, permissions and the independent reading before adding a numbered case. Link corrections back to the issue.
 

@@ -24,16 +24,16 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.2.0" src="https://img.shields.io/badge/version-0.2.0-C8372D?style=flat-square">
+  <img alt="v0.3.0" src="https://img.shields.io/badge/version-0.3.0-C8372D?style=flat-square">
 </p>
 
 **58 claims → 53 kept, 3 corrected, 2 cut.** A reporter used “updated on 29 May 2026” to support an exemption’s start date. The link worked, but the quote only dated the list. Follow `T3-11` from the [reporter’s notes](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims) to the [checker’s verdict](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md) and [the report’s rejected claims](examples/visa-free-china-2026/report.md#what-we-killed).
 
 [**Compare two excerpts**](https://velvet8418.github.io/cite-or-die/community/) · [Local review desk](https://velvet8418.github.io/cite-or-die/community/#desk) · [Contribute a case](CONTRIBUTING.md) · Interface in Chinese
 
-**New in v0.2.0** · [Try four new community exercises](https://velvet8418.github.io/cite-or-die/community/#C09) · [Release notes](CHANGELOG.md)
+**New in v0.3.0** · [Pick two stories for review](https://velvet8418.github.io/cite-or-die/community/#shift) · [Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) · [Discussions](https://github.com/VelVet8418/cite-or-die/discussions) · [Release notes](CHANGELOG.md)
 
-From a source checkout, run `python scripts/replay_examples.py` with Python 3.10+. The four fictional exercises show how the two passes can disagree, or agree on the same mistake. This replays fixed answers offline. No account or model is needed.
+From a source checkout, run `python scripts/replay_examples.py` with Python 3.10+. The six fictional exercises show how the two passes can disagree, or agree on the same mistake. This replays fixed answers offline. No account or model is needed.
 
 ## Try it in Claude Code
 
@@ -203,6 +203,17 @@ python scripts/triage_claims.py "cite-or-die-runs/<run>" --whole whole.txt --par
 1. Give the first two prompts to separate people or fresh sessions. One judges whole claims, the other checks each part. Save their unedited replies as `whole.txt` and `parts.txt`.
 2. Give the review prompt to a fresh reviewer. It contains only disputed items and hides previous answers. Save that reply as `review.txt`. If there are no disagreements, skip this review and omit `--review review.txt` from the final command.
 3. Inspect the recommendations and text offsets. Repair missing or stale answers and invalid references. Both paths can agree on a mistake. `complete` only describes response integrity. The script never edits the ledger or a verdict. See the [response formats](skills/research/references/formats.md#disagreement-review).
+
+### Choose what to review on a fixed budget
+
+```bash
+python scripts/plan_review.py --demo --budget 2 --policy mixed --reserve 1 --seed 7
+python scripts/plan_review.py "cite-or-die-runs/<run>" --whole whole.txt --parts parts.txt --budget 6 --policy mixed --reserve 2 --seed 7 --json
+```
+
+The first command draws two of six fictional stories offline. For a saved run, reuse the two initial answer files above. Choose the cap and seed before reading outcomes. `splits` draws only disagreements and can leave seats unused. `random` samples all complete items. `mixed` sets aside seats for agreements, including both approvals and rejections. The cap counts claims, not minutes. See [how selection works](skills/research/references/formats.md#budgeted-review).
+
+Replace `--json` with `--prompt` for a blind reading by an authorized reviewer. Keep the same input files and options, then replace `--prompt` with `--answers audit.txt --json` to validate their reply. Only the selected keys are accepted. Keep local material private. The list never changes verdicts.
 
 ### Compile a ledger offline
 

@@ -1,5 +1,25 @@
 # Release notes
 
+## v0.3.0 · 2026-12-20
+
+[接手夜班](https://velvet8418.github.io/cite-or-die/community/#shift) · [改稿室第一期](https://github.com/VelVet8418/cite-or-die/discussions/2) · [抽样说明](skills/research/references/formats.md#budgeted-review)
+
+两路都打勾的稿子，也可以留下来复核。设定名额后，可选全体随机、只查分歧或为一致项预留名额。先排名单，再让独立复核人只看选中的主张和原文。保留原判，单列不完整的答复。
+
+社区新增 C13 跨句指代、C14 时间换算。夜班发稿单让你从六条虚构稿件中选两条，揭晓原文再对照三种抽法。例子只演示程序行为。名额以条数计，未测量真实审稿时间。
+
+### Review a sample of agreed claims
+
+Choose a capped review queue offline. Keep existing verdicts intact, give the reviewer a blind prompt, then validate the selected keys and passage references. The original disagreement-only workflow remains available. Reproduce the fictional night shift from the source directory with Python 3.10+.
+
+```bash
+python scripts/plan_review.py --demo --budget 2 --policy random --seed 7
+python scripts/plan_review.py --demo --budget 2 --policy splits --seed 7
+python scripts/plan_review.py --demo --budget 2 --policy mixed --reserve 1 --seed 7
+```
+
+The examples use fixed, hand-authored replies. They measure neither model accuracy nor reviewer speed. No model, account or extra packages are required for this demo.
+
 ## v0.2.0 · 2026-12-20
 
 [Try the new exercises](https://velvet8418.github.io/cite-or-die/community/#C09) · [中文使用说明](README.zh-CN.md) · [English guide](README.md)

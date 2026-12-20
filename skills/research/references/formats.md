@@ -70,6 +70,18 @@ Only the review prompt numbers passages. Passage IDs map to half-open Unicode of
 
 Without `--review`, unresolved disagreements have label `pending`. Malformed replies or invalid passage numbers yield X or unassigned line numbers. Incomplete audits exit with status 1. A complete audit can still contain I or C. A prompt for an empty queue prints no source text to stdout. The script makes no network requests, changes no verdicts and creates no files.
 
+## Budgeted review
+
+Use `scripts/plan_review.py` with the same saved run, whole and parts files as above. Select a positive `--budget` of claims and a fixed integer `--seed`. Use one `--policy` per run.
+
+- `random` draws uniformly without replacement from complete initial pairs.
+- `splits` draws uniformly from the two kinds of disagreement together. Unfilled slots stay unused.
+- `mixed` requires `--reserve` from 1 to the budget. It sets aside that many slots for agreements and assigns the rest to disagreements. Shortages in either pool spill into the other. Within agreements, split the available slots evenly between shared support and shared non-support. Randomly assign an odd slot when both groups have room. Use spare slots in the larger group if the smaller is exhausted.
+
+Within each pool, the program draws from sorted keys and shuffles the combined list. The JSON includes selected IDs, unselected count, repairs, unused slots and group counts. Each group's probability is the marginal chance of including one member over repeated draws, before any odd-slot tie break. Empty groups have null probability. A group with probability zero cannot tell you its error rate. No policy certifies unreviewed claims.
+
+Keep the input files, command, Python version and selected IDs together. Use `--prompt` separately to produce a blind prompt containing only selected source material. Never share it publicly. Use the review answer syntax above and pass the reply as `--answers audit.txt --json` to the **same planner**. This validates the selected IDs and evidence coordinates, including agreements. It cannot detect a reply from another draw with the same IDs. Keep this file separate from the full disagreement review. Missing initial pairs stay on the repair list. Unknown first-pass keys stop sampling. This plan does not alter an existing verdict or ledger.
+
 ## Claim line (Reporter → Fact-checker)
 
 One claim per line, one fact per claim. IDs are `T<track>-<two-digit n>`.

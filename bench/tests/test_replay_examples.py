@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 def test_shared_examples_and_addresses():
     out = replay()
     assert out["review_keys"] == ["C09", "C10", "C11"]
-    assert [key for key, r in out["rows"].items() if r["editor_disagrees"]] == ["C12"]
+    assert [key for key, r in out["rows"].items() if r["editor_disagrees"]] == ["C12", "C14"]
     cases = {case["id"]: case for case in read_data("CASES")}
     for key in out["rows"]:
         assert not cases[key]["url"] and "虚构" in cases[key]["source"]
@@ -22,6 +22,9 @@ def test_shared_examples_and_addresses():
     assert out["rows"]["C11"]["gap"]["id"] == 2
     assert out["rows"]["C11"]["passages"][0]["id"] == 2
     assert out["rows"]["C12"]["passages"] == []
+    assert out["rows"]["C13"]["label"] == "S"
+    assert out["rows"]["C14"]["label"] == "I"
+    assert out["rows"]["C14"]["editor_disagrees"]
 
 
 def test_replay_runs_offline(tmp_path):

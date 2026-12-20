@@ -24,16 +24,16 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.2.0" src="https://img.shields.io/badge/version-0.2.0-C8372D?style=flat-square">
+  <img alt="v0.3.0" src="https://img.shields.io/badge/version-0.3.0-C8372D?style=flat-square">
 </p>
 
 **58 条说法，保留 53 条，改正 3 条，毙掉 2 条。** 免签案例里，记者引用“更新至2026年5月29日”来证明政策生效日期。链接能打开，但摘录只说明名单何时更新。沿着 `T3-11`，可以从[记者原稿](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims)看到[核查理由](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md)，再看[报告如何交代这条删稿](examples/visa-free-china-2026/report.md#what-we-killed)。
 
 [**试判两份引文**](https://velvet8418.github.io/cite-or-die/community/) · [本地复核自己的稿子](https://velvet8418.github.io/cite-or-die/community/#desk) · [贡献一道题](CONTRIBUTING.md)
 
-**v0.2.0 更新** · [试判四道新题](https://velvet8418.github.io/cite-or-die/community/#C09) · [版本说明](CHANGELOG.md)
+**v0.3.0 更新** · [夜班排稿，六选二](https://velvet8418.github.io/cite-or-die/community/#shift) · [给夜场新闻改标题](https://github.com/VelVet8418/cite-or-die/discussions/2) · [社区讨论](https://github.com/VelVet8418/cite-or-die/discussions) · [版本说明](CHANGELOG.md)
 
-下载源码后，在仓库根目录用 Python 3.10+ 运行 `python scripts/replay_examples.py`。四组自编练习演示两路怎么产生分歧，以及两路都看走眼时会发生什么。命令只回放预填答复，不需要账号或模型。
+下载源码后，在仓库根目录用 Python 3.10+ 运行 `python scripts/replay_examples.py`。六组自编练习演示两路怎么产生分歧，以及两路都看走眼时会发生什么。命令只回放预填答复，不需要账号或模型。
 
 ## 在 Claude Code 里跑一次
 
@@ -203,6 +203,17 @@ python scripts/triage_claims.py "cite-or-die-runs/<run>" --whole whole.txt --par
 1. 将两份初审提示分别交给独立复核人或全新会话。一个看整句，一个逐项查。分别将原样答复保存在 `whole.txt` 和 `parts.txt`。
 2. 第四条命令只输出分歧项，隐藏两路初判。请用新的会话独立复核，保存为 `review.txt`。没有分歧时跳过第三次核查，最后一条命令去掉 `--review review.txt`。
 3. 查看最后的建议和字符位置。缺项、过期编号或引用越界需要补核。两路可能一起犯错。`complete` 只表示答复齐全且格式有效，脚本不会改判或写入账本。详见[分歧复核格式](skills/research/references/formats.md#disagreement-review)。
+
+### 复核名额有限时怎么选
+
+```bash
+python scripts/plan_review.py --demo --budget 2 --policy mixed --reserve 1 --seed 7
+python scripts/plan_review.py "cite-or-die-runs/<run>" --whole whole.txt --parts parts.txt --budget 6 --policy mixed --reserve 2 --seed 7 --json
+```
+
+第一条命令从六组自编题里抽两条。第二条命令接收上一步两份独立初判。请在看结果前选定名额、策略和随机种子。`random` 从有效记录中随机抽。`splits` 只抽分歧项，可能用不完名额。`mixed` 先给一致项预留名额，兼顾共同放行和共同拒绝。按条数计，不代表耗时相同。详见[抽样说明](skills/research/references/formats.md#budgeted-review)。
+
+把 `--json` 换成 `--prompt`，可为有权查看原文的复核人生成盲审提示。保留相同的文件、参数与环境，再把 `--prompt` 换成 `--answers audit.txt --json` 核对答复。只接受名单里的编号，答复不会写回原判。不要公开提示或复核文件。
 
 ### 本地编译账本
 

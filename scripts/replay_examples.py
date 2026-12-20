@@ -1,4 +1,4 @@
-"""Replay the four hand-authored community examples without a model or network."""
+"""Replay the six hand-authored community examples without a model or network."""
 from __future__ import annotations
 
 import json
@@ -25,11 +25,12 @@ def read_data(name):
     return json.loads(source[len(prefix):-1])
 
 
-def replay():
+def example_inputs():
+    """Prepare the two independent passes before any review is applied."""
     cases = {case["id"]: case for case in read_data("CASES")}
     proofs = read_data("PROOFS")
-    if set(proofs) != {"C09", "C10", "C11", "C12"}:
-        raise ValueError("Expected the four fictional comparison exercises")
+    if set(proofs) != {"C09", "C10", "C11", "C12", "C13", "C14"}:
+        raise ValueError("Expected the six fictional comparison exercises")
     rows, whole, parts, review = {}, [], [], []
     for key, mock in proofs.items():
         case = cases[key]
@@ -38,7 +39,12 @@ def replay():
         parts.extend(f"{key}.{i} {label}" for i, label in enumerate(mock["parts"], 1))
         if mock["review"] is not None:
             review.append(key + " " + mock["review"])
-    result = resolve(rows, "\n".join(whole), "\n".join(parts), "\n".join(review))
+    return rows, "\n".join(whole), "\n".join(parts), "\n".join(review), cases, proofs
+
+
+def replay():
+    rows, whole, parts, review, cases, proofs = example_inputs()
+    result = resolve(rows, whole, parts, review)
     if not result["complete"]:
         raise ValueError("Incomplete fixture replies")
     for key, row in result["rows"].items():
