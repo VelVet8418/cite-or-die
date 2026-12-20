@@ -4,70 +4,109 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f8faff">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
-<title>cite-or-die · 引用核查与案例社区</title>
-<meta name="description" content="一句话有出处，就能过稿吗？试判三条真实引用，查看删改账本，体验开源调研插件，来社区贡献一对引文。">
-<link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="site.css">
-<script defer src="site.js"></script>
+<meta name="theme-color" content="#0a1526">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Cite or Die · 夜班编辑部</title>
+<meta name="description" content="今晚，你是主编。跟随三条稿件走过编辑部，对照原文，印出你的头版。体验开源引用核查插件，来社区一起审稿。">
+<link rel="icon" href="mark.svg?v=night1" type="image/svg+xml">
+<link rel="preload" href="night/view0.webp" as="image">
+<link rel="stylesheet" href="site.css?v=night1">
+<script defer src="site.js?v=night1"></script>
 </head>
 <body>
-<a class="skip" href="#main">跳到正文</a>
-<header class="wrap">
-<a class="brand" href="./"><img alt="" src="mark.svg" width="38" height="38">cite-or-die</a>
-<nav aria-label="站内导航"><a href="#practice">试判引用</a><a href="#start">亲自试跑</a><a href="community/index.html">案例社区</a><a href="#join">反馈</a></nav>
-<a class="repo" href="https://github.com/VelVet8418/cite-or-die" lang="en">GitHub <span aria-hidden="true">↗</span></a>
-</header>
+<a class="skip" href="#start">跳到插件安装</a>
 <main id="main">
-<section class="hero" id="practice" aria-labelledby="title">
-<div class="wrap spread">
-<div class="intro">
-<p class="topic"><i></i> 开源调研插件的试用现场</p>
-<h1 id="title">一句话有出处，<br>就能<span>过稿吗？<svg viewBox="0 0 260 24" aria-hidden="true"><path d="M3 17Q118 -1 250 8L251 15Q136 9 4 22Z"/><path d="M26 21 Q120 4 257 14" fill="none" stroke-width="2.5"/></svg></span></h1>
-<p>记者摘录原文，核查员重看来源，编辑把改动记进账本。现在换你当编辑。</p>
-<p class="instruction">只看卡片上的摘录，判断它能否支持整句。</p>
-<div class="hero-links"><a href="#start">试跑自己的题目 ↓</a><a href="community/index.html">去社区对照两份摘录 →</a></div>
+<section id="practice" class="shift" data-step="0" aria-label="夜班编辑部">
+<div class="sky" aria-hidden="true"><div class="moon"></div></div>
+<div class="plinth" aria-hidden="true"></div>
+<div id="studio" data-pose="0">
+<img id="still" alt="" src="night/view0.webp" fetchpriority="high">
+<canvas id="building" aria-hidden="true"></canvas>
+<button type="button" id="cat" aria-label="请值班猫在头版盖章" aria-pressed="false" hidden><span>请值班猫盖章</span></button>
 </div>
-<div id="quiz">
-<article class="paper" aria-label="引用试判">
-<svg class="clip" viewBox="0 0 55 115" aria-hidden="true"><path d="M12 34V92 C12 119 45 114 45 91V23 C45 -2 18 -2 18 23V84 C18 100 34 100 34 84V37" fill="none" stroke="#153382" stroke-width="6" stroke-linecap="round"/><path d="M14 34V93 Q22 121 43 97 M43 89 V23 Q41 -3 22 16" fill="none" stroke="#809fe3" stroke-width="2"/></svg>
-<div class="fileline"><span id="number">T3-11</span><span>入境游调研　<b id="pos">1 / 3</b></span></div>
-<div id="task" aria-live="polite">
-<p class="tag">待核对的原稿 · 中译</p>
-<h2 id="claim">中国与阿塞拜疆的普通护照互免签证政策于 2025 年 7 月 16 日生效。</h2>
-<div class="snippet">
-<p class="tag" id="from">中国领事服务网 · 记者摘录</p>
-<blockquote><mark id="quote">（更新至2026年5月29日）</mark></blockquote>
+<canvas id="weather" aria-hidden="true"></canvas>
+<header class="mast wrap">
+<a class="brand" href="./" aria-label="Cite or Die 首页"><img src="mark.svg?v=night1" width="39" height="39" alt="">Cite or Die</a>
+<nav aria-label="站内导航">
+<a href="community/index.html">案例社区</a>
+<a href="community/index.html#desk">复核台</a>
+<a href="#start">安装插件</a>
+<a class="repo" href="https://github.com/VelVet8418/cite-or-die"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.21c-3.26.71-3.95-1.39-3.95-1.39-.53-1.33-1.3-1.69-1.3-1.69-1.06-.73.08-.71.08-.71 1.18.08 1.8 1.2 1.8 1.2 1.05 1.8 2.76 1.28 3.43.98.1-.76.4-1.28.74-1.57-2.61-.3-5.35-1.3-5.35-5.77 0-1.28.45-2.33 1.2-3.15-.12-.3-.52-1.5.12-3.12 0 0 .98-.32 3.2 1.2a11.2 11.2 0 0 1 5.84 0c2.22-1.52 3.2-1.2 3.2-1.2.64 1.62.24 2.82.12 3.12.75.82 1.2 1.87 1.2 3.15 0 4.48-2.75 5.46-5.36 5.76.42.36.8 1.06.8 2.15v3.26c0 .32.21.68.81.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <span>↗</span></a>
+</nav>
+</header>
+<div class="stage wrap">
+<div class="copyblock" id="intro">
+<p class="overline"><i></i>夜班编辑部 <span lang="en">THE NIGHT DESK</span></p>
+<h1 id="title" tabindex="-1">今晚，<br>你是主编<span>。</span></h1>
+<p class="lead">开印前，三条稿件还在等你签字。<br>对照原文，决定哪些话能上头版。</p>
+<div class="take"><button id="begin-shift" class="primary">接手夜班 <svg viewBox="0 0 36 20" aria-hidden="true"><path d="M1 10h32m-9-9 9 9-9 9"/></svg></button><span>3 条稿件 · 约 2 分钟</span></div>
+<noscript>请启用 JavaScript 体验夜班，或向下翻阅公开账本。</noscript>
+</div>
+<div id="quiz" hidden>
+<div class="chapter"><span id="station"></span><button type="button" class="back">← 返回全景</button></div>
+<article class="proof" aria-label="引用试判">
+<div class="fileline"><span>入境游特稿　<span id="number"></span></span><b id="pos"></b></div>
+<p class="tag">待核原稿 · 中译</p>
+<h2 id="claim" tabindex="-1"></h2>
+<div class="snippet"><p class="tag" id="from"></p><blockquote id="quote"></blockquote></div>
+<div id="choice-block">
+<p class="question">只看这段摘录，能支持整句吗？</p>
+<div class="answers" role="group" aria-label="这段摘录能支持整句吗？">
+<button data-choice="yes">足以支持</button>
+<button data-choice="some">部分支持</button>
+<button data-choice="no">无法支持</button>
 </div>
 </div>
-<div class="answers" role="group" aria-label="这条摘录能否支持原稿？">
-<button type="button" data-choice="yes">足以支持</button>
-<button type="button" data-choice="some">只支持一部分</button>
-<button type="button" data-choice="no">无法支持</button>
-</div>
-<noscript>启用 JavaScript 可试判。也可直接查阅下方公开账本。</noscript>
-<div id="answer" hidden role="status" tabindex="-1">
-<strong id="result"></strong><p id="why"></p>
-<div class="nextline"><a id="original" href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/tracks/03-mutual-exemption.md#L27">核对原稿 ↗</a><button type="button" id="next">再判一条</button></div>
+<div id="answer" hidden>
+<div class="decision"><strong id="result" tabindex="-1"></strong><span id="stamp"></span></div>
+<p id="why"></p>
+<div class="nextline"><a id="original" target="_blank" rel="noopener">核对原稿 ↗</a><button id="next" class="primary"></button></div>
 </div>
 </article>
-<p class="caption">案例来源访问于 2026 年 12 月 10 日，仅用于练习引用核查。<br>出行前请另查最新政策。</p>
+<p class="caption">AI 调研案例 · 2026 年 12 月 10 日采集，仅供练习，出行请查最新政策。</p>
+</div>
+<div id="edition" hidden>
+<div class="wrapup">
+<p class="overline"><i></i>付印完成 <span lang="en">FINAL EDITION</span></p>
+<h2 tabindex="-1" id="farewell">天亮了，<br>新报出街<span>。</span></h2>
+<p id="score"></p>
+<label for="byline">值班主编署名 <small>可选，仅在本页使用</small></label>
+<input id="byline" type="text" autocomplete="off" maxlength="12" placeholder="夜班主编">
+<div class="output"><button class="primary" id="save">保存头版 ↓</button><button class="back">再值一班 ↺</button></div>
+<p id="print-status" role="status"></p>
+<a href="community/index.html" class="continue">去社区，和其他编辑一起审稿 →</a>
+</div>
+<div class="front"><canvas id="cover" width="1200" height="1510" role="img" aria-label="本次引用核查练习头版"></canvas></div>
+</div>
+</div>
+<div class="rail wrap">
+<div class="switches">
+<button id="audio" aria-pressed="false" aria-label="报社音效" title="报社音效"><svg viewBox="0 0 28 22" aria-hidden="true"><path d="M2 9v4M8 5v12M14 2v18M20 6v10M26 9v4"/></svg><span>音效关</span></button>
+<button id="pause" aria-pressed="false" aria-label="暂停动效" title="暂停动效"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 2v14M13 2v14"/></svg></button>
+</div>
+<a class="down" href="#archive"><span>翻阅往期</span> ↓</a>
+<div id="tour" role="group" aria-label="切换镜头">
+<span class="hint">左右拖动旋转</span>
+<button data-view="0" aria-pressed="true">全景</button><button data-view="1" aria-pressed="false">记者桌</button><button data-view="2" aria-pressed="false">核查台</button><button data-view="3" aria-pressed="false">印刷间</button>
 </div>
 </div>
 </section>
-<div class="caseband"><div class="wrap">
-<div><b>这份账本里还有什么？</b><p>58 条说法，53 条保留、3 条改正、2 条删除。</p></div>
-<div class="case-links"><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/ledger.md">查删改账本 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/report.md">对照成稿 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/README.md">再看六个案例 ↗</a></div>
-</div></div>
-<section class="wrap commons" aria-labelledby="commons-title">
-<div><h2 id="commons-title">来社区，和别人核对同一句话</h2>
-<p>同一句主张，换两份摘录。试试第一组 8 道题，也可以指出漏掉的条件，或贡献一道新题。</p>
-<a class="cta" href="community/index.html">开始对照练习 →</a></div>
-<div class="routes">
-<a href="community/index.html#desk"><b>复核自己的稿子</b><span>导入或粘贴文字，在本地记下缺口。</span></a>
-<a href="community/index.html#join"><b>出题或申请复议</b><span>带着题号和依据，到 GitHub 公开讨论。</span></a>
-</div></section>
+<section class="wrap archive" id="archive" aria-labelledby="past">
+<div class="folio"><span>Cite or Die</span><span>档案室　/　开源调研插件</span></div>
+<div class="archive-body">
+<div><p class="eyebrow">第一版　/　核查实录</p><h2 id="past">一篇报告，<br>五十八次取舍。</h2>
+<p>Cite or Die 让 AI 记者逐句摘录，核查员回到来源复查，编辑把每次删改写进账本。在这篇入境游调研里，58 条说法中有 53 条保留、3 条改正、2 条删除。</p>
+<div class="case-links"><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/ledger.md">查删改账本 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/report.md">对照成稿 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/README.md">更多案例 ↗</a></div></div>
+<img src="night/etching.webp" loading="eager" fetchpriority="low" width="560" height="568" alt="夜班编辑部与印刷车间的网点插图">
+<section class="commons" aria-labelledby="commons-title">
+<p class="eyebrow">第二版　/　社区来稿</p>
+<h2 id="commons-title">一起审稿</h2>
+<p>同一句主张，换份证据还成立吗？来社区试判 8 组摘录，也可以把你的发现寄给编辑部。</p>
+<a class="cta" href="community/index.html">开始对照练习 →</a>
+<div class="routes"><a href="community/index.html#desk">在本地复核自己的稿子 <span>↗</span></a><a href="community/index.html#join">贡献新题或申请复议 <span>↗</span></a></div>
+</section>
+</div>
+</section>
 <section id="start" class="wrap split" aria-labelledby="begin">
 <div><h2 id="begin">带一个问题来试跑</h2>
 <p>先用保存的案例看看查证过程。要查自己的题目，选择对应的宿主，使用个人额度和适合公开检索的内容。</p>
