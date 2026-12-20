@@ -8,6 +8,19 @@ const states = {support:'完整支持',partial:'部分支持',conflict:'明确�
 const responses = new Map();
 let current = CASES[0];
 
+// Fictional replies from the same fixtures as scripts/replay_examples.py.
+function showProof(q, answered) {
+  const proof = PROOFS[q.id];
+  el('proof').hidden = !(answered && proof);
+  if (!answered || !proof) return;
+  const labels = {S:'支持', I:'不足', C:'矛盾'};
+  el('proof-whole').textContent = labels[proof.whole[0]];
+  el('proof-parts').textContent = proof.parts.map(v=>labels[v]).join(' / ');
+  el('proof-review').textContent = proof.review ? labels[proof.outcome] : '一致，未触发';
+  el('proof-note').textContent = proof.note;
+  el('proof').querySelector('details').open = false;
+}
+
 function reviewLink(id) {
   const query = new URLSearchParams({template:'verdict-review.yml',title:'[Review] '+id+' ',case_id:id});
   return repo+'/issues/new?'+query;
@@ -74,6 +87,7 @@ function renderQuestion() {
     b.disabled=!!pick;
   }
   el('feedback').hidden=!pick;
+  showProof(q, !!pick);
   el('share-state').hidden=true;
   if (pick) {
     el('judgment').textContent=(q.answer===pick?'判断一致':'再看标出的词')+' · 参考答案为“'+labels[q.answer]+'”';
@@ -106,7 +120,9 @@ function resetRound(){
   go(CASES[0].id);
 }
 el('next').onclick=()=>{
-  const next=CASES.find(c=>!responses.has(c.id));
+  const start=CASES.indexOf(current)+1;
+  const unanswered=c=>!responses.has(c.id);
+  const next=CASES.slice(start).find(unanswered)||CASES.slice(0,start).find(unanswered);
   if(next) go(next.id); else resetRound();
 };
 el('reset').onclick=()=>{if(confirm('清空练习进度并从第一题开始？')) resetRound()};
