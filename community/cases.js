@@ -1,0 +1,102 @@
+const CASES = [
+  {
+    "id": "C01",
+    "title": "计费单位",
+    "claim": "免费版每个成员每月能导出 20 份报告。",
+    "focus": "每个成员",
+    "a": "免费版每月可导出 20 份报告。多个成员共用同一个团队额度。",
+    "b": "免费版按成员计数，每人每月最多导出 20 份报告。",
+    "answer": "B",
+    "why": "A 给的是团队总额。把团队换成个人，会直接改变多人使用时的可用额度。B 同时说清了对象、周期和数量。",
+    "source": "虚构产品说明",
+    "url": ""
+  },
+  {
+    "id": "C02",
+    "title": "生效时间",
+    "claim": "移动端离线阅读于 3 月 8 日正式开放。",
+    "focus": "正式开放",
+    "a": "3 月 8 日发布公告，移动端离线阅读将于本月下旬开放。",
+    "b": "3 月 8 日起，受邀用户可以申请离线阅读内测资格。",
+    "answer": "none",
+    "why": "公告日期、申请日期和正式开放日期是三件事。两份摘录都没有确认正式开放的时间。",
+    "source": "虚构更新公告",
+    "url": ""
+  },
+  {
+    "id": "C03",
+    "title": "对比基线",
+    "claim": "这次更新让同一台机器上的导出用时比上一版缩短了 40%。",
+    "focus": "比上一版",
+    "a": "同机导出相同文件，旧版用时 10 秒，新版用时 6 秒。",
+    "b": "更新后，导出比在线预览快了 40%。两项均在同一台机器测试。",
+    "answer": "A",
+    "why": "A 给出旧版和新版的同机用时，可以算出 (10 − 6) ÷ 10 = 40%。B 对比的是预览功能。",
+    "source": "虚构性能记录",
+    "url": ""
+  },
+  {
+    "id": "C04",
+    "title": "同义表述",
+    "claim": "取消订阅后，付费功能仍可用到本期结束。",
+    "focus": "本期结束",
+    "a": "取消续费不会提前结束当前订阅，付费权益于本期到期时失效。",
+    "b": "关闭自动续费后，会员功能会保留至当前计费周期结束。",
+    "answer": "both",
+    "why": "两份摘录都说明了停止续费和权益终止的时间。措辞不同，能支持的结论相同。",
+    "source": "虚构订阅条款",
+    "url": ""
+  },
+  {
+    "id": "C05",
+    "title": "返回值",
+    "claim": "Python 的 sorted() 能从可迭代对象生成一个新列表。",
+    "focus": "新列表",
+    "a": "Python lists have a built-in list.sort() method that modifies the list in-place.",
+    "b": "There is also a sorted() built-in function that builds a new sorted list from an iterable.",
+    "answer": "B",
+    "why": "A 说的是修改原列表的 list.sort()。B 明确写出 sorted() 生成新列表。相似的名字不代表相同的行为。",
+    "source": "Python · Sorting Techniques",
+    "url": "https://docs.python.org/3/howto/sorting.html",
+    "accessed": "2026-12-20"
+  },
+  {
+    "id": "C06",
+    "title": "必要条件",
+    "claim": "HTTP 429 响应必须包含 Retry-After 头。",
+    "focus": "必须",
+    "a": "The 429 status code indicates that the user has sent too many requests in a given amount of time (\"rate limiting\").",
+    "b": "The response representations SHOULD include details explaining the condition, and MAY include a Retry-After header indicating how long to wait before making a new request.",
+    "answer": "none",
+    "why": "A 只解释状态码。B 用 MAY 表示可以附带这个头。把可选项写成必选项，改变了规范的要求。",
+    "source": "RFC 6585 · §4",
+    "url": "https://www.rfc-editor.org/rfc/rfc6585#section-4",
+    "accessed": "2026-12-20"
+  },
+  {
+    "id": "C07",
+    "title": "操作顺序",
+    "claim": "Python 字典中，删除一个键再添加它，这个键会排在末尾。",
+    "focus": "删除一个键再添加",
+    "a": "Keys added after deletion are inserted at the end.",
+    "b": "Dictionaries preserve insertion order. Note that updating a key does not affect the order.",
+    "answer": "A",
+    "why": "A 明确说明删除后重新加入的位置。B 说的是更新一个仍然存在的键，不能单独解释删除再添加的结果。",
+    "source": "Python · Mapping Types",
+    "url": "https://docs.python.org/3/library/stdtypes.html#mapping-types-dict",
+    "accessed": "2026-12-20"
+  },
+  {
+    "id": "C08",
+    "title": "适用范围",
+    "claim": "GitHub Pages 每小时构建 10 次的软限制也适用于自定义 GitHub Actions 发布流程。",
+    "focus": "也适用于",
+    "a": "GitHub Pages sites have a soft limit of 10 builds per hour.",
+    "b": "GitHub Pages sites have a soft limit of 10 builds per hour. This limit does not apply if you build and publish your site with a custom GitHub Actions workflow.",
+    "answer": "none",
+    "why": "A 给了次数，没交代例外。B 明确把这种流程排除在外。看到正确的数字，还要核对它适用于谁。",
+    "source": "GitHub Docs · Pages limits",
+    "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+    "accessed": "2026-12-20"
+  }
+];
