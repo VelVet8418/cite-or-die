@@ -1,4 +1,6 @@
 cite-or-die-runs/
+my-review*.json
+cite-or-die-review*.json
 node_modules/
 .DS_Store
 Thumbs.db

@@ -29,6 +29,8 @@
 
 **58 claims → 53 kept, 3 corrected, 2 cut.** A reporter used “updated on 29 May 2026” to support an exemption’s start date. The link worked, but the quote only dated the list. Follow `T3-11` from the [reporter’s notes](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims) to the [checker’s verdict](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md) and [the report’s rejected claims](examples/visa-free-china-2026/report.md#what-we-killed).
 
+[**Compare two excerpts**](https://velvet8418.github.io/cite-or-die/community/) · [Local review desk](https://velvet8418.github.io/cite-or-die/community/#desk) · [Contribute a case](CONTRIBUTING.md) · Interface in Chinese
+
 ## Try it in Claude Code
 
 [Preview offline](#check-a-saved-run) · [CodeBuddy CLI](#codebuddy-cli) · [Benchmarks and limits](#honest-limits)
@@ -136,6 +138,16 @@ Expect **58 claims** and **T3-11 KILL**. The [checker](scripts/check_run.py) sho
 To inspect your own run, replace `--demo` with its **folder path** in quotes. Add `--claim T1-01` to trace a specific ID. The check compares the brief, tracks, verdicts and ledger, then flags unknown or rejected IDs in the report body. A result of **REVIEW** points to rejected IDs mentioned under “Still unknown”. Check whether the report treats them as open questions. **OK** covers these structural checks only. You still need to assess the source and the final wording.
 
 To reproduce the [published benchmark summaries](bench/README.md#reproducing-the-results), run `python -m bench.verify`.
+
+### Review the evidence before seeing the recorded decision
+
+Run this from a checkout. Open [community/index.html](community/index.html) locally in a browser, select the middle tab (本地复核), then import the JSON. Mark missing details, record your decision and download your notes to resume later. The report and ledger stay untouched.
+
+```bash
+python scripts/check_run.py --demo --claim T4-01 --review-out my-review.json
+```
+
+Omit `--claim T4-01` for all claims. Replace `--demo` with a quoted run directory for your own report. The checker validates the run and writes only IDs, original claims and quotes to a **new** file. Keep review files private. The page holds them in memory until you download or leave. Limit of 500 entries and 4 MiB per file.
 
 ## CodeBuddy CLI
 

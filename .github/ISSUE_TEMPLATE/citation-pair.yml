@@ -1,0 +1,61 @@
+name: "Contribute an exercise · 贡献一道题"
+description: "One claim, two short excerpts, one tricky detail. 让读者对照同一句话的两份证据。"
+title: "[Case] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public issue. Use your own fictional text or short excerpts you can lawfully share. English and Chinese are welcome.
+        内容公开。请先查重，只提交可引用的公开文字或原创虚构案例。请勿上传私人报告、复核 JSON、提示词、截图、个人信息、凭据或带访问参数的链接。
+  - type: input
+    id: claim
+    attributes:
+      label: "Claim · 待核对的一句话"
+      placeholder: "社区图书室每天都开放到晚上九点。"
+    validations:
+      required: true
+  - type: textarea
+    id: excerpt_a
+    attributes:
+      label: "Excerpt A · 摘录 A"
+      description: "Keep it short and verbatim. 公开材料请保留原文。"
+    validations:
+      required: true
+  - type: textarea
+    id: excerpt_b
+    attributes:
+      label: "Excerpt B · 摘录 B"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Sources or original fiction · 来源或原创声明"
+      description: "Give public URLs, section names and dates for A and B, or mark both as original fiction. 写明出处、段落与访问日期，或明确标注为原创虚构。"
+    validations:
+      required: true
+  - type: dropdown
+    id: supports
+    attributes:
+      label: "Which excerpt supports the whole claim on its own? · 哪份单独就够？"
+      options:
+        - "Only A · 仅 A"
+        - "Only B · 仅 B"
+        - "Either · 两份都行"
+        - "Neither · 都不够"
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: "Decisive phrase and explanation · 关键原词和理由"
+      description: "Name the exact phrase in the claim and explain what each excerpt establishes. 请说明哪几个字让判断不同。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: "Public use · 公开使用"
+      options:
+        - label: "I can share this material publicly and allow my original contribution to be included under MIT. Third-party quotations keep their original terms. 我可公开分享，并同意本人原创部分按 MIT 收录，第三方引文仍适用原许可。"
+          required: true

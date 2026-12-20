@@ -9,6 +9,7 @@ A pass establishes structural consistency only. No pages are fetched or judged.
 from __future__ import annotations
 
 import argparse
+import json
 from collections import Counter
 from dataclasses import dataclass
 from datetime import date
@@ -37,6 +38,7 @@ class Entry:
     text: str
     verdict: str = ""
     detail: str = ""
+    quote: str = ""
 
 
 def lines(root: Path, name: str) -> list[str]:
@@ -93,7 +95,7 @@ def entries(content: list[str], name: str, number: int | None = None) -> dict[st
                 raise ValueError(f"{location}: invalid access date for {cid}") from exc
             detail = (f'Quote: {evidence["quote"]}\n  '
                       f'Source: {evidence["org"]} ({evidence["date"]})\n  {evidence["url"]}')
-            result[cid] = Entry(location, evidence["claim"], detail=detail)
+            result[cid] = Entry(location, evidence["claim"], detail=detail, quote=evidence["quote"])
         else:
             # Some evidence quotes contain unescaped table pipes (case E2).
             cells = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip("|"))]
@@ -158,7 +160,7 @@ def check_report(root: Path, ledger: dict[str, Entry]) -> tuple[dict[str, list[i
     return hits, notes
 
 
-def check_run(root: Path, claim: str | None = None) -> list[str]:
+def _checked(root: Path, claim: str | None) -> tuple[list[str], dict[str, Entry]]:
     root = root.resolve()
     if not root.is_dir():
         raise ValueError("Give the run folder containing brief.md, ledger.md and report.md")
@@ -205,7 +207,35 @@ def check_run(root: Path, claim: str | None = None) -> list[str]:
                 "", f"  {verdicts[claim].location}", f"  {verdicts[claim].text}",
                 "", f"  {row.location}", f"  report.md: {where}"]
     out += ["", "Structural checks only. Read the source and the final wording before relying on them."]
-    return out
+    return out, claims
+
+
+def check_run(root: Path, claim: str | None = None) -> list[str]:
+    return _checked(root, claim)[0]
+
+
+def export_review(root: Path, path: Path, claim: str | None) -> int:
+    """Export only the original wording, blind to the recorded verdict. Never overwrite."""
+    if path.suffix.lower() != ".json":
+        raise ValueError("choose a new .json file for --review-out")
+    _, claims = _checked(root, claim)
+    rows = [{"id": cid, "claim": row.text, "quote": row.quote}
+            for cid, row in claims.items() if claim is None or cid == claim]
+    # The browser measures maxlength in UTF-16 code units.
+    if any(len(row[key].encode("utf-16-le")) > 24000 for row in rows for key in ("claim", "quote")):
+        raise ValueError("claim or excerpt exceeds the review desk limit of 12000 characters")
+    payload = json.dumps({"format": "cite-or-die/review-v1", "items": rows},
+                         ensure_ascii=False, indent=2) + "\n"
+    if len(payload.encode("utf-8")) > 4 * 1024 * 1024:
+        raise ValueError("review file exceeds 4 MiB, select a single ID with --claim")
+    try:
+        with path.open("x", encoding="utf-8", newline="\n") as output:
+            output.write(payload)
+    except FileExistsError as exc:
+        raise ValueError("review file already exists, choose a new filename") from exc
+    except OSError as exc:
+        raise ValueError("cannot create review file in the selected directory") from exc
+    return len(rows)
 
 
 def main() -> None:
@@ -214,11 +244,19 @@ def main() -> None:
     source.add_argument("folder", type=Path, nargs="?", help="folder containing brief.md")
     source.add_argument("--demo", action="store_true", help="trace T3-11 in the bundled visa case")
     parser.add_argument("--claim", metavar="ID", help="also display one claim and its verdict, e.g. T1-01")
+    parser.add_argument("--review-out", type=Path, metavar="NEW.json",
+                        help="export claims and quotes for local review, optionally limited by --claim")
     args = parser.parse_args()
     if args.claim is not None and not re.fullmatch(CLAIM, args.claim):
         parser.error("expected a claim ID such as T1-01")
     try:
-        result = check_run(DEMO if args.demo else args.folder, args.claim or ("T3-11" if args.demo else None))
+        root = DEMO if args.demo else args.folder
+        if args.review_out is not None:
+            count = export_review(root, args.review_out, args.claim)
+            print(f"Exported {count} item(s). Open community/index.html and import the JSON locally.")
+            print("Contains original claims and quotes. Keep it private. No verdicts were changed.")
+            return
+        result = check_run(root, args.claim or ("T3-11" if args.demo else None))
     except ValueError as exc:
         parser.exit(1, f"Check failed: {exc}\n")
     except (OSError, RuntimeError):

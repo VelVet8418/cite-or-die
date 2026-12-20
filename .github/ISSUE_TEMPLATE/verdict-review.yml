@@ -1,0 +1,30 @@
+name: "Request a review · 申请复议"
+description: "Challenge an exercise or a published example with evidence. 请说明可复核的分歧。"
+title: "[Review] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public discussion. Chinese or English is welcome. Describe the text and the evidence, not a private workflow.
+        这是公开讨论，请勿上传私人报告、复核 JSON、截图、日志、凭据或个人信息。
+  - type: input
+    id: case_id
+    attributes:
+      label: "Exercise or public example · 题号或公开示例编号"
+      placeholder: "C03"
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: "Which words need another look? · 需要复核哪几个字？"
+      description: "Explain what you think the evidence supports and what you would change. 说说证据能证明什么，以及你建议的改法。"
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: "Evidence · 可核对的证据"
+      description: "Point to A or B, or cite a public source with a short quote and access date. 指明摘录 A 或 B，也可以附公开原文、链接及访问日期。"
+    validations:
+      required: true
