@@ -99,3 +99,39 @@ nav{order:3;width:100%;height:42px;justify-content:space-around;gap:10px}nav a{f
 .proof-row span:last-child b{color:var(--accent)}
 #proof details{margin:9px 0 10px;font-size:14px}
 @media(max-width:560px){.proof-row{display:block}.proof-row span{display:flex;justify-content:space-between;margin:6px 0;padding:4px 0;border:0;border-bottom:1px dotted var(--edge)}.proof-row b{font-size:14px}.edition{font-size:13px}}
+
+/* The dispatch sheet and its detachable receipt. */
+.topic,.letters{display:inline-block;margin-top:9px;font-size:14px;font-weight:650}
+.nightshift{display:grid;grid-template-columns:minmax(0,1fr) minmax(312px,32%);gap:clamp(25px,4vw,60px);padding-block:38px;align-items:start}
+.dispatch .top{color:var(--ink);padding-bottom:10px}
+.dispatch .top small{font-size:14px;color:var(--muted)}
+#slips>div{border-bottom:1px dashed var(--edge)}
+#slips button{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:12px;padding:13px 6px;width:100%}
+#slips button:disabled{opacity:1}
+#slips button:enabled:hover{background:#f8edd4}
+#slips button[aria-pressed=true]{background:linear-gradient(93deg,#ffedce,transparent)}
+#slips button strong{display:block;font:900 clamp(17px,1.7vw,23px)/1.45 Georgia,'Songti SC',SimSun,serif;margin-block:2px}
+#slips button small{font:700 13px/1.4 Georgia,serif;color:var(--accent);letter-spacing:.06em}
+#slips button span span,.unsealed{color:var(--muted);font-size:14px}
+#slips button b,#places b{display:grid;place-items:center;flex:none;width:64px;height:52px;border:2px dashed var(--edge);color:var(--muted);font:700 15px/1.15 Georgia,SimSun,serif}
+#slips button[aria-pressed=true] b,#places b.inked{border:4px double currentColor;color:var(--red);transform:rotate(-9deg);font-size:21px}
+@media(prefers-reduced-motion:no-preference){
+@keyframes impress{from{transform:rotate(-14deg) scale(1.35);opacity:.3}}
+#slips button[aria-pressed=true] b,#places b.inked{animation:impress .17s ease-out}
+}
+.unsealed{padding:0 6px 14px;color:var(--ink)}
+.unsealed b{color:var(--accent);margin-right:8px}
+.unsealed p{color:var(--muted);margin:6px 0}
+.dispatch .minor,.press p{margin-top:12px}
+.press{min-width:0}.stub{background:#fff9ea;border-top:7px solid var(--ink);padding:18px 24px 29px;text-align:center;box-shadow:0 5px 16px #63482922;clip-path:polygon(0 0,100% 0,100% 100%,96% 97%,92% 100%,88% 97%,84% 100%,80% 97%,76% 100%,72% 97%,68% 100%,64% 97%,60% 100%,56% 97%,52% 100%,48% 97%,44% 100%,40% 97%,36% 100%,32% 97%,28% 100%,24% 97%,20% 100%,16% 97%,12% 100%,8% 97%,4% 100%,0 97%)}
+#places{display:flex;justify-content:center;gap:23px;padding:16px 0 8px;border-top:1px dashed var(--edge);margin-top:9px}
+.stub button{margin-top:13px;width:100%}.stub .link{font-size:16px}
+#shift-result{margin:21px 0 12px}#shift-score{color:var(--red)}
+#presets{font-size:14px;margin-top:8px}
+#presets div{display:flex;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--edge);padding:7px 0}
+.press pre{font-size:13px}
+@media(max-width:890px){.nightshift{grid-template-columns:1fr;padding-block:23px}.press{display:grid;gap:12px}.press details,.letters{margin-top:0}}
+@media(max-width:760px) and (min-width:681px){nav{gap:12px}nav a{font-size:14px}}
+@media(max-width:480px){nav{gap:5px}nav a{font-size:clamp(13px,3.65vw,15px)}
+#slips button{gap:5px;padding-inline:0}#slips button b{width:43px;height:38px;font-size:13px}#slips button[aria-pressed=true] b{font-size:16px}
+#slips button span span{font-size:13px}.dispatch .top small,.topic{font-size:13px}.nightshift{gap:18px}.dispatch h2{font-size:19px}}

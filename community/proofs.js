@@ -43,5 +43,21 @@ const PROOFS = {
     "route": "agree",
     "outcome": "S",
     "note": "两路都误把同时发生当成因果关系，一致时不会触发复核。编辑仍应删掉“导致”，保留可证实的两件事。"
+  },
+  "C13": {
+    "whole": "S MATCH",
+    "parts": ["S", "S"],
+    "review": null,
+    "route": "agree",
+    "outcome": "S",
+    "note": "两句合读能确认两天的服务内容。两路都支持，编辑也同意。"
+  },
+  "C14": {
+    "whole": "I TIME",
+    "parts": ["I"],
+    "review": null,
+    "route": "agree",
+    "outcome": "I",
+    "note": "两路都因没有直接写出“半小时”而误拦。用闭馆时间减去停止入场时间，就能验证原句。"
   }
 };

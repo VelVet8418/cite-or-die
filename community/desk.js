@@ -18,6 +18,7 @@ function showProof(q, answered) {
   el('proof-parts').textContent = proof.parts.map(v=>labels[v]).join(' / ');
   el('proof-review').textContent = proof.review ? labels[proof.outcome] : '一致，未触发';
   el('proof-note').textContent = proof.note;
+  el('rewrite').hidden = q.id !== 'C12';
   el('proof').querySelector('details').open = false;
 }
 
@@ -253,8 +254,8 @@ window.addEventListener('beforeunload',event=>{
 });
 function route(){
   const key=location.hash.slice(1);
-  const page=['desk','join'].includes(key)?key:'practice';
-  for(const id of ['practice','desk','join']){
+  const page=['desk','join','shift'].includes(key)?key:'practice';
+  for(const id of ['practice','desk','join','shift']){
     el(id).hidden=page!==id;
     if(page===id) el('nav-'+id).setAttribute('aria-current','page');
     else el('nav-'+id).removeAttribute('aria-current');
