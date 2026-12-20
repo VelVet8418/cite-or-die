@@ -14,6 +14,7 @@ from collections import Counter
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
+from hashlib import sha256
 import re
 import sys
 
@@ -39,6 +40,10 @@ class Entry:
     verdict: str = ""
     detail: str = ""
     quote: str = ""
+    source: str = ""
+    url: str = ""
+    reason: str = ""
+    correction: str = ""
 
 
 def lines(root: Path, name: str) -> list[str]:
@@ -61,7 +66,52 @@ def same_ids(expected, actual, name: str) -> None:
             raise ValueError(f"{name}: {label} {', '.join(sorted(diff))}")
 
 
-def entries(content: list[str], name: str, number: int | None = None) -> dict[str, Entry]:
+def validate_cells(cells: list[str], location: str) -> None:
+    """Require the current role contract for newly compiled runs only."""
+    if len(cells) != 5 or cells[1] not in ("KEEP", "FIX", "KILL"):
+        raise ValueError(f"{location}: expected five columns and KEEP, FIX or KILL")
+    _, verdict, reason, evidence, correction = cells
+    blank = {"", "—", "-"}
+    reasons = {"no-source", "quote-not-found", "dead-link", "not-supported", "outdated"}
+    allowed = reasons if verdict == "KILL" else blank
+    if reason not in allowed:
+        raise ValueError(f"{location}: exactly KILL needs a reason code")
+    if (correction not in blank) != (verdict == "FIX"):
+        raise ValueError(f"{location}: exactly FIX needs a correction")
+    if evidence in blank:
+        raise ValueError(f"{location}: missing evidence")
+
+
+def honest_empty(content: list[str]) -> bool:
+    text = "\n".join(content)
+    return bool(re.search(r"^## Claims\s+## Not found / unsure\s+[-*]\s+\S", text, re.M))
+
+
+def fingerprint(*parts: list[str]) -> str:
+    # Ignore platform line endings, preserve field boundaries.
+    return sha256(json.dumps(parts, ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
+def stamps_for(brief: list[str], stamps: dict[str, str], body: list[str]) -> list[str]:
+    refs = {"brief.md": fingerprint(brief), **stamps, "ledger.md": fingerprint(body)}
+    return [f"<!-- cite-or-die:{name} {stamp} -->" for name, stamp in refs.items()]
+
+
+def track_names(root: Path, brief: list[str]) -> list[str]:
+    names = TRACK.findall("\n".join(brief))
+    if (not 3 <= len(names) <= 5 or not all(TRACK_FILE.fullmatch(n) for n in names)
+            or sorted(int(n[:2]) for n in names) != list(range(1, len(names) + 1))):
+        raise ValueError("brief.md: expected 3 to 5 distinct, numbered tracks/NN-name.md paths")
+    for folder in ("tracks", "verdicts"):
+        if not (root / folder).resolve().is_relative_to(root):
+            raise ValueError(f"{folder}/: outside the run folder")
+        if any(p.name not in names for p in (root / folder).glob("[0-9][0-9]-*.md")):
+            raise ValueError(f"{folder}/: unexpected numbered file not listed in brief.md")
+    return sorted(names)
+
+
+def entries(content: list[str], name: str, number: int | None = None, *,
+            strict: bool = False) -> dict[str, Entry]:
     """Read a track, its verdicts or the ledger. Keep source line numbers."""
     track = name.startswith("tracks/")
     result = {}
@@ -95,7 +145,9 @@ def entries(content: list[str], name: str, number: int | None = None) -> dict[st
                 raise ValueError(f"{location}: invalid access date for {cid}") from exc
             detail = (f'Quote: {evidence["quote"]}\n  '
                       f'Source: {evidence["org"]} ({evidence["date"]})\n  {evidence["url"]}')
-            result[cid] = Entry(location, evidence["claim"], detail=detail, quote=evidence["quote"])
+            source = f'[{evidence["org"]}]({evidence["url"]})'
+            result[cid] = Entry(location, evidence["claim"], detail=detail,
+                                quote=evidence["quote"], source=source, url=evidence["url"])
         else:
             # Some evidence quotes contain unescaped table pipes (case E2).
             cells = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip("|"))]
@@ -109,6 +161,8 @@ def entries(content: list[str], name: str, number: int | None = None) -> dict[st
                     raise ValueError(f"{location}: missing strike-through for {cid}")
                 detail = cells[3]
             else:
+                if strict:
+                    validate_cells(cells, location)
                 label = LABELS.get(cells[1])
                 detail = " | ".join(cells[3:-1])
                 if label == "KILL":
@@ -121,8 +175,11 @@ def entries(content: list[str], name: str, number: int | None = None) -> dict[st
                     detail += f"\n  Correction: {cells[-1]}"
             if not label:
                 raise ValueError(f"{location}: invalid verdict for {cid}")
-            result[cid] = Entry(location, detail, label)
+            result[cid] = Entry(location, detail, label, reason=cells[2] if label == "KILL" else "",
+                                correction=cells[-1] if label == "FIX" else "")
     if not result:
+        if track and honest_empty(content):
+            return {}
         raise ValueError(f"{name}: no claim IDs found")
     return result
 
@@ -160,25 +217,47 @@ def check_report(root: Path, ledger: dict[str, Entry]) -> tuple[dict[str, list[i
     return hits, notes
 
 
-def _checked(root: Path, claim: str | None) -> tuple[list[str], dict[str, Entry]]:
+def _checked(root: Path, claim: str | None) -> tuple[list[str], dict[str, Entry], dict[str, Entry]]:
     root = root.resolve()
     if not root.is_dir():
         raise ValueError("Give the run folder containing brief.md, ledger.md and report.md")
-    names = TRACK.findall("\n".join(lines(root, "brief.md")))
-    if (not 3 <= len(names) <= 5 or not all(TRACK_FILE.fullmatch(n) for n in names)
-            or sorted(int(n[:2]) for n in names) != list(range(1, len(names) + 1))):
-        raise ValueError("brief.md: expected 3 to 5 distinct, numbered tracks/NN-name.md paths")
+    brief = lines(root, "brief.md")
+    names = track_names(root, brief)
     claims, verdicts = {}, {}
-    for folder, dest in (("tracks", claims), ("verdicts", verdicts)):
-        for name in sorted(names):
-            path = f"{folder}/{name}"
-            rows = entries(lines(root, path), path, int(name[:2]))
-            dest.update(rows)
-        extras = [p for p in (root / folder).glob("[0-9][0-9]-*.md") if p.name not in names]
-        if extras:
-            raise ValueError(f"{folder}/: unexpected numbered file not listed in brief.md")
+    stamps = {}
+    for name in names:
+        track = lines(root, f"tracks/{name}")
+        rows = entries(track, f"tracks/{name}", int(name[:2]))
+        claims.update(rows)
+        if not rows:
+            if (root / "verdicts" / name).exists():
+                raise ValueError(f"verdicts/{name}: unexpected verdict for an empty track")
+            stamps[name] = fingerprint(track, [])
+            continue
+        content = lines(root, f"verdicts/{name}")
+        verdicts.update(entries(content, f"verdicts/{name}", int(name[:2])))
+        stamps[name] = fingerprint(track, content)
     same_ids(claims, verdicts, "verdicts/")
     ledger_lines = lines(root, "ledger.md")
+    if any(line.startswith("<!-- cite-or-die:") for line in ledger_lines):
+        for name in ("pages.json", "coverage.txt"):
+            snapshot = root / name
+            bound = any(line.startswith(f"<!-- cite-or-die:{name} ") for line in ledger_lines)
+            if not bound:
+                if snapshot.exists() or snapshot.is_symlink():
+                    raise ValueError(f"ledger.md: {name} was not bound at compilation")
+                continue
+            if (snapshot.is_symlink() or not snapshot.is_file()
+                    or not snapshot.resolve().is_relative_to(root)):
+                raise ValueError(f"ledger.md: missing or invalid {name}")
+            with snapshot.open("rb") as file:
+                raw = file.read(16 * 1024 * 1024 + 1)
+            if len(raw) > 16 * 1024 * 1024:
+                raise ValueError(f"{name} exceeds 16 MiB")
+            stamps[name] = sha256(raw).hexdigest()
+        body = [line for line in ledger_lines if not line.startswith("<!-- cite-or-die:")]
+        if ledger_lines != body + stamps_for(brief, stamps, body):
+            raise ValueError("ledger.md: ledger or upstream content changed, run compile_ledger.py --plan")
     ledger = entries(ledger_lines, "ledger.md")
     same_ids(claims, ledger, "ledger.md")
     for cid, item in ledger.items():
@@ -207,7 +286,7 @@ def _checked(root: Path, claim: str | None) -> tuple[list[str], dict[str, Entry]
                 "", f"  {verdicts[claim].location}", f"  {verdicts[claim].text}",
                 "", f"  {row.location}", f"  report.md: {where}"]
     out += ["", "Structural checks only. Read the source and the final wording before relying on them."]
-    return out, claims
+    return out, claims, ledger
 
 
 def check_run(root: Path, claim: str | None = None) -> list[str]:
@@ -218,7 +297,7 @@ def export_review(root: Path, path: Path, claim: str | None) -> int:
     """Export only the original wording, blind to the recorded verdict. Never overwrite."""
     if path.suffix.lower() != ".json":
         raise ValueError("choose a new .json file for --review-out")
-    _, claims = _checked(root, claim)
+    _, claims, _ = _checked(root, claim)
     rows = [{"id": cid, "claim": row.text, "quote": row.quote}
             for cid, row in claims.items() if claim is None or cid == claim]
     # The browser measures maxlength in UTF-16 code units.
@@ -238,15 +317,105 @@ def export_review(root: Path, path: Path, claim: str | None) -> int:
     return len(rows)
 
 
+def locate_gap(claim: str, gap: str) -> tuple[int, int] | None:
+    """Return an unambiguous half-open span, counting Unicode code points."""
+    if not gap.strip() or not any(c.isalnum() for c in gap):
+        return None
+    start = claim.find(gap)
+    if start < 0 or claim.find(gap, start + 1) >= 0:
+        return None
+    return start, start + len(gap)
+
+
+def review_rows(path: Path) -> list[dict]:
+    """Read the same bounded interchange format as the local review desk."""
+    if path.suffix.lower() != ".json" or not path.is_file():
+        raise ValueError("choose a review .json file")
+    with path.open("rb") as handle:
+        data = handle.read(4 * 1024 * 1024 + 1)
+    if len(data) > 4 * 1024 * 1024:
+        raise ValueError("review file exceeds 4 MiB")
+    try:
+        obj = json.loads(data.decode("utf-8-sig"))
+    except (ValueError, RecursionError) as exc:
+        raise ValueError("invalid review JSON") from exc
+    if not isinstance(obj, dict) or obj.get("format") != "cite-or-die/review-v1":
+        raise ValueError("expected cite-or-die/review-v1")
+    items = obj.get("items")
+    if not isinstance(items, list) or not 1 <= len(items) <= 500:
+        raise ValueError("expected 1 to 500 review items")
+    seen = set()
+    for i, row in enumerate(items, 1):
+        cid = row.get("id") if isinstance(row, dict) else None
+        if not isinstance(cid, str) or not re.fullmatch(CLAIM, cid):
+            raise ValueError(f"review item {i}: use only exported track IDs, no manual rows")
+        if cid in seen:
+            raise ValueError(f"duplicate review for {cid}")
+        seen.add(cid)
+        for field, limit in (("claim", 12000), ("quote", 12000), ("gap", 500), ("note", 3000)):
+            value = row.get(field, "" if field in ("gap", "note") else None)
+            if not isinstance(value, str) or len(value.encode("utf-16-le", errors="surrogatepass")) > 2 * limit:
+                raise ValueError(f"{cid}: invalid review {field}")
+        if row.get("verdict", "") not in ("", "support", "partial", "conflict", "unclear"):
+            raise ValueError(f"{cid}: invalid review verdict")
+    return items
+
+
+def reconcile(root: Path, path: Path) -> list[str]:
+    """Compare the original, blind review to the ledger. Never change a verdict."""
+    summary, claims, ledger = _checked(root, None)
+    items = review_rows(path)
+    pending = 0
+    queue = []
+    for row in items:
+        cid = row["id"]
+        entry = claims.get(cid)
+        if not entry or (row["claim"], row["quote"]) != (entry.text, entry.quote):
+            raise ValueError(f"{cid}: different run or edited text, export again and re-review")
+        review = row.get("verdict")
+        if not review:
+            pending += 1
+            continue
+        previous = ledger[cid].verdict
+        # The desk sees the original quote, not a corrected statement or the live URL.
+        # A difference prompts inspection, not a vote on the checker's full decision.
+        if (previous == "KEEP") == (review == "support"):
+            continue
+        gap = row.get("gap", "")
+        span = locate_gap(entry.text, gap)
+        where = f"claim[{span[0]}:{span[1]}]" if span else "gap not uniquely located"
+        if previous == "KEEP":
+            priority = {"conflict": 0, "partial": 1, "unclear": 2}[review]
+            action = "check the cited wording"
+        else:
+            priority = 3
+            action = "check the correction" if previous == "FIX" else "check source availability and reason"
+        queue.append((priority, not bool(span), cid,
+                      f"{cid} {previous} / {review} | {entry.location} | {ledger[cid].location} | {where} | {action}"))
+    queue.sort()
+    return [
+        *summary[:-2], "",
+        f"Reviewed: {len(items) - pending} | Pending: {pending} | Outside file: {len(claims) - len(items)}",
+        f"Review queue: {len(queue)} (original claim vs. ledger, not a correctness score)",
+        *(line for *_, line in queue),
+        "Spans are zero-based [start:end) in the original claim. No verdicts changed.",
+    ]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Check saved claim IDs, verdicts and counts offline.")
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument("folder", type=Path, nargs="?", help="folder containing brief.md")
     source.add_argument("--demo", action="store_true", help="trace T3-11 in the bundled visa case")
     parser.add_argument("--claim", metavar="ID", help="also display one claim and its verdict, e.g. T1-01")
-    parser.add_argument("--review-out", type=Path, metavar="NEW.json",
+    outputs = parser.add_mutually_exclusive_group()
+    outputs.add_argument("--reconcile", type=Path, metavar="REVIEW.json",
+                         help="compare desk judgments with this run, without writing files")
+    outputs.add_argument("--review-out", type=Path, metavar="NEW.json",
                         help="export claims and quotes for local review, optionally limited by --claim")
     args = parser.parse_args()
+    if args.reconcile is not None and args.claim is not None:
+        parser.error("--reconcile uses the IDs in the review file, omit --claim")
     if args.claim is not None and not re.fullmatch(CLAIM, args.claim):
         parser.error("expected a claim ID such as T1-01")
     try:
@@ -256,7 +425,10 @@ def main() -> None:
             print(f"Exported {count} item(s). Open community/index.html and import the JSON locally.")
             print("Contains original claims and quotes. Keep it private. No verdicts were changed.")
             return
-        result = check_run(root, args.claim or ("T3-11" if args.demo else None))
+        if args.reconcile is not None:
+            result = reconcile(root, args.reconcile)
+        else:
+            result = check_run(root, args.claim or ("T3-11" if args.demo else None))
     except ValueError as exc:
         parser.exit(1, f"Check failed: {exc}\n")
     except (OSError, RuntimeError):

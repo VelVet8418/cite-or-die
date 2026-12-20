@@ -1,0 +1,31 @@
+# Release notes
+
+## v0.2.0 · 2026-12-20
+
+[Try the new exercises](https://velvet8418.github.io/cite-or-die/community/#C09) · [中文使用说明](README.zh-CN.md) · [English guide](README.md)
+
+### 逐条核对，保留原判
+
+- **离线核对原文。** 提供网页纯文本快照后，可以定位引文并检查是否有多处命中。命中只说明文字存在。
+- **拆开主张。** 在完整语境中核对名单、限定条件和因果关系。复核保留句和修正句时，可以查看具体缺口。
+- **只把分歧送复核。** 分别收集整句判断和逐项判断。第三份提示仅包含分歧项，不透露已有答案。漏答和无效编号单列补核。这个工具不会改写原判。
+- **按需编译账本。** 先查看运行计划，再决定是否创建账本。只有主动提供对应文件才启用快照或逐项证据约束。保留旧运行目录，重建请用新目录。
+
+社区新增 C09 至 C12。四组虚构摘录与预填答复可在本地复现。C12 特意让两路都判断错误，提醒读者复核一致项。这些例子仅测试程序行为。
+
+### Replay the new examples
+
+From the source directory, use Python 3.10 or later. No account, network access or additional packages are needed for these commands.
+
+```bash
+python scripts/replay_examples.py
+python scripts/verify_sources.py --demo
+python scripts/check_coverage.py --demo
+python scripts/triage_claims.py --demo
+```
+
+The first command puts C09, C10 and C11 in the review queue. C12 illustrates a shared mistake. The input passages and reviewer replies are fictional fixtures. They provide no estimate of model accuracy.
+
+This release adds optional checks for quote positions, individual parts of a claim and independent reviews. The review commands use saved files and never call a model. Live research still requires a supported host. The original research verdicts remain unchanged. Checks for page text and itemized evidence apply only when their corresponding files are supplied before ledger compilation.
+
+See [the file formats](skills/research/references/formats.md) for review keys, JSON fields and coordinate systems. Earlier benchmark records are unchanged.

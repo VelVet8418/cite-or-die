@@ -9,9 +9,10 @@
 <title>社区编辑部 · Cite or Die</title>
 <meta name="description" content="同一句话，换份证据还成立吗？并排核对两份摘录、贡献新题，或在本地复核自己的调研。">
 <link rel="icon" href="mark.svg?v=night1" type="image/svg+xml">
-<link rel="stylesheet" href="desk.css?v=night1">
-<script defer src="cases.js"></script>
-<script defer src="desk.js"></script>
+<link rel="stylesheet" href="desk.css?v=020">
+<script defer src="cases.js?v=020"></script>
+<script defer src="proofs.js?v=020"></script>
+<script defer src="desk.js?v=020"></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -27,7 +28,8 @@
 <section id="practice" class="view" hidden>
 <div class="wrap intro">
 <div><div class="section-name">社区编辑部<small lang="en">THE COPY DESK</small></div><h1>换一份证据，<span>还成立吗？</span></h1>
-<p>同一句主张，两份摘录。只按眼前的文字判断。</p></div>
+<p>同一句主张，两份摘录。只按眼前的文字判断。</p>
+<a class="edition" href="#C09"><b>v0.2.0</b> 新题 C09–C12 · 答完看双路校样 →</a></div>
 <a class="write" href="#join"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 15 12-12 5 5L9 20l-6 1zM13 6l5 5"/></svg>我也来出一题</a>
 </div>
 <div class="surface"><div class="wrap layout">
@@ -46,6 +48,14 @@
 </fieldset>
 <div id="feedback" tabindex="-1" hidden>
 <strong id="judgment"></strong><p id="reason"></p>
+<section id="proof" aria-labelledby="proof-title" hidden>
+<div class="between"><h3 id="proof-title">双路校样 · 摘录 A</h3><small>虚构答复 · 离线回放</small></div>
+<div class="proof-row"><span>整句初判<b id="proof-whole"></b></span><span>逐项核对<b id="proof-parts"></b></span><span>复核<b id="proof-review"></b></span></div>
+<p id="proof-note"></p>
+<details><summary>在本地重放这四条记录</summary>
+<p>下载 <a href="https://github.com/VelVet8418/cite-or-die/archive/refs/tags/v0.2.0.zip">v0.2.0 源码</a>，解压后在仓库根目录运行。预填的答复用于检查分歧分流和原文位置，不代表模型成绩。</p>
+<pre>python scripts/replay_examples.py</pre></details>
+</section>
 <div class="between"><a id="object" href="https://github.com/VelVet8418/cite-or-die/issues">我有不同看法 ↗</a><button id="next" class="solid">下一题</button></div>
 </div>
 <div id="finish" hidden><h3 id="summary"></h3><p id="revisit"></p><a href="#desk">拿自己的报告试一条 →</a></div>
@@ -107,5 +117,5 @@
 <p><a href="https://github.com/VelVet8418/cite-or-die/blob/main/CONTRIBUTING.md">阅读协作规则 ↗</a>　<a href="https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml">反馈插件使用问题 ↗</a></p>
 </section>
 </main>
-<footer class="wrap between"><span>cite-or-die 引用核查社区 · AI 辅助制作</span><div><a href="https://velvet8418.github.io/cite-or-die/#start">试用插件</a><a href="https://github.com/VelVet8418/cite-or-die/issues">GitHub Issues ↗</a></div></footer>
+<footer class="wrap between"><span>cite-or-die v0.2.0 · 引用核查社区 · AI 辅助制作</span><div><a href="https://velvet8418.github.io/cite-or-die/#start">试用插件</a><a href="https://github.com/VelVet8418/cite-or-die/issues">GitHub Issues ↗</a></div></footer>
 </body></html>

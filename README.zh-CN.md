@@ -24,12 +24,16 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.1.0" src="https://img.shields.io/badge/version-0.1.0-C8372D?style=flat-square">
+  <img alt="v0.2.0" src="https://img.shields.io/badge/version-0.2.0-C8372D?style=flat-square">
 </p>
 
 **58 条说法，保留 53 条，改正 3 条，毙掉 2 条。** 免签案例里，记者引用“更新至2026年5月29日”来证明政策生效日期。链接能打开，但摘录只说明名单何时更新。沿着 `T3-11`，可以从[记者原稿](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims)看到[核查理由](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md)，再看[报告如何交代这条删稿](examples/visa-free-china-2026/report.md#what-we-killed)。
 
 [**试判两份引文**](https://velvet8418.github.io/cite-or-die/community/) · [本地复核自己的稿子](https://velvet8418.github.io/cite-or-die/community/#desk) · [贡献一道题](CONTRIBUTING.md)
+
+**v0.2.0 更新** · [试判四道新题](https://velvet8418.github.io/cite-or-die/community/#C09) · [版本说明](CHANGELOG.md)
+
+下载源码后，在仓库根目录用 Python 3.10+ 运行 `python scripts/replay_examples.py`。四组自编练习演示两路怎么产生分歧，以及两路都看走眼时会发生什么。命令只回放预填答复，不需要账号或模型。
 
 ## 在 Claude Code 里跑一次
 
@@ -149,6 +153,66 @@ python scripts/check_run.py --demo --claim T4-01 --review-out my-review.json
 
 不加 `--claim T4-01` 可导出整份示例。核对自己的结果时，把 `--demo` 换成带引号的报告文件夹路径。导出前检查结构，目标文件必须是新文件。导出只包含编号、记者原句和摘录，不提前显示原判。文件可能含敏感文字，请妥善保管，勿上传到 Issue。页面不会自动保存，离开前请下载。每份最多 500 条、4 MiB。
 
+将复核台下载的 JSON 与同一份报告对照，可运行下列命令。列表优先显示账本保留、复核却发现冲突或缺口的原句，再列出原句被改删但复核认为完整支持的情况。回查时用行号和原句字符位置定位。位置从 0 开始，右端不含。编号、原句、摘录必须一致。手工新增的条目请单独保存。命令只读，不会改判。
+
+```bash
+python scripts/check_run.py --demo --reconcile cite-or-die-review.json
+```
+
+### 在网页快照中定位引文
+
+```bash
+python scripts/verify_sources.py --demo
+python scripts/verify_sources.py "cite-or-die-runs/<run>" --pages snapshots.json --json
+```
+
+先离线试跑第一条命令。演示的 T1-02 能找到原句，但主张把 20 美元写成了 30 美元，所以定位是 `exact`，仍要走 `deep` 深查。第二条命令检查真实运行目录，需提供与记者稿 URL 完全一致、由可信工具提取的页面纯文本。下面用虚构数据演示 `snapshots.json` 的格式。
+
+```json
+{"format":"cite-or-die/pages-v1","pages":[{"url":"https://example.org/desk","captured":"2026-12-20","text":"Visitor guide\nEntry is free.\nTours cost $20."}]}
+```
+
+脚本只读本地数据，不访问网址，不自动放行。唯一命中时给出原始字符串位置，按 Unicode 码点从 0 计数，右端不含。`normalized` 允许空白、弯引号和字符规范分解差异。重复、缺失、无效的引文都需回查。详见[快照格式和分流规则](skills/research/references/formats.md#page-snapshots)。
+
+`--pages` 仅用于检查。若要约束账本，请在编译前把完整快照作为 `pages.json` 放到运行目录。KEEP 或 FIX 的引文无法唯一定位，或 `quote-not-found` 与命中记录矛盾，都会阻止编译。账本将记录快照文件指纹。请勿公开网页快照。
+
+### 逐项核对一条主张
+
+```bash
+python scripts/check_coverage.py --demo
+python scripts/check_coverage.py "cite-or-die-runs/<run>" --prompt
+python scripts/check_coverage.py "cite-or-die-runs/<run>" --answers review.txt --json
+```
+
+演示包含漏掉一个名单成员、从同时发生推断因果、引用价格与原文不符三种情况。真实运行时，在核查员给出判定后、编译账本前使用。`--prompt` 会在本地显示主张、摘录和核查项，请保留在本地。命令本身不调用模型。KEEP 按原句检查，FIX 检查修正后的完整句子，KILL 仍保留在账本里。
+
+复核人按核查项逐行回答。支持或矛盾都需给出一段能在摘录中唯一定位的原文。`covered` 表示所有项都被标成支持且引文定位成功，仍需人判断含义。可用 `--answers` 单独检查。若要让缺项、证据不足或引文定位失败阻止账本生成，请在编译前将答复作为 `coverage.txt` 放在运行目录。详见[回答格式与局限](skills/research/references/formats.md#itemized-coverage)。
+
+### 只复核两路判断有分歧的条目
+
+先运行内置演示。真实任务请在已有独立核查表后使用。脚本只在本地读取文件，`--prompt` 会显示待审句子和摘录，请仅交给获准查看材料的人或会话。
+
+```bash
+python scripts/triage_claims.py --demo
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --prompt whole
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --prompt parts
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --whole whole.txt --parts parts.txt --prompt review
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --whole whole.txt --parts parts.txt --review review.txt --json
+```
+
+1. 将两份初审提示分别交给独立复核人或全新会话。一个看整句，一个逐项查。分别将原样答复保存在 `whole.txt` 和 `parts.txt`。
+2. 第四条命令只输出分歧项，隐藏两路初判。请用新的会话独立复核，保存为 `review.txt`。没有分歧时跳过第三次核查，最后一条命令去掉 `--review review.txt`。
+3. 查看最后的建议和字符位置。缺项、过期编号或引用越界需要补核。两路可能一起犯错。`complete` 只表示答复齐全且格式有效，脚本不会改判或写入账本。详见[分歧复核格式](skills/research/references/formats.md#disagreement-review)。
+
+### 本地编译账本
+
+在核查结束、编辑成稿之前运行。第一条只读，指出缺失或格式有误的轨道。第二条核对所有编号、判定和修正后创建账本，拒绝覆盖已有文件。成稿后用 `check_run.py` 检查编号与输入是否变化。程序不判断语义。旧报告继续用原来的检查命令。
+
+```bash
+python scripts/compile_ledger.py "cite-or-die-runs/<run>" --plan
+python scripts/compile_ledger.py "cite-or-die-runs/<run>" --build
+```
+
 ## CodeBuddy CLI
 
 **CodeBuddy CLI 2.191.0** 在 2026-12-14 跑通过一次三名记者并行的调研。第一次安装后能看见插件，派任务时却找不到记者。显式加载插件通道后，三个岗位都可以调度。先在终端安装并检查启用状态。
@@ -177,9 +241,9 @@ codebuddy -p --channels plugin:cite-or-die@cite-or-die "/cite-or-die:research 20
 
 ## 坦白说的局限
 
-- **隔离只到工具级，没到路径级。** 核查员确实没有写工具；但「记者只写自己的文件」目前只是提示词里的规定，v0.2 用 hook 强制。主编就是你自己的会话，拥有全部工具；「只记录判定、不改判定」同样只是提示词里的规定。
+- **隔离只到工具级，没到路径级。** 核查员确实没有写工具；但「记者只写自己的文件」目前只是提示词里的规定，暂未通过 hook 强制执行。主编就是你自己的会话，拥有全部工具；「只记录判定、不改判定」同样只是提示词里的规定。
 - **独立性是弱化版。** 核查员和记者用的是同一家族的不同档位（`opus` 对 `sonnet`），不是不同家族的模型。文献更推荐跨家族核查，而 Claude Code 只提供 Claude 模型。
-- **原文比对靠模型，不是字符串比较。** WebFetch 返回的是处理过的网页文本，所以 KEEP 可能是近似匹配，KILL 也可能是抓取造成的误判。
+- **没有原文快照时，比对仍依赖模型。** WebFetch 可能改写网页内容。即使能在快照里定位原句，也要独立判断它是否支持主张、是否仍然有效。
 - **单个 agent 加自查得分最高。** 12 道题里，单人自查的句子引用支持率为 **61.4%**（145/236），编辑部为 **51.7%**（247/478）。编辑部平均每题用时 **39.1 分钟**，约为单人自查（**13.6 分钟**）的 **2.9 倍**。[完整评测](bench/README.md) 列出了参考文献对计分的影响和账本里的删改记录。
 - **单独测试核查员时，最容易漏判的是「证据不足」。** 621 条人工标注的断言中，二元准确率为 **82.8%**。83 条证据不足的断言只判对了 13 条。[预先登记的新提示词](bench/results/deepfact/B6/VERDICT.md) 把这个数字提高到 17 条，仍低于 30% 的采纳门槛，默认提示词保持不变。
 - **预留足够的时间和预算。** 一次运行最多派出 11 个子代理（5 名记者、5 名核查员、1 位编辑），每个岗位失败后最多重试一次。需要向读者说明哪些话改过、哪些删掉、理由是什么时，账本尤其有用。
@@ -224,7 +288,7 @@ cite-or-die 押注的点更窄：**把毙稿账本作为一等交付物**；核�
 
 ## 路线图
 
-- **v0.2** 计划用 hook 限制记者只能写自己的文件，并补齐设计文档的中文版。
+- 后续计划用 hook 限制记者只能写自己的文件，并补齐设计文档的中文版。
 - **v0.3**：通过共享的 skill 支持其他宿主（Codex、Gemini CLI）；可选的跨家族核查员。
 
 ## 致谢

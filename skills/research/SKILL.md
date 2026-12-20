@@ -22,6 +22,8 @@ If the topic is empty, ask the user for one and stop.
 | Fact-checker ×N | subagent `cite-or-die:fact-checker` | WebSearch, WebFetch, Read — no write tools | nothing; returns a verdict table |
 | Editor ×1 | subagent `cite-or-die:editor` | Read, Write | `report.md` only |
 
+Use the installed plugin directory (the parent of `skills/`) for `<plugin-root>` and the absolute run directory for `<run>`. Script steps require Python 3.10+ and shell access. Use the manual steps if your host lacks either.
+
 Exact file shapes are in [references/formats.md](references/formats.md). Read it before Phase 1.
 
 ## Phase 0 — Set up (or resume)
@@ -30,10 +32,10 @@ Exact file shapes are in [references/formats.md](references/formats.md). Read it
 2. Run directory: `cite-or-die-runs/<today YYYY-MM-DD>-<slug>/` under the current working directory. Use absolute paths in every dispatch.
 3. **Resume rule.** If that directory already exists (or the user passed an existing run directory as the topic), do not start over. Check which files exist and skip every phase whose outputs are already complete:
    - `brief.md` exists → skip Phase 1 and reuse its tracks.
-   - `tracks/NN-*.md` exists and contains a `## Claims` heading → that reporter is done.
-   - `verdicts/NN-*.md` exists and contains a verdict table → that fact-check is done.
-   - `ledger.md` / `report.md` exist → those phases are done.
-   Re-dispatch only what is missing. Tell the user what you are resuming.
+   - A reporter is done when its track has well-formed claim lines under `## Claims`, or an empty Claims section followed by a nonempty list under `## Not found / unsure`.
+   - A verdict table is complete only when its IDs match the track exactly once each, every FIX has a replacement and every KILL has a reason. A heading or a partial table is insufficient.
+   - Reuse a ledger only if its IDs, decisions, corrections and counts match the current tracks and verdicts. Reuse a report only if its citations pass Phase 5. If an upstream file changed, recheck dependent files. Keep earlier artifacts intact when rebuilding in a sibling run directory.
+   Re-dispatch only missing or invalid work. When the plugin scripts and Python 3.10+ are available, run `python "<plugin-root>/scripts/compile_ledger.py" "<run>" --plan` after the brief exists. This read-only planner names incomplete tracks. Reuse READY tracks only if the scope and evidence are still current. REVIEW needs inspection. Do not re-run a search just to fix table formatting. Tell the user what you are resuming.
 4. Pick the output language: the language the user wrote the topic in, unless they asked otherwise. Quotes always stay in their source language.
 
 ## Phase 1 — Brief
@@ -60,21 +62,31 @@ Rules for tracks: 3–5 tracks, **non-overlapping** (each question belongs to ex
 
 ## Phase 2 — Reporters (parallel)
 
-Dispatch all reporters **in a single message** so they run in parallel, one `cite-or-die:reporter` subagent per track. Each prompt contains only: topic, track number and title, that track's questions, today's date, and the absolute output path. Nothing else — no hints about expected answers.
+Dispatch the pending reporters **in a single message** so they run in parallel, one `cite-or-die:reporter` subagent per missing or invalid track. Each prompt contains only: topic, track number and title, that track's questions, today's date, and the absolute output path. Nothing else — no hints about expected answers.
 
-When they return, check each track file exists and has `## Claims`. If one is missing or empty because of an error, rate limit or timeout, re-dispatch **only that track**, once. If it fails again, continue without it and record it under "Not found / unsure" in the ledger.
+When they return, check each track file exists and has `## Claims`. If one is missing or empty because of an error, rate limit or timeout, re-dispatch **only that track**, once. If the file is still missing or malformed, preserve completed tracks and report an incomplete run for resumption. A valid track reporting only unanswered questions contributes no IDs. Retain those questions in the ledger.
 
 ## Phase 3 — Fact-checkers (parallel)
 
-Dispatch one `cite-or-die:fact-checker` per track file, **in a single message**. Each prompt contains only: the absolute path of that one track file, the topic and today's date. Do not pass the brief's expectations, the reporter's reply, or your own opinion.
+If the host supplied a trusted `<run>/pages.json`, first run `python "<plugin-root>/scripts/verify_sources.py" "<run>" --json`. Use the [review queues](references/formats.md#page-snapshots) to prioritize follow-up. Never create snapshots from reporter quotes or model summaries. Do not send locations, lane hints or predicted outcomes to the checker. Without snapshots proceed with independent source checks as usual.
 
-Save each reply **verbatim** to `verdicts/NN-<slug>.md`. Check that every claim ID in the track appears exactly once in its verdict table. If IDs are missing, re-dispatch that fact-checker once with the same prompt plus "These IDs were not judged: …". Do not judge them yourself.
+Dispatch one `cite-or-die:fact-checker` per nonempty track that still needs checking, **in a single message**. Each prompt contains only: the absolute path of that one track file, the topic and today's date. Do not pass the brief's expectations, the reporter's reply, or your own opinion.
 
-Exactly one fact-check pass. No revision loop with reporters.
+Compare track IDs and verdict IDs. Reject duplicate, extra or missing IDs. Check the five columns against formats.md. Only FIX has a correction and only KILL has a reason code. Reject rows that break this contract. For an incomplete response request the **entire table** once more from that checker, naming only the structural errors. Save the valid response **verbatim** to `verdicts/NN-<slug>.md`. If it still fails, mark the run incomplete and stop before compiling a ledger. Never supply a missing verdict yourself.
+
+Exactly one fact-check pass. Correction of table structure must preserve existing decisions. No revision loop with reporters.
 
 ## Phase 4 — Ledger
 
-Build `ledger.md` mechanically from tracks + verdicts (shape in formats.md):
+If the user asks for an experimental second opinion on a saved run, follow [disagreement review](references/formats.md#disagreement-review). Keep all three prompts independent. Give the third reviewer only the generated dispute prompt. Skip that call for an empty queue. Report disagreements and incomplete responses separately. These recommendations cannot replace or edit the original verdicts.
+
+When the host supplies `coverage.txt`, run `python "<plugin-root>/scripts/check_coverage.py" "<run>" --json` before compilation. Use the [itemized coverage rules](references/formats.md#itemized-coverage). A gap, unusable answer or unavailable checker stops compilation. Return the affected keys or line numbers. Never write answers on the reviewer's behalf, remove the file to proceed or treat a complete mapping as approval. Without this optional file, keep the regular independent check.
+
+Prefer `python "<plugin-root>/scripts/compile_ledger.py"` "<run>" --build` when the scripts are available. It checks every ID and creates a new ledger with input fingerprints. If it reports malformed input, resolve that input before editing. Never overwrite or bypass a rejected ledger. If every track is empty, report the unresolved questions without commissioning a report.
+
+With `pages.json`, a missing or ambiguous KEEP/FIX quote or a hit contradicting `quote-not-found` requires review. Preserve the original files, list the affected IDs and stop before editing. Never drop the snapshot to bypass a conflict. If you cannot run the snapshot checks, report an incomplete run.
+
+If there is no snapshot and the scripts or Python are unavailable, build `ledger.md` mechanically from tracks + verdicts (shape in formats.md):
 
 - One row per claim, in ID order, every claim from every track exactly once.
 - KEEP: claim as written. FIX: `~~original~~ → corrected sentence`. KILL: `~~original~~`, with the reason.
@@ -85,7 +97,7 @@ You record verdicts; you never change one.
 
 ## Phase 5 — Editor
 
-Dispatch one `cite-or-die:editor` with: absolute paths of `brief.md`, `ledger.md` and the `tracks/` folder (for access dates), the output path for `report.md`, and the output language. If the editor reports that it could not write the file and returns the report as text instead, save that text to `report.md` verbatim, without edits, and mention this in Phase 6. When it returns, spot-check three cited IDs in `report.md` against the ledger: each must be KEEP or FIX. If a KILL claim was used as a fact, re-dispatch the editor once and name the offending IDs.
+Dispatch one `cite-or-die:editor` with: absolute paths of `brief.md`, `ledger.md` and the `tracks/` folder (for access dates), the output path for `report.md`, and the output language. If the editor reports that it could not write the file and returns the report as text instead, save that text to `report.md` verbatim, without edits, and mention this in Phase 6. When it returns, compare **all** cited IDs, including the lead and Sources, with the ledger. Reject unknown IDs or a KILL outside "What we killed". For **every** cited FIX, compare the final wording with its replacement, including dates and scope. Reject any reinstated detail. Request one repair from the editor naming the affected IDs and locations. Recheck the result. If unresolved, report an incomplete draft. With the scripts available run `python "<plugin-root>/scripts/check_run.py" "<run>"`. Resolve any warnings. An ID match alone does not establish semantic support.
 
 ## Phase 6 — Report back
 
@@ -104,8 +116,8 @@ Ledger:  <path>/ledger.md
 Some hosts load this skill without its agents (for example when installed as a plain skill). Then run the roles **sequentially yourself**, reading the role cards in [references/reporter.md](references/reporter.md), [references/fact-checker.md](references/fact-checker.md) and [references/editor.md](references/editor.md):
 
 1. Act as each reporter in turn, writing each track file.
-2. Act as the fact-checker for each track: re-read only the track file, re-open every URL, and write the verdict table to `verdicts/`. Do not consult your memory of why you cited something.
-3. Build the ledger, then act as the editor.
+2. Act as the fact-checker for each nonempty track: re-read only the track file, re-open every URL, and write the verdict table to `verdicts/`. Do not consult your memory of why you cited something.
+3. Build the ledger, then act as the editor. Apply the same completeness and final citation checks from Phases 3–5.
 
 Say clearly in the final message: "Ran in sequential mode — the fact-checker was not an independent agent, so independence is weaker." Do not claim tool-level isolation in this mode.
 

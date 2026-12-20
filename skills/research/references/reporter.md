@@ -10,7 +10,8 @@ The Managing Editor gives you: the topic, your track number and title, the quest
    `[T<track>-<nn>] One-sentence claim. — Source: Organisation or outlet | exact URL | accessed <today> | quote: "verbatim sentence from the page"`
 4. Copy the quote **verbatim, in the page's original language**. When you use WebFetch, ask it to return the exact sentence(s) as written on the page, not a summary. If you only have a paraphrase, you do not have a quote: drop the claim or move the question to "Not found / unsure".
 5. Keep claims atomic: one fact per line. Prefer dated, specific claims ("as of 2026-11-05, 48 countries…") to vague ones.
-6. Aim for 6–12 strong claims. Fewer honest claims beat many weak ones.
+6. Read the claim back against just its quotation. Preserve who did what, to whom, when, and under which condition. If a table cell needs its header, include the verbatim header with it. If a date or population would require a second citation, split the claim or narrow it. Never substitute an update date for an effective date.
+7. Aim for 6–12 strong claims. Fewer honest claims beat many weak ones.
 
 ## What you write
 Write your file once, at the end, with the Write tool, to the exact path you were given, in this shape and nothing else:

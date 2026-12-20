@@ -24,12 +24,16 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.1.0" src="https://img.shields.io/badge/version-0.1.0-C8372D?style=flat-square">
+  <img alt="v0.2.0" src="https://img.shields.io/badge/version-0.2.0-C8372D?style=flat-square">
 </p>
 
 **58 claims → 53 kept, 3 corrected, 2 cut.** A reporter used “updated on 29 May 2026” to support an exemption’s start date. The link worked, but the quote only dated the list. Follow `T3-11` from the [reporter’s notes](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims) to the [checker’s verdict](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md) and [the report’s rejected claims](examples/visa-free-china-2026/report.md#what-we-killed).
 
 [**Compare two excerpts**](https://velvet8418.github.io/cite-or-die/community/) · [Local review desk](https://velvet8418.github.io/cite-or-die/community/#desk) · [Contribute a case](CONTRIBUTING.md) · Interface in Chinese
+
+**New in v0.2.0** · [Try four new community exercises](https://velvet8418.github.io/cite-or-die/community/#C09) · [Release notes](CHANGELOG.md)
+
+From a source checkout, run `python scripts/replay_examples.py` with Python 3.10+. The four fictional exercises show how the two passes can disagree, or agree on the same mistake. This replays fixed answers offline. No account or model is needed.
 
 ## Try it in Claude Code
 
@@ -149,6 +153,66 @@ python scripts/check_run.py --demo --claim T4-01 --review-out my-review.json
 
 Omit `--claim T4-01` for all claims. Replace `--demo` with a quoted run directory for your own report. The checker validates the run and writes only IDs, original claims and quotes to a **new** file. Keep review files private. The page holds them in memory until you download or leave. Limit of 500 entries and 4 MiB per file.
 
+Compare the downloaded desk file with the same run. The queue lists challenged KEEP rows first, followed by FIX or KILL rows whose **original** wording the reviewer found supported. Check the cited file lines and zero-based, half-open character positions in the original claim. IDs, claims and excerpts must still match. Keep manually added items in a separate file. This command leaves every verdict unchanged.
+
+```bash
+python scripts/check_run.py --demo --reconcile cite-or-die-review.json
+```
+
+### Locate quotes in saved page text
+
+```bash
+python scripts/verify_sources.py --demo
+python scripts/verify_sources.py "cite-or-die-runs/<run>" --pages snapshots.json --json
+```
+
+Try the offline demo. In T1-02 the quote is present but the claim changes $20 to $30. The result is `exact` **and** `deep`. For a real run, use a trusted export of the extracted page text, keyed by the exact track URL. Example `snapshots.json` with fictional data
+
+```json
+{"format":"cite-or-die/pages-v1","pages":[{"url":"https://example.org/desk","captured":"2026-12-20","text":"Visitor guide\nEntry is free.\nTours cost $20."}]}
+```
+
+The script reads local files only. It never opens URLs or approves claims. A unique match gives a half-open span in the original text, counting Unicode code points from zero. `normalized` allows whitespace, curly quotes and canonical character decomposition. Multiple hits, missing text and invalid quotes require manual review. Check the [snapshot format and review queues](skills/research/references/formats.md#page-snapshots).
+
+`--pages` is for inspection only. To require a match for every KEEP and FIX, supply a complete snapshot file as `pages.json` in the run folder **before compiling**. A conflicting `quote-not-found` also blocks compilation. The ledger records a fingerprint of that file. Keep page text private.
+
+### Check the evidence for each part of a claim
+
+```bash
+python scripts/check_coverage.py --demo
+python scripts/check_coverage.py "cite-or-die-runs/<run>" --prompt
+python scripts/check_coverage.py "cite-or-die-runs/<run>" --answers review.txt --json
+```
+
+The demo includes a missing list member, a causal leap and a price absent from the excerpt. Use this optional check **after verdicts and before compilation**. The prompt prints local claims and excerpts for a reviewer. Keep them private. The command does not contact a model. Check KEEP wording and FIX replacements in full context. KILL rows stay in the ledger and need no coverage response.
+
+A reviewer returns one line per part. Supported or contradicted parts need a passage that occurs once in the supplied excerpt. `covered` means those mappings are complete and all labels are S. You must still judge their meaning. Use `--answers` to inspect a separate file. To block compilation on gaps or invalid responses, supply the responses as `coverage.txt` in the run folder. See [response format and limits](skills/research/references/formats.md#itemized-coverage).
+
+### Review disagreements between two independent passes
+
+Start with the offline demo. For a saved run, use the optional workflow after the regular verdicts are available. Prompts print local claims and excerpts. Only share them with authorized reviewers.
+
+```bash
+python scripts/triage_claims.py --demo
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --prompt whole
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --prompt parts
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --whole whole.txt --parts parts.txt --prompt review
+python scripts/triage_claims.py "cite-or-die-runs/<run>" --whole whole.txt --parts parts.txt --review review.txt --json
+```
+
+1. Give the first two prompts to separate people or fresh sessions. One judges whole claims, the other checks each part. Save their unedited replies as `whole.txt` and `parts.txt`.
+2. Give the review prompt to a fresh reviewer. It contains only disputed items and hides previous answers. Save that reply as `review.txt`. If there are no disagreements, skip this review and omit `--review review.txt` from the final command.
+3. Inspect the recommendations and text offsets. Repair missing or stale answers and invalid references. Both paths can agree on a mistake. `complete` only describes response integrity. The script never edits the ledger or a verdict. See the [response formats](skills/research/references/formats.md#disagreement-review).
+
+### Compile a ledger offline
+
+Run these after checking the sources and before drafting the report. The plan identifies missing or malformed tracks. The build checks every ID and decision, then creates a new ledger without overwriting existing files. After editing, use `check_run.py` to detect changed inputs and invalid citations. This does not establish semantic support. Use the existing checker for historical reports.
+
+```bash
+python scripts/compile_ledger.py "cite-or-die-runs/<run>" --plan
+python scripts/compile_ledger.py "cite-or-die-runs/<run>" --build
+```
+
 ## CodeBuddy CLI
 
 **CodeBuddy CLI 2.191.0** ran a three-reporter example on 2026-12-14. After installation, the first run could see the plugin but could not dispatch its reporter. Explicitly loading the plugin channel worked. Run the setup commands in a terminal. Check that the plugin is enabled before starting research.
@@ -177,9 +241,9 @@ Check the dispatch history and the files under `tracks/` and `verdicts/`. Confir
 
 ## Honest limits
 
-- **Isolation is tool-level, not path-level.** The fact-checker truly has no write tools. "Reporters write only their own file" is an instruction, not an enforced rule — hook enforcement is planned for v0.2. The Managing Editor is your own session with all its tools; "records verdicts, never changes them" is also an instruction.
+- **Isolation is tool-level, not path-level.** The fact-checker truly has no write tools. "Reporters write only their own file" is an instruction, not an enforced rule — path enforcement is still planned. The Managing Editor is your own session with all its tools; "records verdicts, never changes them" is also an instruction.
 - **Weakened independence.** The fact-checker is a different model *tier* (`opus` vs `sonnet`), not a different model *family*. Research prefers cross-family checkers; Claude Code offers Claude models.
-- **Quote matching is done by a model, not string comparison.** WebFetch returns processed page text, so a KEEP can be a near-match and a KILL can be a fetch artefact.
+- **Without saved page text, matching relies on the model.** WebFetch may transform a page. Even with a snapshot, finding the words establishes neither support for the claim nor source freshness.
 - **A single agent with a self-check scored highest.** Across 12 questions, citations supported **61.4%** of its graded sentences (145/236), compared with **51.7%** for the newsroom (247/478). The newsroom averaged **39.1 minutes** per answer versus **13.6 minutes** for self-check, about **2.9×** as long. The [full results](bench/README.md) show how bibliography entries affected the score and what the ledger recorded.
 - **A separate test measured the fact-checker.** It scored **82.8%** binary accuracy on 621 labelled claims. It correctly identified only 13 of 83 claims with insufficient evidence. A [pre-registered prompt change](bench/results/deepfact/B6/VERDICT.md) raised that to 17, short of the 30% target. We kept the original prompt.
 - **Budget for the extra work.** A run can dispatch up to 11 subagents (5 reporters, 5 fact-checkers, 1 editor), plus one retry per failed role. The ledger is most useful when you need to explain why a claim was changed or dropped.
@@ -224,7 +288,7 @@ New research needs live web access. You can [inspect a saved run](#check-a-saved
 
 ## Roadmap
 
-- **v0.2** — enforce each reporter's output path with a hook and translate the design notes into Chinese.
+- **Planned** — enforce each reporter's output path with a hook and translate the design notes into Chinese.
 - **v0.3** — other hosts (Codex, Gemini CLI) via the shared skill; optional cross-family fact-checker.
 
 ## Credits

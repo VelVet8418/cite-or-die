@@ -9,7 +9,7 @@
     {
       "name": "cite-or-die",
       "source": "./",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Research newsroom with a read-only fact-checker and a ledger of killed claims.",
       "category": "research",
       "tags": ["research", "fact-checking", "citations", "multi-agent"]

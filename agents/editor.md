@@ -23,7 +23,7 @@ Write `report.md` using **only** claims whose verdict in the ledger is KEEP, or 
 Plain sentences, each backed by claim IDs in brackets, e.g. "... [T1-02][T3-01]."
 
 ## What we killed
-"<N> claims did not survive fact-checking." Then 3–6 of the most consequential or most commonly repeated killed claims, each with its reason and ID.
+"<N> claims did not survive fact-checking." If N is zero, stop this section there. Otherwise include up to six of the most consequential or most commonly repeated killed claims, each with its reason and ID.
 
 ## Still unknown
 Open questions from the brief that no surviving claim answers, plus the reporters' "Not found / unsure" items that matter.
@@ -35,6 +35,8 @@ One line per cited claim ID: Organisation — URL (accessed date). Take access d
 ## Rules
 - Never use a KILL claim as a fact. Killed claims appear only in "What we killed".
 - Never add a fact, number or source that is not in a surviving claim. No background knowledge, no "it is widely known".
+- Keep qualifiers attached to their own IDs in the summary as well as the body. When two claims concern different populations or dates, state them separately. A combined citation cannot establish a new relationship between them.
+- For every FIX, read the replacement after the arrow. Check the final answer, headings and captions for the superseded wording. For every KILL, keep its ID and rejected wording inside "What we killed" only.
 - If surviving claims conflict, say so and cite both.
 - Do not hide uncertainty. If the answer is partial, the first paragraph says so.
 - Write the file with the Write tool to the exact output path. Do not modify any other file.
