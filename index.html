@@ -10,8 +10,9 @@
 <meta name="description" content="今晚，你是主编。跟随三条稿件走过编辑部，对照原文，印出你的头版。体验开源引用核查插件，来社区一起审稿。">
 <link rel="icon" href="mark.svg?v=night1" type="image/svg+xml">
 <link rel="preload" href="night/view0.webp" as="image">
-<link rel="stylesheet" href="site.css?v=night1">
+<link rel="stylesheet" href="site.css?v=reply1">
 <script defer src="site.js?v=night1"></script>
+<script defer src="reply.js?v=1"></script>
 </head>
 <body>
 <a class="skip" href="#start">跳到插件安装</a>
@@ -124,17 +125,41 @@ codebuddy plugin marketplace add "$PWD"</pre><p>用 <code>claude plugin list</co
 <div id="own" hidden><p id="cost"></p><div class="cmd"><pre><code id="prompt"></code></pre><button type="button" class="copy" data-copy="prompt" aria-label="复制试跑示例">复制</button></div>
 <p>跑完后，在同一目录打开 <code>report.md</code> 和 <code>ledger.md</code>，选一个引用编号回查 <code>tracks/</code> 的摘录和 <code>verdicts/</code> 的理由。</p></div>
 <p class="feedback-copy" role="status" id="clipstatus"></p>
+<a class="reply-invite" href="#join">试过了？不贴原稿，留一句反馈 ↓</a>
 </div>
 </section>
 <section class="join" id="join" aria-labelledby="join-title"><div class="wrap split">
-<div><h2 id="join-title">哪一步让你停下了？</h2>
-<p>试了一个案例、卡在安装，或真的改了一句报告，都值得反馈。中英文都可以。</p>
+<div class="reply-intro"><p class="eyebrow">读者回信　/　可选</p><h2 id="join-title">哪一步让你停下了？</h2>
+<p>从一件小事说起。在哪一步没走通，或者对照原文后，最后改了哪类细节？不必贴那句话。</p>
+<a class="reply-invite" href="community/index.html#desk">用自己的公开文字试一次 →</a>
+</div>
+<section id="reply" class="reply" hidden aria-labelledby="reply-title">
+<div class="reply-head"><h3 id="reply-title">留一张回访卡</h3><button type="button" id="reply-reset">重填</button></div>
+<p class="reply-tip">只选你实际做到的步骤。这里不读取原稿、署名或复核文件。</p>
+<label for="reply-route">01　这次试了什么？</label>
+<select id="reply-route" autocomplete="off"><option value="">请选择一种体验</option></select>
+<label for="reply-step">02　最后做到哪一步？</label>
+<select id="reply-step" autocomplete="off" disabled><option value="">先选一种体验</option></select>
+<div id="reply-more" hidden>
+<label id="reply-ask" for="reply-result">03　查完后，怎么处理这句话？</label>
+<select id="reply-result" autocomplete="off"></select>
+</div>
+<div class="reply-slip">
+<span class="reply-mark">待复制　/　仅在本页</span>
+<p id="reply-text" aria-live="polite">选好后，你要分享的整句话会出现在这里。</p>
+</div>
+<div class="reply-actions">
+<button type="button" class="cta" id="reply-copy" disabled>复制这一句</button>
+<a id="reply-thread" href="https://github.com/VelVet8418/cite-or-die/issues/1" rel="noreferrer noopener" target="_blank">打开试用帖 ↗</a>
+</div>
+<p class="reply-tip" id="reply-status" role="status">不会自动发送。若愿意公开反馈，请自行复制，登录 GitHub 后粘贴并确认。</p>
+</section>
+<noscript><p>可直接用下方体验表，只写最后做到的一步和卡住的地方。</p></noscript>
+<div class="reply-links">
+<p>要报告可复现的问题？可在体验表里补充宿主、版本和操作步骤。</p>
 <a class="cta" href="https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml">在 GitHub 填首次体验表 ↗</a>
-<p class="small">需登录 GitHub，提交后公开可见。请勿贴私人问题、客户资料、完整提示词、文件、截图、日志或密钥。</p></div>
-<div><h3>怎么写，才方便复现？</h3>
-<p>写上宿主和版本、最后成功的一步，以及你期望看到什么、实际发生了什么。只要一件具体的事。</p>
-<blockquote class="example">示例 · 离线演示能找到 T3-11，但我不知道如何从账本跳到原始摘录，希望能点编号直达。</blockquote>
-<p>发现引用判错？请附公开案例编号、可公开的来源和你建议的改法。<a href="https://github.com/VelVet8418/cite-or-die/issues">查看已有问题 ↗</a></p></div>
+<p class="small">试用帖和体验表都公开可见，发言需要登录。请勿贴原稿、客户资料、文件、截图、日志或密钥。<a href="https://github.com/VelVet8418/cite-or-die/issues">查看已有问题 ↗</a></p>
+</div>
 </div></section>
 </main>
 <footer class="wrap"><p>本页由 AI 辅助制作，案例来自 AI 生成的历史调研。<br>试判只在本页运行，无分析脚本，不自动发送你的选择。</p>
