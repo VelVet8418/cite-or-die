@@ -22,6 +22,15 @@
     practice: {
       name: '网页练习', steps: {stop:'没看懂怎么对照摘录', tried:'试判过一题', done:'做完了夜班头版', desk:'签完了两份虚构校样'}
     },
+    bulletin: {
+      name: '断链演习 · 虚构夜报',
+      steps: {switches:'没看懂怎样操作开关', slip:'读到了剩余摘录', edit:'对照过一行编辑稿', two:'试编了两行并看过取舍'}
+    },
+    map: {
+      name: '断链演习 · 自己的报告',
+      steps: {build:'没能生成入口图', importMap:'生成了入口图，没能导入', linked:'按页面或主机名查过自己的报告',
+        local:'看到了回查命令，没能读到本地摘录', decide:'对照过自己报告里一行的原文和剩余摘录'}
+    },
     hand: {
       name: '复核台 · 自带文字', steps: {enter:'不知道该填哪段原文', paste:'放入了自己的原句和摘录，还没判断', decide:'对照了一条自己的原句和摘录'}
     },
@@ -67,6 +76,8 @@
     preview();
   }
   const shortSteps = {
+    switches:'开关没看懂', slip:'读过剩余摘录', edit:'对照了一行编辑稿', two:'试编了两行',
+    build:'生成入口图卡住', importMap:'卡在导入', linked:'查过引用分组', local:'没读到本地摘录',
     download:'卡在下载', install:'安装或启用卡住', launch:'装好但没能启动',
     start:'已启动，缺少产物', pair:'已拿到报告和账本', lost:'没找到原始摘录', trace:'从账本追到原文',
     stop:'没看懂怎么对照', tried:'试判过一题', done:'完成夜班头版', desk:'签完虚构校样',
@@ -77,6 +88,7 @@
   function changeRoute() {
     const item = routes[route.value];
     const options = item ? Object.fromEntries(Object.keys(item.steps).map(k => [k, shortSteps[k]])) : {};
+    if (route.value === 'map') options.decide = '核对过原文和摘录';
     fill(step, options, item ? '选择最后一步' : '先选一种体验');
     step.disabled = !item;
     changeStep();

@@ -3,8 +3,67 @@
 const EXAMPLE = {"format":"cite-or-die/source-map-v1","sources":[["T1-01",1,1],["T1-02",1,1],["T2-01",2,1],["T2-02",3,2],["T3-01",4,3],["T3-02",5,3],["T1-03",1,1],["T2-03",3,2]],"lines":[[4,["T1-01","T1-02"]],[7,["T2-01","T2-02"]],[9,["T3-01","T3-02"]],[12,["T1-03","T2-01"]],[15,["T2-03"]],[18,["T1-01","T3-02","T2-03"]]]};
 const pages = ['正门公告', '码头须知', '班船时刻', '周六票务', '周日票务'];
 const hosts = ['公告栏', '渡船社', '票务处'];
-const headlines = ['正门五点开，九点半停止入场。', '末班船从二号码头出发。', '周六、周日的联票分开预约。',
-  '夜游从正门集合，再步行到码头。', '渡船票含回程。', '周日联票可从正门入场，另购船票。'];
+const headlines = ["正门下午五点开，晚上九点半停止入场。","末班船从二号码头出发。","周六、周日的联票分开预约。","夜游在正门集合，再步行到码头。","渡船票含回程。","周日联票可从正门入场，乘船须另购船票。"];
+// The six lines below are the only edited examples. Never match by ID on an import.
+const CLIPPINGS = {
+  "T1-01": [
+    "正门公告",
+    "正门于17:00开放。周末联票持有人从正门入场。"
+  ],
+  "T1-02": [
+    "正门公告",
+    "21:30停止入场，22:00闭园。"
+  ],
+  "T1-03": [
+    "正门公告",
+    "参加夜游请在正门集合。"
+  ],
+  "T2-01": [
+    "码头须知",
+    "夜游队伍集合后步行到二号码头。末班船从二号码头出发。"
+  ],
+  "T2-02": [
+    "班船时刻",
+    "末班渡船由二号码头开出。"
+  ],
+  "T2-03": [
+    "班船时刻",
+    "每位乘客均须另购船票。渡船票含回程。"
+  ],
+  "T3-01": [
+    "周六票务",
+    "周六联票须单独预约周六场。"
+  ],
+  "T3-02": [
+    "周日票务",
+    "周日联票属于周末联票，须单独预约周日场。"
+  ]
+};
+// For each rewrite, any listed alternative suffices. Every ID in that alternative is needed.
+const READINGS = {
+  "4": [
+    ["正门下午五点开放。",[["T1-01"]],"开放时间看正门公告的第一句。"],
+    ["晚上九点半停止入场。",[["T1-02"]],"停止入场和闭园是两个时间。"]
+  ],
+  "7": [
+    ["末班船从二号码头出发。",[["T2-01"],["T2-02"]],"码头须知和班船时刻各自写明了船次和出发点。任一条可查，就能支持这句。"]
+  ],
+  "9": [
+    ["周六联票须单独预约。",[["T3-01"]],"周六票务只说周六。"],
+    ["周日联票须单独预约。",[["T3-02"]],"周日的预约规则要读周日票务。"]
+  ],
+  "12": [
+    ["夜游在正门集合。",[["T1-03"]],"码头须知说了集合后的路线，没说集合地点。"],
+    ["夜游队伍集合后步行到码头。",[["T2-01"]],"集合地点不能说明队伍接下来怎样走。"]
+  ],
+  "15": [
+    ["渡船票含回程。",[["T2-03"]],"看渡船的票务条款，不能根据开船地点推断。"]
+  ],
+  "18": [
+    ["周日联票可从正门入场。",[["T1-01","T3-02"]],"需要两条合读。票务说明周日联票属于周末联票，正门公告才规定这种票走哪道门。"],
+    ["乘船须另购船票。",[["T2-03"]],"购票条件只见于班船时刻的票务条款。"]
+  ]
+};
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2, '0');
 const BANK = 6, LINES = 6;
@@ -198,6 +257,7 @@ function drawLines(){
     }
     const badge=elem('span',['未断','部分断','全断'][level],'badge');
     if(!isDemo())badge.title=down+' / '+ids.length;
+    tags.append(traceControl(line,ids));
     content.append(tags);
     article.append(elem('i','','pin'),lineNo,content,badge);
     return article;
@@ -206,6 +266,128 @@ function drawLines(){
   $('lines').replaceChildren(...nodes);
   pageInfo('line',linePage,visible.length,LINES);
 }
+
+function traceControl(line,ids) {
+  const button=elem('button',isDemo()?'读原文':'回查命令','read-line');
+  button.id='read-'+line;
+  button.setAttribute('aria-haspopup','dialog');
+  button.setAttribute('aria-label','第 '+line+' 行，'+button.textContent);
+  button.onclick=()=>openLine(line,ids);
+  return button;
+}
+function openLine(line,ids,paired=false){
+  const card=$('clipping'), panel=$('clipping-body');
+  const live=ids.filter(cid=>!removed.has(codes.get(cid)));
+  const label=unit==='page'?'按页面':'按主机名';
+  $('folio-no').textContent=(isDemo()?'模拟剪报':'本地回查')+'　/　第 '+line+' 行　·　'+label;
+  $('clipping-title').textContent=isDemo()?headlines[data.obj.lines.findIndex(a=>a[0]===line)]:'正文第 '+line+' 行';
+  panel.replaceChildren();
+  const left=elem('section','','cuttings');
+  left.append(elem('h3','可查 '+live.length+' / '+ids.length+' 条'+(isDemo()?'摘录':'引用')));
+  for(const id of ids){
+    const present=live.includes(id);
+    const slip=elem('div','',present?'scrap':'scrap missed');
+    const name=isDemo()?CLIPPINGS[id][0]+'　':'';
+    slip.append(elem('strong',name+id+' · '+groupID(codes.get(id))));
+    if(!present)slip.append(elem('small','已断开'));
+    else if(isDemo())slip.append(elem('p',CLIPPINGS[id][1]));
+    else slip.append(elem('small','可回查'));
+    left.append(slip);
+  }
+  const right=elem('section','','editor');
+  if(isDemo()) editLine(right,line,live,paired);
+  else localTrace(right,line);
+  panel.append(left,right);
+  if(!card.open)card.showModal();
+  card.scrollTop=0;
+  $('clipping-title').focus({preventScroll:true});
+}
+
+function localTrace(pane,line){
+  const off=[...removed].sort((a,b)=>a-b);
+  const switches=off.length?' --remove '+off.join(' '):'';
+  const cmd='python scripts/source_map.py "RUN" --line '+line+' --unit '+unit+switches+' --against "sources.json" --excerpts';
+  pane.append(elem('h3','回到本机核对'),
+    elem('p','在项目根目录运行。将 RUN 换成原报告目录，将 sources.json 换成刚才导入的入口图路径。'),
+    elem('pre',cmd,'command'),
+    elem('p','这条命令会在终端显示仍接通的摘录。请勿分享输出。去掉 --excerpts 只看编号。'),
+    elem('p','入口图不含原文。分组一致也不保证文字一致，改稿后请重新生成。','fine'));
+}
+
+function editLine(pane,line,live,paired){
+  const parts=READINGS[line], boxes=[], items=[];
+  const field=elem('fieldset');
+  field.append(elem('legend','哪些话还有依据？'),elem('p',parts.length===1?'只凭仍可查的摘录，选一项。':'选出所有仍有依据的句子。都缺依据就暂缓。','fine'));
+  const check=elem('button','对照编辑稿','compare');
+  check.id='compare';
+  check.disabled=true;
+  const result=elem('div','','margin-note');
+  result.id='reason';
+  result.setAttribute('tabindex','-1');
+  result.setAttribute('role','region');
+  result.setAttribute('aria-label','编辑稿与依据');
+  result.hidden=true;
+  const next=elem('button','同一处断链，再读第 18 行 →','continue');
+  next.id='read-pair';
+  next.hidden=true;
+  next.onclick=()=>openLine(18,data.obj.lines.find(row=>row[0]===18)[1],true);
+  for(const [i,wording] of [...parts.map(p=>p[0]),'整行暂缓'].entries()){
+    const row=elem('label','','choice'), input=elem('input');
+    input.type=parts.length===1?'radio':'checkbox';
+    if(parts.length===1)input.name='single-line';
+    input.onchange=()=>{
+      if(input.checked){
+        if(i===parts.length)boxes.slice(0,-1).forEach(b=>b.checked=false);
+        else boxes[parts.length].checked=false;
+      }
+      check.disabled=!boxes.some(b=>b.checked);
+      next.hidden=result.hidden=true;
+      delete result.dataset.ruling;
+      result.replaceChildren();
+      items.forEach(l=>l.classList.remove('miss'));
+    };
+    row.append(input,elem('span',wording));
+    boxes.push(input);
+    items.push(row);
+    field.append(row);
+  }
+  pane.append(field,check,result,next);
+  check.onclick=()=>{
+    const proof=parts.map(([,paths])=>paths.find(path=>path.every(id=>live.includes(id))));
+    const kept=parts.filter((_,i)=>proof[i]).map(part=>part[0]);
+    const expected=[...proof.map(Boolean),!kept.length];
+    const same=boxes.every((b,i)=>b.checked===expected[i]);
+    items.forEach((l,i)=>l.classList.toggle('miss',boxes[i].checked!==expected[i]));
+    const ruling=kept.length===parts.length?'照发':kept.length?'缩短':'暂缓';
+    result.dataset.ruling=ruling;
+    result.replaceChildren(elem('h3',ruling+'　·　'+(same?'和编辑稿一致':'再看标线处')),
+      elem('p',kept.join('')||'本行还缺依据，先不发。','rewrite'));
+    for(const [i,[phrase,paths,note]] of parts.entries()){
+      const label=proof[i]?'可留 · '+proof[i].join(' + '):'待查 · '+paths.map(path=>path.filter(id=>!live.includes(id)).join(' + ')).join(' 或 ');
+      const reason=elem('div','','fact-check');
+      reason.append(elem('strong',label),elem('p',phrase+' '+note));
+      result.append(reason);
+    }
+    if(line===4 && live.includes('T1-02'))result.append(elem('p','改稿记录　记者把闭园时间写成了停止入场时间。核查后从晚上十点改成了九点半。','correction'));
+    if(paired && line===18)result.append(elem('p','同样断开班船时刻，第 7 行还能照发，第 18 行要先拿掉另购船票的提醒。','correction'));
+    result.hidden=false;
+    next.hidden=!(paired && line===7);
+    result.focus({preventScroll:true});
+    result.scrollIntoView({block:'nearest'});
+  };
+}
+$('close-clipping').onclick=()=>$('clipping').close();
+$('clipping').onclose=()=>{
+  if(!$('clipping').open)$('clipping-body').replaceChildren();
+};
+$('pair').onclick=()=>{
+  if(!isDemo())return;
+  start(data,'page');
+  removed.add(3);
+  render();
+  openLine(7,data.obj.lines.find(row=>row[0]===7)[1],true);
+};
+
 function wires(){
   const svg=$('wires'), area=svg.getBoundingClientRect();
   svg.replaceChildren();
@@ -248,6 +430,9 @@ function start(next,which){
   removed.clear();
   $('affected').checked=false;
   $('alert').hidden=true;
+  if($('clipping').open)$('clipping').close();
+  $('duet').hidden=$('discard').hidden=!isDemo();
+  $('discard').open=false;
   $('practice').hidden=isDemo();
   $('lead').textContent=isDemo()?(unit==='page'?'码头夜市即将开场。试着断开正门公告，看看哪行稿件会失去全部引用入口。':'把同一主机下的页面一起断开。先拨一下公告栏，看看第 12 行。'):'只显示正文行号、引用编号和分组。切换分组会接回所有入口。';
   $('news').textContent=isDemo()?'码头夜报':'正文引用';
