@@ -53,6 +53,11 @@ h1{font:900 clamp(34px,4.1vw,50px)/1.18 var(--type);letter-spacing:.025em}
 #folio{font:600 14px/1.4 var(--number);color:var(--red)}
 #claim{font:900 clamp(26px,3vw,37px)/1.45 var(--type);margin:24px 0 36px;letter-spacing:-.02em;white-space:pre-wrap;overflow-wrap:anywhere}
 .src{border-bottom:1px solid var(--rule)}
+.focus-check{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:13px 0 2px}
+#focus-note{flex:1 1 145px;font-size:14px;line-height:1.45;color:var(--mute)}
+#focus-button{min-height:44px;padding:7px 12px;font-weight:600;font-size:15px;border:1px solid var(--felt);border-radius:3px;color:var(--felt)}
+#focus-button[aria-pressed=true]{background:var(--felt);color:var(--paper)}
+#focus-button:hover{box-shadow:inset 0 -3px var(--pencil)}
 #tip{font-size:13px;color:var(--mute);font-weight:400}
 #quotes button,#parts button{display:flex;align-items:baseline;gap:14px;width:100%;text-align:left;border-bottom:1px solid #b9b29696}
 #quotes button{padding:14px 2px;font:600 clamp(18px,1.6vw,21px)/1.7 var(--type)}
