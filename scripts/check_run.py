@@ -184,7 +184,9 @@ def entries(content: list[str], name: str, number: int | None = None, *,
     return result
 
 
-def check_report(root: Path, ledger: dict[str, Entry]) -> tuple[dict[str, list[int]], list[str]]:
+def check_report(root: Path, ledger: dict[str, Entry], *,
+                 body: dict[int, list[str]] | None = None) -> tuple[dict[str, list[int]], list[str]]:
+    """Optionally collect distinct body IDs in report order during the same read."""
     section = "body"
     hits: dict[str, list[int]] = {}
     notes = []
@@ -211,13 +213,16 @@ def check_report(root: Path, ledger: dict[str, Entry]) -> tuple[dict[str, list[i
                     raise ValueError(f"report.md:{n}: {cid} is KILL in the {section}")
             if section == "body":
                 cited = True
+                if body is not None:
+                    body.setdefault(n, []).append(cid)
             hits.setdefault(cid, []).append(n)
     if not cited and any(item.verdict != "KILL" for item in ledger.values()):
         raise ValueError("report.md: no claim IDs in the report body")
     return hits, notes
 
 
-def _checked(root: Path, claim: str | None) -> tuple[list[str], dict[str, Entry], dict[str, Entry]]:
+def _checked(root: Path, claim: str | None, *,
+             body: dict[int, list[str]] | None = None) -> tuple[list[str], dict[str, Entry], dict[str, Entry]]:
     root = root.resolve()
     if not root.is_dir():
         raise ValueError("Give the run folder containing brief.md, ledger.md and report.md")
@@ -255,8 +260,8 @@ def _checked(root: Path, claim: str | None) -> tuple[list[str], dict[str, Entry]
             if len(raw) > 16 * 1024 * 1024:
                 raise ValueError(f"{name} exceeds 16 MiB")
             stamps[name] = sha256(raw).hexdigest()
-        body = [line for line in ledger_lines if not line.startswith("<!-- cite-or-die:")]
-        if ledger_lines != body + stamps_for(brief, stamps, body):
+        ledger_body = [line for line in ledger_lines if not line.startswith("<!-- cite-or-die:")]
+        if ledger_lines != ledger_body + stamps_for(brief, stamps, ledger_body):
             raise ValueError("ledger.md: ledger or upstream content changed, run compile_ledger.py --plan")
     ledger = entries(ledger_lines, "ledger.md")
     same_ids(claims, ledger, "ledger.md")
@@ -270,7 +275,7 @@ def _checked(root: Path, claim: str | None) -> tuple[list[str], dict[str, Entry]
         declared = re.findall(rf"\b{key}:\s*([0-9]+)(?=\s|[·|]|$)", header)
         if declared != [str(value)]:
             raise ValueError(f"ledger.md: expected {key}: {value} in the header")
-    hits, notes = check_report(root, ledger)
+    hits, notes = check_report(root, ledger, body=body)
     status = "REVIEW" if notes else "OK"
     out = [f"{status}  {len(names)} tracks | {len(claims)} claims | "
            f"{counts['KEEP']} KEEP | {counts['FIX']} FIX | {counts['KILL']} KILL"]

@@ -156,6 +156,10 @@ Run: <YYYY-MM-DD> · Tracks: N · Claims: T · KEEP: k · FIX: f · KILL: x
 
 Counts in the header must equal the rows. Every claim from every track appears exactly once.
 
+## Source map (optional, after the report)
+
+Run `python scripts/source_map.py RUN --out sources.json` on a saved run. Open `community/switchboard.html` offline. Only citation IDs, report line numbers and ordinal page and host groups enter this private map. Each page loses its fragment only. Host grouping combines paths and ports but keeps different subdomains. This check cannot infer support from co-occurrence. For a line that depends on a single entry point, revisit the reporter's source, date and exact passage. See [the grouping rules](../../../docs/source-map.md).
+
 ## Report (Editor writes)
 
 ```markdown

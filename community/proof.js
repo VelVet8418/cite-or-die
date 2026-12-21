@@ -15,6 +15,7 @@ const directions = {
   C:'同一对象、同一条件下，原文明确说反了。请同时指出原文和冲突项。'
 };
 let packet, entries, at, dirty = false, loading = 0;
+let focusOnly = false;
 const empty = id => ({id, label:'', passages:[], gap:null, signed:false});
 const pad = n => String(n).padStart(2, '0');
 const complete = r => r.label === 'I' ? r.gap !== null :
@@ -71,9 +72,20 @@ function draw() {
   for (const b of choices) b.setAttribute('aria-pressed',String(b.dataset.code === r.label));
   const insufficient = r.label === 'I';
   $('tip').textContent = insufficient?'对照原文，标出缺口':'点选依据，可多选';
+  const total = $('quotes').children.length;
+  const canFocus = !insufficient && total > 1 && r.passages.length > 0;
+  if (!canFocus) focusOnly = false;
+  $('focus-check').hidden = !canFocus;
+  $('focus-button').setAttribute('aria-pressed', String(focusOnly));
+  $('focus-button').textContent = focusOnly ? '恢复全部原文' : '只看所选依据';
+  $('focus-note').textContent = focusOnly
+    ? '显示 '+r.passages.length+' / '+total+' 段。只凭这些话，能确定对象、条件和数值吗？'
+    : '试着遮住没选的部分。';
   Array.from($('quotes').children).forEach((b,i)=>{
+    const chosen = r.passages.includes(i+1);
+    b.hidden = focusOnly && !chosen;
     b.disabled = insufficient;
-    b.setAttribute('aria-pressed',String(r.passages.includes(i+1)));
+    b.setAttribute('aria-pressed',String(chosen));
   });
   $('selection').textContent = r.passages.length ? '已画线　原文 '+r.passages.map(pad).join('、') : '';
   $('instruction').textContent = directions[r.label];
@@ -87,7 +99,12 @@ function draw() {
     complete(r)?(r.signed?'本条已签。改动后需重新签字。':'') :
     !insufficient && !r.passages.length ? '还需点选原文依据。' : '还需点选一处原句。';
 }
+$('focus-button').onclick = ()=>{
+  focusOnly = !focusOnly;
+  draw();
+};
 function change(edit) {
+  focusOnly = false;
   const row = entries[at];
   edit(row);
   row.signed = false;
@@ -107,6 +124,7 @@ function chooseGap(n) {
 function openRow(i,focus=true) {
   if(i<0 || i>=entries.length) return;
   at = i;
+  focusOnly = false;
   const item = packet.items[i];
   $('summary').hidden = true;
   $('resume').hidden = false;

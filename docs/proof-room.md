@@ -12,8 +12,9 @@ python scripts/plan_review.py --demo --policy mixed --budget 2 --reserve 1 --see
 
 1. 断网打开 `community/proof.html`，选择「导入盲审单」，打开刚生成的 `packet.json`。直接进入时显示同一组虚构练习，交卷会展示初审意见。经导入的文件一律没有参考答案。
 2. 对每份校样只看给出的文字。选择「支持」要点出证明整句话的原文，可多选。「不足」要指出第一处缺依据的部分。「冲突」还要指出明确冲突的原文，时间、对象、条件须相同。原文没有提到某件事，不能据此判断它没有发生。
-3. 逐份签字。可点上方编号回看，修改后要重新签字。中途离开可「保存进度」。续审时先打开同一批校样，再用「恢复进度」选择 `review-draft.json`。没有自动保存。
-4. 全部签完后，下载 `review-return.json` 并在本地确认文件已保存。交回给选稿人。用原先的目录、版本、初判文件和抽样参数核对。下载文件名有变时按实际路径填写。
+3. 多段原文选好依据后可点「只看所选依据」。检查选中的话能否单独说明对象、条件和数值。点「恢复全部原文」可回到全文。这两个动作不修改签字。
+4. 逐份签字。可点上方编号回看，修改后要重新签字。中途离开可「保存进度」。续审时先打开同一批校样，再用「恢复进度」选择 `review-draft.json`。没有自动保存。
+5. 全部签完后，下载 `review-return.json` 并在本地确认文件已保存。交回给选稿人。用原先的目录、版本、初判文件和抽样参数核对。下载文件名有变时按实际路径填写。
 
 ```bash
 python scripts/plan_review.py --demo --policy mixed --budget 2 --reserve 1 --seed 7 --return-in review-return.json --json
@@ -43,6 +44,7 @@ Use the two demo commands above from the project root with Python 3.10 or newer.
 |支持 · S|Select all passages needed to support the full claim.|
 |不足 · I|Mark the first claim part for which the evidence is insufficient.|
 |冲突 · C|Mark a contradictory passage and the affected claim part.|
+|只看所选依据 / 恢复全部原文|Show only selected passages or the full excerpt. This preserves the signature and passage IDs.|
 |签字|Confirm this entry. Changing it clears the confirmation.|
 |保存进度 / 恢复进度|Save or restore a local draft after opening the same packet.|
 |下载回执|Download a completed return for the original planner.|

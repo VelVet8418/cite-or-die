@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#112d2d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>断链演习 · 夜班编辑部 · Cite or Die</title>
+<meta name="description" content="一行稿件有两条引文，如果它们指向同一页呢？试着切断一个入口，看看哪些编号会一起失去来源。支持本地导入引用入口图。">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="switchboard.css?v=050">
+<script defer src="switchboard.js?v=050"></script>
+</head>
+<body>
+<a class="skip" href="#controls">跳到开关</a>
+<header>
+  <div class="frame mast">
+    <a href="index.html" class="brand"><img src="mark.svg" alt="" width="34" height="34">Cite or Die</a>
+    <a href="proof.html" class="sibling">校样室</a>
+    <label class="load">导入入口图<input id="upload" type="file" accept=".json,application/json"></label>
+  </div>
+</header>
+<main class="frame">
+<noscript>启用 JavaScript 后可使用离线接线板。</noscript>
+<section class="heading">
+  <div>
+    <div class="over"><i></i>夜班编辑部　/　断链演习</div>
+    <h1>哪个入口不能断？</h1>
+    <p id="lead">码头夜市即将开场。试着断开正门公告，看看哪行稿件会失去全部引用入口。</p>
+  </div>
+  <div class="seal" aria-hidden="true"><span>夜 班</span><strong>断链演习</strong><span>PRESS · 05</span></div>
+</section>
+<div id="alert" role="alert" hidden></div>
+<div class="settings" id="controls">
+  <div class="toggle" role="group" aria-label="按入口分组">
+    <button data-unit="page" aria-pressed="true">按页面</button><button data-unit="host" aria-pressed="false">按主机名</button>
+  </div>
+  <div class="file"><span id="mode">虚构练习</span> <span id="size"></span></div>
+  <button id="reset" disabled>全部接回</button>
+</div>
+<div class="panel">
+  <div class="bank">
+    <div class="metal">
+      <div class="plate"><span class="bolt"></span><span id="label">页面开关</span><span class="bolt"></span></div>
+      <div class="rack" id="rack" role="group" aria-labelledby="label"></div>
+      <div class="turn" id="turn-bank" hidden>
+        <button id="bank-back" aria-label="上一组入口">←</button>
+        <span id="bank-page"></span>
+        <button id="bank-more" aria-label="下一组入口">→</button>
+      </div>
+      <p class="legend"><span><i></i>接通</span><span><i></i>断开</span><span>可同时拨动多个开关</span></p>
+    </div>
+  </div>
+  <div class="loom" aria-hidden="true"><svg id="wires" preserveAspectRatio="none"></svg></div>
+  <section class="paper" aria-label="正文编号">
+    <div class="paper-head"><h2 id="news">码头夜报</h2><span id="edition">周末特刊</span></div>
+    <div class="folio">
+      <div class="counts" aria-live="polite" aria-atomic="true">
+        <span><b id="full">0</b> 行全断</span>
+        <span><b id="some">0</b> 行部分断</span>
+        <span><b id="safe">6</b> 行未受影响</span>
+      </div>
+      <label class="filter"><input type="checkbox" id="affected">只看受影响行</label>
+    </div>
+    <div id="lines"></div>
+    <div class="turn" id="turn-lines" hidden>
+      <button id="line-back" aria-label="上一页正文">←</button>
+      <span id="line-page"></span>
+      <button id="line-more" aria-label="下一页正文">→</button>
+    </div>
+    <p id="hint" role="status"></p>
+    <div id="restore" hidden><span id="suggest"></span><button id="reconnect"></button></div>
+  </section>
+</div>
+<p class="guide">点引文编号可找到对应开关。桌面连线只显示当前页。余下的编号能否支撑整句话，仍需对照原文。</p>
+<details id="how">
+  <summary>用自己的报告做一次演习</summary>
+  <p>在项目根目录运行以下命令，把 RUN 换成包含报告与账本的目录。生成文件只含行号、引用编号与分组代号，请留在本地。打开 <code>community/switchboard.html</code>，点「导入入口图」。</p>
+  <pre>python scripts/source_map.py RUN --out sources.json</pre>
+  <p>一行指 <code>report.md</code> 中出现引用编号的正文行。重复编号只记一次。同一页的页内定位会合并，查询参数保留。切换到主机名会把该主机下的页面合并，不合并不同子域。切换分组后会重新接通所有开关。</p>
+  <p>这里只模拟联系中断，不请求网站，不判断真伪、可用性、所有权或证据独立性。编号可能提供不同细节。要查看某条原文，请把 T1-01 换成自己的编号。</p>
+  <pre>python scripts/check_run.py RUN --claim T1-01</pre>
+  <p>使用 Python 3.10 以上版本。<a href="https://github.com/VelVet8418/cite-or-die/blob/main/docs/source-map.md">查看离线说明 ↗</a></p>
+</details>
+<div class="end"><button id="practice" hidden>返回虚构练习</button><a href="proof.html">带着问题去校样室 →</a></div>
+</main>
+<footer class="frame"><span>本地处理，不上传，不自动保存。</span><span>v0.5.0 · AI 辅助制作</span></footer>
+</body></html>

@@ -24,14 +24,14 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.4.0" src="https://img.shields.io/badge/version-0.4.0-C8372D?style=flat-square">
+  <img alt="v0.5.0" src="https://img.shields.io/badge/version-0.5.0-C8372D?style=flat-square">
 </p>
 
 **58 条说法，保留 53 条，改正 3 条，毙掉 2 条。** 免签案例里，记者引用“更新至2026年5月29日”来证明政策生效日期。链接能打开，但摘录只说明名单何时更新。沿着 `T3-11`，可以从[记者原稿](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims)看到[核查理由](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md)，再看[报告如何交代这条删稿](examples/visa-free-china-2026/report.md#what-we-killed)。
 
 [**试判两份引文**](https://velvet8418.github.io/cite-or-die/community/) · [本地复核自己的稿子](https://velvet8418.github.io/cite-or-die/community/#desk) · [贡献一道题](CONTRIBUTING.md)
 
-**v0.4.0 更新** · [进校样室，签两份盲审单](https://velvet8418.github.io/cite-or-die/community/proof.html) · [离线交接说明](docs/proof-room.md) · [夜班排稿，六选二](https://velvet8418.github.io/cite-or-die/community/#shift) · [社区讨论](https://github.com/VelVet8418/cite-or-die/discussions) · [版本说明](CHANGELOG.md)
+**v0.5.0 更新** · [拨动断链演习的开关](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [检查自己的报告](docs/source-map.md) · [进校样室，签两份盲审单](https://velvet8418.github.io/cite-or-die/community/proof.html) · [离线交接说明](docs/proof-room.md) · [夜班排稿，六选二](https://velvet8418.github.io/cite-or-die/community/#shift) · [社区讨论](https://github.com/VelVet8418/cite-or-die/discussions) · [版本说明](CHANGELOG.md)
 
 下载源码后，在仓库根目录用 Python 3.10+ 运行 `python scripts/replay_examples.py`。六组自编练习演示两路怎么产生分歧，以及两路都看走眼时会发生什么。命令只回放预填答复，不需要账号或模型。
 
@@ -142,6 +142,14 @@ python scripts/check_run.py --demo
 检查自己的结果时，把 `--demo` 换成用引号括起来的**运行目录路径**。加上 `--claim T1-01` 可以追踪指定编号。工具会比对任务书、记者稿、核查表和账本，并找出报告正文里不存在或已被毙掉的编号。如果显示 **REVIEW**，请复读「仍未知」里提到的删稿编号，确认报告把它作为疑问处理。**OK** 只代表这些结构检查通过。来源是否可靠、改写是否忠实，仍要读原文判断。
 
 若要复核[已公布的评测汇总](bench/README.md#reproducing-the-results)，请运行 `python -m bench.verify`。
+
+### 哪些编号会一起失去来源？
+
+```bash
+python scripts/source_map.py --demo --unit host --remove 1 2
+```
+
+在[虚构的《码头夜报》](https://velvet8418.github.io/cite-or-die/community/switchboard.html)上试着断开两个入口。要看自己的报告，可执行 `python scripts/source_map.py "RUN" --out sources.json`，用实际目录替换 RUN，再用本地的[接线板](community/switchboard.html)导入。入口图只含行号、编号和分组代号，请留在本地。剩下的编号能否支撑整句话，还需回查原文。[查看分组与接回规则](docs/source-map.md)。
 
 ### 先自己判，再对账本
 

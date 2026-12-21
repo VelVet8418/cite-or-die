@@ -24,14 +24,14 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.4.0" src="https://img.shields.io/badge/version-0.4.0-C8372D?style=flat-square">
+  <img alt="v0.5.0" src="https://img.shields.io/badge/version-0.5.0-C8372D?style=flat-square">
 </p>
 
 **58 claims → 53 kept, 3 corrected, 2 cut.** A reporter used “updated on 29 May 2026” to support an exemption’s start date. The link worked, but the quote only dated the list. Follow `T3-11` from the [reporter’s notes](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims) to the [checker’s verdict](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md) and [the report’s rejected claims](examples/visa-free-china-2026/report.md#what-we-killed).
 
 [**Compare two excerpts**](https://velvet8418.github.io/cite-or-die/community/) · [Local review desk](https://velvet8418.github.io/cite-or-die/community/#desk) · [Contribute a case](CONTRIBUTING.md) · Interface in Chinese
 
-**New in v0.4.0** · [Sign two proofs in the browser](https://velvet8418.github.io/cite-or-die/community/proof.html) · [Review a sample offline](docs/proof-room.md) · [Pick two stories for review](https://velvet8418.github.io/cite-or-die/community/#shift) · [Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) · [Discussions](https://github.com/VelVet8418/cite-or-die/discussions) · [Release notes](CHANGELOG.md)
+**New in v0.5.0** · [Try the source switchboard](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [Map a saved report](docs/source-map.md) · [Sign two proofs in the browser](https://velvet8418.github.io/cite-or-die/community/proof.html) · [Review a sample offline](docs/proof-room.md) · [Pick two stories for review](https://velvet8418.github.io/cite-or-die/community/#shift) · [Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) · [Discussions](https://github.com/VelVet8418/cite-or-die/discussions) · [Release notes](CHANGELOG.md)
 
 From a source checkout, run `python scripts/replay_examples.py` with Python 3.10+. The six fictional exercises show how the two passes can disagree, or agree on the same mistake. This replays fixed answers offline. No account or model is needed.
 
@@ -142,6 +142,14 @@ Expect **58 claims** and **T3-11 KILL**. The [checker](scripts/check_run.py) sho
 To inspect your own run, replace `--demo` with its **folder path** in quotes. Add `--claim T1-01` to trace a specific ID. The check compares the brief, tracks, verdicts and ledger, then flags unknown or rejected IDs in the report body. A result of **REVIEW** points to rejected IDs mentioned under “Still unknown”. Check whether the report treats them as open questions. **OK** covers these structural checks only. You still need to assess the source and the final wording.
 
 To reproduce the [published benchmark summaries](bench/README.md#reproducing-the-results), run `python -m bench.verify`.
+
+### Which citations disappear together?
+
+```bash
+python scripts/source_map.py --demo --unit host --remove 1 2
+```
+
+Try the [fictional bulletin](https://velvet8418.github.io/cite-or-die/community/switchboard.html). On your own saved run, use `python scripts/source_map.py "RUN" --out sources.json` and open the file in [the offline switchboard](community/switchboard.html). The map contains line numbers, citation IDs and local page and host groups. Keep it private. A remaining reference can cover only part of a sentence. [Read the grouping and recovery rules](docs/source-map.md).
 
 ### Review the evidence before seeing the recorded decision
 

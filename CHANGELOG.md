@@ -1,5 +1,26 @@
 # Release notes
 
+## v0.5.0 · 2026-12-21
+
+[试试断链演习](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [离线说明 / English guide](https://github.com/VelVet8418/cite-or-die/blob/v0.5.0/docs/source-map.md) · [夜班校样室](https://velvet8418.github.io/cite-or-die/community/proof.html)
+
+一行稿件挂了两个编号，断开一页，两个都没了。试着拨动《码头夜报》的开关，按页面和主机名分别看一遍，再决定先接回哪一个入口。
+
+- 从已有报告生成入口图，按正文行找出哪些引用会一起失去来源。可以同时断开多个入口，逐个比较接回后能恢复线索的行数。
+- 入口图只含行号、引用编号和本地分组代号。网页不上传文件。分组不能证明来源独立，保留编号也不能证明整句成立。
+- 校样室支持「只看所选依据」。原文编号保持不变，切换视图不影响签字和回执。
+
+### Which references disappear together?
+
+Open the fictional switchboard above, or run these commands from a checkout with Python 3.10 or newer. Disconnect pages or hosts, compare which lines lose all or some references, then check the original wording.
+
+```bash
+python scripts/source_map.py --demo --unit host --remove 1 2
+python scripts/source_map.py --demo --out sources.json
+```
+
+Open `community/switchboard.html` offline and choose **导入入口图**. Replace `--demo` with a saved run folder for your own report. Keep exported files private. The proof room can now hide unselected passages without changing a signed decision. No network, new model call or scoring change is required.
+
 ## v0.4.0 · 2026-12-21
 
 [签两份校样](https://velvet8418.github.io/cite-or-die/community/proof.html) · [离线操作 / English guide](docs/proof-room.md) · [试用反馈](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml)
