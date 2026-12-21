@@ -1,5 +1,27 @@
 # Release notes
 
+## v0.6.0 · 2026-12-21
+
+[试编《码头夜报》](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [自编原稿与账本](https://github.com/VelVet8418/cite-or-die/tree/v0.6.0/examples/harbor-night) · [English guide](https://github.com/VelVet8418/cite-or-die/blob/v0.6.0/docs/source-map.md#english)
+
+班船时刻表打不开了。第 7 行和第 18 行各少了一条引文，哪行还能照发？点「试编这两行」，只看剩余摘录，选出能留下的句子。再和编辑稿逐项对照。
+
+- 任意拨动开关，六行都能回查。删稿袋里还有一句引文确实存在、却不能照发的稿子。
+- 从自己的报告导入入口图时，网页只给编号和本机回查命令。只有明确加上 `--excerpts`，终端才显示仍接通的摘录。请把原稿、入口图和输出留在本地。
+- [回访卡](https://velvet8418.github.io/cite-or-die/#join)可以分开描述练习和自选报告。只生成一句话，是否分享由你决定。
+
+### Read the surviving evidence
+
+A ferry timetable disappears. Two lines lose one reference each. Which can still run in full? Choose **试编这两行** on the Chinese switchboard, or try the fictional report offline with Python 3.10+.
+
+```bash
+python scripts/source_map.py --demo --line 7 --remove 3 --excerpts
+python scripts/source_map.py --demo --line 18 --remove 3 --excerpts
+python scripts/check_run.py examples/harbor-night --claim T3-03
+```
+
+The six editorial answers belong only to this invented bulletin. For your own report, compare the remaining quotes against each detail yourself. No network request or model call is needed for the local checks.
+
 ## v0.5.0 · 2026-12-21
 
 [试试断链演习](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [离线说明 / English guide](https://github.com/VelVet8418/cite-or-die/blob/v0.5.0/docs/source-map.md) · [夜班校样室](https://velvet8418.github.io/cite-or-die/community/proof.html)

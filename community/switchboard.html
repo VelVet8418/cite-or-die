@@ -6,11 +6,11 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#112d2d">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
-<title>断链演习 · 夜班编辑部 · Cite or Die</title>
+<title>断链演习与逐行回查 · 夜班编辑部 · Cite or Die</title>
 <meta name="description" content="一行稿件有两条引文，如果它们指向同一页呢？试着切断一个入口，看看哪些编号会一起失去来源。支持本地导入引用入口图。">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="switchboard.css?v=050">
-<script defer src="switchboard.js?v=050"></script>
+<link rel="stylesheet" href="switchboard.css?v=060">
+<script defer src="switchboard.js?v=060"></script>
 </head>
 <body>
 <a class="skip" href="#controls">跳到开关</a>
@@ -29,8 +29,17 @@
     <h1>哪个入口不能断？</h1>
     <p id="lead">码头夜市即将开场。试着断开正门公告，看看哪行稿件会失去全部引用入口。</p>
   </div>
-  <div class="seal" aria-hidden="true"><span>夜 班</span><strong>断链演习</strong><span>PRESS · 05</span></div>
+  <div class="seal" aria-hidden="true"><span>夜 班</span><strong>断链演习</strong><span>PRESS · 06</span></div>
 </section>
+<div id="duet">
+  <div><strong>两行都断了一处，还能照发吗？</strong><span>重置开关，断开班船时刻，试读第 7 和第 18 行。</span></div>
+  <button id="pair" type="button" aria-haspopup="dialog">试编这两行 →</button>
+</div>
+<dialog id="clipping" aria-labelledby="clipping-title" aria-describedby="folio-no">
+  <div class="clip-bar"><span id="folio-no"></span><button id="close-clipping" aria-label="关闭，回到接线板">关闭 ×</button></div>
+  <h2 id="clipping-title" tabindex="-1"></h2>
+  <div id="clipping-body"></div>
+</dialog>
 <div id="alert" role="alert" hidden></div>
 <div class="settings" id="controls">
   <div class="toggle" role="group" aria-label="按入口分组">
@@ -73,7 +82,14 @@
     <div id="restore" hidden><span id="suggest"></span><button id="reconnect"></button></div>
   </section>
 </div>
-<p class="guide">点引文编号可找到对应开关。桌面连线只显示当前页。余下的编号能否支撑整句话，仍需对照原文。</p>
+<p class="guide">点编号找开关，点每行末尾的按钮回查。桌面连线只显示当前页。余下的编号能否支撑整句话，仍需对照原文。</p>
+<details id="discard">
+  <summary>删稿袋　·　找到了原话，为什么还删稿？</summary>
+  <p>虚构练习 · 记者写道 <s>持周日联票可免排队。</s></p>
+  <p>周日票务原文只有「预约成功后请出示票码。」这句话说明入场要出示什么，没说谁能免排队。账本删除了 T3-03，所以六行成稿都没有这个编号。</p>
+  <pre>python scripts/check_run.py examples/harbor-night --claim T3-03</pre>
+  <p><a href="https://github.com/VelVet8418/cite-or-die/tree/main/examples/harbor-night">查看整份自编稿与账本 ↗</a></p>
+</details>
 <details id="how">
   <summary>用自己的报告做一次演习</summary>
   <p>在项目根目录运行以下命令，把 RUN 换成包含报告与账本的目录。生成文件只含行号、引用编号与分组代号，请留在本地。打开 <code>community/switchboard.html</code>，点「导入入口图」。</p>
@@ -81,9 +97,10 @@
   <p>一行指 <code>report.md</code> 中出现引用编号的正文行。重复编号只记一次。同一页的页内定位会合并，查询参数保留。切换到主机名会把该主机下的页面合并，不合并不同子域。切换分组后会重新接通所有开关。</p>
   <p>这里只模拟联系中断，不请求网站，不判断真伪、可用性、所有权或证据独立性。编号可能提供不同细节。要查看某条原文，请把 T1-01 换成自己的编号。</p>
   <pre>python scripts/check_run.py RUN --claim T1-01</pre>
+  <p>导入后点「回查命令」，可以在本机终端读这一行仍接通的摘录。网页不会读取原稿，也不会判断自己的文字该删哪一段。</p>
   <p>使用 Python 3.10 以上版本。<a href="https://github.com/VelVet8418/cite-or-die/blob/main/docs/source-map.md">查看离线说明 ↗</a></p>
 </details>
-<div class="end"><button id="practice" hidden>返回虚构练习</button><a href="proof.html">带着问题去校样室 →</a></div>
+<div class="end"><button id="practice" hidden>返回虚构练习</button><a href="https://velvet8418.github.io/cite-or-die/#join" target="_blank" rel="noreferrer noopener">留一句反馈，不传文件 ↗</a><a href="proof.html">带着问题去校样室 →</a></div>
 </main>
-<footer class="frame"><span>本地处理，不上传，不自动保存。</span><span>v0.5.0 · AI 辅助制作</span></footer>
+<footer class="frame"><span>本地处理，不上传，不自动保存。</span><span>v0.6.0 · AI 辅助制作</span></footer>
 </body></html>

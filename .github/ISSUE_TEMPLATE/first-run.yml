@@ -8,13 +8,17 @@ body:
         A short note in English or Chinese is enough. This issue is public.
         Please omit private topics, customer data, prompts, screenshots, logs, local paths and credentials.
 
-        中英文均可。这里公开可见，请勿上传私人选题、客户资料、提示词、截图、日志、本机路径或凭据。
+        Keep maps, excerpts and review files private. Describe the last step that worked.
+
+        只需说上一步做到了哪里。请把入口图、原文和复核文件留在本地。中英文均可。这里公开可见，请勿上传私人选题、客户资料、提示词、截图、日志、本机路径或凭据。
   - type: dropdown
     id: host
     attributes:
       label: "Where did you try it? · 使用方式"
       options:
         - "Saved example or offline check · 阅读案例或离线检查"
+        - "Fictional exercise or proof room · 自编练习或校样室"
+        - "Own report on the switchboard · 在接线板回查自己的报告"
         - "Claude Code"
         - "CodeBuddy CLI"
         - "Another host · 其他宿主"
@@ -32,6 +36,9 @@ body:
         - "Read the report and ledger · 已拿到报告和账本"
         - "Traced one citation in my own report · 已核对自己报告中的一条引用"
         - "Checked a saved run · 已尝试离线检查"
+        - "Tried the fictional bulletin · 尝试过虚构稿件"
+        - "Tried to create or open a local file · 尝试过生成或导入本地文件"
+        - "Compared the surviving excerpts · 核对过剩余摘录"
     validations:
       required: true
   - type: textarea

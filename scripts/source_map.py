@@ -66,30 +66,71 @@ def make_map(body: dict[int, list[str]], urls: dict[str, str]) -> dict:
     return dict(format=FORMAT, sources=[[k, *v] for k, v in claims.items()], lines=lines)
 
 
-def read_run(root: Path) -> dict:
+DEMO = Path(__file__).resolve().parents[1] / "examples" / "harbor-night"
+
+
+def _load(root: Path):
     body = {}
-    _, claims, _ = reader._checked(root, None, body=body)
-    return make_map(body, {cid: row.url for cid, row in claims.items()})
+    _, claims, ledger = reader._checked(root, None, body=body)
+    return make_map(body, {cid: row.url for cid, row in claims.items()}), claims, ledger
+
+
+def read_run(root: Path) -> dict:
+    return _load(root)[0]
 
 
 def demo() -> dict:
-    """An invented festival bulletin with shared fragments and two hosts in common."""
-    archive = "https://archive.example/"
-    urls = {
-        "T1-01": archive+"gate#open", "T1-02": archive+"gate#close",
-        "T2-01": archive+"pier", "T2-02": "https://boat.example/schedule",
-        "T3-01": "https://hall.example/tickets?day=6",
-        "T3-02": "https://hall.example/tickets?day=7",
-        "T1-03": archive+"gate#entry", "T2-03": "https://boat.example/schedule#fee",
-    }
-    return make_map({
-        4: ["T1-01", "T1-02"],
-        7: ["T2-01", "T2-02"],
-        9: ["T3-01", "T3-02"],
-        12: ["T1-03", "T2-01"],
-        15: ["T2-03"],
-        18: ["T1-01", "T3-02", "T2-03"],
-    }, urls)
+    """Use the same three-track fictional bulletin as the browser."""
+    return read_run(DEMO)
+
+
+def require_map(data: dict, path: Path) -> None:
+    """Compare only the structural map, never use it to load external text."""
+    if path.suffix.lower() != ".json" or not path.is_file() or path.is_symlink():
+        raise ValueError("expected a local source map from --out")
+    try:
+        with path.open("rb") as src:
+            raw = src.read(MAX_BYTES + 1)
+    except OSError:
+        raise ValueError("cannot read the source map") from None
+    if len(raw) > MAX_BYTES:
+        raise ValueError("source map exceeds 4 MiB")
+    # Exact serialization distinguishes true from 1 and rejects extra fields.
+    if raw != encode_map(data):
+        raise ValueError("different map or edited export, regenerate with --out and review the switches again")
+
+
+def trace_line(data: dict, line: int, unit: str, remove: set[int] | None = None) -> dict:
+    """Return only ordinals and IDs, never excerpts or page addresses."""
+    if unit not in ("page", "host"):
+        raise ValueError("choose page or host")
+    groups = {row[0]: row[1 if unit == "page" else 2] for row in data["sources"]}
+    off = remove or set()
+    if not off <= set(groups.values()):
+        raise ValueError("choose existing group numbers for this unit")
+    ids = dict(data["lines"]).get(line)
+    if not ids:
+        raise ValueError("choose a cited body line in the current report")
+    refs = [dict(id=cid, group=groups[cid], available=groups[cid] not in off) for cid in ids]
+    return dict(line=line, unit=unit, removed=sorted(off), refs=refs)
+
+
+def describe_line(trace, claims, ledger, *, excerpts: bool) -> str:
+    """Only explicitly requested, still available excerpts are shown."""
+    prefix = "P" if trace["unit"] == "page" else "H"
+    result = [f"report.md line {trace['line']} | {trace['unit']} simulation"]
+    if excerpts:
+        result.append("Private local excerpts. Compare each with the final wording in report.md.")
+    for row in trace["refs"]:
+        cid = row["id"]
+        state = "available" if row["available"] else "disconnected"
+        result.append(f"{cid} {prefix}{row['group']:02} {state}")
+        if excerpts and row["available"]:
+            result.extend([f"  {claims[cid].location} | {ledger[cid].location} | {ledger[cid].verdict}",
+                           f"  Quote: {claims[cid].quote}"])
+    result.append("Only cited IDs on this line are considered. No judgment of support or live availability.")
+    return "\n".join(result)
+
 
 def report(data: dict, unit: str, remove: set[int] | None = None) -> dict:
     """Compute all single failures in one pass. Optionally remove a union of groups."""
@@ -126,10 +167,14 @@ def report(data: dict, unit: str, remove: set[int] | None = None) -> dict:
                 affected=scenario if remove is not None else None)
 
 
+def encode_map(data: dict) -> bytes:
+    return (json.dumps(data, separators=(",", ":")) + "\n").encode("utf-8")
+
+
 def save_map(data: dict, path: Path) -> None:
     if path.suffix.lower() != ".json":
         raise ValueError("use a new .json file")
-    raw = (json.dumps(data, separators=(",", ":")) + "\n").encode("utf-8")
+    raw = encode_map(data)
     if len(raw) > MAX_BYTES:
         raise ValueError("source map exceeds 4 MiB")
     try:
@@ -168,17 +213,41 @@ def main():
     parser.add_argument("--remove", type=int, nargs="+", help="simulate loss of these group numbers together")
     parser.add_argument("--out", type=Path, help="create a private browser map for both units, no URLs or text")
     parser.add_argument("--json", action="store_true", help="print the scenario report as JSON, separate from --out")
+    parser.add_argument("--line", type=int, metavar="N", help="focus on one cited report.md line")
+    parser.add_argument("--against", type=Path, metavar="MAP.json",
+                        help="require an unchanged --out map before tracing a line")
+    parser.add_argument("--excerpts", action="store_true",
+                        help="also print private local quotes for the still-connected IDs on --line")
     args = parser.parse_args()
     if bool(args.folder) == args.demo:
         parser.error("give a saved run folder or --demo")
+    if args.line is None and (args.excerpts or args.against):
+        parser.error("--against and --excerpts require --line")
+    if args.line is not None and args.out:
+        parser.error("--out saves the full map, omit --line")
+    if args.excerpts and args.json:
+        parser.error("private excerpts are for local text only, omit --json")
     try:
-        data = demo() if args.demo else read_run(args.folder)
-        info = report(data, args.unit, set(args.remove) if args.remove else None)
-        if args.out:
-            save_map(data, args.out)
+        data, claims, ledger = _load(DEMO if args.demo else args.folder)
+        remove = set(args.remove) if args.remove else None
+        if args.line is None:
+            info = report(data, args.unit, remove)
+            if args.out:
+                save_map(data, args.out)
+        else:
+            if args.against:
+                require_map(data, args.against)
+            info = trace_line(data, args.line, args.unit, remove)
     except (OSError, ValueError) as exc:
         parser.exit(1, f"Source map stopped: {exc}\n")
-    print(json.dumps(info, indent=2) if args.json else describe(info))
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="backslashreplace")
+    if args.json:
+        print(json.dumps(info, indent=2))
+    elif args.line is not None:
+        print(describe_line(info, claims, ledger, excerpts=args.excerpts))
+    else:
+        print(describe(info))
 
 
 if __name__ == "__main__":

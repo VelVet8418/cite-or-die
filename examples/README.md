@@ -1,4 +1,8 @@
-# 真实调研案例 · Research examples
+# 调研案例与练习 · Research examples
+
+**完全自编的入门例子**　[码头夜报](harbor-night/README.md)可离线回查六行稿件、两处改删和原始快照。[Fictional offline walkthrough](harbor-night/README.md#english) · [试编两行](https://velvet8418.github.io/cite-or-die/community/switchboard.html)
+
+## 真实调研案例
 
 第一次看项目，可以先打开[过境免签报告](visa-free-china-2026/report.md)和[逐条核查账本](visa-free-china-2026/ledger.md)。58 条原始说法中，核查员改了 3 条、删了 2 条。下表另列出 [Bench A 协议](../bench/PROTOCOL.md)在评分前选好的六次运行。
 
