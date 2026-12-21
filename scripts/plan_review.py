@@ -3,7 +3,7 @@
     python scripts/plan_review.py --demo --budget 2 --policy mixed --reserve 1
     python scripts/plan_review.py RUN --whole w.txt --parts p.txt --budget 4 --policy random --seed 7
 
-Only --prompt includes claims and excerpts. Keep it with authorized reviewers.
+Only --prompt and --packet-out include claims and excerpts. Share only with authorized reviewers.
 """
 from __future__ import annotations
 
@@ -17,11 +17,13 @@ if __package__:
     from .check_coverage import load_rows, read_answers
     from .disagreement import check_selected, compare, make_prompt
     from .replay_examples import example_inputs
+    from .review_packet import read_return, write_packet
 else:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from check_coverage import load_rows, read_answers
     from disagreement import check_selected, compare, make_prompt
     from replay_examples import example_inputs
+    from review_packet import read_return, write_packet
 
 
 def allocate(split, support, hold, budget, policy, reserve=0):
@@ -94,11 +96,14 @@ def main():
     p.add_argument("--reserve", type=int, default=0)
     p.add_argument("--seed", type=int)
     p.add_argument("--json", action="store_true")
-    p.add_argument("--prompt", action="store_true")
-    p.add_argument("--answers", type=Path)
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--prompt", action="store_true")
+    mode.add_argument("--answers", type=Path)
+    mode.add_argument("--packet-out", type=Path, help="write a new blind JSON packet for community/proof.html")
+    mode.add_argument("--return-in", type=Path, help="check a completed browser return against this sample")
     args = p.parse_args()
-    if args.prompt and (args.json or args.answers):
-        p.error("use --prompt separately from --json or --answers")
+    if args.json and (args.prompt or args.packet_out):
+        p.error("use --prompt or --packet-out separately from --json")
     if args.policy == "mixed" and args.reserve < 1:
         p.error("mixed requires a positive --reserve")
     try:
@@ -119,13 +124,21 @@ def main():
         selected = {key: rows[key] for key in result["selected"]}
         if result["repairs"]:
             print("Incomplete first passes excluded:", *result["repairs"], file=sys.stderr)
-        if args.prompt or args.answers:
+        if args.prompt or args.answers or args.packet_out or args.return_in:
             if not selected:
                 raise ValueError("no selected claims, skip this review")
             if args.prompt:
                 print(make_prompt(selected, "review"))
                 return
-            result["readings"] = check_selected(selected, read_answers(args.answers)[0])
+            if args.packet_out:
+                write_packet(args.packet_out, selected)
+                print(f"Created a blind packet with {len(selected)} items for community/proof.html.")
+                print("Contains claims and excerpts. Keep the file private.")
+                return
+            if args.return_in:
+                result["readings"] = read_return(args.return_in, selected)
+            else:
+                result["readings"] = check_selected(selected, read_answers(args.answers)[0])
     except (ValueError, RuntimeError, OSError) as exc:
         p.exit(1, f"Cannot plan review: {exc}\n")
     if args.json:

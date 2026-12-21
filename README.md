@@ -24,14 +24,14 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.3.0" src="https://img.shields.io/badge/version-0.3.0-C8372D?style=flat-square">
+  <img alt="v0.4.0" src="https://img.shields.io/badge/version-0.4.0-C8372D?style=flat-square">
 </p>
 
 **58 claims → 53 kept, 3 corrected, 2 cut.** A reporter used “updated on 29 May 2026” to support an exemption’s start date. The link worked, but the quote only dated the list. Follow `T3-11` from the [reporter’s notes](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims) to the [checker’s verdict](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md) and [the report’s rejected claims](examples/visa-free-china-2026/report.md#what-we-killed).
 
 [**Compare two excerpts**](https://velvet8418.github.io/cite-or-die/community/) · [Local review desk](https://velvet8418.github.io/cite-or-die/community/#desk) · [Contribute a case](CONTRIBUTING.md) · Interface in Chinese
 
-**New in v0.3.0** · [Pick two stories for review](https://velvet8418.github.io/cite-or-die/community/#shift) · [Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) · [Discussions](https://github.com/VelVet8418/cite-or-die/discussions) · [Release notes](CHANGELOG.md)
+**New in v0.4.0** · [Sign two proofs in the browser](https://velvet8418.github.io/cite-or-die/community/proof.html) · [Review a sample offline](docs/proof-room.md) · [Pick two stories for review](https://velvet8418.github.io/cite-or-die/community/#shift) · [Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) · [Discussions](https://github.com/VelVet8418/cite-or-die/discussions) · [Release notes](CHANGELOG.md)
 
 From a source checkout, run `python scripts/replay_examples.py` with Python 3.10+. The six fictional exercises show how the two passes can disagree, or agree on the same mistake. This replays fixed answers offline. No account or model is needed.
 

@@ -24,14 +24,14 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.3.0" src="https://img.shields.io/badge/version-0.3.0-C8372D?style=flat-square">
+  <img alt="v0.4.0" src="https://img.shields.io/badge/version-0.4.0-C8372D?style=flat-square">
 </p>
 
 **58 条说法，保留 53 条，改正 3 条，毙掉 2 条。** 免签案例里，记者引用“更新至2026年5月29日”来证明政策生效日期。链接能打开，但摘录只说明名单何时更新。沿着 `T3-11`，可以从[记者原稿](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims)看到[核查理由](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md)，再看[报告如何交代这条删稿](examples/visa-free-china-2026/report.md#what-we-killed)。
 
 [**试判两份引文**](https://velvet8418.github.io/cite-or-die/community/) · [本地复核自己的稿子](https://velvet8418.github.io/cite-or-die/community/#desk) · [贡献一道题](CONTRIBUTING.md)
 
-**v0.3.0 更新** · [夜班排稿，六选二](https://velvet8418.github.io/cite-or-die/community/#shift) · [给夜场新闻改标题](https://github.com/VelVet8418/cite-or-die/discussions/2) · [社区讨论](https://github.com/VelVet8418/cite-or-die/discussions) · [版本说明](CHANGELOG.md)
+**v0.4.0 更新** · [进校样室，签两份盲审单](https://velvet8418.github.io/cite-or-die/community/proof.html) · [离线交接说明](docs/proof-room.md) · [夜班排稿，六选二](https://velvet8418.github.io/cite-or-die/community/#shift) · [社区讨论](https://github.com/VelVet8418/cite-or-die/discussions) · [版本说明](CHANGELOG.md)
 
 下载源码后，在仓库根目录用 Python 3.10+ 运行 `python scripts/replay_examples.py`。六组自编练习演示两路怎么产生分歧，以及两路都看走眼时会发生什么。命令只回放预填答复，不需要账号或模型。
 

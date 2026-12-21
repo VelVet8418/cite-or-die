@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#143e3e">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>夜班校样室 · Cite or Die</title>
+<meta name="description" content="当一回终审编辑。点出原文依据或有问题的词，签完两份虚构校样，再看初审意见。也可离线导入自己的盲审单。">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="proof.css?v=040">
+<script defer src="proof.js?v=040"></script>
+</head>
+<body>
+<a class="skip" href="#work">跳到校样</a>
+<header>
+  <div class="frame mast">
+    <a class="brand" href="index.html"><img src="mark.svg" alt="" width="33" height="33">Cite or Die</a>
+    <a class="back" href="index.html#shift">回到排稿台</a>
+    <label class="load">导入盲审单<input type="file" id="upload" accept=".json,application/json"></label>
+  </div>
+</header>
+<main class="frame" id="work">
+  <noscript>请在浏览器启用 JavaScript 后打开本地校样。</noscript>
+  <div class="heading">
+    <div><h1>夜班校样室</h1><p id="lead">先读原文，签完两份校样，再看两位编辑怎么判。</p></div>
+    <svg class="drawing" viewBox="0 0 232 94" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <g transform="rotate(-5 105 55)">
+        <path d="M5 57 63 35 155 50 101 82Z M5 61 101 86 155 54 M11 66 101 89 145 63"/>
+        <path d="M35 53 76 41M27 57 77 45M38 60 82 49M48 63 106 49M59 66 106 54M70 69 123 56M81 72 131 59M92 75 116 68" opacity=".56"/>
+        <g transform="rotate(10 149 48)" stroke-width="1.4">
+          <path fill="#143e3e" d="M122 54 175 48 207 55 207 67 155 75 122 68Z"/>
+          <path d="M122 54 155 62 207 55 M155 62V75 M122 64 155 71 207 63"/>
+          <path fill="#143e3e" d="M129 51 140 43 182 40 200 48 200 56 154 61 129 55Z M129 51 154 56 200 48 M154 56V61"/>
+          <path fill="#143e3e" d="M153 42C157 31 142 26 142 15C142 -2 176 -3 176 15C176 26 163 31 167 42Q168 45 160 46Q152 46 153 42Z"/>
+          <path d="M147 12Q150 5 158 6M146 16Q149 23 151 24M169 10Q174 16 163 29L162 39M155 34H165M155 37H164M151 45Q157 49 171 44M132 53 153 57"/>
+        </g>
+      </g>
+      <path stroke="#ffda80" stroke-width="2" d="M1 85 79 56 92 56 82 61 4 90Z M3 87 80 59 M75 58 78 62"/>
+    </svg>
+    <div class="batch">
+      <span id="mode">虚构练习</span>
+      <button id="reset" class="text">重新开始</button>
+    </div>
+  </div>
+  <p id="notice" role="alert" hidden></p>
+  <div id="workbench" hidden>
+    <div class="rail">
+      <label for="queue" class="sr">选择校样</label>
+      <select id="queue"></select>
+      <span id="count" role="status"></span>
+      <button id="prev" aria-label="上一份">←</button>
+      <button id="next" aria-label="下一份">→</button>
+    </div>
+    <div class="paper">
+      <section class="copy" aria-labelledby="claim">
+        <div class="cap"><span>待发原句</span><span id="folio"></span></div>
+        <h2 id="claim" tabindex="-1"></h2>
+        <div class="cap src"><span>原文摘录</span><span id="tip">点选依据，可多选</span></div>
+        <div id="quotes" role="group" aria-label="点选原文依据"></div>
+        <div id="selection" aria-live="polite"></div>
+      </section>
+      <section class="stub" aria-labelledby="verdict">
+        <h3 id="verdict">我的判断</h3>
+        <div class="choices" role="group" aria-label="选择判断">
+          <button data-code="S" aria-pressed="false">支持</button>
+          <button data-code="I" aria-pressed="false">不足</button>
+          <button data-code="C" aria-pressed="false">冲突</button>
+        </div>
+        <p id="instruction" aria-live="polite">只看给出的原文，整句话能成立吗？</p>
+        <div id="gaps" hidden><h4 id="gapTitle">指出第一处缺口</h4>
+          <div id="parts" role="group" aria-labelledby="gapTitle"></div>
+        </div>
+        <div class="actions">
+          <p id="help" role="status"></p>
+          <button class="primary" id="sign">签字，下一份</button>
+          <button id="undo" class="text">清除本条判断</button>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section id="summary" class="paper complete" aria-labelledby="done" hidden>
+    <div class="cap"><span id="receipt"></span><b class="seal">已签</b></div>
+    <h2 id="done" tabindex="-1"></h2>
+    <p id="explain"></p>
+    <div id="results"></div>
+    <div class="finish">
+      <button id="download" class="primary">下载回执</button>
+      <button id="edit" class="text">回看并修改</button>
+      <a id="discussion" href="https://github.com/VelVet8418/cite-or-die/issues/1">反馈卡在哪一步 ↗</a>
+    </div>
+    <p id="download-note" role="status">回执只含校验码、序号、判断和位置。请自行保管，不要公开上传。</p>
+  </section>
+  <div id="resume">
+    <button class="text" id="save" disabled>保存进度</button>
+    <label class="load">恢复进度<input id="restore" type="file" accept=".json,application/json"></label>
+    <span id="draft-note" role="status">续审时先打开同一份盲审单，再恢复进度。进度文件不含原文。</span>
+  </div>
+  <details id="how">
+    <summary>把自己的稿件交给另一位编辑</summary>
+    <p>在新版 <a href="https://github.com/VelVet8418/cite-or-die/archive/refs/heads/main.zip">项目源码</a>根目录用 Python 3.10+ 运行。先用下面两份虚构校样试一次。</p>
+    <pre>python scripts/plan_review.py --demo --budget 2 --policy mixed --reserve 1 --seed 7 --packet-out packet.json</pre>
+    <p>把盲审单交给获准阅读的编辑。可以断网打开 <code>community/proof.html</code>，选择「导入盲审单」。签完后下载回执，放回运行命令的目录，文件名按实际修改。</p>
+    <pre>python scripts/plan_review.py --demo --budget 2 --policy mixed --reserve 1 --seed 7 --return-in review-return.json --json</pre>
+    <p>自己的稿件需先做完<a href="https://github.com/VelVet8418/cite-or-die/blob/main/skills/research/references/formats.md#budgeted-review">两路初判</a>。两条命令中的 <code>--demo</code> 都换为 <code>RUN --whole whole.txt --parts parts.txt</code>。保留相同版本、抽样参数和原文件。盲审单含原文，不含初判。校验只核对本批内容及位置，无法证明判断正确。</p>
+    <p>已有 <code>check_run.py --review-out</code> 文件？请到<a href="index.html#desk">本地复核台</a>打开。</p>
+  </details>
+</main>
+<footer class="frame"><span>仅在本页处理，不上传，不自动保存。刷新会清空进度。</span><span>v0.4.0　·　AI 辅助制作</span></footer>
+</body>
+</html>

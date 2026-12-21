@@ -82,6 +82,8 @@ Within each pool, the program draws from sorted keys and shuffles the combined l
 
 Keep the input files, command, Python version and selected IDs together. Use `--prompt` separately to produce a blind prompt containing only selected source material. Never share it publicly. Use the review answer syntax above and pass the reply as `--answers audit.txt --json` to the **same planner**. This validates the selected IDs and evidence coordinates, including agreements. It cannot detect a reply from another draw with the same IDs. Keep this file separate from the full disagreement review. Missing initial pairs stay on the repair list. Unknown first-pass keys stop sampling. This plan does not alter an existing verdict or ledger.
 
+For an independent human reading, `--packet-out packet.json` writes a new file containing the selected claims, their parts and numbered source passages in draw order. Only an authorized reviewer should open this file. Use `community/proof.html` offline and download the return. With the same inputs and sampling options, `--return-in review-return.json --json` checks the ordered selection, text fingerprint and evidence positions. The result is advisory. A return is separate from an in-progress draft, text answers and the older review-v1 export. See the [proof room guide](../../../docs/proof-room.md).
+
 ## Claim line (Reporter → Fact-checker)
 
 One claim per line, one fact per claim. IDs are `T<track>-<two-digit n>`.

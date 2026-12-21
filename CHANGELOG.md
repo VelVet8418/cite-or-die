@@ -1,5 +1,26 @@
 # Release notes
 
+## v0.4.0 · 2026-12-21
+
+[签两份校样](https://velvet8418.github.io/cite-or-die/community/proof.html) · [离线操作 / English guide](docs/proof-room.md) · [试用反馈](https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml)
+
+闭馆前半小时停止入场，原文只给了两个时刻。夜游票包含接驳车，原文也提到了车名。哪一句能发？先在夜班校样室划出依据或缺口，签完两份自编稿件，再看两位编辑各自的判断。
+
+- 从抽样名单生成一份盲审单，只含入选原稿、拆分项、原文和校验信息。编辑无需看到初判。
+- 离线打开 `community/proof.html`，点选证据和缺口。可保存进度，稍后用同一批校样续审。
+- 回执不含原文。选稿人用原来的参数核对批次、编号和证据位置。原判和账本保持不变。
+
+### Review a sample offline
+
+Run the first command from the source directory using Python 3.10+. Open `community/proof.html`, import the packet, sign both entries and download the return. Run the second command with the downloaded file in your working directory.
+
+```bash
+python scripts/plan_review.py --demo --policy mixed --budget 2 --reserve 1 --seed 7 --packet-out packet.json
+python scripts/plan_review.py --demo --policy mixed --budget 2 --reserve 1 --seed 7 --return-in review-return.json --json
+```
+
+The example uses fictional material. The page works offline and has a Chinese interface. Keep packets, drafts and returns private. File checks do not establish reviewer identity, source accuracy or review quality. No model is called.
+
 ## v0.3.0 · 2026-12-20
 
 [接手夜班](https://velvet8418.github.io/cite-or-die/community/#shift) · [改稿室第一期](https://github.com/VelVet8418/cite-or-die/discussions/2) · [抽样说明](skills/research/references/formats.md#budgeted-review)
