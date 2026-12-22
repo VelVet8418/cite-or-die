@@ -9,10 +9,10 @@
 <title>社区编辑部 · Cite or Die</title>
 <meta name="description" content="同一句话，换份证据还成立吗？并排核对两份摘录、贡献新题，或在本地复核自己的调研。">
 <link rel="icon" href="mark.svg?v=night1" type="image/svg+xml">
-<link rel="stylesheet" href="desk.css?v=030">
+<link rel="stylesheet" href="desk.css?v=desk1">
 <script defer src="cases.js?v=030"></script>
 <script defer src="proofs.js?v=030"></script>
-<script defer src="desk.js?v=030"></script>
+<script defer src="desk.js?v=desk1"></script>
 <script defer src="shift.js?v=030"></script>
 </head>
 <body>
@@ -132,10 +132,15 @@
 <fieldset><legend>我的判断</legend><div class="options">
 <button data-verdict="support">完整支持</button><button data-verdict="partial">部分支持</button><button data-verdict="conflict">明确反驳</button><button data-verdict="unclear">无法判断</button>
 </div></fieldset>
-<label>修改建议或待查问题<textarea id="note" maxlength="3000" rows="3" placeholder="删去缺少依据的部分，或写下需要补查的来源。"></textarea></label>
-<div class="between"><button id="unjudge" class="link">撤销判断</button><span id="inline-status" role="status"></span><button id="todo" class="solid">下一条未判</button></div>
+<label>修改建议或待查问题<textarea id="note" maxlength="3000" rows="3" placeholder="在这里写改好的句子或待查的问题。上方保留原句。"></textarea></label>
+<div class="between"><button id="unjudge" class="link">撤销判断</button><span id="inline-status" role="status"></span><button id="todo" class="solid">下一条未判</button><button id="save-complete" class="solid" hidden aria-describedby="save-hint">下载复核记录</button></div>
+<p class="minor" id="save-hint" hidden></p>
 </div>
-<p class="minor">这是人工复核工具，选择不会改写原报告、账本或模型判断。调整原句或摘录后需要重新作出判断。</p>
+<p class="minor">复核不会改写原报告、账本或模型判断。改动原句或摘录后，请重新判断。</p>
+<div class="desk-reply">
+<div><strong>哪一步卡住了，或最后改了什么？</strong><p id="reply-hint">可选。只需选步骤和取舍，回访卡不会带入原文和备注，也不会自动发送。</p></div>
+<a class="line" id="desk-reply" href="../index.html#join" target="_blank" rel="noopener noreferrer" aria-describedby="reply-hint">另页打开回访卡 ↗</a>
+</div>
 </section>
 <section class="view wrap panel" id="join" hidden>
 <div class="section-name">读者来稿<small lang="en">LETTERS TO THE EDITOR</small></div><h1>给下一位读者留一道题</h1>
