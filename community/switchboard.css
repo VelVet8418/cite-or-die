@@ -118,6 +118,13 @@ h3{font:700 clamp(16px,1.42vw,19px)/1.4 var(--serif)}
 .turn button{padding:6px 10px;border:1px solid;border-radius:3px;font-size:17px}
 .paper .turn button:enabled:hover{background:#f3e8cc}
 .guide{font-size:14px;margin:30px 0 17px;line-height:1.8}
+#duet[hidden] ~ #offline{display:none}
+#offline{display:flex;align-items:baseline;flex-wrap:wrap;gap:12px 4%;padding:18px 0 22px;border-top:1px solid #e5ead54d}
+#offline h2{font-size:20px;letter-spacing:0}
+#offline a{display:inline-block;padding:5px 0;margin-bottom:5px;font-weight:700;color:var(--sun)}
+#offline a:focus-visible{outline-offset:2px}
+#offline a:hover{color:white}
+#offline p{font-size:14px;color:#e0e6d7}
 details{border-block:1px solid #e5ead54d;padding:15px 0;color:#ebefdb}
 summary{font-weight:600}
 details p{margin:13px 0 6px;max-width:850px}

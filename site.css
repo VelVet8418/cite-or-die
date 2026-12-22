@@ -133,6 +133,11 @@ h1 span,#farewell span{color:var(--accent)}
 .case-links a{border-bottom:1px solid}
 .commons{border-left:1px solid #19242a61;padding-left:10%}
 .cta{margin:20px 0 0}
+#offline{margin:14px 0 -8px;scroll-margin-top:12em}
+#offline a{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 14px;padding:8px 0;font-size:15px;text-decoration:none}
+#offline strong{text-decoration:underline;text-underline-offset:4px;min-width:7.6em}
+#offline span{font-size:14px;color:#544637}
+#offline a:focus-visible{outline-color:var(--red)}
 .routes a{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-top:1px solid #19242a3d}
 .split{grid-template-columns:40% 52%;gap:8%;padding:64px 0;border-top:4px double var(--ink)}
 #start{align-items:start}
