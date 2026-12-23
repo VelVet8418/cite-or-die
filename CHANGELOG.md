@@ -1,5 +1,25 @@
 # Release notes
 
+## v0.6.1 · 2026-12-23
+
+[首次运行指南](https://github.com/VelVet8418/cite-or-die/blob/v0.6.1/README.zh-CN.md#在-claude-code-里跑一次) · [夜班校样室](https://velvet8418.github.io/cite-or-die/community/proof.html) · [English guide](https://github.com/VelVet8418/cite-or-die/blob/v0.6.1/README.md#try-it-in-claude-code)
+
+**只想少查几条？** 给一个公开问题，加一句“请分成三个独立分题，每题只核对一条主张”。
+
+- 校验和复核导出仍要求 3 至 5 个分题。如果指定的分题数超出范围，新版会在派记者前先请你确认。已有一两题的稿件请保留，调整范围后另开目录。
+- 记者会保留已经核实的章节链接。结构检查没有运行时，交付说明会提醒你。
+- 在校样室选「不足」后，按钮会提示你点出原句缺口。复核台判完最后一条后，可以在备注下方下载记录。记录含原文和备注，请留在本机。
+
+**想先离线练习？** 下载本页附件中的 HTML，直接打开《码头夜报》。练习 ZIP 另含原稿、账本和脚本，解压后打开 `START.html`。两份附件都能离线使用。安装插件请看首次运行指南。
+
+### Check the scope before research starts
+
+Ask one public question. For a smaller run, try “Use three distinct tracks and check one claim per track.” The checker and review export still require 3 to 5 tracks. The skill now asks for confirmation before dispatch when you specify a count outside that range. Keep any existing draft and start a separate run if you change the scope.
+
+Reporters keep verified section links. The proof room points to the missing step after an insufficient-evidence verdict. The review desk offers a download below the last note. Keep that file private.
+
+The HTML attachment opens the fictional Chinese editing exercise offline. The ZIP adds the source material, ledger and Python tools. Open `START.html` after extraction. See the English guide above to install the plugin.
+
 ## v0.6.0 · 2026-12-21
 
 [试编《码头夜报》](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [自编原稿与账本](https://github.com/VelVet8418/cite-or-die/tree/v0.6.0/examples/harbor-night) · [English guide](https://github.com/VelVet8418/cite-or-die/blob/v0.6.0/docs/source-map.md#english)

@@ -59,6 +59,13 @@ footer{padding:24px 0 32px;border-top:3px double var(--ink);margin-top:15px!impo
 details{margin-top:16px;color:var(--muted);font-size:15px}summary{cursor:pointer;color:var(--accent)}
 pre{color:white;background:var(--ink);padding:16px;border-radius:5px;white-space:pre-wrap;overflow-wrap:anywhere}
 .local{margin:22px 0 17px}.local label,.joincols label{font-size:15px;font-weight:650;display:block}
+#save-hint{margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--edge)}
+#save-hint.error{color:var(--red)}
+.desk-reply{border-top:1px solid var(--edge);padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.desk-reply>div{flex:1 1 360px;min-width:0}
+.desk-reply p{font-size:15px;color:var(--muted);margin:4px 0 0}
+.desk-reply a{text-decoration:none;min-height:44px}
+#save-complete{min-height:44px}
 .fields,.joincols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0 7px}.fields label{min-width:0}
 textarea,input[type=text],select{border:1px solid #ab9c82;border-radius:5px;background:#fffbf1;padding:10px 12px;font-size:16px;font-weight:400}
 textarea,input[type=text]{width:100%;display:block;margin:5px 0 13px}textarea{resize:vertical}

@@ -36,6 +36,19 @@ def test_demo_traces_the_recorded_decision_without_an_install(tmp_path):
         assert where and "T3-11" in (DEMO / f).read_text(encoding="utf-8").splitlines()[int(where[1]) - 1]
 
 
+@pytest.mark.parametrize("count", [1, 2])
+def test_short_brief_explains_blocked_export_before_dispatch(tmp_path, count):
+    brief = tmp_path / "brief.md"
+    brief.write_text("".join(f"tracks/{i:02d}-topic.md\n" for i in range(1, count + 1)), encoding="utf8")
+    out = tmp_path / "review.json"
+    for opts in ([], ["--review-out", out]):
+        result = cli(tmp_path, tmp_path, *opts)
+        assert result.returncode == 1 and f"found {count} track" in result.stderr
+        assert "review export require 3 to 5" in result.stderr
+        assert "before dispatch" in result.stderr and not out.exists()
+    assert list(tmp_path.iterdir()) == [brief]
+
+
 def test_cli_has_no_silent_fallback(tmp_path):
     assert cli(tmp_path).returncode == 2
     assert cli(tmp_path, "--demo", DEMO).returncode == 2

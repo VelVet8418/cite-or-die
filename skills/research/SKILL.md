@@ -13,6 +13,10 @@ Topic: $ARGUMENTS
 
 If the topic is empty, ask the user for one and stop.
 
+**Check the requested scope before dispatch.** One topic is fine. A valid run needs 3 to 5 distinct research tracks, even in manual or sequential mode. A cap on claims per track does not cap the number of tracks.
+
+If the user explicitly requests fewer than 3 or more than 5 tracks, stop before any file or tool call. Reply in at most five short lines. Explain that checking and review export require 3 to 5 tracks. Propose at most one valid split as distinct, unanswered questions and ask for approval. If no such split fits, ask which additional condition to check. Wait. Do not suggest running an invalid plan, forecast answers, or pad the count with a summary, a recommendation, a duplicate or an empty track.
+
 ## The newsroom
 
 | Role | Who | Tools | Writes |
@@ -60,6 +64,8 @@ Reporters: one per track, write only their own file. Fact-checker: one per track
 
 Rules for tracks: 3–5 tracks, **non-overlapping** (each question belongs to exactly one track), each answerable from public web sources. Put the claims most likely to be repeated wrongly online (numbers, dates, lists, "as of" facts) into explicit questions — they are what the fact-checker is for.
 
+Before dispatch, check that the brief lists exactly one path per agreed track, consecutively numbered from `tracks/01-<slug>.md`. Include 3 to 5 paths. On a new run with script access, use the read-only `--plan` command from Phase 0 now. A missing reporter file is expected at this stage. Resolve any brief errors before dispatch. Apply the same path and count checks manually when scripts are unavailable. Preserve an invalid existing run and explain the scope issue before resuming.
+
 ## Phase 2 — Reporters (parallel)
 
 Dispatch the pending reporters **in a single message** so they run in parallel, one `cite-or-die:reporter` subagent per missing or invalid track. Each prompt contains only: topic, track number and title, that track's questions, today's date, and the absolute output path. Nothing else — no hints about expected answers.
@@ -102,6 +108,8 @@ You record verdicts; you never change one.
 Dispatch one `cite-or-die:editor` with: absolute paths of `brief.md`, `ledger.md` and the `tracks/` folder (for access dates), the output path for `report.md`, and the output language. If the editor reports that it could not write the file and returns the report as text instead, save that text to `report.md` verbatim, without edits, and mention this in Phase 6. When it returns, compare **all** cited IDs, including the lead and Sources, with the ledger. Reject unknown IDs or a KILL outside "What we killed". For **every** cited FIX, compare the final wording with its replacement, including dates and scope. Reject any reinstated detail. Request one repair from the editor naming the affected IDs and locations. Recheck the result. If unresolved, report an incomplete draft. With the scripts available run `python "<plugin-root>/scripts/check_run.py" "<run>"`. Resolve any warnings. An ID match alone does not establish semantic support.
 
 ## Phase 6 — Report back
+
+If the structural checker did not run, state that clearly. Do not claim the files can be exported until the check succeeds. If a structural check fails, give the failing step and next action before describing the draft.
 
 Tell the user, in at most 8 lines:
 

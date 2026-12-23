@@ -162,10 +162,24 @@ function validate(data){
     return row;
   });
 }
+// Keep the local file and the optional public feedback route separate.
+const saveReminder='复核记录含原文和备注。请保存在本机，不要公开上传。';
+let downloadNotice=false;
+function markChanged(){
+  dirty=true;
+  if(downloadNotice){
+    downloadNotice=false;
+    message('file-status','');
+    message('save-hint',saveReminder);
+  }
+}
 function progress(){
   const completed=items.filter(row=>row.verdict).length;
   el('review-progress').textContent='已判 '+completed+' / '+items.length;
   el('todo').disabled=completed===items.length;
+  el('todo').hidden=el('todo').disabled;
+  el('save-complete').hidden=el('save-hint').hidden=!el('todo').disabled;
+  if(!downloadNotice) message('save-hint',saveReminder);
   el('unjudge').disabled=!items[at].verdict;
   el('which').replaceChildren(...items.map((r,i)=>option(String(i),r.id+' · '+(states[r.verdict]||'未判'))));
   el('which').value=String(at);
@@ -180,6 +194,7 @@ function showItem(index){
 function replaceRows(rows,text,changed=false) {
   if(dirty&&!confirm('当前修改尚未下载。确定要替换整份复核记录吗？')) return;
   items=rows;
+  downloadNotice=false;
   dirty=changed;
   showItem(0);
   message('file-status',text);
@@ -187,7 +202,7 @@ function replaceRows(rows,text,changed=false) {
 for(const [field,k] of Object.entries(fields)) el(field).oninput=()=>{
   const row=items[at];
   row[k]=el(field).value;
-  dirty=true;
+  markChanged();
   if((k==='claim'||k==='quote')&&row.verdict){
     row.verdict='';
     progress();
@@ -213,7 +228,7 @@ el('add').onclick=()=>{
   if(items.length>=500){message('file-status','已达到 500 条，请下载后新建一份。',true);return}
   let n=1,id;
   do{id='M-'+String(n++).padStart(2,'0')}while(items.some(r=>r.id===id));
-  items.push(blank(id));dirty=true;showItem(items.length-1);el('draft').focus();
+  items.push(blank(id));markChanged();showItem(items.length-1);el('draft').focus();
 };
 el('select-gap').onclick=()=>{
   const d=el('draft'),text=d.value.slice(d.selectionStart,d.selectionEnd).trim();
@@ -229,9 +244,9 @@ for(const b of all('[data-verdict]')) b.onclick=()=>{
     el(!row.claim.trim()?'draft':'excerpt').focus();return;
   }
   row.verdict=b.dataset.verdict;
-  dirty=true;progress();message('inline-status','已标记为“'+states[row.verdict]+'”。');
+  markChanged();progress();message('inline-status','已标记为“'+states[row.verdict]+'”。');
 };
-el('unjudge').onclick=()=>{items[at].verdict='';dirty=true;progress();message('inline-status','已撤销当前判断。')};
+el('unjudge').onclick=()=>{items[at].verdict='';markChanged();progress();message('inline-status','已撤销当前判断。')};
 el('todo').onclick=()=>{
   for(let i=1;i<=items.length;i++){
     const n=(at+i)%items.length;
@@ -241,13 +256,18 @@ el('todo').onclick=()=>{
     }
   }
 };
-el('export').onclick=()=>{
+function downloadStatus(text,error=false){
+  downloadNotice=true;
+  message('file-status',text,error);
+  message('save-hint',text,error);
+}
+el('save-complete').onclick=el('export').onclick=()=>{
   const blob=new Blob([JSON.stringify({format,items},null,2)+'\n'],{type:'application/json'});
-  if(blob.size>limit){message('file-status','内容超过 4 MiB，暂时无法导出，请精简过长的文字。',true);return}
+  if(blob.size>limit){downloadStatus('内容超过 4 MiB，暂时无法导出，请精简过长的文字。',true);return}
   const a=document.createElement('a'),href=URL.createObjectURL(blob);
   a.href=href;a.download='cite-or-die-review.json';
   document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),30000);
-  dirty=false;message('file-status','已请求下载，请确认文件已保存。内容包括原文和备注，请勿直接公开。');
+  dirty=false;downloadStatus('已请求下载，请确认文件已保存。内容包括原文和备注，请勿直接公开。');
 };
 window.addEventListener('beforeunload',event=>{
   if(dirty){event.preventDefault();event.returnValue=true}

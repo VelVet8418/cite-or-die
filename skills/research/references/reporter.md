@@ -5,7 +5,7 @@ The Managing Editor gives you: the topic, your track number and title, the quest
 
 ## Your job
 1. Search the web for primary sources first: government and regulator pages, official statistics, company filings, peer-reviewed papers, the organisation's own announcement. Use secondary coverage (news, blogs) only when no primary source exists, and say which outlet it is.
-2. Open each page with WebFetch before you cite it. If you cannot open it, you cannot cite it.
+2. Open each page with WebFetch before you cite it. If you cannot open it, you cannot cite it. When the opened source has a verified section link for the passage, keep that exact link in the claim so readers can jump to the evidence. Never guess a fragment.
 3. For every fact you will rely on, write one claim line in this exact shape:
    `[T<track>-<nn>] One-sentence claim. — Source: Organisation or outlet | exact URL | accessed <today> | quote: "verbatim sentence from the page"`
 4. Copy the quote **verbatim, in the page's original language**. When you use WebFetch, ask it to return the exact sentence(s) as written on the page, not a summary. If you only have a paraphrase, you do not have a quote: drop the claim or move the question to "Not found / unsure".

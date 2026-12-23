@@ -24,14 +24,14 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.6.0" src="https://img.shields.io/badge/version-0.6.0-C8372D?style=flat-square">
+  <img alt="v0.6.1" src="https://img.shields.io/badge/version-0.6.1-C8372D?style=flat-square">
 </p>
 
 **58 条说法，保留 53 条，改正 3 条，毙掉 2 条。** 免签案例里，记者引用“更新至2026年5月29日”来证明政策生效日期。链接能打开，但摘录只说明名单何时更新。沿着 `T3-11`，可以从[记者原稿](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims)看到[核查理由](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md)，再看[报告如何交代这条删稿](examples/visa-free-china-2026/report.md#what-we-killed)。
 
 [**试判两份引文**](https://velvet8418.github.io/cite-or-die/community/) · [本地复核自己的稿子](https://velvet8418.github.io/cite-or-die/community/#desk) · [贡献一道题](CONTRIBUTING.md)
 
-**v0.6.0 更新** · [断开同一页，试编两行稿件](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [检查自己的报告](docs/source-map.md) · [进校样室，签两份盲审单](https://velvet8418.github.io/cite-or-die/community/proof.html) · [离线交接说明](docs/proof-room.md) · [夜班排稿，六选二](https://velvet8418.github.io/cite-or-die/community/#shift) · [社区讨论](https://github.com/VelVet8418/cite-or-die/discussions) · [版本说明](CHANGELOG.md)
+**[v0.6.1](https://github.com/VelVet8418/cite-or-die/releases/tag/v0.6.1)** · [派记者前先确认分题](#在-claude-code-里跑一次) · [下载离线练习](https://velvet8418.github.io/cite-or-die/#offline) · [断开同一页，试编两行稿件](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [检查自己的报告](docs/source-map.md) · [进校样室，签两份盲审单](https://velvet8418.github.io/cite-or-die/community/proof.html) · [离线交接说明](docs/proof-room.md) · [夜班排稿，六选二](https://velvet8418.github.io/cite-or-die/community/#shift) · [社区讨论](https://github.com/VelVet8418/cite-or-die/discussions) · [版本说明](CHANGELOG.md)
 
 下载源码后，在仓库根目录用 Python 3.10+ 运行 `python scripts/replay_examples.py`。六组自编练习演示两路怎么产生分歧，以及两路都看走眼时会发生什么。命令只回放预填答复，不需要账号或模型。
 
@@ -46,7 +46,9 @@
 /plugin install cite-or-die@cite-or-die
 ```
 
-**2. 选一个公开问题。** 新调研会消耗模型额度，需要子代理、网页搜索和网页读取权限。[12 道题的评测](bench/README.md)中，编辑部平均每题用时 39.1 分钟。请选适合交给搜索服务的问题，避开内部资料。
+**2. 选一个公开问题。** 一个问题就够了。插件会拆成 **3 至 5 个互不重叠的分题**，每个分题都要有明确的查证目标。想少用额度，可以限定每题只核对一条主张。指定只做一两题会导致账本无法通过校验，也无法导出到复核台。
+
+新调研会消耗模型额度，需要子代理、网页搜索和网页读取权限。[12 道题的评测](bench/README.md)中，编辑部平均每题用时 39.1 分钟。请选适合交给搜索服务的问题，避开内部资料。
 
 ```text
 /cite-or-die:research 请用官方来源核对中国 240 小时过境免签规定。分三条线查适用护照、入境口岸、前往第三地的要求，分别注明信息日期。
@@ -253,6 +255,8 @@ codebuddy -p --channels plugin:cite-or-die@cite-or-die "/cite-or-die:research 20
 
 ## 首次运行排查
 
+- **提示分题数不合要求。** 先看 `brief.md` 里的 `tracks/NN-name.md` 路径。每条只列一次，从 01 连续编号。已有文件请保留。需要调整范围时，用新目录补查独立问题，避免凑数或改写旧账本。
+- **PowerShell 管道里的中文变成乱码。** 如果终端按 UTF-8 解码，试试 `python -X utf8 scripts/check_run.py --demo | Select-String "Quote:"`。这个选项只影响本次命令。
 - **找不到 `/cite-or-die:research`。** 在终端执行 `claude plugin list`，确认 `cite-or-die@cite-or-die` 显示为 `enabled`。在 Claude Code 2.1.329 中，用 `claude plugin details cite-or-die@cite-or-die` 可以看到 `research` 和三个子代理。启用后，在同一项目里重新打开会话。
 - **派不出记者或查不到来源。** 确认宿主能调度子代理，也允许使用 WebSearch 和 WebFetch。如果提示顺序模式，说明各岗位由同一会话依次完成，核查独立性较弱。CodeBuddy 用户可按上文[显式加载插件通道](#codebuddy-cli)。
 - **只生成了一部分文件。** 打开 `brief.md` 核对计划的采访线。解决超时或额度问题后，保留已有文件，把实际运行目录传给 `/cite-or-die:research` 继续。

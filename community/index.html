@@ -9,10 +9,10 @@
 <title>社区编辑部 · Cite or Die</title>
 <meta name="description" content="同一句话，换份证据还成立吗？并排核对两份摘录、贡献新题，或在本地复核自己的调研。">
 <link rel="icon" href="mark.svg?v=night1" type="image/svg+xml">
-<link rel="stylesheet" href="desk.css?v=030">
+<link rel="stylesheet" href="desk.css?v=desk1">
 <script defer src="cases.js?v=030"></script>
 <script defer src="proofs.js?v=030"></script>
-<script defer src="desk.js?v=030"></script>
+<script defer src="desk.js?v=desk1"></script>
 <script defer src="shift.js?v=030"></script>
 </head>
 <body>
@@ -55,7 +55,7 @@
 <p class="minor">固定抽签，种子为 7。这里只数名单覆盖的错放，实际复核仍可能漏判。</p>
 </div>
 <details><summary>离线重放这次抽签</summary>
-<p>下载 <a href="https://github.com/VelVet8418/cite-or-die/archive/refs/tags/v0.3.0.zip">v0.3.0 源码</a>，在根目录用 Python 3.10+ 运行。示例为自编题，不调用模型。</p>
+<p>下载 <a href="https://github.com/VelVet8418/cite-or-die/archive/refs/tags/v0.6.1.zip">v0.6.1 完整源码</a>，解压后在根目录用 Python 3.10+ 运行。示例为自编题，不调用模型。</p>
 <pre>python scripts/plan_review.py --demo --budget 2 --policy mixed --reserve 1 --seed 7</pre>
 </details>
 <a class="letters" href="https://github.com/VelVet8418/cite-or-die/discussions/2">来改稿室，给夜场新闻拟个标题 ↗</a>
@@ -65,7 +65,7 @@
 <div class="wrap intro">
 <div><div class="section-name">社区编辑部<small lang="en">THE COPY DESK</small></div><h1>换一份证据，<span>还成立吗？</span></h1>
 <p>同一句主张，两份摘录。只按眼前的文字判断。</p>
-<a class="edition" href="switchboard.html"><b>v0.6.0</b> 两行各少一条引文，哪行还能发？ →</a><br>
+<a class="edition" href="switchboard.html"><b>v0.6.1</b> 两行各少一条引文，哪行还能发？ →</a><br>
 <a class="topic" href="proof.html">进校样室，划出两条稿件的依据 →</a><br>
 <a class="topic" href="https://github.com/VelVet8418/cite-or-die/discussions/2">夜班改稿室 01 · 两位编辑都同意，这个标题你签吗？ ↗</a></div>
 <a class="write" href="#join"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 15 12-12 5 5L9 20l-6 1zM13 6l5 5"/></svg>我也来出一题</a>
@@ -92,7 +92,7 @@
 <p id="proof-note"></p>
 <a id="rewrite" hidden href="https://github.com/VelVet8418/cite-or-die/discussions/2">轮到你签发了，在改稿室写下你的标题 ↗</a>
 <details><summary>在本地重放这六条记录</summary>
-<p>下载 <a href="https://github.com/VelVet8418/cite-or-die/archive/refs/tags/v0.3.0.zip">v0.3.0 源码</a>，解压后在仓库根目录运行。预填的答复用于检查分歧分流和原文位置，不代表模型成绩。</p>
+<p>下载 <a href="https://github.com/VelVet8418/cite-or-die/archive/refs/tags/v0.6.1.zip">v0.6.1 完整源码</a>，解压后在仓库根目录用 Python 3.10+ 运行。预填的答复用于检查分歧分流和原文位置，不代表模型成绩。</p>
 <pre>python scripts/replay_examples.py</pre></details>
 </section>
 <div class="between"><a id="object" href="https://github.com/VelVet8418/cite-or-die/issues">我有不同看法 ↗</a><button id="next" class="solid">下一题</button></div>
@@ -132,10 +132,15 @@
 <fieldset><legend>我的判断</legend><div class="options">
 <button data-verdict="support">完整支持</button><button data-verdict="partial">部分支持</button><button data-verdict="conflict">明确反驳</button><button data-verdict="unclear">无法判断</button>
 </div></fieldset>
-<label>修改建议或待查问题<textarea id="note" maxlength="3000" rows="3" placeholder="删去缺少依据的部分，或写下需要补查的来源。"></textarea></label>
-<div class="between"><button id="unjudge" class="link">撤销判断</button><span id="inline-status" role="status"></span><button id="todo" class="solid">下一条未判</button></div>
+<label>修改建议或待查问题<textarea id="note" maxlength="3000" rows="3" placeholder="在这里写改好的句子或待查的问题。上方保留原句。"></textarea></label>
+<div class="between"><button id="unjudge" class="link">撤销判断</button><span id="inline-status" role="status"></span><button id="todo" class="solid">下一条未判</button><button id="save-complete" class="solid" hidden aria-describedby="save-hint">下载复核记录</button></div>
+<p class="minor" id="save-hint" hidden></p>
 </div>
-<p class="minor">这是人工复核工具，选择不会改写原报告、账本或模型判断。调整原句或摘录后需要重新作出判断。</p>
+<p class="minor">复核不会改写原报告、账本或模型判断。改动原句或摘录后，请重新判断。</p>
+<div class="desk-reply">
+<div><strong>哪一步卡住了，或最后改了什么？</strong><p id="reply-hint">可选。只需选步骤和取舍，回访卡不会带入原文和备注，也不会自动发送。</p></div>
+<a class="line" id="desk-reply" href="https://velvet8418.github.io/cite-or-die/#join" target="_blank" rel="noopener noreferrer" aria-describedby="reply-hint">联网打开回访卡 ↗</a>
+</div>
 </section>
 <section class="view wrap panel" id="join" hidden>
 <div class="section-name">读者来稿<small lang="en">LETTERS TO THE EDITOR</small></div><h1>给下一位读者留一道题</h1>
@@ -157,5 +162,5 @@
 <p><a href="https://github.com/VelVet8418/cite-or-die/blob/main/CONTRIBUTING.md">阅读协作规则 ↗</a>　<a href="https://github.com/VelVet8418/cite-or-die/issues/new?template=first-run.yml">反馈插件使用问题 ↗</a></p>
 </section>
 </main>
-<footer class="wrap between"><span>cite-or-die v0.6.0 · 引用核查社区 · AI 辅助制作</span><div><a href="https://velvet8418.github.io/cite-or-die/#start">试用插件</a><a href="https://github.com/VelVet8418/cite-or-die/discussions">改稿室 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/issues">GitHub Issues ↗</a></div></footer>
+<footer class="wrap between"><span>cite-or-die v0.6.1 · 引用核查社区 · AI 辅助制作</span><div><a href="https://velvet8418.github.io/cite-or-die/#start">试用插件</a><a href="https://github.com/VelVet8418/cite-or-die/discussions">改稿室 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/issues">GitHub Issues ↗</a></div></footer>
 </body></html>

@@ -99,8 +99,16 @@ def stamps_for(brief: list[str], stamps: dict[str, str], body: list[str]) -> lis
 
 def track_names(root: Path, brief: list[str]) -> list[str]:
     names = TRACK.findall("\n".join(brief))
-    if (not 3 <= len(names) <= 5 or not all(TRACK_FILE.fullmatch(n) for n in names)
-            or sorted(int(n[:2]) for n in names) != list(range(1, len(names) + 1))):
+    numbered = all(TRACK_FILE.fullmatch(n) for n in names) and (
+        sorted(int(n[:2]) for n in names) == list(range(1, len(names) + 1))
+    )
+    if numbered and len(names) in (1, 2):
+        unit = "track" if len(names) == 1 else "tracks"
+        raise ValueError(
+            f"brief.md: found {len(names)} {unit}. Checking and review export require 3 to 5. "
+            "Confirm the scope before dispatch. Keep existing files and use a new run for a revised scope."
+        )
+    if not numbered or not 3 <= len(names) <= 5:
         raise ValueError("brief.md: expected 3 to 5 distinct, numbered tracks/NN-name.md paths")
     for folder in ("tracks", "verdicts"):
         if not (root / folder).resolve().is_relative_to(root):
