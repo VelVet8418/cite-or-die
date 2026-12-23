@@ -24,14 +24,14 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1F1B16?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-D9A23A?style=flat-square">
-  <img alt="v0.6.1" src="https://img.shields.io/badge/version-0.6.1-C8372D?style=flat-square">
+  <img alt="v0.6.2" src="https://img.shields.io/badge/version-0.6.2-C8372D?style=flat-square">
 </p>
 
 **58 claims → 53 kept, 3 corrected, 2 cut.** A reporter used “updated on 29 May 2026” to support an exemption’s start date. The link worked, but the quote only dated the list. Follow `T3-11` from the [reporter’s notes](examples/visa-free-china-2026/tracks/03-mutual-exemption.md#claims) to the [checker’s verdict](examples/visa-free-china-2026/verdicts/03-mutual-exemption.md) and [the report’s rejected claims](examples/visa-free-china-2026/report.md#what-we-killed).
 
 [**Compare two excerpts**](https://velvet8418.github.io/cite-or-die/community/) · [Local review desk](https://velvet8418.github.io/cite-or-die/community/#desk) · [Contribute a case](CONTRIBUTING.md) · Interface in Chinese
 
-**[v0.6.1](https://github.com/VelVet8418/cite-or-die/releases/tag/v0.6.1)** · [Check the scope before dispatch](#try-it-in-claude-code) · [Download the offline exercise](https://velvet8418.github.io/cite-or-die/#offline) · [Edit two lines after an outage](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [Map a saved report](docs/source-map.md) · [Sign two proofs in the browser](https://velvet8418.github.io/cite-or-die/community/proof.html) · [Review a sample offline](docs/proof-room.md) · [Pick two stories for review](https://velvet8418.github.io/cite-or-die/community/#shift) · [Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) · [Discussions](https://github.com/VelVet8418/cite-or-die/discussions) · [Release notes](CHANGELOG.md)
+**[v0.6.2](https://github.com/VelVet8418/cite-or-die/releases/tag/v0.6.2)** · [Set a claim limit before dispatch](#try-it-in-claude-code) · [Download the offline exercise](https://velvet8418.github.io/cite-or-die/#offline) · [Edit two lines after an outage](https://velvet8418.github.io/cite-or-die/community/switchboard.html) · [Map a saved report](docs/source-map.md) · [Sign two proofs in the browser](https://velvet8418.github.io/cite-or-die/community/proof.html) · [Review a sample offline](docs/proof-room.md) · [Pick two stories for review](https://velvet8418.github.io/cite-or-die/community/#shift) · [Rewrite a headline](https://github.com/VelVet8418/cite-or-die/discussions/2) · [Discussions](https://github.com/VelVet8418/cite-or-die/discussions) · [Release notes](CHANGELOG.md)
 
 From a source checkout, run `python scripts/replay_examples.py` with Python 3.10+. The six fictional exercises show how the two passes can disagree, or agree on the same mistake. This replays fixed answers offline. No account or model is needed.
 
@@ -46,7 +46,9 @@ From a source checkout, run `python scripts/replay_examples.py` with Python 3.10
 /plugin install cite-or-die@cite-or-die
 ```
 
-**2. Ask one public question.** One question is enough. The plugin splits it into **3 to 5 distinct research tracks**. For a smaller run, ask for one claim per track. A run limited to one or two tracks cannot pass the checker or export to the review desk.
+**2. Ask one public question.** One question is enough. The plugin splits it into **3 to 5 distinct research tracks**. For a smaller run, ask for “three tracks, at most one claim per track.” A run limited to one or two tracks cannot pass the checker or export to the review desk.
+
+For a one-claim limit, look for `Max claims per track: 1` in `brief.md`. From the repository root, replace `RUN` with the actual directory and run `python scripts/compile_ledger.py RUN --plan --expect-claim-limit 1`. Run it again after the reporters return. If a track exceeds the limit, keep the files and confirm the scope before checking. The limit counts claim IDs. It cannot cap model usage or cost.
 
 This uses your model quota, subagents, web search and web fetch. The [12-question benchmark](bench/README.md) averaged 39.1 minutes per newsroom run. Choose a topic you can share with search providers.
 
@@ -255,6 +257,7 @@ Check the dispatch history and the files under `tracks/` and `verdicts/`. Confir
 
 ## First-run help
 
+- **One track returned too many claims.** Check the limit in the brief. `python scripts/check_run.py RUN --expect-claim-limit 1` also detects a missing or different limit. A filtered export still checks all tracks. Preserve the original. Use a new directory to repeat the run with a different scope.
 - **Track count error.** Check `brief.md` for one `tracks/NN-name.md` path per track, numbered consecutively from 01. Preserve existing files. If the scope changes, use a new folder and investigate distinct questions. Never add filler tracks or edit the old ledger to meet a count.
 - **Unreadable text in a PowerShell pipeline.** If the shell decodes UTF-8, try `python -X utf8 scripts/check_run.py --demo | Select-String "Quote:"`. This affects only that command.
 - **No `/cite-or-die:research` command.** In a terminal, run `claude plugin list` and look for `cite-or-die@cite-or-die` with status `enabled`. In Claude Code 2.1.329, `claude plugin details cite-or-die@cite-or-die` lists the `research` skill and three agents. Open a fresh session in the same project after enabling it.

@@ -51,11 +51,12 @@ def unfinished(track: list[str], number: int) -> list[str]:
     return notes
 
 
-def prepare(root: Path) -> tuple[list[str], str | None]:
+def prepare(root: Path, *, expected_limit: int | None = None) -> tuple[list[str], str | None]:
     """Read each track once. Missing or inconsistent artifacts block compilation."""
     root = root.resolve()
     brief = reader.lines(root, "brief.md")
     names = reader.track_names(root, brief)
+    limit = reader.claim_limit(brief, expected_limit)
     topic = re.fullmatch(r"# Brief — (.+)", brief[0])
     stamp = re.search(r"^Date: (\d{4}-\d\d-\d\d)\b", "\n".join(brief), re.M)
     if not topic or not stamp:
@@ -68,6 +69,8 @@ def prepare(root: Path) -> tuple[list[str], str | None]:
     previous = reader.lines(root, "ledger.md") if existing else []
     prior = dict(re.findall(r"^<!-- cite-or-die:(\S+) ([0-9a-f]{64}) -->$", "\n".join(previous), re.M))
     notes, plan, rows = [], [], []
+    if limit is not None:
+        plan.append(f"LIMIT Max claims per track: {limit}")
     counts, killed, stamps = Counter(), Counter(), {}
     blocked = False
     if prior and prior.get("brief.md") != reader.fingerprint(brief):
@@ -83,6 +86,8 @@ def prepare(root: Path) -> tuple[list[str], str | None]:
         try:
             track = reader.lines(root, f"tracks/{name}")
             claims = reader.entries(track, f"tracks/{name}", n)
+            action = "REVIEW"
+            reader.check_claim_count(name, len(claims), limit)
             action = "CHECK"
             notes.extend(unfinished(track, n))
             if not claims:
@@ -114,7 +119,8 @@ def prepare(root: Path) -> tuple[list[str], str | None]:
             rows.extend(render_rows(claims, verdicts))
             counts.update(v.verdict for v in verdicts.values())
             killed.update(v.reason for v in verdicts.values() if v.verdict == "KILL")
-            plan.append(f"READY {name} | {len(claims)} decisions")
+            unit = "decision" if len(claims) == 1 else "decisions"
+            plan.append(f"READY {name} | {len(claims)} {unit}")
         except ValueError as exc:
             plan.append(f"{action} {name} | {exc}")
             blocked = True
@@ -165,9 +171,11 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--plan", action="store_true", help="print track status, write nothing")
     mode.add_argument("--build", action="store_true", help="create ledger.md only if complete and absent")
+    parser.add_argument("--expect-claim-limit", type=int, metavar="N",
+                        help="require the brief to record this maximum per track (1 to 99)")
     args = parser.parse_args()
     try:
-        plan, content = prepare(args.folder)
+        plan, content = prepare(args.folder, expected_limit=args.expect_claim_limit)
         print("\n".join(plan))
         if args.build:
             if content is None:

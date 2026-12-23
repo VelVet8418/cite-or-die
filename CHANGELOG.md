@@ -1,5 +1,29 @@
 # Release notes
 
+## v0.6.2 · 2026-12-23
+
+[中文指南](https://github.com/VelVet8418/cite-or-die/blob/v0.6.2/README.zh-CN.md#在-claude-code-里跑一次) · [English guide](https://github.com/VelVet8418/cite-or-die/blob/v0.6.2/README.md#try-it-in-claude-code) · [离线练习](https://velvet8418.github.io/cite-or-die/#offline)
+
+**想做一次小调研，可以说“请分三题，每题最多核对一条主张”。** 旧版记者可能仍按默认目标写出多条。现在主编要把上限写进 `brief.md`，并逐一传给记者。报告没有合适证据时，允许该题留空并写明未解决的问题。
+
+- 在派记者前和收稿后运行 `python scripts/compile_ledger.py RUN --plan --expect-claim-limit 1`。把 `RUN` 换成实际目录。看到超限的 `REVIEW` 时，保留原稿，先确认范围。
+- 导出前可用 `python scripts/check_run.py RUN --expect-claim-limit 1` 再检查一次。这个选项也会检查计划是否漏写或写错上限。未设置上限的旧稿仍可按原命令检查。
+- 上限按每题的主张编号计数。它无法限制模型调用次数或费用。使用指定的公开原文快照时，记者和核查员分别打开同一份材料，并注明离线限制。
+
+### Update an existing Claude Code installation
+
+Run these commands in your terminal, then restart Claude Code.
+
+```bash
+claude plugin marketplace update cite-or-die
+claude plugin update cite-or-die@cite-or-die
+claude plugin list
+```
+
+Try “Use three distinct tracks, with at most one claim each.” Look for `Max claims per track: 1` in the brief. The planner flags extra rows before fact-checking. Compilation and review export reject any track above the recorded limit, even if another track has no evidence. Use `--expect-claim-limit 1` to catch a missing or different limit. This counts claim IDs, so it cannot guarantee a spending ceiling.
+
+The HTML and ZIP attachments contain the offline Chinese editing exercise. For the complete plugin and all demos, see the installation guide or use the source archive.
+
 ## v0.6.1 · 2026-12-23
 
 [首次运行指南](https://github.com/VelVet8418/cite-or-die/blob/v0.6.1/README.zh-CN.md#在-claude-code-里跑一次) · [夜班校样室](https://velvet8418.github.io/cite-or-die/community/proof.html) · [English guide](https://github.com/VelVet8418/cite-or-die/blob/v0.6.1/README.md#try-it-in-claude-code)

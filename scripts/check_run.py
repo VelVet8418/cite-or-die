@@ -97,6 +97,32 @@ def stamps_for(brief: list[str], stamps: dict[str, str], body: list[str]) -> lis
     return [f"<!-- cite-or-die:{name} {stamp} -->" for name, stamp in refs.items()]
 
 
+def claim_limit(brief: list[str], expected: int | None = None) -> int | None:
+    """Read the optional brief field. Never infer a limit from the topic or claim IDs."""
+    fields = [line.strip() for line in brief
+              if re.match(r"^\s*[*`_>-]*\s*max\s+claims\s+per\s+track\s*[:：=]", line, re.I)]
+    limit = None
+    if fields:
+        match = re.fullmatch(r"Max claims per track: *([1-9][0-9]?)", fields[0])
+        if len(fields) != 1 or not match:
+            raise ValueError("brief.md: use one plain 'Max claims per track: N' line with N from 1 to 99")
+        limit = int(match[1])
+    if expected is not None:
+        if not 1 <= expected <= 99:
+            raise ValueError("--expect-claim-limit must be from 1 to 99")
+        if limit != expected:
+            actual = "no recorded limit" if limit is None else str(limit)
+            raise ValueError(f"brief.md: expected 'Max claims per track: {expected}', found {actual}. "
+                             "Confirm the requested limit before dispatch. Preserve previous files.")
+    return limit
+
+
+def check_claim_count(name: str, count: int, limit: int | None) -> None:
+    if limit is not None and count > limit:
+        raise ValueError(f"tracks/{name}: found {count} claims, limit {limit} per track. "
+                         "Stop before fact-checking. Preserve the file and confirm the scope.")
+
+
 def track_names(root: Path, brief: list[str]) -> list[str]:
     names = TRACK.findall("\n".join(brief))
     numbered = all(TRACK_FILE.fullmatch(n) for n in names) and (
@@ -229,18 +255,20 @@ def check_report(root: Path, ledger: dict[str, Entry], *,
     return hits, notes
 
 
-def _checked(root: Path, claim: str | None, *,
+def _checked(root: Path, claim: str | None, *, expected_limit: int | None = None,
              body: dict[int, list[str]] | None = None) -> tuple[list[str], dict[str, Entry], dict[str, Entry]]:
     root = root.resolve()
     if not root.is_dir():
         raise ValueError("Give the run folder containing brief.md, ledger.md and report.md")
     brief = lines(root, "brief.md")
     names = track_names(root, brief)
+    limit = claim_limit(brief, expected_limit)
     claims, verdicts = {}, {}
     stamps = {}
     for name in names:
         track = lines(root, f"tracks/{name}")
         rows = entries(track, f"tracks/{name}", int(name[:2]))
+        check_claim_count(name, len(rows), limit)
         claims.update(rows)
         if not rows:
             if (root / "verdicts" / name).exists():
@@ -302,15 +330,16 @@ def _checked(root: Path, claim: str | None, *,
     return out, claims, ledger
 
 
-def check_run(root: Path, claim: str | None = None) -> list[str]:
-    return _checked(root, claim)[0]
+def check_run(root: Path, claim: str | None = None, *, expected_limit: int | None = None) -> list[str]:
+    return _checked(root, claim, expected_limit=expected_limit)[0]
 
 
-def export_review(root: Path, path: Path, claim: str | None) -> int:
+def export_review(root: Path, path: Path, claim: str | None, *,
+                  expected_limit: int | None = None) -> int:
     """Export only the original wording, blind to the recorded verdict. Never overwrite."""
     if path.suffix.lower() != ".json":
         raise ValueError("choose a new .json file for --review-out")
-    _, claims, _ = _checked(root, claim)
+    _, claims, _ = _checked(root, claim, expected_limit=expected_limit)
     rows = [{"id": cid, "claim": row.text, "quote": row.quote}
             for cid, row in claims.items() if claim is None or cid == claim]
     # The browser measures maxlength in UTF-16 code units.
@@ -374,9 +403,9 @@ def review_rows(path: Path) -> list[dict]:
     return items
 
 
-def reconcile(root: Path, path: Path) -> list[str]:
+def reconcile(root: Path, path: Path, *, expected_limit: int | None = None) -> list[str]:
     """Compare the original, blind review to the ledger. Never change a verdict."""
-    summary, claims, ledger = _checked(root, None)
+    summary, claims, ledger = _checked(root, None, expected_limit=expected_limit)
     items = review_rows(path)
     pending = 0
     queue = []
@@ -426,6 +455,8 @@ def main() -> None:
                          help="compare desk judgments with this run, without writing files")
     outputs.add_argument("--review-out", type=Path, metavar="NEW.json",
                         help="export claims and quotes for local review, optionally limited by --claim")
+    parser.add_argument("--expect-claim-limit", type=int, metavar="N",
+                        help="require the brief to record this maximum per track (1 to 99)")
     args = parser.parse_args()
     if args.reconcile is not None and args.claim is not None:
         parser.error("--reconcile uses the IDs in the review file, omit --claim")
@@ -434,14 +465,15 @@ def main() -> None:
     try:
         root = DEMO if args.demo else args.folder
         if args.review_out is not None:
-            count = export_review(root, args.review_out, args.claim)
+            count = export_review(root, args.review_out, args.claim, expected_limit=args.expect_claim_limit)
             print(f"Exported {count} item(s). Open community/index.html and import the JSON locally.")
             print("Contains original claims and quotes. Keep it private. No verdicts were changed.")
             return
         if args.reconcile is not None:
-            result = reconcile(root, args.reconcile)
+            result = reconcile(root, args.reconcile, expected_limit=args.expect_claim_limit)
         else:
-            result = check_run(root, args.claim or ("T3-11" if args.demo else None))
+            result = check_run(root, args.claim or ("T3-11" if args.demo else None),
+                               expected_limit=args.expect_claim_limit)
     except ValueError as exc:
         parser.exit(1, f"Check failed: {exc}\n")
     except (OSError, RuntimeError):

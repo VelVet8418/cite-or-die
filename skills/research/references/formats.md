@@ -15,6 +15,12 @@ cite-or-die-runs/<YYYY-MM-DD>-<slug>/
   report.md         Editor
 ```
 
+## Optional claim limit
+
+When the user sets a maximum per track, write one plain line directly below the date in a new `brief.md`. For example, `Max claims per track: 1` permits zero or one supported claim per reporter. Use a whole number from 1 to 99. Omit this line for ordinary runs. The limit applies separately to each reporter file before verdicts, including claims later marked FIX or KILL. An empty track still needs an unanswered question.
+
+Use `python scripts/compile_ledger.py RUN --plan --expect-claim-limit 1` to confirm the brief before dispatch. Repeat after reporting. A REVIEW line for an excess count calls for a stop before fact-checking. A plan can list unfinished work even when its command exits successfully. The compiler and checker reject excess rows, including on export. The optional `--expect-claim-limit 1` also rejects a missing or different recorded limit. Keep earlier work intact. These checks count claim IDs and cannot limit model calls, cost or the number of facts hidden in a sentence.
+
 ## Page snapshots
 
 Use only a trusted capture of extracted plain text. The plugin does not automatically save WebFetch content. Keep snapshots local. Do not use a reporter's excerpts, generated summaries, raw HTML or private pages. Supply UTF-8 JSON, up to 16 MiB and 1–500 distinct HTTP(S) URLs, with an ISO capture date for each. URL matching is literal, including the query and fragment.

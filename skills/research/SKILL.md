@@ -15,7 +15,9 @@ If the topic is empty, ask the user for one and stop.
 
 **Check the requested scope before dispatch.** One topic is fine. A valid run needs 3 to 5 distinct research tracks, even in manual or sequential mode. A cap on claims per track does not cap the number of tracks.
 
-If the user explicitly requests fewer than 3 or more than 5 tracks, stop before any file or tool call. Reply in at most five short lines. Explain that checking and review export require 3 to 5 tracks. Propose at most one valid split as distinct, unanswered questions and ask for approval. If no such split fits, ask which additional condition to check. Wait. Do not suggest running an invalid plan, forecast answers, or pad the count with a summary, a recommendation, a duplicate or an empty track.
+If the user explicitly requests fewer than 3 or more than 5 tracks, stop before any file or tool call. Reply in at most five short lines. Explain that checking and review export require 3 to 5 tracks. Propose at most one valid split as distinct, unanswered questions and ask for approval. For a plan above five, ask which topics to defer or combine. For a smaller plan with no suitable split, ask what other condition to check. Wait. Do not suggest running an invalid plan, forecast answers, or pad the count with a summary, a recommendation, a duplicate or an empty track.
+
+**Carry a requested limit through every phase.** If the user says “one claim each”, “每题一条” or gives another uniform maximum per track, record the number in the brief and **start every reporter prompt with that same line**. For one claim use exactly `Max claims per track: 1`. Each reporter may return one supported fact or an honest empty track. If the requested limit is ambiguous, clarify it before spending the research budget. Never turn a total budget into a per-track allowance.
 
 ## The newsroom
 
@@ -44,7 +46,7 @@ Exact file shapes are in [references/formats.md](references/formats.md). Read it
 
 ## Phase 1 — Brief
 
-Write `brief.md`:
+Write `brief.md`. For a capped run, insert the plain line `Max claims per track: N` immediately after the Date line. Replace N with the agreed integer (1–99). Omit the line when no uniform cap was requested. Match the number of questions to the limit. For one claim, ask a single neutral question per track without follow-ups or predicted answers.
 
 ```
 # Brief — <topic>
@@ -56,7 +58,7 @@ Date: <today> · Language: <lang>
 ## Tracks
 | # | Track | Questions | Output file |
 |---|---|---|---|
-| 1 | … | 2–4 concrete questions | tracks/01-<slug>.md |
+| 1 | … | focused question(s) | tracks/01-<slug>.md |
 
 ## Who does what
 Reporters: one per track, write only their own file. Fact-checker: one per track, read-only. Editor: writes report.md from KEEP/FIX claims. Managing Editor: brief, verdicts, ledger.
@@ -64,19 +66,21 @@ Reporters: one per track, write only their own file. Fact-checker: one per track
 
 Rules for tracks: 3–5 tracks, **non-overlapping** (each question belongs to exactly one track), each answerable from public web sources. Put the claims most likely to be repeated wrongly online (numbers, dates, lists, "as of" facts) into explicit questions — they are what the fact-checker is for.
 
-Before dispatch, check that the brief lists exactly one path per agreed track, consecutively numbered from `tracks/01-<slug>.md`. Include 3 to 5 paths. On a new run with script access, use the read-only `--plan` command from Phase 0 now. A missing reporter file is expected at this stage. Resolve any brief errors before dispatch. Apply the same path and count checks manually when scripts are unavailable. Preserve an invalid existing run and explain the scope issue before resuming.
+Before dispatch, check that the brief lists exactly one path per agreed track, consecutively numbered from `tracks/01-<slug>.md`. Include 3 to 5 paths. On a new run with script access, use the read-only `--plan` command from Phase 0 now. A missing reporter file is expected at this stage. Resolve any brief errors before dispatch. Apply the same path and count checks manually when scripts are unavailable. Preserve an invalid existing run and explain the scope issue before resuming. On a capped run, including a resume, add `--expect-claim-limit N` to the planner, compiler and final checker. Stop if the requested limit is missing or differs. Do not add a limit to an existing run after the fact.
 
 ## Phase 2 — Reporters (parallel)
 
-Dispatch the pending reporters **in a single message** so they run in parallel, one `cite-or-die:reporter` subagent per missing or invalid track. Each prompt contains only: topic, track number and title, that track's questions, today's date, and the absolute output path. Nothing else — no hints about expected answers.
+Dispatch the pending reporters **in a single message** so they run in parallel, one `cite-or-die:reporter` subagent per missing or invalid track. For a capped run the FIRST line of each assignment must read `Max claims per track: N` with the actual number. Include the topic, track number and title, agreed question(s), date, source restrictions and absolute output path. Give no hints about expected answers. When the user explicitly supplied a public source snapshot for offline verification, give both the reporter and checker its exact path and original URL. Each must reopen it independently. Keep excerpts and findings out of the prompts.
 
 When they return, check each track file exists and has `## Claims`. If one is missing or empty because of an error, rate limit or timeout, re-dispatch **only that track**, once. If the file is still missing or malformed, preserve completed tracks and report an incomplete run for resumption. A valid track reporting only unanswered questions contributes no IDs. Retain those questions in the ledger.
+
+Before dispatching any checker, count the claim IDs in each returned file, including resumed tracks. For a capped run with scripts, repeat `--plan --expect-claim-limit N` and inspect the plan for REVIEW. If any track exceeds its cap, **stop before fact-checking**, preserve every file, report the affected track, actual count and limit, and ask how to proceed. Do not trim, rewrite, or silently retry an over-limit track. In sequential or manual mode the same limit and stop rule apply.
 
 ## Phase 3 — Fact-checkers (parallel)
 
 If the host supplied a trusted `<run>/pages.json`, first run `python "<plugin-root>/scripts/verify_sources.py" "<run>" --json`. Use the [review queues](references/formats.md#page-snapshots) to prioritize follow-up. Never create snapshots from reporter quotes or model summaries. Do not send locations, lane hints or predicted outcomes to the checker. Without snapshots proceed with independent source checks as usual.
 
-Dispatch one `cite-or-die:fact-checker` per nonempty track that still needs checking, **in a single message**. Each prompt contains only: the absolute path of that one track file, the topic and today's date. Do not pass the brief's expectations, the reporter's reply, or your own opinion.
+Dispatch one `cite-or-die:fact-checker` per nonempty track that still needs checking, **in a single message**. Give each checker the absolute path of that one track file, the topic, date, and the same source restrictions or explicitly authorized snapshot location. Do not pass the brief's expectations, the reporter's reply, or your own opinion.
 
 Compare track IDs and verdict IDs. Reject duplicate, extra or missing IDs. Check the five columns against formats.md. Only FIX has a correction and only KILL has a reason code. Reject rows that break this contract. For an incomplete response request the **entire table** once more from that checker, naming only the structural errors. Save the valid response **verbatim** to `verdicts/NN-<slug>.md`. If it still fails, mark the run incomplete and stop before compiling a ledger. Never supply a missing verdict yourself.
 
@@ -90,7 +94,7 @@ When the user requests a limited number of reviews across agreements and disagre
 
 When the host supplies `coverage.txt`, run `python "<plugin-root>/scripts/check_coverage.py" "<run>" --json` before compilation. Use the [itemized coverage rules](references/formats.md#itemized-coverage). A gap, unusable answer or unavailable checker stops compilation. Return the affected keys or line numbers. Never write answers on the reviewer's behalf, remove the file to proceed or treat a complete mapping as approval. Without this optional file, keep the regular independent check.
 
-Prefer `python "<plugin-root>/scripts/compile_ledger.py"` "<run>" --build` when the scripts are available. It checks every ID and creates a new ledger with input fingerprints. If it reports malformed input, resolve that input before editing. Never overwrite or bypass a rejected ledger. If every track is empty, report the unresolved questions without commissioning a report.
+Prefer `python "<plugin-root>/scripts/compile_ledger.py" "<run>" --build` when the scripts are available. It checks every ID and creates a new ledger with input fingerprints. If it reports malformed input, resolve that input before editing. Never overwrite or bypass a rejected ledger. If every track is empty, report the unresolved questions without commissioning a report.
 
 With `pages.json`, a missing or ambiguous KEEP/FIX quote or a hit contradicting `quote-not-found` requires review. Preserve the original files, list the affected IDs and stop before editing. Never drop the snapshot to bypass a conflict. If you cannot run the snapshot checks, report an incomplete run.
 
@@ -109,7 +113,7 @@ Dispatch one `cite-or-die:editor` with: absolute paths of `brief.md`, `ledger.md
 
 ## Phase 6 — Report back
 
-If the structural checker did not run, state that clearly. Do not claim the files can be exported until the check succeeds. If a structural check fails, give the failing step and next action before describing the draft.
+For a capped run, state the requested limit and actual counts by track. If the structural checker did not run, state that clearly. Do not claim the files can be exported until the check succeeds. If a structural check fails, give the failing step and next action before describing the draft.
 
 Tell the user, in at most 8 lines:
 
