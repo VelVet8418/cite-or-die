@@ -11,7 +11,7 @@ const words = {S:'支持', I:'不足', C:'冲突'};
 const directions = {
   '':'只看给出的原文，整句话能成立吗？',
   S:'点选足以证明整句话的原文。可以合用多句，也可以换算单位。',
-  I:'证据没有说全。请在原句中标出第一处缺依据的部分。',
+  I:'再点下面一项，标出原句里第一处缺依据的部分。',
   C:'同一对象、同一条件下，原文明确说反了。请同时指出原文和冲突项。'
 };
 let packet, entries, at, dirty = false, loading = 0;
@@ -94,7 +94,10 @@ function draw() {
   Array.from($('parts').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(r.gap===i+1)));
   $('undo').disabled = !r.label && !r.passages.length;
   $('sign').disabled = !complete(r);
-  $('sign').textContent = signed+Number(!r.signed) === entries.length ? (r.signed?'查看回执':'签字，查看回执') : '签字，下一份';
+  const needsGap = insufficient && r.gap === null;
+  const last = signed + Number(!r.signed) === entries.length;
+  $('sign').textContent = needsGap ? '请先点出原句缺口' :
+    last ? (r.signed ? '查看回执' : '签字，查看回执') : '签字，下一份';
   $('help').textContent = !r.label ? (r.passages.length?'请选一个判断。':'') :
     complete(r)?(r.signed?'本条已签。改动后需重新签字。':'') :
     !insufficient && !r.passages.length ? '还需点选原文依据。' : '还需点选一处原句。';
@@ -167,6 +170,14 @@ for(const b of choices) b.onclick = ()=>{
     if(r.label === 'I') r.passages = [];
     if(r.label === 'S') r.gap = null;
   });
+  // Keep the choice and the first missing step in sight without moving keyboard focus.
+  if (b.dataset.code === 'I' && entries[at].gap === null) {
+    const area = $('gaps').getBoundingClientRect();
+    if (area.bottom > window.innerHeight) {
+      const room = Math.max(0, b.getBoundingClientRect().top - 12);
+      window.scrollBy(0, Math.min(room, area.bottom - window.innerHeight + 12));
+    }
+  }
 };
 $('undo').onclick = ()=>change(r=>Object.assign(r,empty(r.id)));
 $('queue').onchange = ()=>openRow(Number($('queue').value));

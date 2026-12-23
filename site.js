@@ -286,7 +286,7 @@ function startScene(){
 if('requestIdleCallback' in window)requestIdleCallback(startScene,{timeout:1300});
 else setTimeout(startScene,90);
 
-const task='请查中国铁路 12306 的官方公开资料，核对火车票改签的时间限制和收费规则，逐条附原文、链接与信息日期。';
+const task='请查中国铁路 12306 的官方公开资料，分三题核对火车票改签的办理时限、收费规则和办理渠道。每题只核对一条主张，附原文、链接与信息日期。';
 const modes={
  offline:{intro:el('prepare').innerHTML,cmd:el('cmd').textContent,expect:el('expect').innerHTML},
  claude:{intro:'在 Claude Code 会话中逐条输入这两条命令。',cmd:'/plugin marketplace add VelVet8418/cite-or-die\n/plugin install cite-or-die@cite-or-die',
