@@ -11,7 +11,7 @@
 <link rel="icon" href="mark.svg?v=night1" type="image/svg+xml">
 <link rel="preload" href="night/view0.webp" as="image">
 <link rel="stylesheet" href="site.css?v=offline060">
-<script defer src="site.js?v=061"></script>
+<script defer src="site.js?v=062"></script>
 <script defer src="reply.js?v=2"></script>
 </head>
 <body>
@@ -100,13 +100,13 @@
 <div class="case-links"><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/ledger.md">查删改账本 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/visa-free-china-2026/report.md">对照成稿 ↗</a><a href="https://github.com/VelVet8418/cite-or-die/blob/main/examples/README.md">更多案例 ↗</a></div></div>
 <img src="night/etching.webp" loading="eager" fetchpriority="low" width="560" height="568" alt="夜班编辑部与印刷车间的网点插图">
 <section class="commons" aria-labelledby="commons-title">
-<p class="eyebrow">版前检查　·　v0.6.1</p>
+<p class="eyebrow">版前检查　·　v0.6.2</p>
 <h2 id="commons-title">断链演习</h2>
 <p>同一页公告打不开了。《码头夜报》两行稿件各少一条引文，哪行还能照发？读完摘录，亲手改一次。</p>
 <a class="cta" href="community/switchboard.html">试编这两行 →</a>
 <div id="offline" role="group" aria-label="离线试编《码头夜报》">
-<a href="https://github.com/VelVet8418/cite-or-die/releases/download/v0.6.1/cite-or-die-harbor-v0.6.1.html"><strong>下载单页 HTML</strong><span>用浏览器打开就能练</span></a>
-<a href="https://github.com/VelVet8418/cite-or-die/releases/download/v0.6.1/cite-or-die-harbor-v0.6.1.zip"><strong>下载练习 ZIP</strong><span>另含原稿、账本和脚本</span></a>
+<a href="https://github.com/VelVet8418/cite-or-die/releases/download/v0.6.2/cite-or-die-harbor-v0.6.2.html"><strong>下载单页 HTML</strong><span>用浏览器打开就能练</span></a>
+<a href="https://github.com/VelVet8418/cite-or-die/releases/download/v0.6.2/cite-or-die-harbor-v0.6.2.zip"><strong>下载练习 ZIP</strong><span>另含原稿、账本和脚本</span></a>
 </div>
 <div class="routes"><a href="community/proof.html">夜班校样室，签两份盲审单 <span>→</span></a><a href="community/index.html#shift">夜班排稿，六条只查两条 <span>→</span></a><a href="community/index.html#C09">试判 14 组摘录 <span>↗</span></a><a href="community/index.html#desk">在本地复核自己的稿子 <span>↗</span></a><a href="community/index.html#join">贡献新题或申请复议 <span>↗</span></a></div>
 </section>
@@ -126,7 +126,7 @@ codebuddy plugin marketplace add "$PWD"</pre><p>用 <code>claude plugin list</co
 <p id="prepare">只想试编两行？可<a href="#offline">下载《码头夜报》</a>。要运行下面的入境游示例，请<a href="https://github.com/VelVet8418/cite-or-die/archive/refs/heads/main.zip">下载并解压完整仓库 ZIP</a>，在根目录用 Python 3.10+ 运行。无需账号，不调用模型。</p>
 <div class="cmd"><pre><code id="cmd">python scripts/check_run.py --demo</code></pre><button type="button" class="copy" data-copy="cmd" aria-label="复制命令">复制</button></div>
 <p id="expect" aria-live="polite">找到 <code>58 claims</code> 和 <code>T3-11 KILL</code>，对照原文、理由和行号。这个命令只检查结构，不会重新访问来源。</p>
-<div id="own" hidden><p id="cost"></p><p>一个问题就够了。校验和导出复核记录需要 3 至 5 个独立分题。想少查几条，可以像下面这样，每题只核对一条主张。</p><div class="cmd"><pre><code id="prompt"></code></pre><button type="button" class="copy" data-copy="prompt" aria-label="复制试跑示例">复制</button></div>
+<div id="own" hidden><p id="cost"></p><p>一个问题就够了。校验和导出复核记录需要 3 至 5 个独立分题。示例为每题最多一条。可在 <code>brief.md</code> 核对 <code>Max claims per track: 1</code>。这项限制只计算主张条数，实际费用以模型用量为准。</p><div class="cmd"><pre><code id="prompt"></code></pre><button type="button" class="copy" data-copy="prompt" aria-label="复制试跑示例">复制</button></div>
 <p>跑完后，在同一目录打开 <code>report.md</code> 和 <code>ledger.md</code>，选一个引用编号回查 <code>tracks/</code> 的摘录和 <code>verdicts/</code> 的理由。</p></div>
 <p class="feedback-copy" role="status" id="clipstatus"></p>
 <a class="reply-invite" href="#join">试过了？不贴原稿，留一句反馈 ↓</a>
